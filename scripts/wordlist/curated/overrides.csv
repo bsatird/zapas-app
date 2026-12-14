@@ -1,0 +1,125 @@
+word,field,value
+change,level,A1
+far,level,A1
+everybody,level,A1
+beer,level,A1
+report,level,A2
+among,level,A2
+beat,level,A2
+customer,level,A2
+screen,level,A2
+fashion,level,A2
+arrange,level,A2
+total,level,A2
+countryside,level,A2
+pardon,level,A2
+chili,level,A2
+threat,level,B1
+appropriate,level,B1
+essential,level,B1
+historic,level,B1
+extraordinary,level,B1
+spectacular,level,B1
+frighten,level,B1
+legislation,level,B2
+shortage,level,B2
+habitat,level,B2
+broadband,level,B2
+comrade,level,C1
+point,translation,пункт
+point,translation_alt,суть; точка; сенс
+point,example_en,Let's discuss the first point of the plan.
+point,example_uk,Обговорімо перший пункт плану.
+keep,translation,зберігати
+keep,translation_alt,тримати; продовжувати; залишати
+gun,translation,зброя
+gun,translation_alt,пістолет; рушниця
+gun,example_en,He kept a loaded gun under his bed.
+gun,example_uk,Він тримав заряджену зброю під ліжком.
+drug,translation,наркотик
+drug,translation_alt,ліки; лікарський засіб
+drug,example_en,He was arrested for selling drugs.
+drug,example_uk,Його заарештували за продаж наркотиків.
+dead,example_en,We found a dead bird in the garden.
+dead,example_uk,Ми знайшли в саду мертвого птаха.
+kill,example_en,Smoking kills millions of people every year.
+kill,example_uk,Куріння щороку вбиває мільйони людей.
+die,example_en,Her grandfather died of cancer last year.
+die,example_uk,Її дідусь помер від раку торік.
+war,example_en,Thousands of people died in the war.
+war,example_uk,Тисячі людей загинули на війні.
+death,example_en,His sudden death shocked the whole family.
+death,example_uk,Його раптова смерть приголомшила всю родину.
+fight,example_en,Two men started fighting outside the bar.
+fight,example_uk,Двоє чоловіків почали битися біля бару.
+hate,example_uk,Ненавиджу вставати рано в понеділок.
+shot,translation,постріл
+shot,translation_alt,кадр; удар; укол
+shot,example_en,We heard a shot in the street.
+shot,example_uk,Ми почули постріл на вулиці.
+election,example_en,The presidential election will take place in May.
+election,example_uk,Президентські вибори відбудуться в травні.
+vote,example_en,Millions of people voted in the election.
+vote,example_uk,Мільйони людей проголосували на виборах.
+god,example_en,Do you believe in God?
+god,example_uk,Ти віриш у Бога?
+judge,example_en,The judge sent him to prison for two years.
+judge,example_uk,Суддя засудив його до двох років ув’язнення.
+evidence,example_en,The police found new evidence against him.
+evidence,example_uk,Поліція знайшла нові докази проти нього.
+policy,translation,політика
+policy,translation_alt,курс; правила; поліс
+policy,example_en,The government announced a new tax policy.
+policy,example_uk,Уряд оголосив нову податкову політику.
+guy,translation,хлопець (розм.)
+kid,translation,дитина (розм.)
+stuff,translation,речі (розм.)
+hurt,translation,завдавати болю
+hurt,translation_alt,ранити; боліти; постраждати
+kick,translation,бити ногою
+kick,translation_alt,копнути; штовхнути ногою; удар ногою
+pardon,pos,interjection
+pardon,translation,перепрошую
+pardon,translation_alt,помилування; вибачення
+pardon,example_en,Pardon? I didn't hear what you said.
+pardon,example_uk,"Перепрошую? Я не розчув, що ти сказав."
+ever,translation_alt,будь-коли
+pub,translation,паб
+pub,translation_alt,пивниця
+educate,translation,освічувати
+educate,translation_alt,навчати; виховувати
+regulation,translation,норматив
+regulation,translation_alt,регулювання; правило
+regulation,example_uk,Нові норми безпеки починають діяти наступного місяця.
+abnormal,translation,аномальний
+abnormal,translation_alt,ненормальний; незвичний
+hate,translation_alt,не терпіти
+justice,translation,правосуддя
+justice,translation_alt,справедливість; суддя (звертання)
+justice,example_uk,Родини жертв вимагають правосуддя.
+gun,level,A2
+bunny,translation,кролик
+bunny,translation_alt,зайчик
+june,display,June
+march,display,March
+april,display,April
+july,display,July
+september,display,September
+october,display,October
+august,display,August
+november,display,November
+january,display,January
+december,display,December
+february,display,February
+lead,translation_alt,очолювати; керувати; свинець (вимова інша)
+live,translation_alt,живий (вимова інша); наживо (вимова інша)
+close,translation_alt,закривати; близький (вимова інша)
+use,translation_alt,користуватися; користь (вимова інша)
+record,translation_alt,запис (вимова інша); рекорд (вимова інша); платівка (вимова інша)
+present,translation_alt,теперішній; присутній; дарувати (вимова інша)
+articulate,translation_alt,красномовний (вимова інша)
+associate,translation_alt,пов’язувати; спільник (вимова інша); партнер (вимова інша)
+separate,translation_alt,відокремлювати (вимова інша); розлучатися (вимова інша)
+increase,translation_alt,зростати; зростання (вимова інша)
+produce,translation_alt,створювати; продукція (вимова інша)
+update,translation_alt,оновлення (вимова інша)

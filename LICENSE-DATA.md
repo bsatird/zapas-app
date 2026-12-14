@@ -1,0 +1,57 @@
+# Licence of the word data: CC BY-SA 4.0
+
+The code of this project is under the MIT licence ([LICENSE](LICENSE)). The **word data** is not:
+it is licensed under
+[Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
+([legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode)).
+
+## What the data licence covers
+
+- `assets/db/words.db` and `assets/db/words.manifest.json`: the database built into the app
+  (English words, frequency ranks, IPA, parts of speech, levels, Ukrainian translations,
+  example sentences and their translations);
+- `scripts/wordlist/curated/`: screening results, levels, generated batches, corrections
+  and word ids;
+- `wordlist.csv` (English words and frequency ranks), which the pipeline writes to
+  `scripts/wordlist/out/`.
+
+If you share this data or anything derived from it, credit the sources below, say what you
+changed, and use the same licence.
+
+Suggested credit: «Word data of the Zapas app by bsatird, CC BY-SA 4.0; word frequencies from
+wordfreq by Robyn Speer» together with the source list below.
+
+## Where the data comes from
+
+**Word frequencies: [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer**, data under
+CC BY-SA 4.0. The name must be written exactly this way. Changes made here: word forms are
+merged into their dictionary form, words are filtered and selected, and the ranks are ranks of
+the dictionary forms.
+
+The English data of wordfreq draws on:
+
+- **OpenSubtitles**: data from [OPUS OpenSubtitles 2018](http://opus.nlpl.eu/OpenSubtitles.php),
+  which originates from the [OpenSubtitles project](http://www.opensubtitles.org/);
+- **SUBTLEX** word lists (SUBTLEX-US, SUBTLEX-UK and others) by Marc Brysbaert et al.
+  [SUBTLEX is freely available data](http://crr.ugent.be/programs-data/subtitle-frequencies);
+- **Google Books Ngrams** ([books.google.com/ngrams](http://books.google.com/ngrams));
+- the **Leeds Internet Corpus**, University of Leeds Centre for Translation Studies
+  ([corpus.leeds.ac.uk/list.html](http://corpus.leeds.ac.uk/list.html));
+- **Wikipedia** ([wikipedia.org](http://www.wikipedia.org));
+- **ParaCrawl** ([paracrawl.eu](https://paracrawl.eu));
+- **NewsCrawl 2014**, **GlobalVoices**, **OSCAR**, **Twitter** and **Reddit** word statistics.
+
+**Translations, examples, IPA, parts of speech and levels** were generated with a large language
+model (Claude, by Anthropic) following `scripts/wordlist/PROMPT.md`, and partly checked and
+corrected by hand. The levels are this project's own estimate, not an official CEFR scale.
+
+## Tools used to build the data
+
+The pipeline lemmatises words with [LemmInflect](https://github.com/bjascob/LemmInflect)
+(MIT, © 2019 Brad Jascob), which incorporates data from the SPECIALIST NLP Tools,
+[2019 release](https://data.lhncbc.nlm.nih.gov/public/lsg/lexicon/2020/web/release/2019.html),
+developed by the National Library of Medicine (NLM), National Institutes of Health
+([terms](https://lhncbc.nlm.nih.gov/LSG/Projects/lexicon/current/web/termsAndConditions.html)).
+It is used unmodified. Neither the lexicon, the tools nor LemmInflect are included in this
+repository; `pip` installs LemmInflect from `scripts/wordlist/requirements.txt`. NLM does not
+endorse this project.

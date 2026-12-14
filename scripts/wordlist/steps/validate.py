@@ -1,0 +1,264 @@
+"""Step 5: load generated batches + overrides and check every entry.
+
+Errors fail the build. Warnings do not: they mark entries for the human review
+(scripts/wordlist/review_batch.py). Sample words without generated content stop the pipeline and
+are listed in data/interim/to_generate.csv, split into batches of BATCH_SIZE.
+"""
+from __future__ import annotations
+
+import json
+import re
+from collections.abc import Callable
+from pathlib import Path
+
+from .common import (
+    BATCH_DIR, BATCH_SIZE, DATA, LEVELS, OVERRIDES_CSV, POS, SAMPLE_CSV, STRICT_FROM_BATCH,
+    PipelineStop, read_csv, write_csv,
+)
+
+TO_GENERATE_CSV = DATA / "interim" / "to_generate.csv"
+
+FIELDS = ("word", "pos", "level", "ipa", "translation", "translation_alt", "example_en", "example_uk")
+REQUIRED = ("word", "pos", "level", "ipa", "translation", "example_en", "example_uk")
+UK_FIELDS = ("translation", "translation_alt", "example_uk")
+MAX_LEN = {"translation": 40, "translation_alt": 100, "example_en": 140, "example_uk": 160}
+ALT_SEP = "; "
+
+# British (RP-style) IPA: consonants, vowels, stress and length marks. ASCII g is normalized to ɡ.
+IPA_CHARS = "bdfhjklmnprstvwzðθʃʒŋɡ" + "aeiouæɑɒɔəɜɪʊʌ" + "ˈˌː"
+IPA_RE = re.compile(rf"^/[{IPA_CHARS}]+/$")
+LATIN_RE = re.compile(r"[A-Za-z]")
+CYRILLIC_RE = re.compile(r"[А-Яа-яЄєІіЇїҐґ]")
+RUSSIAN_ONLY_RE = re.compile(r"[ЫыЭэЁёЪъ]")
+SENTENCE_END_RE = re.compile(r"[.!?]$")
+EN_TOKEN_RE = re.compile(r"[a-z]+")
+EXAMPLE_WORDS = (5, 12)
+# Prompt versions accepted from STRICT_FROM_BATCH on: 2 (batches 07-16), 3 (17+, adult register).
+PROMPT_VERSIONS = (2, 3)
+# Style marks a translation may end with, e.g. 'дупа (вульг.)' (prompt v3). The build moves the
+# mark of the main translation into `register`; marks inside translation_alt stay as text.
+STYLE_TAG_RE = re.compile(r" \((розм|груб|вульг|образл|зневажл|жарг|сленг)\.\)$")
+REGISTERS = ("none", "colloq", "vulgar", "rude", "offensive")
+TAG_REGISTER = {"розм": "colloq", "жарг": "colloq", "сленг": "colloq", "груб": "rude",
+                "вульг": "vulgar", "образл": "offensive", "зневажл": "offensive"}
+VERB_ENDINGS = ("ти", "тися")
+
+FormsFn = Callable[[str], set[str]]
+
+
+def normalize(entry: dict) -> dict:
+    e = {k: (entry.get(k) or "").strip() for k in FIELDS}
+    e["ipa"] = e["ipa"].replace("g", "ɡ").replace(":", "ː").replace("'", "ˈ")
+    for k in UK_FIELDS:
+        e[k] = e[k].replace("'", "’").replace("ʼ", "’")
+    return e
+
+
+def batch_number(name: str) -> int:
+    return int(name.removeprefix("batch_"))
+
+
+def check_batch(name: str, data: dict) -> list[str]:
+    errs = []
+    if len(data["words"]) > BATCH_SIZE:
+        errs.append(f"{name}: {len(data['words'])} words, at most {BATCH_SIZE}")
+    if batch_number(name) >= STRICT_FROM_BATCH and data["meta"].get("prompt_version") not in PROMPT_VERSIONS:
+        errs.append(f"{name}: prompt_version must be one of {PROMPT_VERSIONS}")
+    return errs
+
+
+def load_batches(directory: Path = BATCH_DIR) -> list[dict]:
+    entries, errs = [], []
+    for path in sorted(directory.glob("batch_*.json")) if directory.exists() else []:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        errs.extend(check_batch(path.stem, data))
+        for item in data["words"]:
+            entry = normalize(item)
+            entry["batch"] = path.stem
+            entries.append(entry)
+    if errs:
+        raise ValueError("bad batches:\n  " + "\n  ".join(errs))
+    return entries
+
+
+def split_register(translation: str) -> tuple[str, str]:
+    """'дитина (розм.)' -> ('дитина', 'colloq'); without a style mark the register is 'none'."""
+    m = STYLE_TAG_RE.search(translation)
+    if not m:
+        return translation, "none"
+    return translation[:m.start()], TAG_REGISTER[m.group(1)]
+
+
+def extract_registers(entries: list[dict]) -> list[dict]:
+    """The style mark leaves the main translation; a `register` override wins over it."""
+    for e in entries:
+        e["translation"], found = split_register(e["translation"])
+        e.setdefault("register", found)
+    return entries
+
+
+def apply_overrides(entries: list[dict], overrides: list[dict]) -> list[dict]:
+    by_word = {e["word"]: e for e in entries}
+    for o in overrides:
+        if o["word"] in by_word and o["field"] == "register":
+            if o["value"] not in REGISTERS:
+                raise ValueError(f"bad override: {o}")
+            by_word[o["word"]]["register"] = o["value"]
+            continue
+        if o["word"] in by_word and o["field"] == "display":
+            # Spelling shown in the database (June). The key stays lowercase, so ids cannot move.
+            if o["value"].casefold() != o["word"]:
+                raise ValueError(f"bad override: {o}")
+            by_word[o["word"]]["display"] = o["value"]
+            continue
+        if o["word"] not in by_word or o["field"] not in FIELDS or o["field"] == "word":
+            raise ValueError(f"bad override: {o}")
+        by_word[o["word"]][o["field"]] = o["value"]
+        by_word[o["word"]].update(normalize(by_word[o["word"]]))
+    return entries
+
+
+def is_strict(e: dict) -> bool:
+    return "batch" in e and batch_number(e["batch"]) >= STRICT_FROM_BATCH
+
+
+def example_length_ok(e: dict) -> bool:
+    lo, hi = EXAMPLE_WORDS
+    return lo <= len(e["example_en"].split()) <= hi
+
+
+def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
+    errs = []
+    for k in REQUIRED:
+        if not e[k]:
+            errs.append(f"{k}: empty")
+    if e["level"] and e["level"] not in LEVELS:
+        errs.append(f"level: invalid '{e['level']}'")
+    if e["pos"] and e["pos"] not in POS:
+        errs.append(f"pos: invalid '{e['pos']}'")
+    if e["ipa"] and not IPA_RE.match(e["ipa"]):
+        errs.append(f"ipa: invalid '{e['ipa']}'")
+    for k in UK_FIELDS:
+        v = e[k]
+        if not v:
+            continue
+        if LATIN_RE.search(v):
+            errs.append(f"{k}: Latin letters in '{v}'")
+        if RUSSIAN_ONLY_RE.search(v):
+            errs.append(f"{k}: Russian letters in '{v}'")
+        if not CYRILLIC_RE.search(v):
+            errs.append(f"{k}: no Cyrillic in '{v}'")
+    t = e["translation"]
+    if t and t[0].isalpha() and not t[0].islower():
+        errs.append(f"translation: starts with a capital letter '{t}'")
+    if "register" in e:  # set by extract_registers: the mark must be gone by then
+        if e["register"] not in REGISTERS:
+            errs.append(f"register: invalid '{e['register']}'")
+        if STYLE_TAG_RE.search(t):
+            errs.append(f"translation: style mark left in '{t}'")
+    for k, n in MAX_LEN.items():
+        if len(e[k]) > n:
+            errs.append(f"{k}: longer than {n}")
+    if e["translation_alt"]:
+        alts = e["translation_alt"].split(ALT_SEP)
+        if any(not a.strip() or a != a.strip() or ";" in a for a in alts):
+            errs.append("translation_alt: empty item or bad separator (use '; ')")
+        if len(set(alts)) != len(alts) or e["translation"] in alts:
+            errs.append("translation_alt: repeats a translation")
+    en = e["example_en"]
+    if en:
+        if CYRILLIC_RE.search(en) or CYRILLIC_RE.search(e["word"]):
+            errs.append("example_en: Cyrillic letters")
+        if len(en.split()) < 3 or not SENTENCE_END_RE.search(en) or not en[0].isupper():
+            errs.append("example_en: not a full sentence")
+        if is_strict(e) and not example_length_ok(e):
+            errs.append(f"example_en: not {EXAMPLE_WORDS[0]}-{EXAMPLE_WORDS[1]} words")
+        if e["word"] and not forms_fn(e["word"]) & set(EN_TOKEN_RE.findall(en.lower())):
+            errs.append(f"example_en: does not contain '{e['word']}' or its form")
+    uk = e["example_uk"]
+    if uk and (not SENTENCE_END_RE.search(uk) or not uk[0].isupper()):
+        errs.append("example_uk: not a full sentence")
+    return errs
+
+
+def validate(entries: list[dict], sample_words: list[str], forms_fn: FormsFn) -> tuple[list[str], list[str]]:
+    """Returns (errors, missing sample words in sample order)."""
+    errors = []
+    seen: dict[str, str] = {}
+    for e in entries:
+        if e["word"] in seen:
+            errors.append(f"{e['word']}: duplicate (in {seen[e['word']]} and {e['batch']})")
+        seen[e["word"]] = e.get("batch", "?")
+        errors.extend(f"{e['word']}: {msg}" for msg in check_entry(e, forms_fn))
+    sample_set = set(sample_words)
+    errors.extend(f"{w}: not in sample" for w in seen if w not in sample_set)
+    missing = [w for w in sample_words if w not in seen]
+    return errors, missing
+
+
+def warnings(entries: list[dict], provisional: dict[str, str]) -> dict[str, list[str]]:
+    """{word: [reason]} for entries a human should look at; they do not fail the build."""
+    found: dict[str, list[str]] = {}
+
+    def warn(word: str, msg: str) -> None:
+        found.setdefault(word, []).append(msg)
+
+    by_translation: dict[str, list[str]] = {}
+    by_example: dict[str, list[str]] = {}
+    for e in entries:
+        w = e["word"]
+        pre = provisional.get(w)
+        if pre in LEVELS and e["level"] in LEVELS and abs(LEVELS.index(pre) - LEVELS.index(e["level"])) >= 2:
+            warn(w, f"level {pre} -> {e['level']}")
+        if e["pos"] == "verb" and not STYLE_TAG_RE.sub("", e["translation"]).endswith(VERB_ENDINGS):
+            warn(w, "verb translation is not an infinitive")
+        if not is_strict(e) and e["example_en"] and not example_length_ok(e):
+            warn(w, f"example_en not {EXAMPLE_WORDS[0]}-{EXAMPLE_WORDS[1]} words")
+        by_translation.setdefault(e["translation"], []).append(w)
+        by_example.setdefault(e["example_en"].lower(), []).append(w)
+    for groups, what in ((by_translation, "translation"), (by_example, "example_en")):
+        for words in groups.values():
+            if len(words) > 1:
+                for w in words:
+                    warn(w, f"same {what} as {', '.join(x for x in words if x != w)}")
+    return found
+
+
+def lemminflect_forms(word: str) -> set[str]:
+    from lemminflect import getAllInflections, getAllInflectionsOOV
+
+    forms = {word}
+    infl = getAllInflections(word) or {}
+    if not infl:
+        for upos in ("NOUN", "VERB", "ADJ"):
+            infl.update(getAllInflectionsOOV(word, upos))
+    for values in infl.values():
+        forms.update(values)
+    return forms
+
+
+def load_all() -> list[dict]:
+    overrides = read_csv(OVERRIDES_CSV) if OVERRIDES_CSV.exists() else []
+    return extract_registers(apply_overrides(load_batches(), overrides))
+
+
+def run() -> int:
+    sample = read_csv(SAMPLE_CSV)
+    entries = load_all()
+    errors, missing = validate(entries, [r["word"] for r in sample], lemminflect_forms)
+    if errors:
+        raise ValueError("validation failed:\n  " + "\n  ".join(errors))
+    flagged = warnings(entries, {r["word"]: r["level"] for r in sample})
+    if flagged:
+        print(f"[validate] {len(flagged)} words with warnings (review_batch.py lists them)")
+    if missing:
+        first = len(list(BATCH_DIR.glob("batch_*.json"))) + 1 if BATCH_DIR.exists() else 1
+        info = {r["word"]: r for r in sample}
+        rows = [
+            {"batch": f"batch_{first + i // BATCH_SIZE:02d}", "freq_rank": info[w]["freq_rank"],
+             "word": w, "level": info[w]["level"]}
+            for i, w in enumerate(missing)
+        ]
+        write_csv(TO_GENERATE_CSV, ["batch", "freq_rank", "word", "level"], rows)
+        raise PipelineStop(f"generation needed: {len(missing)} words in {TO_GENERATE_CSV}")
+    return len(entries)

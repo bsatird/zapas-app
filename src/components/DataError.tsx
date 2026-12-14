@@ -1,0 +1,29 @@
+import { StyleSheet, View } from 'react-native';
+
+import { uk } from '../i18n/uk';
+import { spacing } from '../theme';
+import { themed } from '../theme/useTheme';
+import { AppText } from './AppText';
+import { Button } from './Button';
+
+export function DataError({ onRetry }: { onRetry: () => void }) {
+  const styles = useStyles();
+  return (
+    <View style={styles.root}>
+      <AppText color="errorText">{uk.data.openError}</AppText>
+      <Button label={uk.data.retry} onPress={onRetry} />
+    </View>
+  );
+}
+
+const useStyles = themed(({ colors }) =>
+  StyleSheet.create({
+    root: {
+      flex: 1,
+      justifyContent: 'center',
+      padding: spacing.lg,
+      gap: spacing.md,
+      backgroundColor: colors.bg,
+    },
+  }),
+);

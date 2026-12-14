@@ -1,0 +1,87 @@
+# CLAUDE.md
+
+Мобільний застосунок для вивчення 5000 англійських слів україномовними (A1–C1).
+Офлайн, спершу iPhone. Відкритий код, не для App Store. Робоча назва — «Запас» (див. [docs/05-decisions.md](docs/05-decisions.md)).
+
+## Стек
+
+- Expo (React Native), TypeScript `strict`, expo-router (вкладки).
+- expo-sqlite: дві бази — контент `words.db` (тільки читання, постачається в assets) і прогрес `user.db`.
+- expo-speech — озвучка (системний TTS iOS), expo-haptics — вібрація.
+- Zustand — стан UI і налаштувань; дані слів і прогресу читаються з SQLite через репозиторії.
+- Jest (jest-expo) — автотести; логіка навчання покривається тестами обов'язково.
+- Пайплайн бази слів — Python-скрипти в `scripts/wordlist/` (не входять у застосунок).
+- Розробка на Windows; запуск на фізичному iPhone лише через Expo Go (окремих збірок немає).
+- Ліцензії: код — MIT (`LICENSE`), дані про слова — CC BY-SA 4.0 (`LICENSE-DATA.md`).
+
+Expo SDK **58** (див. 05-decisions). Перед кодом з новим API бібліотеки — дивитись актуальну документацію (Context7).
+
+## Структура (план)
+
+```
+app/                 маршрути expo-router: (tabs)/words, test, progress, profile; learn/, test-run/
+src/db/              схеми, міграції, репозиторії (contentRepo, progressRepo, statsRepo)
+src/srs/             інтерфейс Scheduler + реалізація simple5 (чистий TS, без RN)
+src/learning/        побудова сесії, генерація вправ, дистрактори, перевірка відповідей (чистий TS)
+src/words/           view-model екрана «Слова»: фільтри, пошук, дії, undo (без RN)
+src/training/        view-model навчальної сесії (без RN)
+src/quiz/            view-model вкладки «Тест» і проходження тесту (без RN)
+src/progress/        view-model вкладки «Прогрес», статистика й геометрія сітки (без RN)
+src/feedback/        озвучка, звуки й вібрація сесії
+src/speech/          озвучка: пошук системних голосів
+src/profile/         view-model вкладки «Профіль» (без RN)
+src/backup/          файл резервної копії: формат, перевірка, «Поділитися» і вибір файлу
+src/reminders/       локальні нагадування: план тижня (чистий TS), черга, expo-notifications
+src/achievements/    досягнення: каталог, обчислення з історії, синхронізація (без RN)
+src/entitlements/    доступ до функцій/слів (зараз усе відкрито) — точка для монетизації
+src/i18n/uk.ts       УСІ тексти інтерфейсу
+src/theme/           токени (light/dark), useTheme/themed, рух, контраст, «Зменшити рух»
+src/components/      спільні UI-компоненти
+scripts/wordlist/    генерація бази слів
+scripts/perf/        заміри швидкодії на тимчасовій базі 5000 слів (npm run bench)
+docs/                специфікація
+```
+
+## Правила
+
+1. Жодних рядків інтерфейсу в компонентах — тільки ключі з `src/i18n/uk.ts`.
+2. Жодних кольорів/розмірів у компонентах — тільки токени з `src/theme/`.
+3. Екрани не знають про конкретний алгоритм повторень: працюють через `LearningService` → інтерфейс `Scheduler`. Заміна на FSRS не має чіпати `app/`.
+4. `src/srs/` і `src/learning/` — чисті функції без React Native; час передається параметром (`now`), випадковість — через seed. Кожна зміна логіки — з тестами.
+5. `word.id` стабільний між версіями бази; прогрес посилається тільки на `id`.
+6. Зміни схеми `user.db` — лише міграціями з версією.
+7. Перевірка доступу до слів/функцій — тільки через `src/entitlements/`.
+8. Не копіювати назви, кольорів, шрифтів, ілюстрацій і текстів чужих застосунків; чужі скріни в репозиторій не додавати.
+9. Один етап плану = одна сесія. Не починати етап без підтвердження користувача.
+10. Рішення фіксувати в `docs/05-decisions.md`. Файли docs — до 150 рядків.
+11. Економити контекст: читати тільки файли, потрібні для поточної задачі.
+
+## Команди
+
+```
+npm install
+npx expo start            # QR-код → Expo Go на iPhone
+npm test                  # Jest (тести тільки в src/)
+npm run bench             # заміри на 5000 словах (docs/09-performance.md)
+npx tsc --noEmit          # перевірка типів
+npm run lint
+npx expo-doctor           # залежності та конфігурація
+npx expo install <пакет>  # додавати залежності тільки так
+scripts/wordlist/.venv/Scripts/python scripts/wordlist/build_all.py    # база слів з нуля
+scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тести пайплайну
+```
+
+## Документація
+
+- [docs/01-idea.md](docs/01-idea.md) — ідея, аудиторія, межі MVP.
+- [docs/02-screens.md](docs/02-screens.md) — екрани та сценарії.
+- [docs/03-learning.md](docs/03-learning.md) — статуси, етапи, інтервальне повторення, тест.
+- [docs/04-word-db.md](docs/04-word-db.md) — джерела й ліцензії, пайплайн, схеми БД.
+- [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md)).
+- [docs/07-design-polish.md](docs/07-design-polish.md) — токени вигляду й правила руху.
+- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. **Етап 11d завершено 2026-12-15; наступне — публікація, далі 10b.**
+- [docs/08-open-questions.md](docs/08-open-questions.md) — відкриті питання, ризики, після MVP.
+- [docs/09-performance.md](docs/09-performance.md) — заміри швидкодії, бюджети, ручна перевірка.
+- [docs/10-accessibility.md](docs/10-accessibility.md) — контраст обох тем, VoiceOver, шрифт, рух.
+- [docs/11-motivation.md](docs/11-motivation.md) — нагадування, досягнення, аватари.
+- [docs/12-publishing.md](docs/12-publishing.md) — як опублікувати репозиторій на GitHub.

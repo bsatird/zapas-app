@@ -1,0 +1,84 @@
+# Too basic for the app: grammar words and words every Ukrainian beginner already knows.
+# One word per line, lowercase. Excluded words are listed in out/excluded.csv for review.
+
+# articles, auxiliaries, basic modals
+the
+a
+an
+be
+have
+do
+will
+can
+
+# personal and possessive pronouns
+i
+you
+he
+she
+it
+we
+they
+me
+him
+her
+us
+them
+my
+your
+his
+its
+our
+their
+mine
+yours
+this
+that
+these
+those
+
+# core prepositions and conjunctions
+to
+of
+in
+on
+at
+for
+with
+from
+by
+as
+if
+so
+and
+or
+but
+not
+
+# yes/no, greetings, interjections, titles
+no
+yes
+ok
+okay
+hi
+hello
+bye
+oh
+mr
+mrs
+ms
+mom
+mum
+dad
+
+# numbers one to ten
+one
+two
+three
+four
+five
+six
+seven
+eight
+nine
+ten

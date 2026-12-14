@@ -1,0 +1,12 @@
+# Pinned for reproducible builds (Python 3.14). Install:
+#   py -3.14 -m venv scripts/wordlist/.venv
+#   scripts/wordlist/.venv/Scripts/python -m pip install -r scripts/wordlist/requirements.txt
+wordfreq==3.1.1
+lemminflect==0.2.4
+pytest==9.2.0
+ftfy==6.3.1
+langcodes==3.5.1
+locate==1.1.1
+msgpack==1.2.4
+numpy==2.5.5
+regex==2026.12.10
