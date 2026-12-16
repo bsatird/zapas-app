@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "eclipse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈklɪps/",
+   "translation": "затемнення",
+   "translation_alt": "затьмарювати",
+   "example_en": "Millions of people watched the solar eclipse through special glasses.",
+   "example_uk": "Мільйони людей спостерігали за сонячним затемненням крізь спеціальні окуляри."
+  },
+  {
+   "word": "eighteen",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˌeɪˈtiːn/",
+   "translation": "вісімнадцять",
+   "translation_alt": "",
+   "example_en": "My brother left home when he was eighteen.",
+   "example_uk": "Мій брат поїхав з дому, коли йому було вісімнадцять."
+  },
+  {
+   "word": "enjoyment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈdʒɔɪmənt/",
+   "translation": "задоволення",
+   "translation_alt": "",
+   "example_en": "He plays the guitar purely for his own enjoyment.",
+   "example_uk": "Він грає на гітарі суто для власного задоволення."
+  },
+  {
+   "word": "glimpse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡlɪmps/",
+   "translation": "побіжний погляд",
+   "translation_alt": "уявлення; помічати мигцем",
+   "example_en": "I caught a glimpse of the lake from the train.",
+   "example_uk": "З вікна потяга я встиг кинути побіжний погляд на озеро."
+  },
+  {
+   "word": "homemade",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˌhoʊmˈmeɪd/",
+   "translation": "домашній",
+   "translation_alt": "саморобний",
+   "example_en": "Grandma always brings homemade cookies when she visits us.",
+   "example_uk": "Бабуся завжди приносить домашнє печиво, коли приходить до нас."
+  },
+  {
+   "word": "honorable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɑːnərəbəl/",
+   "translation": "гідний поваги",
+   "translation_alt": "почесний; благородний",
+   "example_en": "Admitting the mistake publicly was an honorable decision.",
+   "example_uk": "Публічно визнати помилку було рішенням, гідним поваги."
+  },
+  {
+   "word": "infectious",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈfekʃəs/",
+   "translation": "інфекційний",
+   "translation_alt": "заразливий",
+   "example_en": "Vaccines protect children from many infectious diseases.",
+   "example_uk": "Вакцини захищають дітей від багатьох інфекційних хвороб."
+  },
+  {
+   "word": "inferior",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈfɪriɚ/",
+   "translation": "гірший",
+   "translation_alt": "нижчий за становищем; підлеглий",
+   "example_en": "The cheaper paint turned out to be inferior in quality.",
+   "example_uk": "Дешевша фарба виявилася гіршою за якістю."
+  },
+  {
+   "word": "injustice",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈdʒʌstɪs/",
+   "translation": "несправедливість",
+   "translation_alt": "",
+   "example_en": "Students marched through the city to protest racial injustice.",
+   "example_uk": "Студенти пройшли містом, протестуючи проти расової несправедливості."
+  },
+  {
+   "word": "lid",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɪd/",
+   "translation": "кришка",
+   "translation_alt": "повіка",
+   "example_en": "Put the lid on the pot and wait ten minutes.",
+   "example_uk": "Накрий каструлю кришкою і зачекай десять хвилин."
+  },
+  {
+   "word": "manor",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmænɚ/",
+   "translation": "садиба",
+   "translation_alt": "маєток",
+   "example_en": "The wealthy family lived in a manor outside the village.",
+   "example_uk": "Заможна родина жила в садибі за селом."
+  },
+  {
+   "word": "memo",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmemoʊ/",
+   "translation": "службова записка",
+   "translation_alt": "",
+   "example_en": "The director sent all employees a memo about vacation rules.",
+   "example_uk": "Директорка надіслала всім працівникам службову записку про правила відпусток."
+  },
+  {
+   "word": "narrator",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnæreɪtɚ/",
+   "translation": "оповідач",
+   "translation_alt": "диктор",
+   "example_en": "In this novel, the narrator is a ten-year-old boy.",
+   "example_uk": "У цьому романі оповідач — десятирічний хлопчик."
+  },
+  {
+   "word": "obesity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/oʊˈbiːsəti/",
+   "translation": "ожиріння",
+   "translation_alt": "",
+   "example_en": "Doctors say that obesity increases the risk of heart disease.",
+   "example_uk": "Лікарі кажуть, що ожиріння підвищує ризик серцевих захворювань."
+  },
+  {
+   "word": "partisan",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈpɑːrtəzən/",
+   "translation": "вузькопартійний",
+   "translation_alt": "упереджений; партизан; палкий прихильник",
+   "example_en": "Partisan interests kept Congress from passing the bill.",
+   "example_uk": "Вузькопартійні інтереси завадили Конгресу ухвалити законопроєкт."
+  },
+  {
+   "word": "reliance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈlaɪəns/",
+   "translation": "залежність",
+   "translation_alt": "довіра",
+   "example_en": "The country wants to reduce its reliance on imported gas.",
+   "example_uk": "Країна хоче зменшити свою залежність від імпортного газу."
+  },
+  {
+   "word": "reluctant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/rɪˈlʌktənt/",
+   "translation": "неохочий",
+   "translation_alt": "",
+   "example_en": "After a long argument, Dad gave a reluctant nod.",
+   "example_uk": "Після довгої суперечки тато відповів неохочим кивком."
+  },
+  {
+   "word": "respiratory",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈrespərəˌtɔːri/",
+   "translation": "дихальний",
+   "translation_alt": "",
+   "example_en": "Smoking damages the lungs and the whole respiratory system.",
+   "example_uk": "Куріння шкодить легеням і всій дихальній системі."
+  },
+  {
+   "word": "retention",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈtenʃən/",
+   "translation": "утримання",
+   "translation_alt": "збереження; запам’ятовування",
+   "example_en": "Higher wages improved staff retention at the hospital.",
+   "example_uk": "Вищі зарплати поліпшили утримання персоналу в лікарні."
+  },
+  {
+   "word": "rotten",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrɑːtən/",
+   "translation": "гнилий",
+   "translation_alt": "підлий; жахливий (розм.)",
+   "example_en": "Throw away the rotten apples before the others go bad.",
+   "example_uk": "Викинь гнилі яблука, поки не зіпсувалися інші."
+  },
+  {
+   "word": "shotgun",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃɑːtˌɡʌn/",
+   "translation": "дробовик",
+   "translation_alt": "",
+   "example_en": "The farmer grabbed his shotgun and ran toward the barn.",
+   "example_uk": "Фермер схопив дробовик і побіг до хліва."
+  },
+  {
+   "word": "sympathetic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌsɪmpəˈθetɪk/",
+   "translation": "співчутливий",
+   "translation_alt": "прихильний",
+   "example_en": "A sympathetic nurse held my hand during the procedure.",
+   "example_uk": "Співчутлива медсестра тримала мене за руку під час процедури."
+  },
+  {
+   "word": "temper",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtempɚ/",
+   "translation": "запальність",
+   "translation_alt": "вдача; самовладання; пом’якшувати",
+   "example_en": "His temper has cost him several good jobs.",
+   "example_uk": "Через свою запальність він утратив не одну хорошу роботу."
+  },
+  {
+   "word": "undergo",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌʌndɚˈɡoʊ/",
+   "translation": "зазнавати",
+   "translation_alt": "проходити",
+   "example_en": "The neighborhood has undergone huge changes since the nineties.",
+   "example_uk": "Від дев’яностих років цей район зазнав величезних змін."
+  },
+  {
+   "word": "fungus",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfʌŋɡəs/",
+   "translation": "грибок",
+   "translation_alt": "гриб",
+   "example_en": "A dangerous fungus is killing banana plants around the world.",
+   "example_uk": "Небезпечний грибок нищить бананові рослини в усьому світі."
+  }
+ ]
+}

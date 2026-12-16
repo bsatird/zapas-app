@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "commence",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəˈmens/",
+   "translation": "розпочинати",
+   "translation_alt": "розпочинатися",
+   "example_en": "The city will commence construction of the bridge next spring.",
+   "example_uk": "Місто розпочне будівництво мосту наступної весни."
+  },
+  {
+   "word": "conceive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈsiːv/",
+   "translation": "задумувати",
+   "translation_alt": "зачинати дитину; уявляти",
+   "example_en": "He conceived the whole novel during a long train ride.",
+   "example_uk": "Він задумав увесь роман під час довгої поїздки потягом."
+  },
+  {
+   "word": "statute",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈstætʃuːt/",
+   "translation": "закон",
+   "translation_alt": "статут",
+   "example_en": "Under the new statute, landlords must return deposits within a month.",
+   "example_uk": "За новим законом орендодавці мусять повертати заставу протягом місяця."
+  },
+  {
+   "word": "shaft",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈʃæft/",
+   "translation": "шахта",
+   "translation_alt": "вал; держак; промінь",
+   "example_en": "The worker dropped his keys down the elevator shaft.",
+   "example_uk": "Робітник упустив ключі в шахту ліфта."
+  },
+  {
+   "word": "pier",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɪr/",
+   "translation": "причал",
+   "translation_alt": "опора мосту",
+   "example_en": "We sat on the pier and watched the boats come in.",
+   "example_uk": "Ми сиділи на причалі й дивилися, як прибувають човни."
+  },
+  {
+   "word": "prosecute",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈprɑːsɪˌkjuːt/",
+   "translation": "притягати до суду",
+   "translation_alt": "підтримувати обвинувачення",
+   "example_en": "The state decided to prosecute him for tax fraud.",
+   "example_uk": "Штат вирішив притягти його до суду за податкове шахрайство."
+  },
+  {
+   "word": "dispatch",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈspætʃ/",
+   "translation": "відправляти",
+   "translation_alt": "депеша; диспетчерська служба",
+   "example_en": "Two ambulances were dispatched to the scene of the crash.",
+   "example_uk": "На місце аварії відправили дві машини швидкої допомоги."
+  },
+  {
+   "word": "specialty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspeʃəlti/",
+   "translation": "спеціалізація",
+   "translation_alt": "фірмова страва",
+   "example_en": "Dr. Evans is a surgeon, and her specialty is knee injuries.",
+   "example_uk": "Лікарка Еванс — хірургиня, її спеціалізація — травми коліна."
+  },
+  {
+   "word": "crawl",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkrɔːl/",
+   "translation": "повзати",
+   "translation_alt": "ледве рухатися; кроль",
+   "example_en": "Our baby learned to crawl before she was eight months old.",
+   "example_uk": "Наша донечка навчилася повзати, коли їй ще не було восьми місяців."
+  },
+  {
+   "word": "ounce",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaʊns/",
+   "translation": "унція",
+   "translation_alt": "крапля",
+   "example_en": "The recipe calls for eight ounces of cream cheese.",
+   "example_uk": "За рецептом потрібно вісім унцій вершкового сиру."
+  },
+  {
+   "word": "accurately",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈækjɚətli/",
+   "translation": "точно",
+   "translation_alt": "",
+   "example_en": "No one can accurately predict the weather a month ahead.",
+   "example_uk": "Ніхто не може точно передбачити погоду на місяць наперед."
+  },
+  {
+   "word": "asylum",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈsaɪləm/",
+   "translation": "притулок",
+   "translation_alt": "психіатрична лікарня",
+   "example_en": "The journalist fled the country and asked for political asylum.",
+   "example_uk": "Журналіст утік із країни й попросив політичного притулку."
+  },
+  {
+   "word": "barn",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbɑːrn/",
+   "translation": "стодола",
+   "translation_alt": "хлів",
+   "example_en": "The farmer stores hay in the barn for the winter.",
+   "example_uk": "Фермер зберігає сіно на зиму в стодолі."
+  },
+  {
+   "word": "cathedral",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəˈθiːdrəl/",
+   "translation": "собор",
+   "translation_alt": "",
+   "example_en": "Tourists climbed the cathedral tower to see the old town.",
+   "example_uk": "Туристи піднялися на вежу собору, щоб побачити старе місто."
+  },
+  {
+   "word": "consistency",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈsɪstənsi/",
+   "translation": "послідовність",
+   "translation_alt": "консистенція; узгодженість",
+   "example_en": "Children need consistency, so don't change the rules every day.",
+   "example_uk": "Дітям потрібна послідовність, тож не змінюйте правила щодня."
+  },
+  {
+   "word": "deaf",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdef/",
+   "translation": "глухий",
+   "translation_alt": "",
+   "example_en": "My uncle is deaf, so we all learned sign language.",
+   "example_uk": "Мій дядько глухий, тож ми всі вивчили жестову мову."
+  },
+  {
+   "word": "denial",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈnaɪəl/",
+   "translation": "заперечення",
+   "translation_alt": "відмова",
+   "example_en": "Despite his denials, the police found the stolen money.",
+   "example_uk": "Попри його заперечення, поліція знайшла вкрадені гроші."
+  },
+  {
+   "word": "evident",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈevɪdənt/",
+   "translation": "очевидний",
+   "translation_alt": "",
+   "example_en": "Her talent was evident from the very first concert.",
+   "example_uk": "Її талант був очевидним із найпершого концерту."
+  },
+  {
+   "word": "expectation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌekspekˈteɪʃən/",
+   "translation": "очікування",
+   "translation_alt": "",
+   "example_en": "The hotel did not meet our expectations at all.",
+   "example_uk": "Готель зовсім не виправдав наших очікувань."
+  },
+  {
+   "word": "feat",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfiːt/",
+   "translation": "подвиг",
+   "translation_alt": "видатне досягнення; трюк",
+   "example_en": "Crossing the ocean alone in a rowboat was an incredible feat.",
+   "example_uk": "Самотужки перетнути океан на веслах було неймовірним подвигом."
+  },
+  {
+   "word": "freight",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfreɪt/",
+   "translation": "вантаж",
+   "translation_alt": "вантажні перевезення; фрахт",
+   "example_en": "Most of the freight crosses the country by rail.",
+   "example_uk": "Більшість вантажів перетинає країну залізницею."
+  },
+  {
+   "word": "honesty",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɑːnəsti/",
+   "translation": "чесність",
+   "translation_alt": "",
+   "example_en": "I value honesty more than anything else in a friend.",
+   "example_uk": "У друзях я понад усе ціную чесність."
+  },
+  {
+   "word": "inappropriate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪnəˈproʊpriət/",
+   "translation": "недоречний",
+   "translation_alt": "непристойний",
+   "example_en": "His joke at the funeral was completely inappropriate.",
+   "example_uk": "Його жарт на похороні був цілком недоречним."
+  },
+  {
+   "word": "interference",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪntɚˈfɪrəns/",
+   "translation": "втручання",
+   "translation_alt": "радіозавади; інтерференція",
+   "example_en": "The couple was tired of interference from their relatives.",
+   "example_uk": "Подружжя втомилося від втручання родичів."
+  },
+  {
+   "word": "interstate",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪntɚˌsteɪt/",
+   "translation": "автомагістраль між штатами",
+   "translation_alt": "міжштатний",
+   "example_en": "Take the interstate north and get off at exit 12.",
+   "example_uk": "Їдьте на північ автомагістраллю між штатами, а на виїзді 12 з’їжджайте."
+  }
+ ]
+}

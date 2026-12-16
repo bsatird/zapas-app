@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "slaughter",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈslɔːtɚ/",
+   "translation": "різанина",
+   "translation_alt": "забій худоби; забивати; нищівна поразка",
+   "example_en": "The world did nothing to stop the slaughter of civilians.",
+   "example_uk": "Світ нічого не зробив, щоб зупинити різанину мирних жителів."
+  },
+  {
+   "word": "precede",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/prɪˈsiːd/",
+   "translation": "передувати",
+   "translation_alt": "іти попереду",
+   "example_en": "A short speech preceded the dinner.",
+   "example_uk": "Вечері передувала коротка промова."
+  },
+  {
+   "word": "rack",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈræk/",
+   "translation": "стійка",
+   "translation_alt": "решітка; багажник на даху",
+   "example_en": "The store displays its winter jackets on a metal rack.",
+   "example_uk": "У крамниці зимові куртки висять на металевій стійці."
+  },
+  {
+   "word": "mosque",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmɑːsk/",
+   "translation": "мечеть",
+   "translation_alt": "",
+   "example_en": "The call to prayer sounded from the mosque at dawn.",
+   "example_uk": "На світанку з мечеті пролунав заклик до молитви."
+  },
+  {
+   "word": "pathway",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpæθˌweɪ/",
+   "translation": "доріжка",
+   "translation_alt": "шлях до мети",
+   "example_en": "We followed a stone pathway around the old monastery.",
+   "example_uk": "Ми пройшли кам’яною доріжкою довкола старого монастиря."
+  },
+  {
+   "word": "den",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈden/",
+   "translation": "лігво",
+   "translation_alt": "притон; домашній кабінет",
+   "example_en": "The wolf carried food back to its den.",
+   "example_uk": "Вовк поніс здобич до свого лігва."
+  },
+  {
+   "word": "disappointment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌdɪsəˈpɔɪntmənt/",
+   "translation": "розчарування",
+   "translation_alt": "",
+   "example_en": "He couldn't hide his disappointment when we lost the game.",
+   "example_uk": "Він не міг приховати розчарування, коли ми програли матч."
+  },
+  {
+   "word": "formally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈfɔːrməli/",
+   "translation": "офіційно",
+   "translation_alt": "формально",
+   "example_en": "The company has formally apologized to its customers.",
+   "example_uk": "Компанія офіційно вибачилася перед клієнтами."
+  },
+  {
+   "word": "goddess",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡɑːdəs/",
+   "translation": "богиня",
+   "translation_alt": "",
+   "example_en": "The ancient Greeks built this temple for the goddess Athena.",
+   "example_uk": "Давні греки збудували цей храм для богині Афіни."
+  },
+  {
+   "word": "harassment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/həˈræsmənt/",
+   "translation": "домагання",
+   "translation_alt": "цькування; утиски",
+   "example_en": "Two employees reported sexual harassment at work.",
+   "example_uk": "Дві працівниці повідомили про сексуальні домагання на роботі."
+  },
+  {
+   "word": "liquor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlɪkɚ/",
+   "translation": "міцний алкоголь",
+   "translation_alt": "",
+   "example_en": "He drinks beer sometimes but never touches hard liquor.",
+   "example_uk": "Він іноді п’є пиво, але міцного алкоголю не вживає ніколи."
+  },
+  {
+   "word": "nephew",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnefju/",
+   "translation": "племінник",
+   "translation_alt": "",
+   "example_en": "My sister's son is my only nephew.",
+   "example_uk": "Син моєї сестри — мій єдиний племінник."
+  },
+  {
+   "word": "notably",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈnoʊtəbli/",
+   "translation": "зокрема",
+   "translation_alt": "помітно",
+   "example_en": "Several countries, notably Japan, have rejected the plan.",
+   "example_uk": "Кілька країн, зокрема Японія, відхилили цей план."
+  },
+  {
+   "word": "precision",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/prɪˈsɪʒən/",
+   "translation": "точність",
+   "translation_alt": "",
+   "example_en": "Brain surgery requires great precision and a steady hand.",
+   "example_uk": "Операція на мозку вимагає великої точності й твердої руки."
+  },
+  {
+   "word": "preservation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌprezɚˈveɪʃən/",
+   "translation": "збереження",
+   "translation_alt": "консервування",
+   "example_en": "Local residents are fighting for the preservation of the forest.",
+   "example_uk": "Місцеві жителі борються за збереження лісу."
+  },
+  {
+   "word": "privately",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈpraɪvətli/",
+   "translation": "наодинці",
+   "translation_alt": "приватно; у душі",
+   "example_en": "Could I speak to you privately after the meeting?",
+   "example_uk": "Можна поговорити з вами наодинці після наради?"
+  },
+  {
+   "word": "relaxed",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/rɪˈlækst/",
+   "translation": "розслаблений",
+   "translation_alt": "невимушений; нестрогий",
+   "example_en": "I felt relaxed after a week by the sea.",
+   "example_uk": "Після тижня біля моря я почувався розслабленим."
+  },
+  {
+   "word": "rib",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrɪb/",
+   "translation": "ребро",
+   "translation_alt": "",
+   "example_en": "The boxer broke two ribs in his last fight.",
+   "example_uk": "Боксер зламав два ребра в останньому бою."
+  },
+  {
+   "word": "salmon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsæmən/",
+   "translation": "лосось",
+   "translation_alt": "",
+   "example_en": "We grilled fresh salmon with lemon for dinner.",
+   "example_uk": "На вечерю ми засмажили на грилі свіжого лосося з лимоном."
+  },
+  {
+   "word": "secretly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsiːkrətli/",
+   "translation": "таємно",
+   "translation_alt": "у глибині душі",
+   "example_en": "They got married secretly and told their parents later.",
+   "example_uk": "Вони таємно одружилися, а батькам сказали згодом."
+  },
+  {
+   "word": "sheer",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈʃɪr/",
+   "translation": "цілковитий",
+   "translation_alt": "прямовисний; прозорий",
+   "example_en": "His story was sheer nonsense from beginning to end.",
+   "example_uk": "Його розповідь була цілковитою нісенітницею від початку до кінця."
+  },
+  {
+   "word": "specially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈspeʃəli/",
+   "translation": "спеціально",
+   "translation_alt": "",
+   "example_en": "These tires are specially designed for icy roads.",
+   "example_uk": "Ці шини спеціально розроблені для обледенілих доріг."
+  },
+  {
+   "word": "stark",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈstɑːrk/",
+   "translation": "різкий",
+   "translation_alt": "суворий; голий",
+   "example_en": "The report shows a stark contrast between rich and poor.",
+   "example_uk": "Звіт показує різкий контраст між багатими й бідними."
+  },
+  {
+   "word": "sympathy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɪmpəθi/",
+   "translation": "співчуття",
+   "translation_alt": "прихильність",
+   "example_en": "Neighbors expressed their sympathy to the victim's family.",
+   "example_uk": "Сусіди висловили співчуття родині загиблого."
+  },
+  {
+   "word": "upside",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʌpˌsaɪd/",
+   "translation": "перевага",
+   "translation_alt": "верхній бік",
+   "example_en": "The upside of working from home is more free time.",
+   "example_uk": "Перевага роботи з дому — більше вільного часу."
+  }
+ ]
+}

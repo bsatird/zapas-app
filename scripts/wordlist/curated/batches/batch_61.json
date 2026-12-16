@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "excess",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈses/",
+   "translation": "надлишок",
+   "translation_alt": "надмірність; зайвий",
+   "example_en": "An excess of sugar is bad for your teeth.",
+   "example_uk": "Надлишок цукру шкодить зубам."
+  },
+  {
+   "word": "gradually",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈɡrædʒuəli/",
+   "translation": "поступово",
+   "translation_alt": "",
+   "example_en": "The weather gradually got warmer in April.",
+   "example_uk": "У квітні погода поступово теплішала."
+  },
+  {
+   "word": "gravity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡrævəti/",
+   "translation": "сила тяжіння",
+   "translation_alt": "серйозність",
+   "example_en": "Gravity pulls everything toward the ground.",
+   "example_uk": "Сила тяжіння притягує все до землі."
+  },
+  {
+   "word": "hood",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhʊd/",
+   "translation": "капюшон",
+   "translation_alt": "капот; витяжка; район (жарг.)",
+   "example_en": "It started raining, so she put up her hood.",
+   "example_uk": "Почався дощ, тож вона накинула капюшон."
+  },
+  {
+   "word": "legally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈliːɡəli/",
+   "translation": "законно",
+   "translation_alt": "юридично",
+   "example_en": "He has lived and worked here legally for years.",
+   "example_uk": "Він уже багато років законно живе й працює тут."
+  },
+  {
+   "word": "nonsense",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnɑːnsens/",
+   "translation": "нісенітниця",
+   "translation_alt": "безглузда поведінка",
+   "example_en": "You are talking nonsense again.",
+   "example_uk": "Ти знову верзеш нісенітниці."
+  },
+  {
+   "word": "operational",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɑːpəˈreɪʃənəl/",
+   "translation": "операційний",
+   "translation_alt": "готовий до роботи; експлуатаційний; оперативний",
+   "example_en": "The company's operational costs rose sharply last year.",
+   "example_uk": "Торік операційні витрати компанії різко зросли."
+  },
+  {
+   "word": "repeatedly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/rɪˈpiːtɪdli/",
+   "translation": "неодноразово",
+   "translation_alt": "",
+   "example_en": "I have repeatedly asked him to call first.",
+   "example_uk": "Я неодноразово просила його спершу телефонувати."
+  },
+  {
+   "word": "slavery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsleɪvəri/",
+   "translation": "рабство",
+   "translation_alt": "",
+   "example_en": "Slavery was finally ended after a long war.",
+   "example_uk": "Рабство нарешті скасували після тривалої війни."
+  },
+  {
+   "word": "toss",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtɔːs/",
+   "translation": "кидати",
+   "translation_alt": "перемішувати; викидати; кидок",
+   "example_en": "He tossed his keys on the table.",
+   "example_uk": "Він кинув ключі на стіл."
+  },
+  {
+   "word": "wealthy",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈwelθi/",
+   "translation": "заможний",
+   "translation_alt": "",
+   "example_en": "A wealthy businessman paid for the new hospital.",
+   "example_uk": "Заможний бізнесмен оплатив будівництво нової лікарні."
+  },
+  {
+   "word": "cage",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkeɪdʒ/",
+   "translation": "клітка",
+   "translation_alt": "саджати в клітку",
+   "example_en": "The bird flew out of its cage.",
+   "example_uk": "Пташка вилетіла з клітки."
+  },
+  {
+   "word": "grocery",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡroʊsəri/",
+   "translation": "продуктовий магазин",
+   "translation_alt": "бакалія",
+   "example_en": "I stopped at the grocery for milk and eggs.",
+   "example_uk": "Я зайшов у продуктовий магазин по молоко та яйця."
+  },
+  {
+   "word": "constitute",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkɑːnstəˌtuːt/",
+   "translation": "становити",
+   "translation_alt": "бути рівнозначним; засновувати",
+   "example_en": "Women constitute more than half of our staff.",
+   "example_uk": "Жінки становлять понад половину нашого персоналу."
+  },
+  {
+   "word": "confront",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈfrʌnt/",
+   "translation": "протистояти",
+   "translation_alt": "висувати претензії в очі; поставати перед",
+   "example_en": "The police confronted an angry crowd outside the court.",
+   "example_uk": "Поліція протистояла розлюченому натовпу біля суду."
+  },
+  {
+   "word": "pad",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpæd/",
+   "translation": "накладка",
+   "translation_alt": "блокнот; прокладка; подушечка лапи",
+   "example_en": "Skaters should wear pads on their knees.",
+   "example_uk": "Ковзанярам варто носити накладки на колінах."
+  },
+  {
+   "word": "anchor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæŋkɚ/",
+   "translation": "якір",
+   "translation_alt": "ведучий новин; опора; закріплювати",
+   "example_en": "The ship dropped its anchor near the island.",
+   "example_uk": "Корабель кинув якір біля острова."
+  },
+  {
+   "word": "rope",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈroʊp/",
+   "translation": "мотузка",
+   "translation_alt": "канат; зв’язувати",
+   "example_en": "They tied the boat with a strong rope.",
+   "example_uk": "Вони прив’язали човен міцною мотузкою."
+  },
+  {
+   "word": "alternate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɔːltɚˌneɪt/",
+   "translation": "чергувати",
+   "translation_alt": "чергуватися",
+   "example_en": "Try to alternate hard exercises with easy ones.",
+   "example_uk": "Намагайтеся чергувати складні вправи з легкими."
+  },
+  {
+   "word": "rabbit",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈræbɪt/",
+   "translation": "кролик",
+   "translation_alt": "",
+   "example_en": "Our rabbit lives in a cage in the garden.",
+   "example_uk": "Наш кролик живе в клітці в саду."
+  },
+  {
+   "word": "resemble",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈzembəl/",
+   "translation": "бути схожим",
+   "translation_alt": "",
+   "example_en": "As a child, he closely resembled his father.",
+   "example_uk": "У дитинстві він був дуже схожим на батька."
+  },
+  {
+   "word": "cabin",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkæbɪn/",
+   "translation": "хатина",
+   "translation_alt": "каюта; салон літака",
+   "example_en": "My uncle built a small cabin by the lake.",
+   "example_uk": "Мій дядько збудував біля озера маленьку хатину."
+  },
+  {
+   "word": "retreat",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈtriːt/",
+   "translation": "відступати",
+   "translation_alt": "усамітнюватися; відступ; тихий притулок",
+   "example_en": "The army had to retreat across the river.",
+   "example_uk": "Армії довелося відступати за річку."
+  },
+  {
+   "word": "fiber",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfaɪbɚ/",
+   "translation": "волокно",
+   "translation_alt": "клітковина",
+   "example_en": "Cotton is a natural fiber used for clothes.",
+   "example_uk": "Бавовна — це натуральне волокно, з якого шиють одяг."
+  },
+  {
+   "word": "starter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstɑːrtɚ/",
+   "translation": "гравець стартового складу",
+   "translation_alt": "стартер; закваска; закуска (брит.)",
+   "example_en": "Two of our starters are hurt and can't play.",
+   "example_uk": "Двоє гравців стартового складу травмовані й не можуть грати."
+  },
+  {
+   "word": "additionally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/əˈdɪʃənəli/",
+   "translation": "крім того",
+   "translation_alt": "додатково",
+   "example_en": "The job pays well; additionally, you get free lunches.",
+   "example_uk": "Робота добре оплачується; крім того, ви отримуєте безкоштовні обіди."
+  },
+  {
+   "word": "eighth",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈeɪtθ/",
+   "translation": "восьмий",
+   "translation_alt": "одна восьма",
+   "example_en": "Today is the eighth day of our trip.",
+   "example_uk": "Сьогодні восьмий день нашої подорожі."
+  },
+  {
+   "word": "fabric",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfæbrɪk/",
+   "translation": "тканина",
+   "translation_alt": "структура",
+   "example_en": "She bought three meters of blue fabric for curtains.",
+   "example_uk": "Вона купила три метри синьої тканини на штори."
+  },
+  {
+   "word": "flesh",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfleʃ/",
+   "translation": "плоть",
+   "translation_alt": "м’якоть",
+   "example_en": "The knife cut deep into his flesh.",
+   "example_uk": "Ніж глибоко врізався в його плоть."
+  },
+  {
+   "word": "forty",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈfɔːrti/",
+   "translation": "сорок",
+   "translation_alt": "",
+   "example_en": "She learned to drive when she was forty.",
+   "example_uk": "Вона навчилася водити машину в сорок років."
+  },
+  {
+   "word": "generous",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdʒenərəs/",
+   "translation": "щедрий",
+   "translation_alt": "великодушний; чималий",
+   "example_en": "My uncle is generous and always brings gifts.",
+   "example_uk": "Мій дядько щедрий і завжди привозить подарунки."
+  },
+  {
+   "word": "loyal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlɔɪəl/",
+   "translation": "відданий",
+   "translation_alt": "лояльний",
+   "example_en": "She is a loyal friend who always helps me.",
+   "example_uk": "Вона віддана подруга, яка завжди мені допомагає."
+  },
+  {
+   "word": "mentally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈmentəli/",
+   "translation": "психічно",
+   "translation_alt": "подумки; розумово",
+   "example_en": "Working with sick children is mentally exhausting.",
+   "example_uk": "Працювати з хворими дітьми психічно виснажливо."
+  },
+  {
+   "word": "patience",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpeɪʃəns/",
+   "translation": "терпіння",
+   "translation_alt": "пасьянс (брит.)",
+   "example_en": "Teaching small children takes a lot of patience.",
+   "example_uk": "Щоб навчати малих дітей, потрібно багато терпіння."
+  },
+  {
+   "word": "poison",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɔɪzən/",
+   "translation": "отрута",
+   "translation_alt": "отруювати",
+   "example_en": "Someone put poison in the king's wine.",
+   "example_uk": "Хтось підсипав отруту у вино короля."
+  },
+  {
+   "word": "pollution",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/pəˈluːʃən/",
+   "translation": "забруднення",
+   "translation_alt": "",
+   "example_en": "Air pollution is a serious problem in big cities.",
+   "example_uk": "Забруднення повітря — серйозна проблема великих міст."
+  },
+  {
+   "word": "precisely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/prɪˈsaɪsli/",
+   "translation": "точно",
+   "translation_alt": "саме",
+   "example_en": "Nobody knows precisely when the fire started.",
+   "example_uk": "Ніхто не знає точно, коли почалася пожежа."
+  },
+  {
+   "word": "solely",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈsoʊlli/",
+   "translation": "винятково",
+   "translation_alt": "одноосібно",
+   "example_en": "His decision was based solely on money.",
+   "example_uk": "Його рішення ґрунтувалося винятково на грошах."
+  },
+  {
+   "word": "wireless",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈwaɪɚləs/",
+   "translation": "бездротовий",
+   "translation_alt": "",
+   "example_en": "I bought wireless headphones for the gym.",
+   "example_uk": "Я купив бездротові навушники для спортзалу."
+  },
+  {
+   "word": "interact",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌɪntɚˈækt/",
+   "translation": "взаємодіяти",
+   "translation_alt": "спілкуватися",
+   "example_en": "The game teaches children to interact with each other.",
+   "example_uk": "Ця гра вчить дітей взаємодіяти одне з одним."
+  },
+  {
+   "word": "shooter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃuːtɚ/",
+   "translation": "стрілець",
+   "translation_alt": "гра-стрілялка (розм.)",
+   "example_en": "Witnesses said the shooter was wearing a mask.",
+   "example_uk": "Свідки сказали, що стрілець був у масці."
+  },
+  {
+   "word": "spill",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈspɪl/",
+   "translation": "розливати",
+   "translation_alt": "розсипати; розлив",
+   "example_en": "The waiter spilled red wine on her dress.",
+   "example_uk": "Офіціант розлив червоне вино на її сукню."
+  },
+  {
+   "word": "goat",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡoʊt/",
+   "translation": "коза",
+   "translation_alt": "козел",
+   "example_en": "The goat gives us fresh milk every day.",
+   "example_uk": "Коза щодня дає нам свіже молоко."
+  },
+  {
+   "word": "wreck",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrek/",
+   "translation": "аварія",
+   "translation_alt": "затонулий корабель; розвалина; розбивати",
+   "example_en": "He survived the wreck without a scratch.",
+   "example_uk": "Він вийшов з аварії без жодної подряпини."
+  },
+  {
+   "word": "cheek",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʃiːk/",
+   "translation": "щока",
+   "translation_alt": "нахабство",
+   "example_en": "She kissed her son on the cheek.",
+   "example_uk": "Вона поцілувала сина в щоку."
+  },
+  {
+   "word": "insert",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈsɝːt/",
+   "translation": "вставляти",
+   "translation_alt": "",
+   "example_en": "Insert your card and enter the code.",
+   "example_uk": "Вставте картку й введіть код."
+  },
+  {
+   "word": "buzz",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbʌz/",
+   "translation": "дзижчати",
+   "translation_alt": "дзижчання; ажіотаж",
+   "example_en": "A fly was buzzing around the kitchen all night.",
+   "example_uk": "Муха всю ніч дзижчала по кухні."
+  },
+  {
+   "word": "assemble",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈsembəl/",
+   "translation": "збирати",
+   "translation_alt": "збиратися; скликати",
+   "example_en": "It took us two hours to assemble the bed.",
+   "example_uk": "Ми дві години збирали ліжко."
+  },
+  {
+   "word": "portray",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/pɔːrˈtreɪ/",
+   "translation": "зображати",
+   "translation_alt": "грати роль",
+   "example_en": "The film portrays the king as a cruel man.",
+   "example_uk": "Фільм зображає короля жорстокою людиною."
+  },
+  {
+   "word": "render",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈrendɚ/",
+   "translation": "надавати",
+   "translation_alt": "робити якимось; відтворювати; візуалізувати",
+   "example_en": "Drivers must render aid to anyone hurt in a crash.",
+   "example_uk": "Водії мусять надавати допомогу всім постраждалим в аварії."
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "asleep",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/əˈsliːp/",
+   "translation": "сплячий",
+   "translation_alt": "занімілий",
+   "example_en": "He looked asleep, but he heard every word.",
+   "example_uk": "Він здавався сплячим, але чув кожне слово."
+  },
+  {
+   "word": "comprehensive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌkɑːmprɪˈhensɪv/",
+   "translation": "всебічний",
+   "translation_alt": "вичерпний; комплексний",
+   "example_en": "The report gives a comprehensive picture of the housing crisis.",
+   "example_uk": "Звіт дає всебічну картину житлової кризи."
+  },
+  {
+   "word": "consent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈsent/",
+   "translation": "згода",
+   "translation_alt": "погоджуватися",
+   "example_en": "You can't publish these photos without her consent.",
+   "example_uk": "Ці фото не можна публікувати без її згоди."
+  },
+  {
+   "word": "destruction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈstrʌkʃən/",
+   "translation": "руйнування",
+   "translation_alt": "знищення",
+   "example_en": "The war brought death and destruction to the whole region.",
+   "example_uk": "Війна принесла смерть і руйнування всьому регіону."
+  },
+  {
+   "word": "fate",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfeɪt/",
+   "translation": "доля",
+   "translation_alt": "",
+   "example_en": "Their fate depends on one man's decision.",
+   "example_uk": "Їхня доля залежить від рішення однієї людини."
+  },
+  {
+   "word": "glory",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡlɔːri/",
+   "translation": "слава",
+   "translation_alt": "велич; пишнота",
+   "example_en": "He fought for glory, not for money.",
+   "example_uk": "Він бився заради слави, а не заради грошей."
+  },
+  {
+   "word": "headquarters",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhedˌkwɔːrtɚz/",
+   "translation": "штаб-квартира",
+   "translation_alt": "штаб; головний офіс",
+   "example_en": "The company moved its headquarters to Chicago last year.",
+   "example_uk": "Торік компанія перенесла штаб-квартиру до Чикаго."
+  },
+  {
+   "word": "heritage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈherɪtɪdʒ/",
+   "translation": "спадщина",
+   "translation_alt": "",
+   "example_en": "The old fort is part of our national heritage.",
+   "example_uk": "Стара фортеця — частина нашої національної спадщини."
+  },
+  {
+   "word": "privacy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpraɪvəsi/",
+   "translation": "приватність",
+   "translation_alt": "усамітнення",
+   "example_en": "Teenagers need some privacy, so knock before you enter.",
+   "example_uk": "Підліткам потрібна приватність, тож стукай, перш ніж увійти."
+  },
+  {
+   "word": "roughly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈrʌfli/",
+   "translation": "приблизно",
+   "translation_alt": "грубо",
+   "example_en": "The trip takes roughly four hours by train.",
+   "example_uk": "Поїздка потягом триває приблизно чотири години."
+  },
+  {
+   "word": "affiliate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈfɪliət/",
+   "translation": "філія",
+   "translation_alt": "дочірня компанія; партнер",
+   "example_en": "The TV network has local affiliates in almost every state.",
+   "example_uk": "Телемережа має місцеві філії майже в кожному штаті."
+  },
+  {
+   "word": "costume",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːstuːm/",
+   "translation": "костюм",
+   "translation_alt": "вбрання",
+   "example_en": "She made her son a pirate costume for Halloween.",
+   "example_uk": "Вона пошила синові костюм пірата на Гелловін."
+  },
+  {
+   "word": "impose",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪmˈpoʊz/",
+   "translation": "накладати",
+   "translation_alt": "нав’язувати; запроваджувати",
+   "example_en": "The city imposes heavy fines for illegal parking.",
+   "example_uk": "Місто накладає великі штрафи за незаконне паркування."
+  },
+  {
+   "word": "vegetable",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈvedʒtəbəl/",
+   "translation": "овоч",
+   "translation_alt": "овочевий",
+   "example_en": "Carrots are the only vegetable my son will eat.",
+   "example_uk": "Морква — єдиний овоч, який їсть мій син."
+  },
+  {
+   "word": "insight",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɪnˌsaɪt/",
+   "translation": "глибоке розуміння",
+   "translation_alt": "проникливість; осяяння",
+   "example_en": "Her book offers real insight into life in prison.",
+   "example_uk": "Її книжка дає глибоке розуміння життя у в’язниці."
+  },
+  {
+   "word": "twist",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtwɪst/",
+   "translation": "скручувати",
+   "translation_alt": "викривляти; підвертати; несподіваний поворот",
+   "example_en": "She twisted her hair into a bun and went out.",
+   "example_uk": "Вона скрутила волосся у вузол і вийшла."
+  },
+  {
+   "word": "missile",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɪsəl/",
+   "translation": "ракета",
+   "translation_alt": "метальний снаряд",
+   "example_en": "The missile hit an empty warehouse outside the city.",
+   "example_uk": "Ракета влучила в порожній склад за містом."
+  },
+  {
+   "word": "wipe",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈwaɪp/",
+   "translation": "витирати",
+   "translation_alt": "стирати; волога серветка",
+   "example_en": "Wipe the table before you set out the plates.",
+   "example_uk": "Витри стіл, перш ніж ставити тарілки."
+  },
+  {
+   "word": "assignment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsaɪnmənt/",
+   "translation": "завдання",
+   "translation_alt": "призначення",
+   "example_en": "Our history assignment is due on Friday morning.",
+   "example_uk": "Завдання з історії треба здати в п’ятницю вранці."
+  },
+  {
+   "word": "creator",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kriˈeɪtɚ/",
+   "translation": "творець",
+   "translation_alt": "автор",
+   "example_en": "The show's creator answered questions from fans after the screening.",
+   "example_uk": "Після показу творець серіалу відповів на запитання фанатів."
+  },
+  {
+   "word": "tension",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtenʃən/",
+   "translation": "напруження",
+   "translation_alt": "натяг; електрична напруга",
+   "example_en": "You could feel the tension in the room before the vote.",
+   "example_uk": "Перед голосуванням у залі відчувалося напруження."
+  },
+  {
+   "word": "donation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/doʊˈneɪʃən/",
+   "translation": "пожертва",
+   "translation_alt": "донорство",
+   "example_en": "This hospital was built with donations from local families.",
+   "example_uk": "Цю лікарню збудували на пожертви місцевих родин."
+  },
+  {
+   "word": "shelter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃeltɚ/",
+   "translation": "притулок",
+   "translation_alt": "укриття; прихищати",
+   "example_en": "They spent two nights in a homeless shelter.",
+   "example_uk": "Вони провели дві ночі в притулку для бездомних."
+  },
+  {
+   "word": "regulate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈreɡjəˌleɪt/",
+   "translation": "регулювати",
+   "translation_alt": "",
+   "example_en": "The law regulates how companies use our personal data.",
+   "example_uk": "Закон регулює, як компанії використовують наші персональні дані."
+  },
+  {
+   "word": "entity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈentəti/",
+   "translation": "суб’єкт",
+   "translation_alt": "сутність; організація; утворення",
+   "example_en": "Each branch is a separate entity with its own budget.",
+   "example_uk": "Кожна філія — окремий суб’єкт із власним бюджетом."
+  },
+  {
+   "word": "shed",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃed/",
+   "translation": "сарай",
+   "translation_alt": "скидати; проливати; линяти",
+   "example_en": "Dad keeps the lawn mower in the shed behind the house.",
+   "example_uk": "Тато тримає газонокосарку в сараї за будинком."
+  },
+  {
+   "word": "variable",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈveriəbəl/",
+   "translation": "змінна",
+   "translation_alt": "змінний; мінливий",
+   "example_en": "Temperature is the only variable in this experiment.",
+   "example_uk": "Температура — єдина змінна в цьому експерименті."
+  },
+  {
+   "word": "proceed",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/prəˈsiːd/",
+   "translation": "продовжувати",
+   "translation_alt": "рухатися далі; переходити",
+   "example_en": "The judge decided to proceed with the trial without him.",
+   "example_uk": "Суддя вирішив продовжувати процес без нього."
+  },
+  {
+   "word": "musician",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/mjuˈzɪʃən/",
+   "translation": "музикант",
+   "translation_alt": "музикантка",
+   "example_en": "Her father is a musician in a jazz band.",
+   "example_uk": "Її батько — музикант у джазовому гурті."
+  },
+  {
+   "word": "teenager",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtiːnˌeɪdʒɚ/",
+   "translation": "підліток",
+   "translation_alt": "",
+   "example_en": "As a teenager, I read under the covers every night.",
+   "example_uk": "Підлітком я щоночі читав під ковдрою."
+  },
+  {
+   "word": "butt",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌt/",
+   "translation": "зад (розм.)",
+   "translation_alt": "недопалок; приклад рушниці; буцати",
+   "example_en": "My butt hurts after three hours on this hard chair.",
+   "example_uk": "Після трьох годин на цьому твердому стільці в мене болить зад."
+  },
+  {
+   "word": "slight",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈslaɪt/",
+   "translation": "незначний",
+   "translation_alt": "тендітний; зневага",
+   "example_en": "We expect a slight delay because of the snow.",
+   "example_uk": "Через сніг очікуємо незначної затримки."
+  },
+  {
+   "word": "viewer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvjuːɚ/",
+   "translation": "глядач",
+   "translation_alt": "глядачка; програма для перегляду",
+   "example_en": "Millions of viewers watched the final episode on Sunday.",
+   "example_uk": "Мільйони глядачів подивилися останню серію в неділю."
+  },
+  {
+   "word": "exhaust",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪɡˈzɔːst/",
+   "translation": "виснажувати",
+   "translation_alt": "вичерпувати; вихлопні гази",
+   "example_en": "The long climb exhausted even the experienced hikers.",
+   "example_uk": "Довгий підйом виснажив навіть досвідчених туристів."
+  },
+  {
+   "word": "consumption",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈsʌmpʃən/",
+   "translation": "споживання",
+   "translation_alt": "",
+   "example_en": "We cut our energy consumption by turning down the heat.",
+   "example_uk": "Ми зменшили споживання енергії, прикрутивши опалення."
+  },
+  {
+   "word": "cotton",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɑːtən/",
+   "translation": "бавовна",
+   "translation_alt": "бавовняний; вата",
+   "example_en": "In summer I only wear shirts made of cotton.",
+   "example_uk": "Улітку я ношу лише сорочки з бавовни."
+  },
+  {
+   "word": "fancy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfænsi/",
+   "translation": "вишуканий",
+   "translation_alt": "химерний; фантазія; хотіти (брит.)",
+   "example_en": "They took me to a fancy restaurant for my birthday.",
+   "example_uk": "На день народження мене повели до вишуканого ресторану."
+  },
+  {
+   "word": "gorgeous",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɡɔːrdʒəs/",
+   "translation": "розкішний",
+   "translation_alt": "чудовий",
+   "example_en": "You look absolutely gorgeous in that green dress.",
+   "example_uk": "У цій зеленій сукні ти просто розкішна."
+  },
+  {
+   "word": "grateful",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɡreɪtfəl/",
+   "translation": "вдячний",
+   "translation_alt": "",
+   "example_en": "I'm grateful to everyone who helped us move.",
+   "example_uk": "Я вдячна всім, хто допоміг нам із переїздом."
+  },
+  {
+   "word": "leather",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈleðɚ/",
+   "translation": "шкіра",
+   "translation_alt": "шкіряний",
+   "example_en": "These boots are made of real leather.",
+   "example_uk": "Ці черевики зроблено з натуральної шкіри."
+  },
+  {
+   "word": "luxury",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlʌkʃəri/",
+   "translation": "розкіш",
+   "translation_alt": "предмет розкоші; люксовий",
+   "example_en": "For young parents, a quiet evening is a real luxury.",
+   "example_uk": "Для молодих батьків тихий вечір — справжня розкіш."
+  },
+  {
+   "word": "measurement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmeʒɚmənt/",
+   "translation": "вимірювання",
+   "translation_alt": "розмір",
+   "example_en": "Accurate measurement is essential when you are cutting glass.",
+   "example_uk": "Точне вимірювання дуже важливе, коли ріжеш скло."
+  },
+  {
+   "word": "ought",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈɔːt/",
+   "translation": "слід",
+   "translation_alt": "бути повинним",
+   "example_en": "You ought to call your mother more often.",
+   "example_uk": "Тобі слід частіше телефонувати мамі."
+  },
+  {
+   "word": "removal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈmuːvəl/",
+   "translation": "видалення",
+   "translation_alt": "усунення; вивезення",
+   "example_en": "The surgeon said the removal of the tumor went well.",
+   "example_uk": "Хірург сказав, що видалення пухлини пройшло добре."
+  },
+  {
+   "word": "twelve",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈtwelv/",
+   "translation": "дванадцять",
+   "translation_alt": "",
+   "example_en": "There are twelve eggs in this box.",
+   "example_uk": "У цій коробці дванадцять яєць."
+  },
+  {
+   "word": "virgin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvɝːdʒɪn/",
+   "translation": "незайманка",
+   "translation_alt": "незайманець; незайманий",
+   "example_en": "She told him that she was still a virgin.",
+   "example_uk": "Вона сказала йому, що досі незайманка."
+  },
+  {
+   "word": "throat",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈθroʊt/",
+   "translation": "горло",
+   "translation_alt": "глотка",
+   "example_en": "My throat hurts every time I swallow.",
+   "example_uk": "Мені болить горло щоразу, як я ковтаю."
+  },
+  {
+   "word": "judgment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒʌdʒmənt/",
+   "translation": "судження",
+   "translation_alt": "судове рішення; розсудливість",
+   "example_en": "I trust your judgment in matters like this.",
+   "example_uk": "У таких справах я довіряю твоєму судженню."
+  },
+  {
+   "word": "scholar",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskɑːlɚ/",
+   "translation": "науковець",
+   "translation_alt": "стипендіат",
+   "example_en": "Scholars still argue about who wrote this poem.",
+   "example_uk": "Науковці й досі сперечаються, хто написав цей вірш."
+  },
+  {
+   "word": "cow",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkaʊ/",
+   "translation": "корова",
+   "translation_alt": "",
+   "example_en": "The cows come back to the barn before dark.",
+   "example_uk": "Корови повертаються до хліва, поки не стемніло."
+  }
+ ]
+}

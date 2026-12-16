@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "takeover",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈteɪkˌoʊvɚ/",
+   "translation": "поглинання",
+   "translation_alt": "захоплення; перехід під контроль",
+   "example_en": "The takeover of the company was announced today.",
+   "example_uk": "Про поглинання компанії оголосили сьогодні."
+  },
+  {
+   "word": "troop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtruːp/",
+   "translation": "загін",
+   "translation_alt": "ватага; іти гуртом",
+   "example_en": "A troop of soldiers marched into the town.",
+   "example_uk": "Загін солдатів увійшов у місто."
+  },
+  {
+   "word": "wallpaper",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɔːlˌpeɪpɚ/",
+   "translation": "шпалери",
+   "translation_alt": "фонове зображення; клеїти шпалери",
+   "example_en": "The old wallpaper was peeling off the walls.",
+   "example_uk": "Старі шпалери відклеювалися від стін."
+  },
+  {
+   "word": "willow",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɪloʊ/",
+   "translation": "верба",
+   "translation_alt": "",
+   "example_en": "An old willow grows beside the river.",
+   "example_uk": "Біля річки росте стара верба."
+  },
+  {
+   "word": "reclaim",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈkleɪm/",
+   "translation": "повертати собі",
+   "translation_alt": "відвойовувати; освоювати; переробляти",
+   "example_en": "The team fought hard to reclaim the title.",
+   "example_uk": "Команда наполегливо боролася, щоб повернути собі титул."
+  },
+  {
+   "word": "deduction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈdʌkʃən/",
+   "translation": "відрахування",
+   "translation_alt": "умовивід; дедукція",
+   "example_en": "The tax deduction saved us a lot of money.",
+   "example_uk": "Податкове відрахування зекономило нам чимало грошей."
+  },
+  {
+   "word": "donut",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdoʊnʌt/",
+   "translation": "пончик",
+   "translation_alt": "",
+   "example_en": "I ate a chocolate donut for breakfast.",
+   "example_uk": "На сніданок я з’їв шоколадний пончик."
+  },
+  {
+   "word": "deceive",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈsiːv/",
+   "translation": "обманювати",
+   "translation_alt": "вводити в оману",
+   "example_en": "He deceived his parents for years about his grades.",
+   "example_uk": "Він роками обманював батьків щодо своїх оцінок."
+  },
+  {
+   "word": "gland",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡlænd/",
+   "translation": "залоза",
+   "translation_alt": "",
+   "example_en": "The doctor checked the glands in my neck.",
+   "example_uk": "Лікар перевірив залози на моїй шиї."
+  },
+  {
+   "word": "seam",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsiːm/",
+   "translation": "шов",
+   "translation_alt": "пласт",
+   "example_en": "The seam of my jacket came apart.",
+   "example_uk": "Шов на моїй куртці розійшовся."
+  },
+  {
+   "word": "trooper",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtruːpɚ/",
+   "translation": "патрульний",
+   "translation_alt": "кавалерист; солдат",
+   "example_en": "A state trooper stopped us on the highway.",
+   "example_uk": "Патрульний зупинив нас на трасі."
+  },
+  {
+   "word": "cupcake",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkʌpˌkeɪk/",
+   "translation": "кекс",
+   "translation_alt": "капкейк",
+   "example_en": "Each cupcake had a candle on top.",
+   "example_uk": "На кожному кексі була свічка."
+  },
+  {
+   "word": "encompass",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈkʌmpəs/",
+   "translation": "охоплювати",
+   "translation_alt": "містити; оточувати",
+   "example_en": "The course encompasses history, art, and literature.",
+   "example_uk": "Курс охоплює історію, мистецтво й літературу."
+  },
+  {
+   "word": "ale",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈeɪl/",
+   "translation": "ель",
+   "translation_alt": "пиво",
+   "example_en": "He ordered a pint of ale at the bar.",
+   "example_uk": "Він замовив у барі пінту елю."
+  },
+  {
+   "word": "betrayal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/bɪˈtreɪəl/",
+   "translation": "зрада",
+   "translation_alt": "",
+   "example_en": "She saw his lie as a betrayal.",
+   "example_uk": "Вона сприйняла його брехню як зраду."
+  },
+  {
+   "word": "cardiovascular",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌkɑːrdioʊˈvæskjəlɚ/",
+   "translation": "серцево-судинний",
+   "translation_alt": "",
+   "example_en": "Regular exercise reduces the risk of cardiovascular disease.",
+   "example_uk": "Регулярні вправи знижують ризик серцево-судинних хвороб."
+  },
+  {
+   "word": "communal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/kəˈmjuːnəl/",
+   "translation": "спільний",
+   "translation_alt": "громадський; комунальний",
+   "example_en": "Students share a communal kitchen on each floor.",
+   "example_uk": "Студенти користуються спільною кухнею на кожному поверсі."
+  },
+  {
+   "word": "countdown",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkaʊntˌdaʊn/",
+   "translation": "зворотний відлік",
+   "translation_alt": "",
+   "example_en": "The countdown to the New Year has begun.",
+   "example_uk": "Почався зворотний відлік до Нового року."
+  },
+  {
+   "word": "disastrous",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dɪˈzæstrəs/",
+   "translation": "катастрофічний",
+   "translation_alt": "згубний; жахливий",
+   "example_en": "The storm had disastrous effects on local farms.",
+   "example_uk": "Буря мала катастрофічні наслідки для місцевих ферм."
+  },
+  {
+   "word": "drummer",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdrʌmɚ/",
+   "translation": "барабанщик",
+   "translation_alt": "",
+   "example_en": "The drummer kept a steady beat throughout the song.",
+   "example_uk": "Барабанщик тримав рівний ритм протягом усієї пісні."
+  },
+  {
+   "word": "durable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdʊrəbəl/",
+   "translation": "міцний",
+   "translation_alt": "довговічний; тривкий",
+   "example_en": "This phone case is cheap but very durable.",
+   "example_uk": "Цей чохол для телефону дешевий, але дуже міцний."
+  },
+  {
+   "word": "efficacy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈefɪkəsi/",
+   "translation": "ефективність",
+   "translation_alt": "дієвість",
+   "example_en": "Doctors are not sure about the efficacy of this treatment.",
+   "example_uk": "Лікарі не впевнені в ефективності цього лікування."
+  },
+  {
+   "word": "exaggerate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪɡˈzædʒəˌreɪt/",
+   "translation": "перебільшувати",
+   "translation_alt": "",
+   "example_en": "Don't exaggerate, it wasn't that bad.",
+   "example_uk": "Не перебільшуй, усе було не так погано."
+  },
+  {
+   "word": "exclusion",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪkˈskluːʒən/",
+   "translation": "виключення",
+   "translation_alt": "вилучення; відсторонення",
+   "example_en": "The exclusion of women from the club caused anger.",
+   "example_uk": "Виключення жінок із клубу викликало обурення."
+  },
+  {
+   "word": "honeymoon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhʌniˌmuːn/",
+   "translation": "медовий місяць",
+   "translation_alt": "",
+   "example_en": "They went to Italy for their honeymoon.",
+   "example_uk": "На медовий місяць вони поїхали до Італії."
+  }
+ ]
+}

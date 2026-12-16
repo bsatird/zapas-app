@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "contamination",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˌtæməˈneɪʃən/",
+   "translation": "забруднення",
+   "translation_alt": "зараження",
+   "example_en": "The water contamination made hundreds of people sick.",
+   "example_uk": "Через забруднення води захворіли сотні людей."
+  },
+  {
+   "word": "creed",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkriːd/",
+   "translation": "віра",
+   "translation_alt": "кредо; символ віри; переконання",
+   "example_en": "People of every race and creed are welcome here.",
+   "example_uk": "Тут раді людям будь-якої раси й віри."
+  },
+  {
+   "word": "crisp",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkrɪsp/",
+   "translation": "хрусткий",
+   "translation_alt": "свіжий; чіткий; чипс (брит.)",
+   "example_en": "I love biting into a crisp green apple.",
+   "example_uk": "Люблю кусати хрустке зелене яблуко."
+  },
+  {
+   "word": "crust",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkrʌst/",
+   "translation": "скоринка",
+   "translation_alt": "кірка; земна кора",
+   "example_en": "My son never eats the crust of his bread.",
+   "example_uk": "Мій син ніколи не їсть скоринку хліба."
+  },
+  {
+   "word": "cutter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkʌtɚ/",
+   "translation": "різак",
+   "translation_alt": "катер; різальник",
+   "example_en": "Use a pizza cutter to slice the pizza.",
+   "example_uk": "Наріж піцу спеціальним різаком."
+  },
+  {
+   "word": "dietary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈdaɪəˌteri/",
+   "translation": "харчовий",
+   "translation_alt": "дієтичний",
+   "example_en": "Do you have any dietary restrictions?",
+   "example_uk": "У вас є якісь харчові обмеження?"
+  },
+  {
+   "word": "expel",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪkˈspel/",
+   "translation": "виключати",
+   "translation_alt": "виганяти; висилати; випускати",
+   "example_en": "He was expelled from school for fighting.",
+   "example_uk": "Його виключили зі школи за бійку."
+  },
+  {
+   "word": "functionality",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌfʌŋkʃəˈnæləti/",
+   "translation": "функціональність",
+   "translation_alt": "",
+   "example_en": "The new update adds more functionality to the app.",
+   "example_uk": "Нове оновлення додає застосунку функціональності."
+  },
+  {
+   "word": "gaze",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɡeɪz/",
+   "translation": "пильно дивитися",
+   "translation_alt": "вдивлятися; погляд",
+   "example_en": "She gazed out of the window for hours.",
+   "example_uk": "Вона годинами пильно дивилася у вікно."
+  },
+  {
+   "word": "gravel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡrævəl/",
+   "translation": "гравій",
+   "translation_alt": "щебінь",
+   "example_en": "The car drove slowly along the gravel road.",
+   "example_uk": "Машина повільно їхала дорогою, засипаною гравієм."
+  },
+  {
+   "word": "hustle",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhʌsəl/",
+   "translation": "метушня",
+   "translation_alt": "шахрайство (розм.); квапити; гарувати (розм.)",
+   "example_en": "I miss the hustle and bustle of city life.",
+   "example_uk": "Мені бракує метушні міського життя."
+  },
+  {
+   "word": "idle",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈaɪdəl/",
+   "translation": "бездіяльний",
+   "translation_alt": "лінивий; марний; незайнятий",
+   "example_en": "He hates being idle, so he always finds work.",
+   "example_uk": "Він ненавидить бути бездіяльним, тому завжди знаходить собі роботу."
+  },
+  {
+   "word": "indictment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈdaɪtmənt/",
+   "translation": "обвинувальний акт",
+   "translation_alt": "звинувачення; осуд",
+   "example_en": "The grand jury returned an indictment against the mayor.",
+   "example_uk": "Велике журі висунуло обвинувальний акт проти мера."
+  },
+  {
+   "word": "irregular",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈreɡjəlɚ/",
+   "translation": "неправильний",
+   "translation_alt": "нерегулярний; нерівний",
+   "example_en": "She learned all the irregular verbs by heart.",
+   "example_uk": "Вона вивчила напам’ять усі неправильні дієслова."
+  },
+  {
+   "word": "juicy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdʒuːsi/",
+   "translation": "соковитий",
+   "translation_alt": "пікантний (розм.)",
+   "example_en": "This peach is sweet and very juicy.",
+   "example_uk": "Цей персик солодкий і дуже соковитий."
+  },
+  {
+   "word": "manually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈmænjuəli/",
+   "translation": "вручну",
+   "translation_alt": "",
+   "example_en": "You have to update the file manually.",
+   "example_uk": "Файл доводиться оновлювати вручну."
+  },
+  {
+   "word": "misunderstanding",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌmɪsʌndɚˈstændɪŋ/",
+   "translation": "непорозуміння",
+   "translation_alt": "",
+   "example_en": "The whole argument started from a simple misunderstanding.",
+   "example_uk": "Уся сварка почалася з простого непорозуміння."
+  },
+  {
+   "word": "moody",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmuːdi/",
+   "translation": "примхливий",
+   "translation_alt": "похмурий; дратівливий",
+   "example_en": "Teenagers can be very moody sometimes.",
+   "example_uk": "Підлітки часом бувають дуже примхливими."
+  },
+  {
+   "word": "overlap",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌoʊvɚˈlæp/",
+   "translation": "перекриватися",
+   "translation_alt": "збігатися; накладатися",
+   "example_en": "The two meetings overlap, so I can't attend both.",
+   "example_uk": "Ці дві зустрічі перекриваються, тож я не встигну на обидві."
+  },
+  {
+   "word": "peek",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpiːk/",
+   "translation": "підглядати",
+   "translation_alt": "зазирати; швидкий погляд",
+   "example_en": "Don't peek at your presents before your birthday!",
+   "example_uk": "Не підглядай у подарунки до дня народження!"
+  },
+  {
+   "word": "pottery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɑːtɚi/",
+   "translation": "кераміка",
+   "translation_alt": "гончарство; гончарні вироби",
+   "example_en": "She takes a pottery class every Saturday.",
+   "example_uk": "Щосуботи вона ходить на заняття з кераміки."
+  },
+  {
+   "word": "prairie",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpreri/",
+   "translation": "прерія",
+   "translation_alt": "",
+   "example_en": "Buffalo once roamed freely across the prairie.",
+   "example_uk": "Колись бізони вільно блукали прерією."
+  },
+  {
+   "word": "prank",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpræŋk/",
+   "translation": "розіграш",
+   "translation_alt": "витівка; жарт",
+   "example_en": "The kids played a prank on their teacher.",
+   "example_uk": "Діти влаштували розіграш учителеві."
+  },
+  {
+   "word": "premature",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌpriːməˈtʃʊr/",
+   "translation": "передчасний",
+   "translation_alt": "недоношений",
+   "example_en": "This is a premature decision; we lack the facts.",
+   "example_uk": "Це передчасне рішення: ми ще не маємо всіх фактів."
+  },
+  {
+   "word": "responsive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/rɪˈspɑːnsɪv/",
+   "translation": "чуйний",
+   "translation_alt": "що швидко реагує; адаптивний",
+   "example_en": "Our new manager is very responsive to employee concerns.",
+   "example_uk": "Наш новий керівник дуже чуйний до потреб працівників."
+  }
+ ]
+}

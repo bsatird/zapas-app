@@ -2,26 +2,26 @@ word,field,value
 change,level,A1
 far,level,A1
 everybody,level,A1
-beer,level,A1
-report,level,A2
-among,level,A2
-beat,level,A2
+beer,level,A2
+report,level,B1
+among,level,B1
+beat,level,B1
 customer,level,A2
 screen,level,A2
 fashion,level,A2
-arrange,level,A2
-total,level,A2
+arrange,level,B1
+total,level,B1
 countryside,level,A2
 pardon,level,A2
 chili,level,A2
-threat,level,B1
-appropriate,level,B1
-essential,level,B1
+threat,level,B2
+appropriate,level,B2
+essential,level,B2
 historic,level,B1
-extraordinary,level,B1
-spectacular,level,B1
+extraordinary,level,B2
+spectacular,level,B2
 frighten,level,B1
-legislation,level,B2
+legislation,level,C1
 shortage,level,B2
 habitat,level,B2
 broadband,level,B2
@@ -111,15 +111,403 @@ november,display,November
 january,display,January
 december,display,December
 february,display,February
-lead,translation_alt,очолювати; керувати; свинець (вимова інша)
-live,translation_alt,живий (вимова інша); наживо (вимова інша)
-close,translation_alt,закривати; близький (вимова інша)
-use,translation_alt,користуватися; користь (вимова інша)
-record,translation_alt,запис (вимова інша); рекорд (вимова інша); платівка (вимова інша)
-present,translation_alt,теперішній; присутній; дарувати (вимова інша)
-articulate,translation_alt,красномовний (вимова інша)
-associate,translation_alt,пов’язувати; спільник (вимова інша); партнер (вимова інша)
-separate,translation_alt,відокремлювати (вимова інша); розлучатися (вимова інша)
-increase,translation_alt,зростати; зростання (вимова інша)
-produce,translation_alt,створювати; продукція (вимова інша)
-update,translation_alt,оновлення (вимова інша)
+lead,translation_alt,очолювати; керувати
+live,translation_alt,мешкати; проживати
+close,translation_alt,закривати
+use,translation_alt,користуватися
+record,translation_alt,реєструвати; фіксувати
+present,translation_alt,теперішній; присутній
+articulate,translation_alt,формулювати
+associate,translation_alt,пов’язувати
+separate,translation_alt,різний; самостійний
+increase,translation_alt,зростати
+produce,translation_alt,створювати
+update,translation_alt,інформувати (про новини)
+monday,display,Monday
+friday,display,Friday
+saturday,display,Saturday
+sunday,display,Sunday
+tuesday,display,Tuesday
+wednesday,display,Wednesday
+thursday,display,Thursday
+may#noun,display,May
+shall,translation,бути повинним
+shall,translation_alt,буду; будемо
+shall,level,B2
+shall,example_en,All players shall wear a helmet.
+shall,example_uk,Усі гравці повинні носити шолом.
+before,example_en,Let's meet before the concert.
+before,example_uk,Зустріньмося перед концертом.
+around,example_en,There are many cafes around the station.
+around,example_uk,Навколо вокзалу багато кав’ярень.
+anyway,translation,усе одно
+anyway,translation_alt,так чи інакше; у будь-якому разі; утім
+anyway,example_uk,"Ішов дощ, але ми все одно вийшли надвір."
+annual,example_uk,У липні в місті відбувається щорічний музичний фестиваль.
+advice,translation_alt,
+weak,translation_alt,кволий; неміцний
+fellow,translation,хлопець (розм.)
+fellow,translation_alt,товариш; колега; науковий співробітник
+within,translation_alt,у межах; усередині
+along,translation_alt,разом; уперед
+saturday,ipa,/ˈsætɚdeɪ/
+actual,translation,фактичний
+actual,translation_alt,справжній; дійсний
+actual,example_uk,"Фактична вартість виявилася набагато вищою, ніж ми очікували."
+majority,level,B1
+honor,level,B1
+survey,level,B1
+surround,level,B1
+lot,translation,багато
+lot,example_uk,На концерті було багато людей.
+thus,example_en,"The road was closed; thus, we had to turn back."
+thus,example_uk,"Дорогу перекрили, тож нам довелося повернути назад."
+interested,example_en,I am very interested in this job.
+interested,example_uk,Я дуже зацікавлений у цій роботі.
+aware,example_uk,Ти обізнаний із ризиками цього плану?
+toward,translation,у бік
+toward,translation_alt,до; щодо; близько
+toward,example_uk,Пес побіг у бік дверей.
+lunch,example_en,We usually have lunch at one o'clock.
+lunch,example_uk,Обід у нас зазвичай о першій.
+fault,example_en,It's really not your fault.
+fault,example_uk,Це справді не твоя провина.
+bath,example_uk,Перед сном я люблю полежати в гарячій ванні.
+wednesday,example_en,The museum is closed on Wednesday.
+wednesday,example_uk,У середу музей зачинений.
+mate,translation_alt,товариш (брит.); спаровуватися
+entertainment,translation_alt,дозвілля
+shower,example_uk,Я щоранку миюся в душі.
+attitude,example_uk,У нього дуже позитивне ставлення до роботи.
+comparison,example_uk,"Порівняння з минулим роком показує, що ціни вищі."
+golden,example_uk,У неї гарне золоте волосся.
+worldwide,translation,в усьому світі
+worldwide,example_uk,Пісня швидко стала відомою в усьому світі.
+mutual,example_en,The respect between them is mutual.
+mutual,example_uk,Повага між ними взаємна.
+tender,example_en,She gave him a tender kiss.
+tender,example_uk,Вона подарувала йому ніжний поцілунок.
+investigative,example_en,The investigative team found new evidence.
+investigative,example_uk,Слідча група знайшла нові докази.
+brown,example_en,He was wearing brown shoes.
+brown,example_uk,На ньому були коричневі черевики.
+feature,example_en,The house has many unusual features.
+feature,example_uk,Цей будинок має багато незвичайних особливостей.
+remove,example_en,Please remove my name from the list.
+remove,example_uk,"Будь ласка, видаліть моє ім’я зі списку."
+unit,example_en,The meter is a unit of length.
+unit,example_uk,Метр — це одиниця довжини.
+officer,example_en,My uncle is an army officer.
+officer,example_uk,Мій дядько — офіцер армії.
+unhappy,example_en,He was unhappy at his new school.
+unhappy,example_uk,У новій школі він був нещасливий.
+seek,example_en,Many people are seeking work in the city.
+seek,example_uk,Багато людей шукають роботу в місті.
+female,example_en,We heard a female voice on the phone.
+female,example_uk,Ми почули в телефоні жіночий голос.
+male,example_en,The male choir sang at the church.
+male,example_uk,У церкві співав чоловічий хор.
+sort,example_en,He grows all sorts of vegetables.
+sort,example_uk,Він вирощує всі види овочів.
+allowance,translation,кишенькові гроші
+allowance,translation_alt,грошова допомога; норма
+review,translation,рецензія
+review,translation_alt,огляд; відгук; переглядати
+fit,translation,підходити
+fit,translation_alt,пасувати; влазити; здоровий
+fit,example_uk,Ці джинси мені вже не підходять.
+wonder,translation,хотіти знати
+wonder,translation_alt,цікавитися; дивуватися; диво
+wonder,example_uk,"Хотів би я знати, яка завтра буде погода."
+fun,translation,веселощі
+fun,translation_alt,розвага; веселий
+fun,example_uk,На вечірці було багато веселощів.
+interest,example_uk,У неї великий інтерес до історії.
+bid,example_uk,Його ставка за картину становила 500 фунтів.
+divorce,example_uk,Торік її батьки оформили розлучення.
+immune,example_uk,Після хвороби ти стаєш до неї несприйнятливим.
+shortage,example_uk,У селі нестача лікарів.
+dignity,example_uk,Кожен заслуговує на повагу до своєї гідності.
+likelihood,example_uk,Ймовірність дощу сьогодні мала.
+abnormal,example_uk,Аналіз показав аномальні результати.
+haircut,example_uk,Мені потрібна стрижка перед весіллям.
+sophomore,example_uk,Моя сестра — другокурсниця коледжу.
+quick,example_uk,Можна поставити тобі швидке запитання?
+fear,example_uk,У неї страх перед польотами.
+pain,example_uk,Я відчуваю страшенний біль у спині.
+weight,example_uk,Мені треба скинути трохи ваги.
+title,example_uk,Яка назва цієї книжки?
+deal,example_uk,"Укладімо угоду: я готую, а ти миєш посуд."
+construction,example_uk,Будівництво нового мосту ще триває.
+increase#noun,example_uk,Відбулося велике зростання цін.
+ability,example_uk,Вона має здатність швидко вивчати мови.
+middle,example_uk,У середині кімнати стоїть великий стіл.
+past,example_uk,У минулому люди писали листи від руки.
+supply,example_uk,Буря порушила постачання води в місто.
+kind,example_uk,Який вид музики ти любиш?
+horse,example_uk,Моя сестра любить їздити на конях.
+rich,example_uk,"Він став багатим, продаючи старі машини."
+ward,translation,відділення
+ward,translation_alt,палата; підопічний; округ
+ward,example_uk,Медсестра відвела його назад до дитячого відділення.
+execute,translation,виконувати
+execute,translation_alt,страчувати; здійснювати
+execute,example_en,The team executed the plan perfectly.
+execute,example_uk,Команда бездоганно виконала план.
+attribute,translation,властивість
+attribute,translation_alt,атрибут; ознака
+attribute,example_en,Flexibility is a key attribute of this material.
+attribute,example_uk,Гнучкість — ключова властивість цього матеріалу.
+venture,translation,підприємство
+venture,translation_alt,ризикована справа; наважуватися
+venture,example_uk,Їхнє перше спільне підприємство провалилося менш ніж за рік.
+fool,register,none
+freak,register,colloq
+discount#verb,translation_alt,відкидати; не брати до уваги
+sacrifice,example_uk,Заради її навчання батьки принесли чимало жертв.
+sue,example_uk,Вона збирається подати до суду на компанію за невиплачену зарплату.
+valuable,example_en,Clean water is more valuable than gold here.
+valuable,example_uk,Тут чиста вода цінніша за золото.
+juice,example_en,I drink apple juice every morning.
+juice,example_uk,Щоранку я п’ю яблучний сік.
+legacy,example_en,His greatest legacy is the school he founded.
+legacy,example_uk,"Його найбільша спадщина — школа, яку він заснував."
+concrete,example_en,The workers poured concrete into the hole.
+concrete,example_uk,Робітники залили бетон у яму.
+bullshit,translation_alt,нахабна брехня; замилювати очі (розм.)
+sum,level,B1
+ash,level,B1
+creator,level,B1
+viewer,level,B1
+survival,level,B1
+lifetime,level,B1
+enforcement,translation,контроль за дотриманням
+enforcement,example_uk,Суворий контроль за дотриманням обмежень швидкості врятував багато життів.
+nevertheless,translation,проте
+nevertheless,translation_alt,однак; усе-таки
+nevertheless,example_uk,"Вона була хвора, проте прийшла на роботу."
+casual,example_uk,До офісу можна ходити в повсякденному одязі.
+eligible,example_en,Not all workers are eligible for a pension.
+eligible,example_uk,Не всі працівники мають право на пенсію.
+loser,register,colloq
+asshole,translation_alt,срака (вульг.)
+weed,translation_alt,травка (розм.); марихуана; полоти
+barrel,level,B1
+curve,level,B1
+grain,level,B1
+bump,level,B1
+bounce,level,B1
+weakness,level,B1
+feedback,level,B1
+fabric,level,B1
+pine,level,B1
+headline,level,B1
+disagree,level,A2
+span,example_en,There was a long span of time between the two books.
+span,example_uk,Між двома книжками був довгий проміжок часу.
+pad,example_en,She stuck soft pads under the legs of the chair.
+pad,example_uk,Вона приклеїла м’які накладки під ніжки стільця.
+keen,translation,гострий
+keen,translation_alt,проникливий; охочий; завзятий
+keen,example_en,Dogs have a keen sense of smell.
+keen,example_uk,Собаки мають гострий нюх.
+buffalo,translation,бізон
+buffalo,translation_alt,буйвіл
+buffalo,example_en,A herd of buffalo crossed the road in the park.
+buffalo,example_uk,Стадо бізонів перейшло дорогу в парку.
+fare,translation,вартість проїзду
+fare,example_uk,У січні вартість проїзду в автобусах знову зросте.
+monk,translation,чернець
+monk,translation_alt,монах
+monk,example_uk,Чернці самі вирощують овочі за монастирем.
+depart,translation,вирушати
+depart,translation_alt,відправлятися; відхилятися
+depart,example_uk,Останній потяг до Бостона вирушає опівночі.
+offend,example_uk,Я не хотів образити тебе цим жартом.
+foul,translation_alt,непристойний; фол
+stair,translation_alt,
+curtain,example_uk,"Запни штори, сонце надто яскраве."
+kidney,level,B1
+booth,level,B1
+roller,level,B1
+starve,level,B1
+spoil,level,B1
+performer,level,B1
+unlimited,level,B1
+freely,level,B1
+adorable,level,B1
+jerk,register,colloq
+contributor,translation,учасник
+contributor,translation_alt,дописувач; чинник; жертводавець
+contributor,example_en,Every contributor to the project is listed on the website.
+contributor,example_uk,Кожного учасника проєкту вказано на сайті.
+meantime,pos,noun
+meantime,example_en,"Dinner is almost ready; in the meantime, set the table."
+meantime,example_uk,"Вечеря майже готова, а ти тим часом накрий на стіл."
+goose,translation_alt,
+raider,translation,грабіжник
+raider,example_uk,Уночі грабіжники напали на село й викрали худобу.
+kindly,level,B1
+specially,level,B1
+stripe,level,B1
+puppet,level,B1
+crawl,level,B1
+knot,level,B1
+dial,level,B1
+wax,level,B1
+shallow,level,B1
+wagon,level,B1
+tin,level,B1
+crane,level,B1
+rack,level,B1
+memorable,level,B1
+portable,level,B1
+curiosity,level,B1
+tricky,level,B1
+runway,level,B1
+junction,level,B2
+conjunction,level,B2
+bra,level,A2
+tenth,level,A1
+jumper,translation,сарафан
+jumper,translation_alt,светр (брит.); стрибун
+jumper,level,B1
+jumper,example_en,She wore a blue jumper over a white blouse.
+jumper,example_uk,Вона вдягла синій сарафан поверх білої блузки.
+arguably,translation,чи не
+arguably,translation_alt,"можна стверджувати, що; мабуть"
+arguably,example_uk,Він чи не найвидатніший спортсмен свого покоління.
+paperwork,translation,робота з документами
+paperwork,translation_alt,документи; паперова тяганина (розм.)
+paperwork,example_uk,"Лікарі скаржаться, що робота з документами забирає в них пів дня."
+kindergarten,translation,підготовчий клас
+kindergarten,translation_alt,дитячий садок
+kindergarten,example_en,Kids usually start kindergarten a year before first grade.
+kindergarten,example_uk,Діти зазвичай ідуть у підготовчий клас за рік до першого класу.
+fond,translation,прихильний
+fond,translation_alt,ніжний; теплий
+fond,example_uk,Мій дідусь дуже прихильний до міцної чорної кави.
+header,translation,заголовок
+header,translation_alt,верхній колонтитул; удар головою
+header,example_en,Each column in the table needs a short header.
+header,example_uk,Кожен стовпець таблиці потребує короткого заголовка.
+optional,level,B1
+paste,level,B1
+erase,level,B1
+foolish,level,B1
+gossip,level,B1
+porch,level,B1
+splash,level,B1
+tub,level,B1
+warmth,level,B1
+harmless,level,B1
+rebuild,level,B1
+incomplete,level,B1
+imaginary,level,B1
+rainfall,level,B1
+planner,level,B1
+choir,level,B1
+orphan,level,B1
+attacker,level,B1
+batch,level,B2
+immense,level,B2
+decay,level,B2
+fatigue,level,B2
+inferior,level,B2
+vacant,level,B2
+burial,level,B2
+desirable,level,B2
+despair,level,B2
+prejudice,level,B2
+descend,level,B2
+precaution,level,B2
+verb,level,A2
+grandparent,level,A2
+upward,translation,угору
+upward,translation_alt,висхідний
+imminent,translation,що насувається
+imminent,translation_alt,близький; невідворотний
+imminent,example_uk,"Солдати знали, що на них насувається напад."
+airborne,translation,що передається повітрям
+airborne,translation_alt,у польоті; повітрянодесантний
+airborne,example_en,The virus is airborne and spreads quickly.
+airborne,example_uk,Вірус передається повітрям і швидко поширюється.
+confederate,translation,конфедерат
+confederate,translation_alt,спільник; конфедеративний
+confederate,example_en,His great-grandfather fought as a Confederate in the Civil War.
+confederate,example_uk,Його прадід воював у Громадянській війні як конфедерат.
+ape,translation,людиноподібна мавпа
+ape,translation_alt,мавпувати
+gaze,translation,задивлятися
+gaze,translation_alt,вдивлятися; погляд
+gaze,example_uk,Вона годинами задивлялася у вікно.
+obese,translation,з ожирінням
+obese,translation_alt,гладкий
+obese,example_uk,Ветеринар посадив нашого кота з ожирінням на дієту.
+overweight,translation,із зайвою вагою
+overweight,translation_alt,огрядний; перевантажений
+overweight,example_uk,"Лікар сказав, що в мене трохи зайва вага."
+entirety,translation,повний обсяг
+entirety,translation_alt,цілісність
+entirety,example_en,The report was published in its entirety.
+entirety,example_uk,Звіт опублікували в повному обсязі.
+tidal,example_en,The tidal current is very strong near the bridge.
+tidal,example_uk,Біля мосту дуже сильна припливна течія.
+thereof,example_en,Applicants must submit a passport or a certified copy thereof.
+thereof,example_uk,Заявники мають подати паспорт або засвідчену копію цього документа.
+complement,ipa,/ˈkɑːmpləˌment/
+cupcake,translation,капкейк
+cupcake,translation_alt,кекс
+cupcake,example_uk,На кожному капкейку була свічка.
+cavity,translation,дірка в зубі
+cavity,translation_alt,порожнина; карієс
+cavity,example_uk,Стоматолог знайшов у мене невелику дірку в зубі.
+undercover,translation,під прикриттям
+undercover,translation_alt,таємний; негласний
+undercover,example_uk,Поліцейський під прикриттям проник у банду.
+stellar,translation,блискучий
+stellar,translation_alt,зоряний
+stellar,example_en,She received stellar reviews for her first role.
+stellar,example_uk,За першу роль вона отримала блискучі відгуки.
+attendant,translation,працівник обслуговування
+attendant,translation_alt,бортпровідник; доглядач
+attendant,example_en,Ask the attendant if you need more towels.
+attendant,example_uk,"Якщо потрібні ще рушники, зверніться до працівника обслуговування."
+rant,translation,розпинатися (розм.)
+mash,translation_alt,розминати; пюре (брит.)
+daisy,translation_alt,стокротка (брит.)
+moan,translation_alt,нарікати (брит.); стогін
+induction,translation_alt,прийняття до організації; вступний інструктаж (брит.)
+registry,translation_alt,реєстраційна служба; список подарунків
+vanity,translation_alt,суєтність; туалетний столик; тумба з умивальником
+stocking,level,B1
+prom,level,B1
+mash,level,B1
+pinch,level,B1
+blink,level,B1
+hose,level,B1
+aisle,level,B1
+bleed,level,B1
+razor,level,B1
+fingerprint,level,B1
+crust,level,B1
+prank,level,B1
+heartbeat,level,B1
+mist,level,B1
+childish,level,B1
+moody,level,B1
+unfinished,level,B1
+unwanted,level,B1
+unexpectedly,level,B1
+misunderstanding,level,B1
+trousers,level,B1
+exceptionally,level,B2
+ironically,level,B2
+peculiar,level,B2
+upright,level,B2
+prairie,level,B2
+preacher,level,B2
+vegetation,level,B2
+acceleration,level,B2
+ignition,level,B2
+gaze,level,B2

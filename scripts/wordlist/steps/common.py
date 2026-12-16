@@ -25,6 +25,11 @@ OVERRIDES_CSV = CURATED / "overrides.csv"
 IDS_CSV = CURATED / "ids.csv"
 # Pilot (stage 2) id -> word pairs: frozen, the build fails if any of them changes.
 PILOT_SNAPSHOT_CSV = CURATED / "pilot_ids.snapshot.csv"
+# Homographs said differently by part of speech (record: verb and noun), stage 10b: one row per
+# extra entry, its "twin" (word,pos,note). The main entry keeps the key `word` and its id; the
+# twin's key is `word#pos`, so it gets an id of its own in ids.csv.
+HOMOGRAPHS_CSV = CURATED / "homographs.csv"
+KEY_SEP = "#"
 
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 POS = (
@@ -32,25 +37,53 @@ POS = (
     "conjunction", "determiner", "numeral", "interjection",
 )
 # closed_class: function words (pronouns, determiners, prepositions, conjunctions, modal and
-# auxiliary verbs, demonstratives, question words), left for stage 10b.
-# later: a content word without a clear main translation for a card (self), left for stage 10b.
+# auxiliary verbs, demonstratives, question words); 10a left them out.
+# later: a content word without a clear main translation for a card (self); 10a left it out.
 # (Until prompt v3 there was also `sensitive`; dropped: the dictionary is for adults.)
+# Since 10b deferred.csv is only a record of which words these are (decision 108).
 DEFER_REASONS = ("closed_class", "later")
-# Reasons the current stage skips (10b drops them from here).
-STAGE_DEFERS = ("closed_class", "later")
-SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_lemma", "nonword")
+# Reasons the current stage skips: none since 10b, which takes function words and `self`
+# (decision 108). 10a skipped ("closed_class", "later").
+STAGE_DEFERS: tuple[str, ...] = ()
+SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_lemma", "nonword", "variant")
 
-TARGET_TOTAL = 5000
+# 10b: 5062, not 5000: the 67 words returned by the 10b rescreen (false friends, coarse words)
+# would otherwise push simple tail words (snail, bakery, noisy) out (user decision, 2026-12-16).
+TARGET_TOTAL = 5062
 PILOT_SIZE = 300
-# Words in the app after the current stage (10a: first 1000; 10b raises it in tranches).
-STAGE_SIZE = 1000
+# Main words in the app after the current stage (10a: first 1000; 10b raises it in tranches of
+# ~500 entries, twins on top: tranche 1 = 492 main words (towards is a `variant`), ranks 30-1761; tranche 2 = 495, ranks 1764-2580;
+# tranche 3 = 493, ranks 2581-3467; tranche 4 = 496, ranks 3468-4420;
+# tranche 5 = 499, ranks 4421-5388; tranche 6 = 499, ranks 5389-6410;
+# tranche 7 = 499, ranks 6412-7573; tranche 8 = 589, ranks 7574-8885: the whole base).
+STAGE_SIZE = 5062
 # 10a: new words are the most frequent free ones, whatever their level (user decision: with level
 # quotas the 1000 lacked basic words like house, family, water). True: per-level quotas.
 STAGE_BY_LEVEL = False
 # Batches from this number on are checked strictly (prompt version 2 or 3, example length).
 STRICT_FROM_BATCH = 7
-BATCH_SIZE = 50
+BATCH_SIZE = 50  # the most a batch may hold (validator)
+GENERATE_BATCH_SIZE = 25  # how to_generate.csv is split: 25 for the tail, tranches 6-8 (50 before)
 SCREEN_CHUNK = 500
+
+
+def twin_key(word: str, pos: str) -> str:
+    return f"{word}{KEY_SEP}{pos}"
+
+
+def entry_key(entry: dict) -> str:
+    """The key of a generated entry: `key` for a homograph's twin, otherwise the word."""
+    return entry.get("key") or entry["word"]
+
+
+def spelling(key: str) -> str:
+    """'record#noun' -> 'record'; a plain word is its own key."""
+    return key.split(KEY_SEP, 1)[0]
+
+
+def key_pos(key: str) -> str | None:
+    """'record#noun' -> 'noun'; None for the key of a main entry."""
+    return key.split(KEY_SEP, 1)[1] if KEY_SEP in key else None
 
 
 class PipelineStop(Exception):
@@ -112,4 +145,20 @@ def read_deferred(path: Path = DEFERRED_CSV) -> dict[str, str]:
         if word in result:
             raise ValueError(f"{path.name}: '{word}' deferred twice")
         result[word] = reason
+    return result
+
+
+def read_homographs(path: Path = HOMOGRAPHS_CSV) -> dict[str, list[str]]:
+    """{word: [twin keys]} from homographs.csv: a known part of speech, each pair once."""
+    result: dict[str, list[str]] = {}
+    if not path.exists():
+        return result
+    for row in read_csv(path):
+        word, pos = row["word"].strip(), row["pos"].strip()
+        if pos not in POS:
+            raise ValueError(f"{path.name}: invalid pos '{pos}' for '{word}'")
+        key = twin_key(word, pos)
+        if key in result.get(word, []):
+            raise ValueError(f"{path.name}: '{key}' listed twice")
+        result.setdefault(word, []).append(key)
     return result

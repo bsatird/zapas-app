@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "canvas",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkænvəs/",
+   "translation": "полотно",
+   "translation_alt": "парусина",
+   "example_en": "The artist stared at the blank canvas for an hour.",
+   "example_uk": "Художник цілу годину дивився на чисте полотно."
+  },
+  {
+   "word": "circular",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsɝːkjəlɚ/",
+   "translation": "круглий",
+   "translation_alt": "коловий; кільцевий; циркуляр",
+   "example_en": "The ancient town had a circular wall with four gates.",
+   "example_uk": "Стародавнє місто мало круглий мур із чотирма брамами."
+  },
+  {
+   "word": "circulation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌsɝːkjəˈleɪʃən/",
+   "translation": "обіг",
+   "translation_alt": "кровообіг; наклад; циркуляція",
+   "example_en": "These coins went out of circulation ten years ago.",
+   "example_uk": "Ці монети вийшли з обігу десять років тому."
+  },
+  {
+   "word": "clearance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈklɪrəns/",
+   "translation": "допуск",
+   "translation_alt": "дозвіл; розпродаж; зазор",
+   "example_en": "You need security clearance to enter this building.",
+   "example_uk": "Щоб увійти до цієї будівлі, потрібен допуск."
+  },
+  {
+   "word": "coincidence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/koʊˈɪnsɪdəns/",
+   "translation": "збіг",
+   "translation_alt": "",
+   "example_en": "It was pure coincidence that we met in Rome.",
+   "example_uk": "Те, що ми зустрілися в Римі, було чистим збігом."
+  },
+  {
+   "word": "conscience",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːnʃəns/",
+   "translation": "совість",
+   "translation_alt": "",
+   "example_en": "My conscience would not let me lie to her.",
+   "example_uk": "Совість не дозволила мені збрехати їй."
+  },
+  {
+   "word": "countless",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkaʊntləs/",
+   "translation": "незліченний",
+   "translation_alt": "",
+   "example_en": "Volunteers have saved countless lives during the war.",
+   "example_uk": "Під час війни волонтери врятували незліченну кількість життів."
+  },
+  {
+   "word": "curry",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɝːi/",
+   "translation": "карі",
+   "translation_alt": "",
+   "example_en": "I cooked chicken curry with rice for dinner.",
+   "example_uk": "На вечерю я приготував куряче карі з рисом."
+  },
+  {
+   "word": "deceased",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈsiːst/",
+   "translation": "померлий",
+   "translation_alt": "небіжчик",
+   "example_en": "The lawyer contacted the family of the deceased man.",
+   "example_uk": "Адвокат зв’язався з родиною померлого чоловіка."
+  },
+  {
+   "word": "dedication",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌdedɪˈkeɪʃən/",
+   "translation": "відданість",
+   "translation_alt": "присвята; урочисте відкриття",
+   "example_en": "The nurses were praised for their dedication to patients.",
+   "example_uk": "Медсестер похвалили за відданість пацієнтам."
+  },
+  {
+   "word": "detention",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈtenʃən/",
+   "translation": "затримання",
+   "translation_alt": "тримання під вартою; залишення після уроків",
+   "example_en": "Journalists protested against the detention of their colleague.",
+   "example_uk": "Журналісти протестували проти затримання свого колеги."
+  },
+  {
+   "word": "explicit",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪkˈsplɪsɪt/",
+   "translation": "чіткий",
+   "translation_alt": "відвертий",
+   "example_en": "The doctor left explicit instructions about the medication.",
+   "example_uk": "Лікар залишив чіткі вказівки щодо ліків."
+  },
+  {
+   "word": "explicitly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ɪkˈsplɪsɪtli/",
+   "translation": "прямо",
+   "translation_alt": "відверто",
+   "example_en": "The contract explicitly forbids smoking in the apartment.",
+   "example_uk": "Договір прямо забороняє курити в квартирі."
+  },
+  {
+   "word": "flu",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfluː/",
+   "translation": "грип",
+   "translation_alt": "",
+   "example_en": "Half of my class is at home with the flu.",
+   "example_uk": "Половина мого класу сидить удома з грипом."
+  },
+  {
+   "word": "marble",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɑːrbəl/",
+   "translation": "мармур",
+   "translation_alt": "скляна кулька",
+   "example_en": "The sculptor carved a lion out of white marble.",
+   "example_uk": "Скульптор вирізьбив лева з білого мармуру."
+  },
+  {
+   "word": "maritime",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈmerɪˌtaɪm/",
+   "translation": "морський",
+   "translation_alt": "приморський",
+   "example_en": "Odesa has a long history of maritime trade.",
+   "example_uk": "Одеса має довгу історію морської торгівлі."
+  },
+  {
+   "word": "oath",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈoʊθ/",
+   "translation": "присяга",
+   "translation_alt": "лайка",
+   "example_en": "New soldiers take an oath to defend their country.",
+   "example_uk": "Нові солдати складають присягу захищати свою країну."
+  },
+  {
+   "word": "renowned",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/rɪˈnaʊnd/",
+   "translation": "славетний",
+   "translation_alt": "",
+   "example_en": "A renowned surgeon performed the operation.",
+   "example_uk": "Операцію провів славетний хірург."
+  },
+  {
+   "word": "socially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈsoʊʃəli/",
+   "translation": "соціально",
+   "translation_alt": "у товаристві",
+   "example_en": "After moving abroad, he felt socially isolated.",
+   "example_uk": "Після переїзду за кордон він почувався соціально ізольованим."
+  },
+  {
+   "word": "substantially",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/səbˈstænʃəli/",
+   "translation": "суттєво",
+   "translation_alt": "здебільшого",
+   "example_en": "Food prices have risen substantially since last winter.",
+   "example_uk": "Ціни на продукти суттєво зросли з минулої зими."
+  },
+  {
+   "word": "superb",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/suˈpɝːb/",
+   "translation": "чудовий",
+   "translation_alt": "",
+   "example_en": "The hotel was average, but the food was superb.",
+   "example_uk": "Готель був посередній, зате їжа — чудова."
+  },
+  {
+   "word": "supposedly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/səˈpoʊzɪdli/",
+   "translation": "нібито",
+   "translation_alt": "",
+   "example_en": "He supposedly quit smoking, but I saw him with a cigarette.",
+   "example_uk": "Він нібито кинув курити, але я бачив його із цигаркою."
+  },
+  {
+   "word": "tab",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtæb/",
+   "translation": "вкладка",
+   "translation_alt": "рахунок у барі; язичок",
+   "example_en": "Open the link in a new tab.",
+   "example_uk": "Відкрий посилання в новій вкладці."
+  },
+  {
+   "word": "toast",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtoʊst/",
+   "translation": "тост",
+   "translation_alt": "підсмажувати хліб",
+   "example_en": "Dad likes toast with butter and honey.",
+   "example_uk": "Тато любить тости з маслом і медом."
+  },
+  {
+   "word": "trek",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtrek/",
+   "translation": "похід",
+   "translation_alt": "довга виснажлива дорога; долати довгий шлях пішки",
+   "example_en": "Our trek through the mountains lasted six days.",
+   "example_uk": "Наш похід горами тривав шість днів."
+  }
+ ]
+}

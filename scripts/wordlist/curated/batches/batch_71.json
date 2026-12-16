@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "altogether",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌɔːltəˈɡeðɚ/",
+   "translation": "зовсім",
+   "translation_alt": "загалом; разом",
+   "example_en": "He stopped eating meat altogether last year.",
+   "example_uk": "Торік він зовсім перестав їсти м’ясо."
+  },
+  {
+   "word": "animate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈænəˌmeɪt/",
+   "translation": "анімувати",
+   "translation_alt": "пожвавлювати",
+   "example_en": "It took two artists months to animate this scene.",
+   "example_uk": "Двом художникам знадобилися місяці, щоб анімувати цю сцену."
+  },
+  {
+   "word": "excellence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈeksələns/",
+   "translation": "досконалість",
+   "translation_alt": "висока якість; майстерність",
+   "example_en": "Her pursuit of excellence inspires the whole orchestra.",
+   "example_uk": "Її прагнення до досконалості надихає весь оркестр."
+  },
+  {
+   "word": "freely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈfriːli/",
+   "translation": "вільно",
+   "translation_alt": "відверто; щедро",
+   "example_en": "Journalists there cannot write freely about the war.",
+   "example_uk": "Журналісти там не можуть вільно писати про війну."
+  },
+  {
+   "word": "graduation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌɡrædʒuˈeɪʃən/",
+   "translation": "закінчення навчання",
+   "translation_alt": "випускна церемонія",
+   "example_en": "After graduation, she moved to Chicago to find work.",
+   "example_uk": "Після закінчення навчання вона переїхала до Чикаго шукати роботу."
+  },
+  {
+   "word": "ink",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪŋk/",
+   "translation": "чорнило",
+   "translation_alt": "туш; друкарська фарба",
+   "example_en": "My pen ran out of ink during the exam.",
+   "example_uk": "Під час іспиту в моїй ручці закінчилося чорнило."
+  },
+  {
+   "word": "inn",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪn/",
+   "translation": "невеликий готель",
+   "translation_alt": "заїжджий двір; корчма",
+   "example_en": "We spent the night at a country inn.",
+   "example_uk": "Ми переночували в невеликому готелі за містом."
+  },
+  {
+   "word": "momentum",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/moʊˈmentəm/",
+   "translation": "імпульс",
+   "translation_alt": "динаміка; розгін",
+   "example_en": "The campaign gained momentum after the first debate.",
+   "example_uk": "Після перших дебатів кампанія отримала новий імпульс."
+  },
+  {
+   "word": "nationwide",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌneɪʃənˈwaɪd/",
+   "translation": "загальнонаціональний",
+   "translation_alt": "у всій країні",
+   "example_en": "Teachers have announced a nationwide strike for Monday.",
+   "example_uk": "Учителі оголосили на понеділок загальнонаціональний страйк."
+  },
+  {
+   "word": "nicely",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈnaɪsli/",
+   "translation": "гарно",
+   "translation_alt": "чемно; як слід",
+   "example_en": "She wrapped the gift nicely in blue paper.",
+   "example_uk": "Вона гарно загорнула подарунок у синій папір."
+  },
+  {
+   "word": "ninth",
+   "pos": "numeral",
+   "level": "A2",
+   "ipa": "/ˈnaɪnθ/",
+   "translation": "дев’ятий",
+   "translation_alt": "дев’ята частина",
+   "example_en": "She is already in the ninth month of pregnancy.",
+   "example_uk": "Вона вже на дев’ятому місяці вагітності."
+  },
+  {
+   "word": "notable",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈnoʊtəbəl/",
+   "translation": "помітний",
+   "translation_alt": "визначний; вартий уваги",
+   "example_en": "I saw a notable difference between the two reports.",
+   "example_uk": "Я побачив помітну різницю між двома звітами."
+  },
+  {
+   "word": "outlook",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈaʊtˌlʊk/",
+   "translation": "погляд",
+   "translation_alt": "перспективи; прогноз",
+   "example_en": "Living abroad changed his whole outlook on life.",
+   "example_uk": "Роки за кордоном повністю змінили його погляд на життя."
+  },
+  {
+   "word": "petty",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈpeti/",
+   "translation": "дріб’язковий",
+   "translation_alt": "незначний; дрібний",
+   "example_en": "They wasted an hour on petty arguments about parking.",
+   "example_uk": "Вони змарнували годину на дріб’язкові суперечки про паркування."
+  },
+  {
+   "word": "rainbow",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈreɪnˌboʊ/",
+   "translation": "веселка",
+   "translation_alt": "",
+   "example_en": "Look, a rainbow is coming out over the river!",
+   "example_uk": "Дивись, над річкою з’являється веселка!"
+  },
+  {
+   "word": "reed",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːd/",
+   "translation": "очерет",
+   "translation_alt": "тростина",
+   "example_en": "Ducks were hiding in the reeds by the lake.",
+   "example_uk": "Качки ховалися в очереті біля озера."
+  },
+  {
+   "word": "sunny",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈsʌni/",
+   "translation": "сонячний",
+   "translation_alt": "життєрадісний",
+   "example_en": "Saturday will be sunny but cold.",
+   "example_uk": "Субота буде сонячною, але холодною."
+  },
+  {
+   "word": "tremendous",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/trəˈmendəs/",
+   "translation": "величезний",
+   "translation_alt": "чудовий",
+   "example_en": "Rescuers made a tremendous effort to reach the miners.",
+   "example_uk": "Рятувальники доклали величезних зусиль, щоб дістатися до шахтарів."
+  },
+  {
+   "word": "endorse",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈdɔːrs/",
+   "translation": "публічно підтримувати",
+   "translation_alt": "схвалювати; рекламувати",
+   "example_en": "Several famous actors publicly endorsed the young senator.",
+   "example_uk": "Кілька відомих акторів публічно підтримали молодого сенатора."
+  },
+  {
+   "word": "amend",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈmend/",
+   "translation": "вносити поправки",
+   "translation_alt": "виправляти",
+   "example_en": "The club amended its rules to allow younger members.",
+   "example_uk": "Клуб вніс поправки до статуту, щоб приймати молодших учасників."
+  },
+  {
+   "word": "originate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈrɪdʒəˌneɪt/",
+   "translation": "виникати",
+   "translation_alt": "походити; започатковувати",
+   "example_en": "This custom originated in the villages of northern Italy.",
+   "example_uk": "Цей звичай виник у селах північної Італії."
+  },
+  {
+   "word": "sailor",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈseɪlɚ/",
+   "translation": "моряк",
+   "translation_alt": "матрос",
+   "example_en": "The sailors saw land after forty days at sea.",
+   "example_uk": "Після сорока днів у морі моряки побачили землю."
+  },
+  {
+   "word": "scar",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈskɑːr/",
+   "translation": "шрам",
+   "translation_alt": "душевна рана; залишати слід",
+   "example_en": "He has a small scar above his left eye.",
+   "example_uk": "Над лівим оком у нього невеликий шрам."
+  },
+  {
+   "word": "vein",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈveɪn/",
+   "translation": "вена",
+   "translation_alt": "прожилок; жила",
+   "example_en": "The nurse couldn't find a vein in my arm.",
+   "example_uk": "Медсестра не могла знайти вену на моїй руці."
+  },
+  {
+   "word": "sequel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsiːkwəl/",
+   "translation": "продовження",
+   "translation_alt": "наслідок",
+   "example_en": "For once, the sequel was funnier than the first movie.",
+   "example_uk": "Цього разу продовження вийшло смішнішим за перший фільм."
+  },
+  {
+   "word": "airplane",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈerˌpleɪn/",
+   "translation": "літак",
+   "translation_alt": "",
+   "example_en": "Our airplane landed two hours late.",
+   "example_uk": "Наш літак приземлився із запізненням на дві години."
+  },
+  {
+   "word": "strap",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstræp/",
+   "translation": "ремінець",
+   "translation_alt": "лямка; бретелька; пристібати",
+   "example_en": "My watch strap broke while I was swimming.",
+   "example_uk": "Ремінець мого годинника порвався, коли я плавав."
+  },
+  {
+   "word": "accommodation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˌkɑːməˈdeɪʃən/",
+   "translation": "житло",
+   "translation_alt": "проживання; пристосування",
+   "example_en": "The university helps foreign students find cheap accommodation.",
+   "example_uk": "Університет допомагає іноземним студентам знайти недороге житло."
+  },
+  {
+   "word": "adorable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈdɔːrəbəl/",
+   "translation": "чарівний",
+   "translation_alt": "милий",
+   "example_en": "Your puppy looks adorable in that little sweater!",
+   "example_uk": "Твоє цуценя таке чарівне в цьому светрику!"
+  },
+  {
+   "word": "allegedly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/əˈledʒɪdli/",
+   "translation": "нібито",
+   "translation_alt": "",
+   "example_en": "He allegedly stole millions from his own company.",
+   "example_uk": "Він нібито вкрав мільйони у власної компанії."
+  },
+  {
+   "word": "ambulance",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈæmbjələns/",
+   "translation": "швидка допомога",
+   "translation_alt": "",
+   "example_en": "The ambulance took him to the nearest hospital.",
+   "example_uk": "Швидка допомога відвезла його до найближчої лікарні."
+  },
+  {
+   "word": "ashamed",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/əˈʃeɪmd/",
+   "translation": "присоромлений",
+   "translation_alt": "який соромиться",
+   "example_en": "The boy looked ashamed after lying to his mother.",
+   "example_uk": "Збрехавши матері, хлопчик мав присоромлений вигляд."
+  },
+  {
+   "word": "assure",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈʃʊr/",
+   "translation": "запевняти",
+   "translation_alt": "гарантувати",
+   "example_en": "The surgeon assured us that the operation was safe.",
+   "example_uk": "Хірург запевнив нас, що операція безпечна."
+  },
+  {
+   "word": "cemetery",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈseməˌteri/",
+   "translation": "кладовище",
+   "translation_alt": "",
+   "example_en": "Her grandparents are buried in the village cemetery.",
+   "example_uk": "Її дідуся й бабусю поховано на сільському кладовищі."
+  },
+  {
+   "word": "detection",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈtekʃən/",
+   "translation": "виявлення",
+   "translation_alt": "розкриття",
+   "example_en": "Early detection of cancer saves thousands of lives.",
+   "example_uk": "Раннє виявлення раку рятує тисячі життів."
+  },
+  {
+   "word": "elaborate",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪˈlæbərət/",
+   "translation": "вигадливий",
+   "translation_alt": "складний; детально розроблений",
+   "example_en": "The bride wore an elaborate dress covered in pearls.",
+   "example_uk": "Наречена була у вигадливій сукні, розшитій перлами."
+  },
+  {
+   "key": "elaborate#verb",
+   "word": "elaborate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪˈlæbəreɪt/",
+   "translation": "докладно пояснювати",
+   "translation_alt": "розвивати думку; розробляти",
+   "example_en": "The minister refused to elaborate on his plans.",
+   "example_uk": "Міністр відмовився докладно пояснювати свої плани."
+  },
+  {
+   "word": "expertise",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌekspɚˈtiːz/",
+   "translation": "фахові знання",
+   "translation_alt": "компетентність",
+   "example_en": "We need someone with expertise in medieval art.",
+   "example_uk": "Нам потрібна людина з фаховими знаннями про середньовічне мистецтво."
+  },
+  {
+   "word": "halfway",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌhæfˈweɪ/",
+   "translation": "на півдорозі",
+   "translation_alt": "посередині; наполовину",
+   "example_en": "We ran out of gas halfway to Denver.",
+   "example_uk": "На півдорозі до Денвера в нас закінчився бензин."
+  },
+  {
+   "word": "hull",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhʌl/",
+   "translation": "корпус судна",
+   "translation_alt": "лушпиння; лущити",
+   "example_en": "Water was pouring in through a crack in the hull.",
+   "example_uk": "Вода лилася всередину крізь тріщину в корпусі судна."
+  },
+  {
+   "word": "independently",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌɪndɪˈpendəntli/",
+   "translation": "незалежно",
+   "translation_alt": "самостійно",
+   "example_en": "Two scientists made the same discovery independently of each other.",
+   "example_uk": "Двоє вчених зробили те саме відкриття незалежно одне від одного."
+  },
+  {
+   "word": "intimate",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈɪntəmət/",
+   "translation": "близький",
+   "translation_alt": "інтимний; затишний",
+   "example_en": "She shared the secret only with her most intimate friends.",
+   "example_uk": "Вона поділилася таємницею лише з дуже близькими друзями."
+  },
+  {
+   "word": "laundry",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlɔːndri/",
+   "translation": "прання",
+   "translation_alt": "білизна; пральня",
+   "example_en": "Who does the laundry in your family?",
+   "example_uk": "Хто у вашій родині займається пранням?"
+  },
+  {
+   "word": "martial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmɑːrʃəl/",
+   "translation": "бойовий",
+   "translation_alt": "воєнний; войовничий",
+   "example_en": "My daughter teaches martial arts to teenagers.",
+   "example_uk": "Моя донька навчає підлітків бойових мистецтв."
+  },
+  {
+   "word": "northeast",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌnɔːrθˈiːst/",
+   "translation": "північний схід",
+   "translation_alt": "північно-східний",
+   "example_en": "Vermont is a small state in the northeast.",
+   "example_uk": "Вермонт — невеликий штат на північному сході."
+  },
+  {
+   "word": "politically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/pəˈlɪtɪkli/",
+   "translation": "політично",
+   "translation_alt": "",
+   "example_en": "Raising taxes now would be politically risky.",
+   "example_uk": "Підвищувати податки зараз було б політично ризиковано."
+  },
+  {
+   "word": "presumably",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/prɪˈzuːməbli/",
+   "translation": "мабуть",
+   "translation_alt": "",
+   "example_en": "The lights are off, so presumably nobody is home.",
+   "example_uk": "Світло не горить, тож удома, мабуть, нікого немає."
+  },
+  {
+   "word": "prosecution",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌprɑːsəˈkjuːʃən/",
+   "translation": "обвинувачення",
+   "translation_alt": "судове переслідування",
+   "example_en": "On Tuesday, the prosecution called its first witness.",
+   "example_uk": "У вівторок сторона обвинувачення викликала першого свідка."
+  },
+  {
+   "word": "temporarily",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌtempəˈrerəli/",
+   "translation": "тимчасово",
+   "translation_alt": "",
+   "example_en": "She is temporarily living with her parents.",
+   "example_uk": "Вона тимчасово живе в батьків."
+  },
+  {
+   "word": "traditionally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/trəˈdɪʃənəli/",
+   "translation": "традиційно",
+   "translation_alt": "",
+   "example_en": "Americans traditionally eat turkey on Thanksgiving.",
+   "example_uk": "На День подяки американці традиційно їдять індичку."
+  }
+ ]
+}

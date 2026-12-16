@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "incomplete",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪnkəmˈpliːt/",
+   "translation": "неповний",
+   "translation_alt": "незавершений",
+   "example_en": "The police report was incomplete and had several mistakes.",
+   "example_uk": "Поліцейський звіт був неповний і містив кілька помилок."
+  },
+  {
+   "word": "lengthy",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈleŋθi/",
+   "translation": "тривалий",
+   "translation_alt": "розлогий",
+   "example_en": "After a lengthy discussion, the board rejected the plan.",
+   "example_uk": "Після тривалого обговорення правління відхилило план."
+  },
+  {
+   "word": "levy",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈlevi/",
+   "translation": "стягувати",
+   "translation_alt": "податковий збір",
+   "example_en": "The city levies a special tax on hotel rooms.",
+   "example_uk": "Місто стягує особливий податок із готельних номерів."
+  },
+  {
+   "word": "necklace",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnekləs/",
+   "translation": "намисто",
+   "translation_alt": "кольє",
+   "example_en": "Grandma wore a pearl necklace to my wedding.",
+   "example_uk": "На моє весілля бабуся вдягла перлове намисто."
+  },
+  {
+   "word": "niche",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈnɪtʃ/",
+   "translation": "ніша",
+   "translation_alt": "вузькоспеціалізований",
+   "example_en": "Their company found a niche in the pet food market.",
+   "example_uk": "Їхня компанія знайшла свою нішу на ринку кормів для тварин."
+  },
+  {
+   "word": "porch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɔːrtʃ/",
+   "translation": "ґанок",
+   "translation_alt": "веранда",
+   "example_en": "Leave the package on the front porch, please.",
+   "example_uk": "Залиште посилку на ґанку, будь ласка."
+  },
+  {
+   "word": "proposition",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌprɑːpəˈzɪʃən/",
+   "translation": "пропозиція",
+   "translation_alt": "твердження; судження",
+   "example_en": "He came to me with an interesting business proposition.",
+   "example_uk": "Він прийшов до мене з цікавою діловою пропозицією."
+  },
+  {
+   "word": "rim",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrɪm/",
+   "translation": "край",
+   "translation_alt": "обід колеса; оправа",
+   "example_en": "The bartender rubbed salt around the rim of the glass.",
+   "example_uk": "Бармен натер сіллю край склянки."
+  },
+  {
+   "word": "secondly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsekəndli/",
+   "translation": "по-друге",
+   "translation_alt": "",
+   "example_en": "First of all, it's too expensive, and secondly, we don't need it.",
+   "example_uk": "По-перше, це задорого, а по-друге, воно нам не потрібне."
+  },
+  {
+   "word": "spinal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈspaɪnəl/",
+   "translation": "спинномозковий",
+   "translation_alt": "хребтовий",
+   "example_en": "Doctors tested his spinal fluid for signs of infection.",
+   "example_uk": "Лікарі перевірили його спинномозкову рідину на ознаки інфекції."
+  },
+  {
+   "word": "splash",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsplæʃ/",
+   "translation": "бризкати",
+   "translation_alt": "хлюпатися; сплеск",
+   "example_en": "The kids splashed water at each other in the pool.",
+   "example_uk": "Діти бризкали одне на одного водою в басейні."
+  },
+  {
+   "word": "successive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/səkˈsesɪv/",
+   "translation": "послідовний",
+   "translation_alt": "",
+   "example_en": "After three successive price increases, customers started to leave.",
+   "example_uk": "Після трьох послідовних підвищень цін клієнти почали йти."
+  },
+  {
+   "word": "timely",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈtaɪmli/",
+   "translation": "своєчасний",
+   "translation_alt": "",
+   "example_en": "Her timely warning saved the whole crew.",
+   "example_uk": "Її своєчасне попередження врятувало весь екіпаж."
+  },
+  {
+   "word": "tub",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtʌb/",
+   "translation": "ванна",
+   "translation_alt": "діжка; пластикова коробочка",
+   "example_en": "I filled the tub with hot water and added bubbles.",
+   "example_uk": "Я набрала у ванну гарячої води й додала піни."
+  },
+  {
+   "word": "undergraduate",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌʌndɚˈɡrædʒuət/",
+   "translation": "студент бакалаврату",
+   "translation_alt": "студентка бакалаврату",
+   "example_en": "Most undergraduates at this college live on campus.",
+   "example_uk": "Більшість студентів бакалаврату в цьому коледжі живе в кампусі."
+  },
+  {
+   "word": "utter",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈʌtɚ/",
+   "translation": "цілковитий",
+   "translation_alt": "вимовляти",
+   "example_en": "The meeting ended in utter chaos.",
+   "example_uk": "Нарада закінчилася цілковитим хаосом."
+  },
+  {
+   "word": "garment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡɑːrmənt/",
+   "translation": "предмет одягу",
+   "translation_alt": "",
+   "example_en": "Workers sew each garment by hand in a small workshop.",
+   "example_uk": "Кожен предмет одягу шиють вручну в невеликій майстерні."
+  },
+  {
+   "word": "mammal",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmæməl/",
+   "translation": "ссавець",
+   "translation_alt": "",
+   "example_en": "Whales are mammals, even though they live in the ocean.",
+   "example_uk": "Кити — ссавці, хоча й живуть в океані."
+  },
+  {
+   "word": "rite",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈraɪt/",
+   "translation": "обряд",
+   "translation_alt": "",
+   "example_en": "The tribe still performs ancient rites at the full moon.",
+   "example_uk": "Плем’я досі здійснює стародавні обряди в повний місяць."
+  },
+  {
+   "word": "elf",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈelf/",
+   "translation": "ельф",
+   "translation_alt": "",
+   "example_en": "In the story, an elf helps the lost children get home.",
+   "example_uk": "У казці ельф допомагає дітям, які заблукали, дістатися додому."
+  },
+  {
+   "word": "disagreement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌdɪsəˈɡriːmənt/",
+   "translation": "незгода",
+   "translation_alt": "суперечка; розбіжність",
+   "example_en": "She shook her head in disagreement.",
+   "example_uk": "Вона похитала головою на знак незгоди."
+  },
+  {
+   "word": "disciple",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈsaɪpəl/",
+   "translation": "послідовник",
+   "translation_alt": "учень; апостол",
+   "example_en": "The philosopher's disciples continued his work after his death.",
+   "example_uk": "Послідовники філософа продовжили його справу після його смерті."
+  },
+  {
+   "word": "parcel",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɑːrsəl/",
+   "translation": "посилка",
+   "translation_alt": "ділянка землі",
+   "example_en": "I need to mail this parcel to Kyiv by Friday.",
+   "example_uk": "Мені треба відправити цю посилку до Києва до п’ятниці."
+  },
+  {
+   "word": "acclaim",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈkleɪm/",
+   "translation": "визнання",
+   "translation_alt": "вихваляти",
+   "example_en": "The film received wide acclaim from critics.",
+   "example_uk": "Фільм здобув широке визнання критиків."
+  },
+  {
+   "word": "constituency",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈstɪtʃuənsi/",
+   "translation": "виборчий округ",
+   "translation_alt": "виборці округу",
+   "example_en": "She represents a rural constituency in the north.",
+   "example_uk": "Вона представляє сільський виборчий округ на півночі."
+  }
+ ]
+}

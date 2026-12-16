@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "prescribe",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/prɪˈskraɪb/",
+   "translation": "призначати",
+   "translation_alt": "виписувати рецепт; приписувати",
+   "example_en": "My dentist prescribed a stronger painkiller after the surgery.",
+   "example_uk": "Після операції стоматолог призначив мені сильніше знеболювальне."
+  },
+  {
+   "word": "striker",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstraɪkɚ/",
+   "translation": "нападник",
+   "translation_alt": "страйкар",
+   "example_en": "Our best striker missed the match because of an injury.",
+   "example_uk": "Наш найкращий нападник пропустив матч через травму."
+  },
+  {
+   "word": "isle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaɪl/",
+   "translation": "острів",
+   "translation_alt": "",
+   "example_en": "Only twelve families live on this windy isle.",
+   "example_uk": "На цьому вітряному острові живе лише дванадцять родин."
+  },
+  {
+   "word": "dodge",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdɑːdʒ/",
+   "translation": "ухилятися",
+   "translation_alt": "виверт",
+   "example_en": "He dodged the punch and ran toward the exit.",
+   "example_uk": "Він ухилився від удару й побіг до виходу."
+  },
+  {
+   "word": "raider",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪdɚ/",
+   "translation": "нальотчик",
+   "translation_alt": "рейдер",
+   "example_en": "Raiders attacked the village at night and stole cattle.",
+   "example_uk": "Уночі нальотчики напали на село й викрали худобу."
+  },
+  {
+   "word": "accomplishment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈkɑːmplɪʃmənt/",
+   "translation": "досягнення",
+   "translation_alt": "виконання",
+   "example_en": "Learning to swim at sixty was a real accomplishment.",
+   "example_uk": "Навчитися плавати в шістдесят років було справжнім досягненням."
+  },
+  {
+   "word": "boob",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbuːb/",
+   "translation": "цицька (розм.)",
+   "translation_alt": "бовдур (розм.)",
+   "example_en": "My left boob hurts when I run.",
+   "example_uk": "Коли я бігаю, у мене болить ліва цицька."
+  },
+  {
+   "word": "limb",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlɪm/",
+   "translation": "кінцівка",
+   "translation_alt": "гілка",
+   "example_en": "Soldiers who lost limbs in the war need support.",
+   "example_uk": "Солдати, які втратили кінцівки на війні, потребують підтримки."
+  },
+  {
+   "word": "showcase",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈʃoʊˌkeɪs/",
+   "translation": "демонструвати",
+   "translation_alt": "вітрина; показ",
+   "example_en": "The festival showcases the work of young local artists.",
+   "example_uk": "Фестиваль демонструє роботи молодих місцевих художників."
+  },
+  {
+   "word": "dissolve",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈzɑːlv/",
+   "translation": "розчинятися",
+   "translation_alt": "розпускати; розривати",
+   "example_en": "Stir the tea until the sugar dissolves.",
+   "example_uk": "Помішуйте чай, доки цукор не розчиниться."
+  },
+  {
+   "word": "predecessor",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpredəˌsesɚ/",
+   "translation": "попередник",
+   "translation_alt": "",
+   "example_en": "The new mayor blamed his predecessor for the debt.",
+   "example_uk": "Новий мер звинуватив у боргах свого попередника."
+  },
+  {
+   "word": "accommodate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈkɑːməˌdeɪt/",
+   "translation": "розміщувати",
+   "translation_alt": "вміщати; враховувати; пристосовуватися",
+   "example_en": "The camp accommodates families in small wooden cabins.",
+   "example_uk": "У таборі родини розміщують у невеликих дерев’яних будиночках."
+  },
+  {
+   "word": "accordingly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/əˈkɔːrdɪŋli/",
+   "translation": "відповідно",
+   "translation_alt": "отже",
+   "example_en": "It's freezing outside, so dress accordingly.",
+   "example_uk": "Надворі мороз, тож одягніться відповідно."
+  },
+  {
+   "word": "bizarre",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/bɪˈzɑːr/",
+   "translation": "химерний",
+   "translation_alt": "",
+   "example_en": "Last night I had a bizarre dream about talking fish.",
+   "example_uk": "Минулої ночі мені наснився химерний сон про риб, які розмовляють."
+  },
+  {
+   "word": "complexity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəmˈpleksəti/",
+   "translation": "складність",
+   "translation_alt": "",
+   "example_en": "We underestimated the complexity of the tax system.",
+   "example_uk": "Ми недооцінили складність податкової системи."
+  },
+  {
+   "word": "convenience",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈviːnjəns/",
+   "translation": "зручність",
+   "translation_alt": "",
+   "example_en": "Many people love the convenience of shopping online.",
+   "example_uk": "Багатьом подобається зручність покупок в інтернеті."
+  },
+  {
+   "word": "deliberately",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/dɪˈlɪbɚətli/",
+   "translation": "навмисно",
+   "translation_alt": "неквапливо",
+   "example_en": "Someone deliberately set the forest on fire.",
+   "example_uk": "Хтось навмисно підпалив ліс."
+  },
+  {
+   "word": "dictionary",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdɪkʃəˌneri/",
+   "translation": "словник",
+   "translation_alt": "",
+   "example_en": "My dictionary has over fifty thousand words.",
+   "example_uk": "У моєму словнику понад п’ятдесят тисяч слів."
+  },
+  {
+   "word": "ferry",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈferi/",
+   "translation": "пором",
+   "translation_alt": "переправляти",
+   "example_en": "We took the last ferry back to the island.",
+   "example_uk": "Ми повернулися на острів останнім поромом."
+  },
+  {
+   "word": "flexibility",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌfleksəˈbɪləti/",
+   "translation": "гнучкість",
+   "translation_alt": "",
+   "example_en": "Yoga improved my flexibility, and my back hurts less.",
+   "example_uk": "Йога покращила мою гнучкість, і спина болить менше."
+  },
+  {
+   "word": "fridge",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfrɪdʒ/",
+   "translation": "холодильник",
+   "translation_alt": "",
+   "example_en": "The fridge is empty, so we need to go shopping.",
+   "example_uk": "Холодильник порожній, тож треба йти по продукти."
+  },
+  {
+   "word": "fusion",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfjuːʒən/",
+   "translation": "злиття",
+   "translation_alt": "ядерний синтез",
+   "example_en": "Their music is a fusion of jazz and folk.",
+   "example_uk": "Їхня музика — це злиття джазу та фолку."
+  },
+  {
+   "word": "gauge",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡeɪdʒ/",
+   "translation": "датчик",
+   "translation_alt": "калібр; оцінювати; вимірювати",
+   "example_en": "The fuel gauge shows that the tank is almost empty.",
+   "example_uk": "Датчик пального показує, що бак майже порожній."
+  },
+  {
+   "word": "inclusion",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈkluːʒən/",
+   "translation": "включення",
+   "translation_alt": "інклюзія",
+   "example_en": "Her inclusion in the national team surprised everyone.",
+   "example_uk": "Її включення до національної збірної всіх здивувало."
+  },
+  {
+   "word": "lamb",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlæm/",
+   "translation": "ягня",
+   "translation_alt": "ягнятина",
+   "example_en": "The lamb followed its mother across the field.",
+   "example_uk": "Ягня йшло за матір’ю через поле."
+  }
+ ]
+}

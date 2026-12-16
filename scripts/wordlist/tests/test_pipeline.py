@@ -3,7 +3,7 @@ import json
 import pytest
 
 from steps import ids, normalize, sample
-from steps.common import read_deferred, read_screen
+from steps.common import STAGE_DEFERS, read_deferred, read_screen
 from steps.filter import select
 
 FREQ = {"be": 0.004, "was": 0.006, "child": 0.0003, "children": 0.0003, "data": 0.0002,
@@ -97,6 +97,15 @@ def test_read_screen_rejects_bad_values_and_redefinitions(tmp_path):
         read_screen(tmp_path)
 
 
+def test_variant_flag_excludes_a_spelling_variant(tmp_path):
+    # `towards` next to `toward`: the American form stays, the variant is screened out.
+    (tmp_path / "01.json").write_text(
+        json.dumps({"groups": {"B1": "toward", "variant": "towards"}}), encoding="utf-8")
+    sel = select(lemmas("towards", "toward"), set(), read_screen(tmp_path), target=10)
+    assert [r["word"] for r in sel.kept] == ["toward"]
+    assert [(r["word"], r["reason"]) for r in sel.excluded] == [("towards", "variant")]
+
+
 # --- sample ------------------------------------------------------------------
 
 def test_quotas_are_proportional_and_sum_to_n():
@@ -131,6 +140,15 @@ def test_ids_are_stable_and_append_only(tmp_path):
     ids.save(first, path)
     second = ids.assign(ids.load(path), ["apple", "decide", "house"])
     assert second == {"house": 1, "decide": 2, "apple": 3}
+
+
+def test_ids_never_refill_a_removed_id(tmp_path):
+    # `towards` (id 1110) left the base: its id stays a gap, new words get max + 1.
+    path = tmp_path / "ids.csv"
+    ids.save({"whose": 1109, "below": 1111}, path)
+    assert ids.assign(ids.load(path), ["towards", "newword"]) == {
+        "whose": 1109, "below": 1111, "towards": 1112, "newword": 1113}
+    assert 1110 not in ids.assign(ids.load(path), ["a", "b", "c"]).values()
 
 
 # --- stage sample ------------------------------------------------------------
@@ -186,6 +204,14 @@ def test_stage_sample_skips_deferred_words_but_keeps_their_share():
     assert not {"w1", "w3", "w21"} & set(words)
     assert [r["word"] for r in s if r["level"] == "A1"] == ["w2", "w4", "w5", "w6", "w7"]
     assert [r["word"] for r in s if r["level"] == "B1"] == ["w22", "w23", "w24", "w25", "w26"]
+
+
+def test_stage_10b_takes_function_words_and_self():
+    deferred = {"about": "closed_class", "self": "later", "will": "closed_class"}
+    assert STAGE_DEFERS == ()  # decision 108: deferred.csv is only a record now
+    assert sample.skip_set(deferred) == frozenset()
+    assert sample.skip_set(deferred, ("closed_class",)) == {"about", "will"}  # as 10a did
+    assert sample.skip_set(deferred, ("closed_class", "later")) == {"about", "self", "will"}
 
 
 def test_read_deferred_checks_reasons_and_repeats(tmp_path):

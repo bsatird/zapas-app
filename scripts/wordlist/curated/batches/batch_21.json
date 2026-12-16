@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "key": "use#noun",
+   "word": "use",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈjuːs/",
+   "translation": "використання",
+   "translation_alt": "користь; вжиток",
+   "example_en": "This app is free for personal use.",
+   "example_uk": "Цей застосунок безкоштовний для особистого використання."
+  },
+  {
+   "key": "lead#noun",
+   "word": "lead",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈled/",
+   "translation": "свинець",
+   "translation_alt": "",
+   "example_en": "Old water pipes were often made of lead.",
+   "example_uk": "Старі водогінні труби часто робили зі свинцю."
+  },
+  {
+   "key": "live#adjective",
+   "word": "live",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈlaɪv/",
+   "translation": "живий",
+   "translation_alt": "прямий (ефір); наживо",
+   "example_en": "The band played live music all night.",
+   "example_uk": "Гурт грав живу музику цілу ніч."
+  },
+  {
+   "key": "record#noun",
+   "word": "record",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrekɚd/",
+   "translation": "запис",
+   "translation_alt": "рекорд; платівка; облік",
+   "example_en": "The doctor keeps a record of every visit.",
+   "example_uk": "Лікар веде запис кожного візиту."
+  },
+  {
+   "key": "close#adjective",
+   "word": "close",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkloʊs/",
+   "translation": "близький",
+   "translation_alt": "тісний; уважний",
+   "example_en": "She is my closest friend from school.",
+   "example_uk": "Вона моя найближча подруга зі школи."
+  },
+  {
+   "key": "present#verb",
+   "word": "present",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/prɪˈzent/",
+   "translation": "представляти",
+   "translation_alt": "дарувати; вручати; показувати",
+   "example_en": "She will present her project tomorrow.",
+   "example_uk": "Завтра вона представить свій проєкт."
+  },
+  {
+   "key": "produce#noun",
+   "word": "produce",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈproʊduːs/",
+   "translation": "сільськогосподарська продукція",
+   "translation_alt": "овочі й фрукти",
+   "example_en": "The market sells fresh local produce.",
+   "example_uk": "На ринку продають свіжу місцеву продукцію."
+  },
+  {
+   "key": "perfect#verb",
+   "word": "perfect",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/pɚˈfekt/",
+   "translation": "вдосконалювати",
+   "translation_alt": "доводити до досконалості",
+   "example_en": "She spent years perfecting her English.",
+   "example_uk": "Вона роками вдосконалювала свою англійську."
+  },
+  {
+   "key": "increase#noun",
+   "word": "increase",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪnkriːs/",
+   "translation": "зростання",
+   "translation_alt": "збільшення; підвищення",
+   "example_en": "There was a big increase in prices.",
+   "example_uk": "Ціни дуже зросли."
+  },
+  {
+   "key": "subject#verb",
+   "word": "subject",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/səbˈdʒekt/",
+   "translation": "піддавати",
+   "translation_alt": "підкоряти",
+   "example_en": "The prisoners were subjected to cruel treatment.",
+   "example_uk": "В’язнів піддавали жорстокому поводженню."
+  },
+  {
+   "key": "associate#noun",
+   "word": "associate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈsoʊsiət/",
+   "translation": "партнер",
+   "translation_alt": "спільник; колега",
+   "example_en": "He had lunch with a business associate.",
+   "example_uk": "Він обідав із діловим партнером."
+  },
+  {
+   "key": "update#noun",
+   "word": "update",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʌpdeɪt/",
+   "translation": "оновлення",
+   "translation_alt": "свіжі новини",
+   "example_en": "Install the latest update on your phone.",
+   "example_uk": "Встанови останнє оновлення на телефон."
+  },
+  {
+   "key": "separate#verb",
+   "word": "separate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsepəreɪt/",
+   "translation": "відокремлювати",
+   "translation_alt": "розділяти; розлучатися",
+   "example_en": "Separate the egg whites from the yolks.",
+   "example_uk": "Відокрем білки від жовтків."
+  },
+  {
+   "key": "minute#adjective",
+   "word": "minute",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/maɪˈnuːt/",
+   "translation": "крихітний",
+   "translation_alt": "детальний; ретельний",
+   "example_en": "Even a minute amount of dust can damage the lens.",
+   "example_uk": "Навіть крихітна кількість пилу може пошкодити об’єктив."
+  },
+  {
+   "key": "appropriate#verb",
+   "word": "appropriate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈproʊprieɪt/",
+   "translation": "привласнювати",
+   "translation_alt": "виділяти (кошти)",
+   "example_en": "He appropriated money from the company.",
+   "example_uk": "Він привласнив гроші компанії."
+  },
+  {
+   "key": "articulate#adjective",
+   "word": "articulate",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɑːrˈtɪkjələt/",
+   "translation": "красномовний",
+   "translation_alt": "чіткий; виразний",
+   "example_en": "She is an articulate and confident speaker.",
+   "example_uk": "Вона красномовна й упевнена промовиця."
+  }
+ ]
+}

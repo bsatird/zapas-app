@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "latter",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlætɚ/",
+   "translation": "останній (із двох названих)",
+   "translation_alt": "пізніший; другий",
+   "example_en": "In the latter case, we will cancel the trip.",
+   "example_uk": "В останньому випадку ми скасуємо поїздку."
+  },
+  {
+   "word": "pregnant",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpreɡnənt/",
+   "translation": "вагітний",
+   "translation_alt": "сповнений; насичений",
+   "example_en": "My sister is pregnant with her second child.",
+   "example_uk": "Моя сестра вагітна другою дитиною."
+  },
+  {
+   "word": "severe",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/səˈvɪr/",
+   "translation": "суворий",
+   "translation_alt": "тяжкий; серйозний; сильний",
+   "example_en": "The region had a very severe winter last year.",
+   "example_uk": "Минулого року в регіоні була дуже сувора зима."
+  },
+  {
+   "word": "suppose",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/səˈpoʊz/",
+   "translation": "припускати",
+   "translation_alt": "вважати; гадати",
+   "example_en": "I suppose you're right about the price.",
+   "example_uk": "Припускаю, що ти маєш рацію щодо ціни."
+  },
+  {
+   "word": "spell",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈspel/",
+   "translation": "називати по літерах",
+   "translation_alt": "правильно писати; заклинання; період",
+   "example_en": "Can you spell your last name for me?",
+   "example_uk": "Можете назвати своє прізвище по літерах?"
+  },
+  {
+   "word": "coin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɔɪn/",
+   "translation": "монета",
+   "translation_alt": "карбувати; вигадувати",
+   "example_en": "He found an old coin in the garden.",
+   "example_uk": "Він знайшов стару монету в саду."
+  },
+  {
+   "word": "upgrade",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ʌpˈɡreɪd/",
+   "translation": "оновлювати",
+   "translation_alt": "модернізувати; покращувати",
+   "example_en": "We need to upgrade our computers this year.",
+   "example_uk": "Цього року нам треба оновити комп’ютери."
+  },
+  {
+   "word": "drag",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈdræɡ/",
+   "translation": "тягти",
+   "translation_alt": "волочити; перетягувати",
+   "example_en": "She dragged the heavy box across the floor.",
+   "example_uk": "Вона тягла важку коробку підлогою."
+  },
+  {
+   "word": "dig",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈdɪɡ/",
+   "translation": "копати",
+   "translation_alt": "рити; розкопувати",
+   "example_en": "The kids are digging a hole in the sand.",
+   "example_uk": "Діти копають яму в піску."
+  },
+  {
+   "word": "gather",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈɡæðɚ/",
+   "translation": "збирати",
+   "translation_alt": "збиратися; робити висновок",
+   "example_en": "She gathered her books and left the room.",
+   "example_uk": "Вона зібрала книжки й вийшла з кімнати."
+  },
+  {
+   "word": "twin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtwɪn/",
+   "translation": "близнюк",
+   "translation_alt": "подвійний; парний",
+   "example_en": "My brother and I are twins.",
+   "example_uk": "Ми з братом — близнюки."
+  },
+  {
+   "word": "slave",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsleɪv/",
+   "translation": "раб",
+   "translation_alt": "невільник",
+   "example_en": "Many slaves worked on the farms in the South.",
+   "example_uk": "Багато рабів працювали на фермах на Півдні."
+  },
+  {
+   "word": "dozen",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʌzən/",
+   "translation": "дюжина",
+   "translation_alt": "десяток",
+   "example_en": "I bought a dozen eggs at the market.",
+   "example_uk": "Я купив дюжину яєць на ринку."
+  },
+  {
+   "word": "lip",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlɪp/",
+   "translation": "губа",
+   "translation_alt": "край",
+   "example_en": "Her lips were dry from the cold wind.",
+   "example_uk": "Її губи пересохли від холодного вітру."
+  },
+  {
+   "word": "teen",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtiːn/",
+   "translation": "підліток",
+   "translation_alt": "підлітковий",
+   "example_en": "Most teens in my class have a phone.",
+   "example_uk": "Більшість підлітків у моєму класі мають телефон."
+  },
+  {
+   "word": "railway",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈreɪlˌweɪ/",
+   "translation": "залізниця",
+   "translation_alt": "залізнична колія",
+   "example_en": "The railway runs along the river to the coast.",
+   "example_uk": "Залізниця пролягає вздовж річки до узбережжя."
+  },
+  {
+   "word": "vary",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈveri/",
+   "translation": "різнитися",
+   "translation_alt": "змінюватися; коливатися; урізноманітнювати",
+   "example_en": "Prices vary from store to store.",
+   "example_uk": "Ціни в різних магазинах різняться."
+  },
+  {
+   "word": "swing",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈswɪŋ/",
+   "translation": "гойдати",
+   "translation_alt": "гойдалка; розмахувати; хитатися",
+   "example_en": "The children were swinging their legs under the table.",
+   "example_uk": "Діти гойдали ногами під столом."
+  },
+  {
+   "word": "founder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfaʊndɚ/",
+   "translation": "засновник",
+   "translation_alt": "фундатор",
+   "example_en": "The founder of the company still works there every day.",
+   "example_uk": "Засновник компанії досі щодня там працює."
+  },
+  {
+   "word": "bite",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈbaɪt/",
+   "translation": "кусати",
+   "translation_alt": "укус; шматок; клювати",
+   "example_en": "Yesterday the dog bit my little brother.",
+   "example_uk": "Учора собака вкусив мого молодшого брата."
+  },
+  {
+   "word": "brilliant",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈbrɪljənt/",
+   "translation": "блискучий",
+   "translation_alt": "геніальний; яскравий; чудовий",
+   "example_en": "She is a brilliant scientist and teacher.",
+   "example_uk": "Вона блискуча науковиця й викладачка."
+  },
+  {
+   "word": "carbon",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːrbən/",
+   "translation": "вуглець",
+   "translation_alt": "вуглецевий",
+   "example_en": "Trees take carbon from the air.",
+   "example_uk": "Дерева поглинають вуглець із повітря."
+  },
+  {
+   "word": "depth",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdepθ/",
+   "translation": "глибина",
+   "translation_alt": "ґрунтовність",
+   "example_en": "The lake has a depth of ten meters.",
+   "example_uk": "Глибина озера — десять метрів."
+  },
+  {
+   "word": "dirty",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈdɝːti/",
+   "translation": "брудний",
+   "translation_alt": "непристойний; нечесний",
+   "example_en": "Take off your dirty shoes before you come in.",
+   "example_uk": "Зніми брудне взуття, перш ніж заходити."
+  },
+  {
+   "word": "existence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪɡˈzɪstəns/",
+   "translation": "існування",
+   "translation_alt": "буття; життя",
+   "example_en": "Scientists still argue about the existence of life on Mars.",
+   "example_uk": "Науковці досі сперечаються про існування життя на Марсі."
+  },
+  {
+   "word": "maintenance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmeɪntənəns/",
+   "translation": "обслуговування",
+   "translation_alt": "утримання; підтримання; аліменти",
+   "example_en": "The building is closed for maintenance this week.",
+   "example_uk": "Цього тижня будівля зачинена на обслуговування."
+  },
+  {
+   "word": "nearby",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌnɪrˈbaɪ/",
+   "translation": "поблизу",
+   "translation_alt": "близький; сусідній",
+   "example_en": "We stayed at a small hotel nearby.",
+   "example_uk": "Ми зупинилися в невеликому готелі поблизу."
+  },
+  {
+   "word": "relief",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈliːf/",
+   "translation": "полегшення",
+   "translation_alt": "допомога; рельєф",
+   "example_en": "It was a relief to hear that everyone was safe.",
+   "example_uk": "Було полегшенням почути, що всі в безпеці."
+  },
+  {
+   "word": "resistance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈzɪstəns/",
+   "translation": "опір",
+   "translation_alt": "рух опору; стійкість",
+   "example_en": "The plan met strong resistance from local people.",
+   "example_uk": "План наштовхнувся на сильний опір місцевих жителів."
+  },
+  {
+   "word": "retail",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːteɪl/",
+   "translation": "роздрібна торгівля",
+   "translation_alt": "роздрібний; продавати вроздріб",
+   "example_en": "She has worked in retail for ten years.",
+   "example_uk": "Вона вже десять років працює в роздрібній торгівлі."
+  },
+  {
+   "word": "rice",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈraɪs/",
+   "translation": "рис",
+   "translation_alt": "",
+   "example_en": "We usually eat rice with chicken on Sundays.",
+   "example_uk": "По неділях ми зазвичай їмо рис із куркою."
+  },
+  {
+   "word": "somewhat",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈsʌmwʌt/",
+   "translation": "дещо",
+   "translation_alt": "трохи; певною мірою",
+   "example_en": "The test was somewhat harder than I expected.",
+   "example_uk": "Тест був дещо складніший, ніж я очікував."
+  },
+  {
+   "word": "surely",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈʃʊrli/",
+   "translation": "напевно",
+   "translation_alt": "звісно; невже",
+   "example_en": "He will surely win the race tomorrow.",
+   "example_uk": "Він напевно виграє завтрашні перегони."
+  },
+  {
+   "word": "extension",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈstenʃən/",
+   "translation": "продовження",
+   "translation_alt": "розширення; прибудова; внутрішній номер",
+   "example_en": "I asked my teacher for an extension on the essay.",
+   "example_uk": "Я попросив у вчителя продовження терміну для есею."
+  },
+  {
+   "word": "circuit",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɝːkɪt/",
+   "translation": "електричне коло",
+   "translation_alt": "схема; траса; обхід",
+   "example_en": "The circuit was broken, so the lamp didn't work.",
+   "example_uk": "Електричне коло розімкнулося, тому лампа не світила."
+  },
+  {
+   "word": "acid",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæsɪd/",
+   "translation": "кислота",
+   "translation_alt": "кислотний; кислий; їдкий",
+   "example_en": "Lemon juice contains a natural acid.",
+   "example_uk": "Лимонний сік містить природну кислоту."
+  },
+  {
+   "word": "nose",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈnoʊz/",
+   "translation": "ніс",
+   "translation_alt": "нюх; носова частина",
+   "example_en": "My nose is red because of the cold.",
+   "example_uk": "У мене червоний ніс через холод."
+  },
+  {
+   "word": "brief",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈbriːf/",
+   "translation": "короткий",
+   "translation_alt": "стислий; нетривалий; інструктувати",
+   "example_en": "We had a brief meeting after lunch.",
+   "example_uk": "Після обіду в нас була коротка нарада."
+  },
+  {
+   "word": "blind",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈblaɪnd/",
+   "translation": "сліпий",
+   "translation_alt": "незрячий; жалюзі; засліплювати",
+   "example_en": "The blind man walked with a white cane.",
+   "example_uk": "Сліпий чоловік ішов із білою тростиною."
+  },
+  {
+   "word": "conclusion",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/kənˈkluːʒən/",
+   "translation": "висновок",
+   "translation_alt": "завершення; укладення",
+   "example_en": "What conclusion did you reach after the experiment?",
+   "example_uk": "Якого висновку ви дійшли після експерименту?"
+  },
+  {
+   "word": "introduction",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌɪntrəˈdʌkʃən/",
+   "translation": "вступ",
+   "translation_alt": "знайомство; запровадження; представлення",
+   "example_en": "Read the introduction before you start the book.",
+   "example_uk": "Прочитай вступ, перш ніж починати книжку."
+  },
+  {
+   "word": "pursue",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/pɚˈsuː/",
+   "translation": "прагнути",
+   "translation_alt": "переслідувати; продовжувати; займатися",
+   "example_en": "He wants to pursue a career in medicine.",
+   "example_uk": "Він прагне зробити кар’єру в медицині."
+  },
+  {
+   "word": "formation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/fɔːrˈmeɪʃən/",
+   "translation": "утворення",
+   "translation_alt": "формування; стрій; формація",
+   "example_en": "The formation of ice on the roads is dangerous.",
+   "example_uk": "Утворення льоду на дорогах небезпечне."
+  },
+  {
+   "word": "breath",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbreθ/",
+   "translation": "вдих",
+   "translation_alt": "дихання; подих",
+   "example_en": "Take a deep breath and try to relax.",
+   "example_uk": "Зроби глибокий вдих і спробуй розслабитися."
+  },
+  {
+   "word": "outcome",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaʊtkʌm/",
+   "translation": "результат",
+   "translation_alt": "наслідок; підсумок",
+   "example_en": "Nobody knows the outcome of the election yet.",
+   "example_uk": "Ніхто ще не знає результату виборів."
+  },
+  {
+   "word": "assessment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsesmənt/",
+   "translation": "оцінювання",
+   "translation_alt": "оцінка; висновок",
+   "example_en": "The teacher did a quick assessment of our reading skills.",
+   "example_uk": "Учителька провела швидке оцінювання наших навичок читання."
+  },
+  {
+   "word": "hip",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɪp/",
+   "translation": "стегно",
+   "translation_alt": "модний (розм.); шипшина",
+   "example_en": "My grandmother broke her hip last winter.",
+   "example_uk": "Минулої зими бабуся зламала стегно."
+  },
+  {
+   "word": "acknowledge",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əkˈnɑːlɪdʒ/",
+   "translation": "визнавати",
+   "translation_alt": "підтверджувати; висловлювати вдячність",
+   "example_en": "He finally acknowledged that he had made a mistake.",
+   "example_uk": "Він нарешті визнав, що помилився."
+  },
+  {
+   "word": "charity",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʃerəti/",
+   "translation": "благодійна організація",
+   "translation_alt": "благодійність; милосердя",
+   "example_en": "She gives money to a local charity every month.",
+   "example_uk": "Щомісяця вона дає гроші місцевій благодійній організації."
+  },
+  {
+   "word": "delete",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/dɪˈliːt/",
+   "translation": "видаляти",
+   "translation_alt": "стирати; викреслювати",
+   "example_en": "Please delete the old photos from your phone.",
+   "example_uk": "Будь ласка, видали старі фото з телефона."
+  }
+ ]
+}

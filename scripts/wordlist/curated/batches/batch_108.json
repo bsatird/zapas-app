@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "vagina",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/vəˈdʒaɪnə/",
+   "translation": "піхва",
+   "translation_alt": "",
+   "example_en": "The doctor explained how the vagina heals after childbirth.",
+   "example_uk": "Лікарка пояснила, як піхва загоюється після пологів."
+  },
+  {
+   "word": "vocabulary",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/voʊˈkæbjəˌleri/",
+   "translation": "словниковий запас",
+   "translation_alt": "лексика; словник",
+   "example_en": "Reading in English helps me build my vocabulary.",
+   "example_uk": "Читання англійською допомагає мені збільшувати словниковий запас."
+  },
+  {
+   "word": "willingness",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈwɪlɪŋnəs/",
+   "translation": "готовність",
+   "translation_alt": "бажання",
+   "example_en": "Both sides showed a willingness to compromise.",
+   "example_uk": "Обидві сторони виявили готовність до компромісу."
+  },
+  {
+   "word": "worthless",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈwɝːθləs/",
+   "translation": "нічого не вартий",
+   "translation_alt": "нікчемний",
+   "example_en": "The painting turned out to be a worthless copy.",
+   "example_uk": "Картина виявилася нічого не вартою копією."
+  },
+  {
+   "word": "dread",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈdred/",
+   "translation": "страшитися",
+   "translation_alt": "жах",
+   "example_en": "I dread telling my parents about the accident.",
+   "example_uk": "Я страшуся розповідати батькам про аварію."
+  },
+  {
+   "word": "firefighter",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfaɪɚˌfaɪtɚ/",
+   "translation": "пожежник",
+   "translation_alt": "",
+   "example_en": "My cousin has been a volunteer firefighter for years.",
+   "example_uk": "Мій двоюрідний брат уже багато років — пожежник-доброволець."
+  },
+  {
+   "word": "aspire",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈspaɪɚ/",
+   "translation": "прагнути",
+   "translation_alt": "",
+   "example_en": "Many young players aspire to join the national team.",
+   "example_uk": "Багато молодих гравців прагнуть потрапити до національної збірної."
+  },
+  {
+   "word": "cleanse",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈklenz/",
+   "translation": "очищати",
+   "translation_alt": "",
+   "example_en": "Cleanse the wound with warm water before bandaging it.",
+   "example_uk": "Очищайте рану теплою водою, перш ніж накладати пов’язку."
+  },
+  {
+   "word": "aspiration",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌæspəˈreɪʃən/",
+   "translation": "прагнення",
+   "translation_alt": "",
+   "example_en": "Her main aspiration was to become a judge.",
+   "example_uk": "Її головним прагненням було стати суддею."
+  },
+  {
+   "word": "classmate",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈklæsˌmeɪt/",
+   "translation": "однокласник",
+   "translation_alt": "однокласниця; одногрупник",
+   "example_en": "My classmate helps me with math.",
+   "example_uk": "Мій однокласник допомагає мені з математикою."
+  },
+  {
+   "word": "deficiency",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈfɪʃənsi/",
+   "translation": "нестача",
+   "translation_alt": "недолік",
+   "example_en": "Blood tests revealed a serious iron deficiency.",
+   "example_uk": "Аналізи крові виявили серйозну нестачу заліза."
+  },
+  {
+   "word": "poke",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpoʊk/",
+   "translation": "тицяти",
+   "translation_alt": "штурхати; стирчати",
+   "example_en": "Stop poking me with your pencil!",
+   "example_uk": "Перестань тицяти в мене олівцем!"
+  },
+  {
+   "word": "repay",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/riˈpeɪ/",
+   "translation": "повертати борг",
+   "translation_alt": "віддячувати",
+   "example_en": "He promised to repay me by the end of June.",
+   "example_uk": "Він пообіцяв повернути мені борг до кінця червня."
+  },
+  {
+   "word": "surpass",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/sɚˈpæs/",
+   "translation": "перевершувати",
+   "translation_alt": "",
+   "example_en": "This year's sales surpassed all our expectations.",
+   "example_uk": "Цьогорічні продажі перевершили всі наші очікування."
+  },
+  {
+   "word": "warp",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈwɔːrp/",
+   "translation": "деформуватися",
+   "translation_alt": "викривляти; спотворювати",
+   "example_en": "Wooden doors can warp if they get too damp.",
+   "example_uk": "Дерев’яні двері можуть деформуватися, якщо надто відсиріють."
+  },
+  {
+   "word": "blur",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈblɝː/",
+   "translation": "розмивати",
+   "translation_alt": "розпливатися; розмита пляма",
+   "example_en": "The editor blurred the faces of the witnesses.",
+   "example_uk": "Монтажер розмив обличчя свідків."
+  },
+  {
+   "word": "insurer",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈʃʊrɚ/",
+   "translation": "страховик",
+   "translation_alt": "",
+   "example_en": "Our insurer refused to pay for the flood damage.",
+   "example_uk": "Наш страховик відмовився відшкодувати збитки від повені."
+  },
+  {
+   "word": "descend",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈsend/",
+   "translation": "спускатися",
+   "translation_alt": "знижуватися; походити",
+   "example_en": "The climbers began to descend before the storm hit.",
+   "example_uk": "Альпіністи почали спускатися, перш ніж налетіла буря."
+  },
+  {
+   "word": "accord",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈkɔːrd/",
+   "translation": "угода",
+   "translation_alt": "згода; надавати",
+   "example_en": "The accord ended ten years of fighting.",
+   "example_uk": "Угода поклала край десяти рокам боїв."
+  },
+  {
+   "word": "advancement",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ədˈvænsmənt/",
+   "translation": "просування",
+   "translation_alt": "прогрес",
+   "example_en": "The job offers few opportunities for career advancement.",
+   "example_uk": "Ця робота дає мало можливостей для кар’єрного просування."
+  },
+  {
+   "word": "alternatively",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɔːlˈtɝːnətɪvli/",
+   "translation": "або ж",
+   "translation_alt": "як варіант",
+   "example_en": "We could drive or, alternatively, take the night train.",
+   "example_uk": "Можемо поїхати машиною або ж сісти на нічний потяг."
+  },
+  {
+   "word": "barber",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɑːrbɚ/",
+   "translation": "чоловічий перукар",
+   "translation_alt": "",
+   "example_en": "Dad's barber always cuts his hair very short.",
+   "example_uk": "Татів чоловічий перукар завжди стриже його дуже коротко."
+  },
+  {
+   "word": "carpenter",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːrpəntɚ/",
+   "translation": "тесляр",
+   "translation_alt": "столяр",
+   "example_en": "The carpenter is putting up the wooden frame of the house.",
+   "example_uk": "Тесляр зводить дерев’яний каркас будинку."
+  },
+  {
+   "word": "cuisine",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kwɪˈziːn/",
+   "translation": "кухня (страви)",
+   "translation_alt": "",
+   "example_en": "Garlic and olive oil are essential in Italian cuisine.",
+   "example_uk": "Часник та оливкова олія незамінні в італійській кухні."
+  },
+  {
+   "word": "detain",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈteɪn/",
+   "translation": "затримувати",
+   "translation_alt": "",
+   "example_en": "Police detained three suspects at the airport.",
+   "example_uk": "Поліція затримала трьох підозрюваних в аеропорту."
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "chop",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈtʃɑːp/",
+   "translation": "нарізати",
+   "translation_alt": "рубати; відбивна",
+   "example_en": "Chop the onions and put them in the pan.",
+   "example_uk": "Наріжте цибулю й покладіть її на сковороду."
+  },
+  {
+   "word": "utilize",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈjuːtəˌlaɪz/",
+   "translation": "використовувати",
+   "translation_alt": "",
+   "example_en": "The new system utilizes solar energy to heat water.",
+   "example_uk": "Нова система використовує сонячну енергію для нагрівання води."
+  },
+  {
+   "word": "defendant",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈfendənt/",
+   "translation": "підсудний",
+   "translation_alt": "відповідач",
+   "example_en": "The defendant refused to answer the judge's questions.",
+   "example_uk": "Підсудний відмовився відповідати на запитання судді."
+  },
+  {
+   "word": "accidentally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˌæksəˈdentəli/",
+   "translation": "випадково",
+   "translation_alt": "",
+   "example_en": "I accidentally deleted all the photos from my phone.",
+   "example_uk": "Я випадково видалив усі фотографії з телефону."
+  },
+  {
+   "word": "affordable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈfɔːrdəbəl/",
+   "translation": "доступний за ціною",
+   "translation_alt": "",
+   "example_en": "It is hard to find affordable housing in this city.",
+   "example_uk": "У цьому місті важко знайти доступне за ціною житло."
+  },
+  {
+   "word": "briefly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈbriːfli/",
+   "translation": "коротко",
+   "translation_alt": "ненадовго",
+   "example_en": "She briefly explained the main idea of the project.",
+   "example_uk": "Вона коротко пояснила головну ідею проєкту."
+  },
+  {
+   "word": "completion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəmˈpliːʃən/",
+   "translation": "завершення",
+   "translation_alt": "",
+   "example_en": "The completion of the bridge took three years.",
+   "example_uk": "Завершення будівництва мосту тривало три роки."
+  },
+  {
+   "word": "custody",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkʌstədi/",
+   "translation": "опіка",
+   "translation_alt": "тримання під вартою",
+   "example_en": "After the divorce, the mother got custody of the children.",
+   "example_uk": "Після розлучення мати отримала опіку над дітьми."
+  },
+  {
+   "word": "departure",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈpɑːrtʃɚ/",
+   "translation": "відправлення",
+   "translation_alt": "від’їзд; виліт; відхід",
+   "example_en": "Please arrive 20 minutes before the departure of your train.",
+   "example_uk": "Будь ласка, прибудьте за 20 хвилин до відправлення поїзда."
+  },
+  {
+   "word": "fever",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfiːvɚ/",
+   "translation": "гарячка",
+   "translation_alt": "ажіотаж",
+   "example_en": "She was in bed with a fever for three days.",
+   "example_uk": "Вона три дні лежала в ліжку з гарячкою."
+  },
+  {
+   "word": "folk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfoʊk/",
+   "translation": "люди",
+   "translation_alt": "народний; народна музика",
+   "example_en": "Some old folk in the village still remember the war.",
+   "example_uk": "Деякі старі люди в селі досі пам’ятають війну."
+  },
+  {
+   "word": "handsome",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈhænsəm/",
+   "translation": "вродливий",
+   "translation_alt": "чималий",
+   "example_en": "Her brother is a tall and handsome man.",
+   "example_uk": "Її брат — високий і вродливий чоловік."
+  },
+  {
+   "word": "imagination",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪˌmædʒəˈneɪʃən/",
+   "translation": "уява",
+   "translation_alt": "",
+   "example_en": "Children have a rich imagination and love stories.",
+   "example_uk": "Діти мають багату уяву й люблять казки."
+  },
+  {
+   "word": "integrity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈteɡrəti/",
+   "translation": "доброчесність",
+   "translation_alt": "цілісність",
+   "example_en": "Everyone respects the judge for her honesty and integrity.",
+   "example_uk": "Усі поважають суддю за її чесність і доброчесність."
+  },
+  {
+   "word": "lightning",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlaɪtnɪŋ/",
+   "translation": "блискавка",
+   "translation_alt": "блискавичний",
+   "example_en": "The old tree was hit by lightning last night.",
+   "example_uk": "Минулої ночі в старе дерево влучила блискавка."
+  },
+  {
+   "word": "magical",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmædʒɪkəl/",
+   "translation": "магічний",
+   "translation_alt": "чарівний",
+   "example_en": "In the story, the ring has magical powers.",
+   "example_uk": "У цій історії перстень має магічну силу."
+  },
+  {
+   "word": "nasty",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈnæsti/",
+   "translation": "гидкий",
+   "translation_alt": "злий; серйозний",
+   "example_en": "The medicine left a nasty taste in my mouth.",
+   "example_uk": "Після ліків у роті лишився гидкий присмак."
+  },
+  {
+   "word": "pleasant",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈplezənt/",
+   "translation": "приємний",
+   "translation_alt": "привітний",
+   "example_en": "We spent a pleasant evening with our friends.",
+   "example_uk": "Ми провели приємний вечір із друзями."
+  },
+  {
+   "word": "safely",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈseɪfli/",
+   "translation": "безпечно",
+   "translation_alt": "благополучно",
+   "example_en": "Children can safely cross the street here.",
+   "example_uk": "Тут діти можуть безпечно перейти вулицю."
+  },
+  {
+   "word": "unemployment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+   "translation": "безробіття",
+   "translation_alt": "допомога з безробіття",
+   "example_en": "Unemployment rose after the factory closed.",
+   "example_uk": "Після закриття заводу безробіття зросло."
+  },
+  {
+   "word": "unity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈjuːnəti/",
+   "translation": "єдність",
+   "translation_alt": "",
+   "example_en": "The president called for national unity during the war.",
+   "example_uk": "Президент закликав до національної єдності під час війни."
+  },
+  {
+   "word": "admire",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ədˈmaɪr/",
+   "translation": "захоплюватися",
+   "translation_alt": "милуватися",
+   "example_en": "I really admire your courage and patience.",
+   "example_uk": "Я справді захоплююся твоєю сміливістю й терпінням."
+  },
+  {
+   "word": "jurisdiction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌdʒʊrəsˈdɪkʃən/",
+   "translation": "юрисдикція",
+   "translation_alt": "",
+   "example_en": "This case is outside the jurisdiction of the local court.",
+   "example_uk": "Ця справа не належить до юрисдикції місцевого суду."
+  },
+  {
+   "word": "lamp",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈlæmp/",
+   "translation": "лампа",
+   "translation_alt": "",
+   "example_en": "Turn off the lamp before you go to sleep.",
+   "example_uk": "Вимкни лампу, перш ніж лягати спати."
+  },
+  {
+   "word": "lawsuit",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈlɔːˌsuːt/",
+   "translation": "судовий позов",
+   "translation_alt": "",
+   "example_en": "Former workers filed a lawsuit against the company.",
+   "example_uk": "Колишні працівники подали судовий позов проти компанії."
+  },
+  {
+   "word": "surrender",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/səˈrendɚ/",
+   "translation": "здаватися",
+   "translation_alt": "віддавати; капітуляція",
+   "example_en": "The soldiers refused to surrender to the enemy.",
+   "example_uk": "Солдати відмовилися здаватися ворогові."
+  },
+  {
+   "word": "deadly",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdedli/",
+   "translation": "смертельний",
+   "translation_alt": "смертельно",
+   "example_en": "Doctors are looking for a cure for this deadly disease.",
+   "example_uk": "Лікарі шукають ліки від цієї смертельної хвороби."
+  },
+  {
+   "word": "brook",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbrʊk/",
+   "translation": "струмок",
+   "translation_alt": "",
+   "example_en": "The children jumped over the brook.",
+   "example_uk": "Діти перестрибнули через струмок."
+  },
+  {
+   "word": "teammate",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtiːmˌmeɪt/",
+   "translation": "товариш по команді",
+   "translation_alt": "",
+   "example_en": "He passed the ball to his teammate.",
+   "example_uk": "Він передав м’яч товаришеві по команді."
+  },
+  {
+   "word": "wallet",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɑːlət/",
+   "translation": "гаманець",
+   "translation_alt": "",
+   "example_en": "I left my wallet at home this morning.",
+   "example_uk": "Сьогодні вранці я залишив гаманець удома."
+  },
+  {
+   "word": "hurricane",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɝːəˌkeɪn/",
+   "translation": "ураган",
+   "translation_alt": "",
+   "example_en": "Everyone must leave the island before the hurricane arrives.",
+   "example_uk": "Усі мусять покинути острів, перш ніж прийде ураган."
+  },
+  {
+   "word": "equation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈkweɪʒən/",
+   "translation": "рівняння",
+   "translation_alt": "",
+   "example_en": "The students solved a difficult equation in math class.",
+   "example_uk": "На уроці математики учні розв’язали складне рівняння."
+  },
+  {
+   "word": "blanket",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈblæŋkət/",
+   "translation": "ковдра",
+   "translation_alt": "покрив; загальний",
+   "example_en": "It was cold, so I took another blanket.",
+   "example_uk": "Було холодно, тож я взяла ще одну ковдру."
+  },
+  {
+   "word": "diary",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdaɪəri/",
+   "translation": "щоденник",
+   "translation_alt": "",
+   "example_en": "She writes in her diary every night.",
+   "example_uk": "Вона щовечора пише у своєму щоденнику."
+  },
+  {
+   "word": "glove",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡlʌv/",
+   "translation": "рукавичка",
+   "translation_alt": "",
+   "example_en": "I lost one glove on the bus.",
+   "example_uk": "Я загубила одну рукавичку в автобусі."
+  },
+  {
+   "word": "invitation",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌɪnvəˈteɪʃən/",
+   "translation": "запрошення",
+   "translation_alt": "",
+   "example_en": "Thank you for the invitation to your party.",
+   "example_uk": "Дякую за запрошення на вашу вечірку."
+  },
+  {
+   "word": "renew",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈnuː/",
+   "translation": "поновлювати",
+   "translation_alt": "подовжувати",
+   "example_en": "I have to renew my library card every year.",
+   "example_uk": "Я мушу щороку поновлювати читацький квиток."
+  },
+  {
+   "word": "compute",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəmˈpjuːt/",
+   "translation": "обчислювати",
+   "translation_alt": "",
+   "example_en": "It took the machine two days to compute the answer.",
+   "example_uk": "Машина обчислювала відповідь два дні."
+  },
+  {
+   "word": "slap",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈslæp/",
+   "translation": "давати ляпаса",
+   "translation_alt": "ляпас; плескати",
+   "example_en": "She slapped him in the face and walked away.",
+   "example_uk": "Вона дала йому ляпаса й пішла геть."
+  },
+  {
+   "word": "verify",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈverəˌfaɪ/",
+   "translation": "перевіряти",
+   "translation_alt": "підтверджувати",
+   "example_en": "Journalists must verify the facts before they publish a story.",
+   "example_uk": "Журналісти мають перевіряти факти, перш ніж публікувати матеріал."
+  },
+  {
+   "word": "bud",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbʌd/",
+   "translation": "брунька",
+   "translation_alt": "бутон; друзяка (розм.)",
+   "example_en": "In spring, small green buds appear on the trees.",
+   "example_uk": "Навесні на деревах з’являються маленькі зелені бруньки."
+  },
+  {
+   "word": "insect",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɪnˌsekt/",
+   "translation": "комаха",
+   "translation_alt": "",
+   "example_en": "A bee is a very useful insect.",
+   "example_uk": "Бджола — дуже корисна комаха."
+  },
+  {
+   "word": "shelf",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃelf/",
+   "translation": "полиця",
+   "translation_alt": "",
+   "example_en": "Put the book back on the shelf, please.",
+   "example_uk": "Поклади, будь ласка, книжку назад на полицю."
+  },
+  {
+   "word": "implication",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪmpləˈkeɪʃən/",
+   "translation": "наслідок",
+   "translation_alt": "підтекст; причетність",
+   "example_en": "The new law has serious implications for small businesses.",
+   "example_uk": "Новий закон має серйозні наслідки для малого бізнесу."
+  },
+  {
+   "word": "arc",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːrk/",
+   "translation": "дуга",
+   "translation_alt": "сюжетна лінія",
+   "example_en": "The ball flew in a high arc over the fence.",
+   "example_uk": "М’яч високою дугою перелетів через паркан."
+  },
+  {
+   "word": "backup",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbækˌʌp/",
+   "translation": "резервна копія",
+   "translation_alt": "підкріплення; запасний",
+   "example_en": "Always make a backup of your important files.",
+   "example_uk": "Завжди робіть резервну копію важливих файлів."
+  },
+  {
+   "word": "bitter",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈbɪtɚ/",
+   "translation": "гіркий",
+   "translation_alt": "озлоблений; запеклий; лютий",
+   "example_en": "This coffee is too bitter without sugar.",
+   "example_uk": "Ця кава без цукру надто гірка."
+  },
+  {
+   "word": "clever",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈklevɚ/",
+   "translation": "розумний",
+   "translation_alt": "хитрий; дотепний",
+   "example_en": "She is a clever girl and learns very fast.",
+   "example_uk": "Вона розумна дівчинка й дуже швидко вчиться."
+  },
+  {
+   "word": "continuous",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kənˈtɪnjuəs/",
+   "translation": "безперервний",
+   "translation_alt": "",
+   "example_en": "The patient needs continuous care day and night.",
+   "example_uk": "Пацієнт потребує безперервного догляду вдень і вночі."
+  },
+  {
+   "word": "correctly",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/kəˈrektli/",
+   "translation": "правильно",
+   "translation_alt": "",
+   "example_en": "He answered all the questions correctly.",
+   "example_uk": "Він правильно відповів на всі запитання."
+  }
+ ]
+}

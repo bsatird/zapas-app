@@ -1,8 +1,8 @@
 import pytest
 
 from steps.validate import (
-    apply_overrides, check_batch, check_entry, extract_registers, normalize, split_register, validate,
-    warnings,
+    apply_overrides, check_batch, check_entry, extract_registers, lemminflect_forms, normalize, not_in_example, split_register, validate,
+    translation_in_example, warnings,
 )
 
 GOOD = {
@@ -104,7 +104,9 @@ def test_check_batch_size_and_prompt_version():
     assert any("prompt_version" in m for m in check_batch("batch_07", {"meta": {"prompt_version": 1}, "words": [GOOD]}))
     assert check_batch("batch_07", {"meta": {"prompt_version": 2}, "words": [GOOD]}) == []
     assert check_batch("batch_17", {"meta": {"prompt_version": 3}, "words": [GOOD]}) == []
-    assert any("prompt_version" in m for m in check_batch("batch_17", {"meta": {"prompt_version": 4}, "words": [GOOD]}))
+    assert any("prompt_version" in m for m in check_batch("batch_17", {"meta": {"prompt_version": 6}, "words": [GOOD]}))
+    assert check_batch("batch_21", {"meta": {"prompt_version": 4}, "words": [GOOD]}) == []
+    assert check_batch("batch_43", {"meta": {"prompt_version": 5}, "words": [GOOD]}) == []
 
 
 def test_warnings_mark_entries_for_review():
@@ -118,16 +120,50 @@ def test_warnings_mark_entries_for_review():
     ]
     found = warnings(entries, {"decide": "A2", "make": "B1", "can": "A1", "old": "A1"})
     assert "level B1 -> A1" in found["make"]
-    assert "can" not in found  # -ти is an infinitive
+    assert not any("infinitive" in m for m in found.get("can", []))  # -ти is an infinitive
     assert any("same translation" in m for m in found["old"])
     assert any("same example_en" in m for m in found["decide"])
     assert not any("infinitive" in m for m in found.get("make", []))
     odd = {**base, "word": "must", "pos": "verb", "translation": "мусиш"}
     assert "verb translation is not an infinitive" in warnings([odd], {})["must"]
     tagged = {**base, "word": "piss", "pos": "verb", "translation": "сцяти (вульг.)"}
-    assert "piss" not in warnings([tagged], {})  # a style mark after an infinitive is fine
+    # a style mark after an infinitive is fine
+    assert not any("infinitive" in m for m in warnings([tagged], {}).get("piss", []))
     pilot_long = {**normalize(GOOD), "batch": "batch_01", "example_en": "We decided."}
     assert any("5-12 words" in m for m in warnings([pilot_long], {})["decide"])
+
+
+@pytest.mark.parametrize(("translation", "example_uk"), [
+    ("ставлення", "У нього позитивне ставлення до роботи."),
+    ("золотий", "У неї гарне золоте волосся."),          # another form of the word
+    ("пляшка (розм.)", "Він купив пляшку води."),       # the style mark does not count
+    ("вдавати", "Він удавав, що спить."),                # «в» / «у» at the start
+    ("п’яний", "Він був надто пяний."),                  # apostrophes do not count
+    ("мати", "Моя мати вдома."),                         # a short word
+    ("останній (із двох названих)", "В останньому випадку ми все скасуємо."),
+    ("щоразу, коли", "Щоразу, коли я це чую, усміхаюся."),
+])
+def test_translation_in_example_finds_a_form(translation, example_uk):
+    assert translation_in_example(translation, example_uk)
+
+
+@pytest.mark.parametrize(("translation", "example_uk"), [
+    ("ставлення", "Він позитивно ставиться до роботи."),  # another part of speech
+    ("обід", "Давай завтра пообідаємо разом."),
+    ("провина", "Ти не винен, що ми спізнилися."),
+    ("друга половина дня", "Ми плаваємо в другій половині."),  # one word of the phrase is missing
+])
+def test_translation_in_example_misses(translation, example_uk):
+    assert not translation_in_example(translation, example_uk)
+
+
+def test_translation_not_in_the_example_is_a_report_not_a_warning():
+    good = {**normalize(GOOD), "batch": "batch_07", "translation": "вирішити"}
+    odd = {**good, "word": "lunch", "pos": "noun", "translation": "обід"}
+    assert warnings([odd], {}) == {}  # so it neither enters the review sample nor asks for a new example
+    assert not_in_example([good, odd]) == [
+        {"key": "lunch", "translation": "обід", "example_uk": odd["example_uk"], "batch": "batch_07"},
+    ]
 
 
 def test_display_override_changes_only_the_case():
@@ -175,3 +211,30 @@ def test_entry_register_is_checked():
     assert any("register: invalid" in e for e in check_entry({**normalize(GOOD), "register": "x"}, forms))
     left = {**normalize({**GOOD, "translation": "вирішувати (розм.)"}), "register": "colloq"}
     assert any("style mark" in e for e in check_entry(left, forms))
+
+
+def test_forms_of_a_verb_the_dictionary_knows_only_in_its_base_form():
+    assert {"dare", "dares", "dared", "daring"} <= lemminflect_forms("dare")
+    assert {"decided", "deciding"} <= lemminflect_forms("decide")
+
+
+def test_a_sentence_may_start_with_a_quoted_word():
+    quoted = {"example_en": "“Decide” is a common verb in English.",
+              "example_uk": "«Вирішувати» — це поширене дієслово."}
+    assert errors_for(**quoted) == []
+    for field, value in (("example_en", "“decide” is a common verb in English."),
+                         ("example_uk", "«вирішувати» — це поширене дієслово.")):
+        assert any("not a full sentence" in e for e in errors_for(**{**quoted, field: value}))
+
+
+def test_a_sentence_may_end_with_a_quoted_word():
+    for en in ('We decided to call him "Bear."', "We decided to call him “Bear.”"):
+        assert errors_for(example_en=en) == []
+    assert any("not a full sentence" in e for e in errors_for(example_en='We decided to call him "Bear"'))
+
+
+def test_roman_numerals_are_allowed_in_the_ukrainian_example():
+    assert errors_for(example_uk="У XIV столітті вони вирішили лишитися вдома.") == []
+    for uk in ("У XIVст. вони вирішили лишитися.", "I ми вирішили лишитися.", "Ми вирішили лишитися в IKEA."):
+        assert any("Latin letters" in e for e in errors_for(example_uk=uk))
+    assert any("Latin letters" in e for e in errors_for(translation="вирішувати XIV"))

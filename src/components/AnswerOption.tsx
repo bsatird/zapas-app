@@ -1,5 +1,7 @@
 // One of the four options of a choice exercise, in the training session and in the test.
 // After the answer the right one is marked, a wrong pick too, and the others step back.
+// The card (background, border, shadow) is a layer under the text: only it sinks, swells and
+// shakes, so the text is never scaled and stays sharp.
 import { SymbolView } from 'expo-symbols';
 import { StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
@@ -27,45 +29,49 @@ export function AnswerOption({ text, english, answered, right, chosen, onPress }
   const { colors } = useTheme();
   const wrong = answered && !right && chosen;
   return (
-    <Reaction kind={right ? 'right' : wrong ? 'wrong' : null}>
-      <PressableScale
-        accessibilityRole="button"
-        accessibilityLabel={text}
-        // The English voice only until the answer adds a Ukrainian note.
-        accessibilityLanguage={english && !answered ? 'en-US' : undefined}
-        accessibilityValue={
-          right ? { text: uk.learn.correctOption } : wrong ? { text: uk.learn.wrongOption } : undefined
-        }
-        accessibilityState={{ disabled: answered, selected: chosen }}
-        disabled={answered}
-        dimmed={answered && !right && !wrong}
-        onPress={onPress}
-        style={[
-          styles.option,
-          right && styles.right,
-          wrong && styles.wrong,
-          answered && !right && !wrong && styles.flat,
-        ]}>
-        {english ? (
-          <WordText variant="wordSmall" style={styles.text}>
-            {text}
-          </WordText>
-        ) : (
-          <AppText variant="lead" style={styles.text}>
-            {text}
-          </AppText>
-        )}
-        {(right || wrong) && (
-          <Animated.View entering={right ? enter.pop() : enter.fade()}>
-            <SymbolView
-              name={right ? 'checkmark.circle.fill' : 'xmark.circle.fill'}
-              tintColor={right ? colors.success : colors.error}
-              size={sizes.icon}
-            />
-          </Animated.View>
-        )}
-      </PressableScale>
-    </Reaction>
+    <PressableScale
+      accessibilityRole="button"
+      accessibilityLabel={text}
+      // The English voice only until the answer adds a Ukrainian note.
+      accessibilityLanguage={english && !answered ? 'en-US' : undefined}
+      accessibilityValue={
+        right ? { text: uk.learn.correctOption } : wrong ? { text: uk.learn.wrongOption } : undefined
+      }
+      accessibilityState={{ disabled: answered, selected: chosen }}
+      disabled={answered}
+      dimmed={answered && !right && !wrong}
+      onPress={onPress}
+      surface={
+        <Reaction
+          kind={right ? 'right' : wrong ? 'wrong' : null}
+          style={[
+            styles.card,
+            right && styles.right,
+            wrong && styles.wrong,
+            answered && !right && !wrong && styles.flat,
+          ]}
+        />
+      }
+      style={styles.option}>
+      {english ? (
+        <WordText variant="wordSmall" style={styles.text}>
+          {text}
+        </WordText>
+      ) : (
+        <AppText variant="lead" style={styles.text}>
+          {text}
+        </AppText>
+      )}
+      {(right || wrong) && (
+        <Animated.View entering={right ? enter.pop() : enter.fade()}>
+          <SymbolView
+            name={right ? 'checkmark.circle.fill' : 'xmark.circle.fill'}
+            tintColor={right ? colors.success : colors.error}
+            size={sizes.icon}
+          />
+        </Animated.View>
+      )}
+    </PressableScale>
   );
 }
 
@@ -76,8 +82,12 @@ const useStyles = themed(({ colors, elevation }) =>
       flexDirection: 'row',
       alignItems: 'center',
       gap: spacing.sm,
-      paddingVertical: spacing.md,
-      paddingHorizontal: spacing.md + spacing.xs,
+      // The border is on the card layer: its width stays part of the inner margin.
+      paddingVertical: spacing.md + sizes.border,
+      paddingHorizontal: spacing.md + spacing.xs + sizes.border,
+    },
+    card: {
+      flex: 1,
       ...rounded('lg'),
       borderWidth: sizes.border,
       borderColor: colors.border,

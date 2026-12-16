@@ -36,6 +36,18 @@ describe('gridLayout', () => {
     expect(paths.learning).toBe('');
   });
 
+  it('draws plain squares without a radius', () => {
+    const { paths } = gridLayout({ known: 2, learning: 0, new: 0 }, 34, { cell: 10, gap: 2, radius: 0 });
+    expect(paths.known).toBe('M0 0h10v10h-10zM12 0h10v10h-10z');
+  });
+
+  it('keeps the path of a full level small', () => {
+    const plain = gridLayout({ known: 0, learning: 0, new: 2000 }, 360, { cell: 7, gap: 2, radius: 0 });
+    const rounded = gridLayout({ known: 0, learning: 0, new: 2000 }, 360, { cell: 7, gap: 2, radius: 1.5 });
+    expect(plain.paths.new.length).toBeLessThan(rounded.paths.new.length / 3);
+    expect(plain.paths.new.length).toBeLessThan(40_000);
+  });
+
   it('draws nothing before the width is known or for no words', () => {
     const empty = { columns: 0, rows: 0, height: 0, paths: { known: '', learning: '', new: '' } };
     expect(gridLayout({ known: 1, learning: 1, new: 1 }, 0, CELL)).toMatchObject(empty);

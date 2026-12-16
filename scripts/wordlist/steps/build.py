@@ -9,11 +9,12 @@ from pathlib import Path
 
 from . import ids as ids_mod
 from .common import (
-    ASSETS_DB, BATCH_DIR, LEVELS, OUT, PILOT_SNAPSHOT_CSV, POS, SAMPLE_CSV, read_csv, write_csv,
+    ASSETS_DB, BATCH_DIR, LEVELS, OUT, PILOT_SNAPSHOT_CSV, POS, SAMPLE_CSV, entry_key, key_pos, read_csv,
+    write_csv,
 )
 from .validate import load_all
 
-CONTENT_VERSION = "0.3.0-stage11a"
+CONTENT_VERSION = "0.5.0-stage10b"
 ATTRIBUTION = (
     "Word frequencies: wordfreq by Robyn Speer (CC BY-SA 4.0), including data from "
     "SUBTLEX (Brysbaert, New et al.; SUBTLEX is freely available data), OpenSubtitles, "
@@ -31,6 +32,8 @@ CREATE TABLE words (
   translation_alt TEXT,
   register TEXT NOT NULL DEFAULT 'none'
     CHECK (register IN ('none', 'colloq', 'vulgar', 'rude', 'offensive')),
+  alt_register TEXT NOT NULL DEFAULT 'none'
+    CHECK (alt_register IN ('none', 'colloq', 'vulgar', 'rude', 'offensive')),
   example_en TEXT NOT NULL,
   example_uk TEXT NOT NULL,
   freq_rank INTEGER NOT NULL,
@@ -44,8 +47,13 @@ CREATE INDEX idx_words_freq_rank ON words(freq_rank);
 CREATE INDEX idx_words_word ON words(word);
 """
 
+# Columns of `words` a build writes: the content version is a hash of these (and of the schema),
+# so pipeline-only fields (batch, key, confidence) never change it.
+DB_FIELDS = ("id", "word", "ipa", "pos", "level", "translation", "translation_alt", "register",
+             "alt_register", "example_en", "example_uk", "freq_rank")
+
 REVIEW_FIELDS = ["id", "word", "level", "pos", "ipa", "translation", "translation_alt", "register",
-                 "example_en", "example_uk"]
+                 "alt_register", "example_en", "example_uk"]
 
 
 def built_at() -> str:
@@ -57,23 +65,36 @@ def built_at() -> str:
 
 def content_version(rows: list[dict]) -> str:
     # The app replaces its copy of words.db only when this string changes, so it follows the data.
-    payload = json.dumps([SCHEMA, ATTRIBUTION, rows], ensure_ascii=False, sort_keys=True)
+    data = [{k: r.get(k) for k in DB_FIELDS} for r in rows]
+    payload = json.dumps([SCHEMA, ATTRIBUTION, data], ensure_ascii=False, sort_keys=True)
     return f"{CONTENT_VERSION}+{hashlib.sha256(payload.encode('utf-8')).hexdigest()[:8]}"
 
 
 def check_stable_ids(previous: dict[int, str], current: dict[int, str]) -> None:
-    """User progress points at ids. Fail if a word moved or a live word lost its id to another."""
-    previous = {i: w.casefold() for i, w in previous.items()}
-    current = {i: w.casefold() for i, w in current.items()}
-    new_ids = {word: i for i, word in current.items()}
-    bad = []
-    for old_id, word in previous.items():
-        moved = new_ids.get(word, old_id) != old_id
-        taken = current.get(old_id, word) != word and word in new_ids
-        if moved or taken:
-            bad.append(f"{word} (id {old_id})")
+    """User progress points at ids. Fail if a word that is still there lost its id.
+
+    One spelling may have several ids (a homograph and its twin, stage 10b). A removed word
+    and a renamed one (same id, new spelling) are fine.
+    """
+    ids_of: dict[str, set[int]] = {}
+    for i, word in current.items():
+        ids_of.setdefault(word.casefold(), set()).add(i)
+    bad = [f"{word} (id {old_id})" for old_id, word in previous.items()
+           if word.casefold() in ids_of and old_id not in ids_of[word.casefold()]]
     if bad:
         raise ValueError("word ids changed, restore curated/ids.csv: " + ", ".join(bad[:10]))
+
+
+def check_twin_pos(previous: dict[int, tuple[str, str]], current: dict[int, tuple[str, str]]) -> None:
+    """A spelling with several entries tells them apart by part of speech: an id of such a
+    spelling must keep its part of speech, or progress would move to the other meaning."""
+    count: dict[str, int] = {}
+    for word, _ in current.values():
+        count[word.casefold()] = count.get(word.casefold(), 0) + 1
+    bad = [f"{word} (id {i}: {pos} -> {current[i][1]})" for i, (word, pos) in previous.items()
+           if i in current and count.get(word.casefold(), 0) > 1 and current[i][1] != pos]
+    if bad:
+        raise ValueError("a homograph id changed its part of speech: " + ", ".join(bad[:10]))
 
 
 def check_frozen(frozen: dict[int, str], current: dict[int, str]) -> None:
@@ -88,17 +109,24 @@ def read_frozen(path: Path = PILOT_SNAPSHOT_CSV) -> dict[int, str]:
 
 
 def read_ids(path: Path) -> dict[int, str]:
+    return {i: word for i, (word, _) in read_entries(path).items()}
+
+
+def read_entries(path: Path) -> dict[int, tuple[str, str]]:
+    """{id: (word, pos)} of a built words.db."""
     if not path.exists():
         return {}
     con = sqlite3.connect(path)
-    result = dict(con.execute("SELECT id, word FROM words"))
+    result = {i: (word, pos) for i, word, pos in con.execute("SELECT id, word, pos FROM words")}
     con.close()
     return result
 
 
 def write_assets(rows: list[dict], meta: dict[str, str], directory: Path = ASSETS_DB) -> None:
     """The database bundled with the app, plus the manifest the app compares its copy against."""
-    check_stable_ids(read_ids(directory / "words.db"), {r["id"]: r["word"] for r in rows})
+    previous = read_entries(directory / "words.db")
+    check_stable_ids({i: w for i, (w, _) in previous.items()}, {r["id"]: r["word"] for r in rows})
+    check_twin_pos(previous, {r["id"]: (r["word"], r["pos"]) for r in rows})
     version = content_version(rows)
     directory.mkdir(parents=True, exist_ok=True)
     write_db(directory / "words.db", rows, {**meta, "content_version": version})
@@ -114,9 +142,9 @@ def write_db(path: Path, rows: list[dict], meta: dict[str, str]) -> None:
         con.executescript(SCHEMA)
         con.executemany(
             "INSERT INTO words (id, word, ipa, pos, level, translation, translation_alt, register, "
-            "example_en, example_uk, freq_rank) VALUES (:id, :word, :ipa, :pos, :level, "
-            ":translation, :translation_alt, :register, :example_en, :example_uk, :freq_rank)",
-            [{**r, "translation_alt": r["translation_alt"] or None, "register": r["register"]}
+            "alt_register, example_en, example_uk, freq_rank) VALUES (:id, :word, :ipa, :pos, :level, "
+            ":translation, :translation_alt, :register, :alt_register, :example_en, :example_uk, :freq_rank)",
+            [{**r, "translation_alt": r["translation_alt"] or None, "alt_register": r.get("alt_register", "none")}
              for r in rows],
         )
         con.executemany("INSERT INTO meta VALUES (?, ?)", sorted(meta.items()))
@@ -128,9 +156,10 @@ def report(rows: list[dict], sample: list[dict]) -> str:
     lvl = Counter(r["level"] for r in rows)
     pre = Counter(r["level"] for r in sample)
     pos = Counter(r["pos"] for r in rows)
-    pre_by_word = {r["word"]: r["level"] for r in sample}
-    changed = sum(1 for r in rows if r["level"] != pre_by_word[r["word"].casefold()])
-    lines = [f"words: {len(rows)}", "", "level  final  provisional(sample)"]
+    pre_by_key = {r["word"]: r["level"] for r in sample}
+    changed = sum(1 for r in rows if r["level"] != pre_by_key[r["key"]])
+    twins = sum(1 for r in rows if key_pos(r["key"]))
+    lines = [f"words: {len(rows)} (homograph twins: {twins})", "", "level  final  provisional(sample)"]
     lines += [f"{l:<6} {lvl[l]:>5}  {pre[l]:>5}" for l in LEVELS]
     lines += [f"level changed vs provisional: {changed}", "", "part of speech"]
     lines += [f"{p:<13} {pos[p]:>4}" for p in POS if pos[p]]
@@ -139,11 +168,12 @@ def report(rows: list[dict], sample: list[dict]) -> str:
 
 def run() -> int:
     sample = read_csv(SAMPLE_CSV)
+    order = {r["word"]: i for i, r in enumerate(sample)}  # by rank, a twin right after its word
     rank = {r["word"]: int(r["freq_rank"]) for r in sample}
-    entries = sorted(load_all(), key=lambda e: rank[e["word"]])
-    ids = ids_mod.assign(ids_mod.load(), [e["word"] for e in entries])
-    rows = [{**e, "word": e.get("display", e["word"]), "id": ids[e["word"]],
-             "freq_rank": rank[e["word"]]} for e in entries]
+    entries = sorted(load_all(), key=lambda e: order[entry_key(e)])
+    ids = ids_mod.assign(ids_mod.load(), [entry_key(e) for e in entries])
+    rows = [{**e, "key": entry_key(e), "word": e.get("display", e["word"]), "id": ids[entry_key(e)],
+             "freq_rank": rank[entry_key(e)]} for e in entries]
     check_frozen(read_frozen(), {r["id"]: r["word"] for r in rows})
     ids_mod.save(ids)
 
@@ -152,7 +182,8 @@ def run() -> int:
     write_assets(rows, meta)
     write_db(OUT / "words.db", rows, {**meta, "content_version": content_version(rows)})
     write_csv(OUT / "review.csv", REVIEW_FIELDS, [{k: r[k] for k in REVIEW_FIELDS} for r in rows], bom=True)
-    write_csv(OUT / "wordlist.csv", ["word", "freq_rank"], [{"word": r["word"], "freq_rank": r["freq_rank"]} for r in rows])
+    words = {r["word"]: r["freq_rank"] for r in rows if not key_pos(r["key"])}  # a twin: one line
+    write_csv(OUT / "wordlist.csv", ["word", "freq_rank"], [{"word": w, "freq_rank": f} for w, f in words.items()])
     (OUT / "wordlist.LICENSE.txt").write_text(
         "wordlist.csv (English words and frequency ranks) is derived from wordfreq data and is "
         "licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).\n"

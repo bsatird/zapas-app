@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "incapable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈkeɪpəbəl/",
+   "translation": "нездатний",
+   "translation_alt": "безпорадний",
+   "example_en": "He seemed incapable of telling even a simple lie.",
+   "example_uk": "Здавалося, він нездатний сказати навіть просту неправду."
+  },
+  {
+   "word": "inflammatory",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈflæməˌtɔːri/",
+   "translation": "підбурювальний",
+   "translation_alt": "провокаційний; запальний",
+   "example_en": "The politician was criticized for his inflammatory remarks.",
+   "example_uk": "Політика критикували за його підбурювальні заяви."
+  },
+  {
+   "word": "insanity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈsænəti/",
+   "translation": "божевілля",
+   "translation_alt": "безумство; неосудність",
+   "example_en": "Doing the same thing and expecting new results is insanity.",
+   "example_uk": "Робити те саме й чекати нових результатів — це божевілля."
+  },
+  {
+   "word": "insecure",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪnsɪˈkjʊr/",
+   "translation": "невпевнений",
+   "translation_alt": "ненадійний; незахищений",
+   "example_en": "She felt insecure about her English at first.",
+   "example_uk": "Спочатку вона почувалася невпевненою у своїй англійській."
+  },
+  {
+   "word": "intentional",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈtenʃənəl/",
+   "translation": "навмисний",
+   "translation_alt": "свідомий",
+   "example_en": "I'm sure the mistake wasn't intentional.",
+   "example_uk": "Я впевнений, що помилка не була навмисною."
+  },
+  {
+   "word": "lecturer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlektʃɚɚ/",
+   "translation": "викладач",
+   "translation_alt": "лектор",
+   "example_en": "Our lecturer explained the theory very clearly.",
+   "example_uk": "Наш викладач дуже зрозуміло пояснив теорію."
+  },
+  {
+   "word": "lust",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈlʌst/",
+   "translation": "хіть",
+   "translation_alt": "пристрасть; жага",
+   "example_en": "The movie is about love, lust, and betrayal.",
+   "example_uk": "Фільм про кохання, хіть і зраду."
+  },
+  {
+   "word": "motto",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɑːtoʊ/",
+   "translation": "девіз",
+   "translation_alt": "гасло",
+   "example_en": "Our family motto is \"Never give up.\"",
+   "example_uk": "Девіз нашої родини — «Ніколи не здавайся»."
+  },
+  {
+   "word": "occupational",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɑːkjəˈpeɪʃənəl/",
+   "translation": "професійний",
+   "translation_alt": "виробничий",
+   "example_en": "Back pain is a common occupational problem for drivers.",
+   "example_uk": "Біль у спині — поширена професійна проблема водіїв."
+  },
+  {
+   "word": "onset",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɑːnˌset/",
+   "translation": "початок",
+   "translation_alt": "настання",
+   "example_en": "The onset of the disease was very sudden.",
+   "example_uk": "Початок хвороби був дуже раптовим."
+  },
+  {
+   "word": "persecution",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌpɝːsɪˈkjuːʃən/",
+   "translation": "переслідування",
+   "translation_alt": "гоніння",
+   "example_en": "The church suffered persecution under the communist regime.",
+   "example_uk": "За комуністичного режиму церква зазнавала переслідувань."
+  },
+  {
+   "word": "petrol",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpetrəl/",
+   "translation": "бензин (брит.)",
+   "translation_alt": "",
+   "example_en": "We stopped to buy petrol on the way to London.",
+   "example_uk": "Дорогою до Лондона ми зупинилися купити бензину."
+  },
+  {
+   "word": "presently",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈprezəntli/",
+   "translation": "нині",
+   "translation_alt": "незабаром (брит.)",
+   "example_en": "Presently, about a thousand students study at the college.",
+   "example_uk": "Нині в коледжі навчається близько тисячі студентів."
+  },
+  {
+   "word": "prose",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈproʊz/",
+   "translation": "проза",
+   "translation_alt": "",
+   "example_en": "She writes both poetry and prose.",
+   "example_uk": "Вона пише і вірші, і прозу."
+  },
+  {
+   "word": "razor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪzɚ/",
+   "translation": "бритва",
+   "translation_alt": "",
+   "example_en": "He forgot his razor at the hotel.",
+   "example_uk": "Він забув бритву в готелі."
+  },
+  {
+   "word": "realization",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌriːələˈzeɪʃən/",
+   "translation": "усвідомлення",
+   "translation_alt": "здійснення",
+   "example_en": "The realization that I was lost scared me.",
+   "example_uk": "Усвідомлення того, що я заблукав, мене налякало."
+  },
+  {
+   "word": "reconciliation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌrekənˌsɪliˈeɪʃən/",
+   "translation": "примирення",
+   "translation_alt": "узгодження",
+   "example_en": "After years of conflict, the brothers sought reconciliation.",
+   "example_uk": "Після років конфлікту брати прагнули примирення."
+  },
+  {
+   "word": "rug",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrʌɡ/",
+   "translation": "килимок",
+   "translation_alt": "килим",
+   "example_en": "We bought a round rug for the hallway.",
+   "example_uk": "Ми купили круглий килимок для передпокою."
+  },
+  {
+   "word": "strive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈstraɪv/",
+   "translation": "прагнути",
+   "translation_alt": "намагатися; боротися",
+   "example_en": "We always strive to improve our service.",
+   "example_uk": "Ми завжди прагнемо покращувати наш сервіс."
+  },
+  {
+   "word": "sunglasses",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsʌnˌɡlæsɪz/",
+   "translation": "сонцезахисні окуляри",
+   "translation_alt": "",
+   "example_en": "Don't forget your sunglasses; it's very sunny today.",
+   "example_uk": "Не забудь сонцезахисні окуляри, сьогодні дуже сонячно."
+  },
+  {
+   "word": "temptation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/tempˈteɪʃən/",
+   "translation": "спокуса",
+   "translation_alt": "",
+   "example_en": "I couldn't resist the temptation to eat another cookie.",
+   "example_uk": "Я не міг устояти перед спокусою з’їсти ще одне печиво."
+  },
+  {
+   "word": "unarmed",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈɑːrmd/",
+   "translation": "неозброєний",
+   "translation_alt": "",
+   "example_en": "Police shot an unarmed man during the protest.",
+   "example_uk": "Під час протесту поліція застрелила неозброєного чоловіка."
+  },
+  {
+   "word": "unfinished",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈfɪnɪʃt/",
+   "translation": "незавершений",
+   "translation_alt": "необроблений",
+   "example_en": "He died and left the painting unfinished.",
+   "example_uk": "Він помер, і картина лишилася незавершеною."
+  },
+  {
+   "word": "unhealthy",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ʌnˈhelθi/",
+   "translation": "нездоровий",
+   "translation_alt": "шкідливий",
+   "example_en": "He has a very unhealthy lifestyle.",
+   "example_uk": "У нього дуже нездоровий спосіб життя."
+  },
+  {
+   "word": "unlawful",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ʌnˈlɔːfəl/",
+   "translation": "незаконний",
+   "translation_alt": "протиправний",
+   "example_en": "The court ruled that the arrest was unlawful.",
+   "example_uk": "Суд визнав арешт незаконним."
+  }
+ ]
+}

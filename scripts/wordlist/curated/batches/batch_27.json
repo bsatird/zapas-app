@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "spirit",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈspɪrɪt/",
+   "translation": "дух",
+   "translation_alt": "настрій; душа; привид",
+   "example_en": "She has a strong fighting spirit.",
+   "example_uk": "У неї сильний бойовий дух."
+  },
+  {
+   "word": "royal",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrɔɪəl/",
+   "translation": "королівський",
+   "translation_alt": "",
+   "example_en": "The royal family lives in a huge palace.",
+   "example_uk": "Королівська родина живе у величезному палаці."
+  },
+  {
+   "word": "advice",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ədˈvaɪs/",
+   "translation": "порада",
+   "translation_alt": "поради",
+   "example_en": "My dad always gives me good advice.",
+   "example_uk": "Тато завжди дає мені добрі поради."
+  },
+  {
+   "word": "equipment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪˈkwɪpmənt/",
+   "translation": "обладнання",
+   "translation_alt": "спорядження; устаткування",
+   "example_en": "The gym has a lot of new equipment.",
+   "example_uk": "У спортзалі багато нового обладнання."
+  },
+  {
+   "word": "eventually",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ɪˈventʃuəli/",
+   "translation": "зрештою",
+   "translation_alt": "згодом",
+   "example_en": "After an hour, we eventually found the hotel.",
+   "example_uk": "Через годину ми зрештою знайшли готель."
+  },
+  {
+   "word": "holy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈhoʊli/",
+   "translation": "святий",
+   "translation_alt": "священний",
+   "example_en": "Christmas is a holy day for Christians.",
+   "example_uk": "Різдво — святий день для християн."
+  },
+  {
+   "word": "otherwise",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈʌðɚˌwaɪz/",
+   "translation": "інакше",
+   "translation_alt": "в іншому; в усьому іншому",
+   "example_en": "Hurry up, otherwise we'll miss the bus.",
+   "example_uk": "Поспішай, інакше ми запізнимося на автобус."
+  },
+  {
+   "word": "payment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpeɪmənt/",
+   "translation": "оплата",
+   "translation_alt": "платіж; виплата",
+   "example_en": "We accept payment by card or cash.",
+   "example_uk": "Ми приймаємо оплату карткою або готівкою."
+  },
+  {
+   "word": "responsible",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/rɪˈspɑːnsəbəl/",
+   "translation": "відповідальний",
+   "translation_alt": "винний",
+   "example_en": "She is a very responsible student.",
+   "example_uk": "Вона дуже відповідальна студентка."
+  },
+  {
+   "word": "sick",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈsɪk/",
+   "translation": "хворий",
+   "translation_alt": "якого нудить; якому набридло",
+   "example_en": "I can't go to school because I'm sick.",
+   "example_uk": "Я не можу піти до школи, бо я хворий."
+  },
+  {
+   "word": "promote",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/prəˈmoʊt/",
+   "translation": "просувати",
+   "translation_alt": "підвищувати на посаді; рекламувати; сприяти",
+   "example_en": "The company uses social media to promote its products.",
+   "example_uk": "Компанія просуває свої товари через соцмережі."
+  },
+  {
+   "word": "tear",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈter/",
+   "translation": "рвати",
+   "translation_alt": "дірка; розрив",
+   "example_en": "Be careful not to tear the paper.",
+   "example_uk": "Обережно, не порви папір."
+  },
+  {
+   "key": "tear#noun",
+   "word": "tear",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtɪr/",
+   "translation": "сльоза",
+   "translation_alt": "",
+   "example_en": "A tear ran down her cheek.",
+   "example_uk": "По її щоці скотилася сльоза."
+  },
+  {
+   "word": "enemy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈenəmi/",
+   "translation": "ворог",
+   "translation_alt": "супротивник",
+   "example_en": "The soldiers attacked the enemy at night.",
+   "example_uk": "Солдати атакували ворога вночі."
+  },
+  {
+   "word": "tool",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtuːl/",
+   "translation": "інструмент",
+   "translation_alt": "знаряддя; засіб",
+   "example_en": "My dad keeps all his tools in the garage.",
+   "example_uk": "Тато тримає всі свої інструменти в гаражі."
+  },
+  {
+   "word": "taste",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈteɪst/",
+   "translation": "смак",
+   "translation_alt": "куштувати; мати смак; уподобання",
+   "example_en": "I love the taste of fresh strawberries.",
+   "example_uk": "Обожнюю смак свіжої полуниці."
+  },
+  {
+   "word": "protection",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/prəˈtekʃən/",
+   "translation": "захист",
+   "translation_alt": "охорона",
+   "example_en": "This cream gives good protection from the sun.",
+   "example_uk": "Цей крем дає добрий захист від сонця."
+  },
+  {
+   "word": "mistake",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/mɪˈsteɪk/",
+   "translation": "помилка",
+   "translation_alt": "помилятися; плутати",
+   "example_en": "I made a mistake in my homework.",
+   "example_uk": "Я зробив помилку в домашньому завданні."
+  },
+  {
+   "word": "pack",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈpæk/",
+   "translation": "пакувати",
+   "translation_alt": "пачка; зграя; рюкзак",
+   "example_en": "I need to pack my bag tonight.",
+   "example_uk": "Мені треба спакувати сумку сьогодні ввечері."
+  },
+  {
+   "word": "combine",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kəmˈbaɪn/",
+   "translation": "поєднувати",
+   "translation_alt": "об’єднувати; змішувати",
+   "example_en": "She combines work and study.",
+   "example_uk": "Вона поєднує роботу й навчання."
+  },
+  {
+   "word": "trouble",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtrʌbəl/",
+   "translation": "неприємність",
+   "translation_alt": "проблема; клопіт; турбувати",
+   "example_en": "You'll be in trouble if you lie to her.",
+   "example_uk": "У тебе будуть неприємності, якщо збрешеш їй."
+  },
+  {
+   "word": "fat",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈfæt/",
+   "translation": "товстий",
+   "translation_alt": "жирний; жир",
+   "example_en": "My cat is too fat to jump.",
+   "example_uk": "Мій кіт надто товстий, щоб стрибати."
+  },
+  {
+   "word": "flow",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈfloʊ/",
+   "translation": "текти",
+   "translation_alt": "литися; потік",
+   "example_en": "The river flows through the city.",
+   "example_uk": "Річка тече через місто."
+  },
+  {
+   "word": "display",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈspleɪ/",
+   "translation": "показувати",
+   "translation_alt": "виставляти; демонструвати; екран",
+   "example_en": "The museum displays old coins and maps.",
+   "example_uk": "Музей показує старовинні монети й мапи."
+  },
+  {
+   "word": "wave",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈweɪv/",
+   "translation": "хвиля",
+   "translation_alt": "махати; помах",
+   "example_en": "The waves were too big for swimming.",
+   "example_uk": "Хвилі були надто великі, щоб плавати."
+  },
+  {
+   "word": "aim",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈeɪm/",
+   "translation": "мета",
+   "translation_alt": "цілитися; прагнути",
+   "example_en": "Our main aim is to help children.",
+   "example_uk": "Наша головна мета — допомагати дітям."
+  },
+  {
+   "word": "saturday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsætɚˌdeɪ/",
+   "translation": "субота",
+   "translation_alt": "",
+   "example_en": "We usually go shopping on Saturday.",
+   "example_uk": "Ми зазвичай ходимо по крамницях у суботу."
+  },
+  {
+   "word": "therefore",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈðerˌfɔːr/",
+   "translation": "тому",
+   "translation_alt": "отже; через це",
+   "example_en": "It was late, and therefore we took a taxi.",
+   "example_uk": "Було пізно, тому ми взяли таксі."
+  },
+  {
+   "word": "weather",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈweðɚ/",
+   "translation": "погода",
+   "translation_alt": "",
+   "example_en": "The weather is really nice today.",
+   "example_uk": "Сьогодні дуже гарна погода."
+  },
+  {
+   "word": "indicate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɪndəˌkeɪt/",
+   "translation": "вказувати",
+   "translation_alt": "показувати; свідчити",
+   "example_en": "The results indicate a serious problem.",
+   "example_uk": "Результати вказують на серйозну проблему."
+  },
+  {
+   "word": "foundation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/faʊnˈdeɪʃən/",
+   "translation": "основа",
+   "translation_alt": "фундамент; фонд; заснування",
+   "example_en": "Trust is the foundation of a good relationship.",
+   "example_uk": "Довіра — основа добрих стосунків."
+  },
+  {
+   "word": "lock",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈlɑːk/",
+   "translation": "замикати",
+   "translation_alt": "замок; пасмо",
+   "example_en": "Don't forget to lock the door.",
+   "example_uk": "Не забудь замкнути двері."
+  },
+  {
+   "word": "estate",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈsteɪt/",
+   "translation": "маєток",
+   "translation_alt": "майно; спадщина; нерухомість",
+   "example_en": "They live on a large estate in the country.",
+   "example_uk": "Вони живуть у великому маєтку за містом."
+  },
+  {
+   "word": "correct",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/kəˈrekt/",
+   "translation": "правильний",
+   "translation_alt": "точний; виправляти",
+   "example_en": "Is this the correct answer?",
+   "example_uk": "Це правильна відповідь?"
+  },
+  {
+   "word": "cheap",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈtʃiːp/",
+   "translation": "дешевий",
+   "translation_alt": "скупий; низькоякісний",
+   "example_en": "This shop sells cheap clothes.",
+   "example_uk": "У цій крамниці продають дешевий одяг."
+  },
+  {
+   "word": "wedding",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwedɪŋ/",
+   "translation": "весілля",
+   "translation_alt": "вінчання",
+   "example_en": "Their wedding is in June.",
+   "example_uk": "Їхнє весілля в червні."
+  },
+  {
+   "word": "volume",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈvɑːljum/",
+   "translation": "гучність",
+   "translation_alt": "обсяг; том",
+   "example_en": "Can you turn the volume down, please?",
+   "example_uk": "Можеш зменшити гучність, будь ласка?"
+  },
+  {
+   "word": "smile",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/ˈsmaɪl/",
+   "translation": "усміхатися",
+   "translation_alt": "усмішка",
+   "example_en": "She smiled when she saw her friend.",
+   "example_uk": "Вона всміхнулася, коли побачила подругу."
+  },
+  {
+   "word": "define",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈfaɪn/",
+   "translation": "визначати",
+   "translation_alt": "давати означення; окреслювати",
+   "example_en": "How do you define success?",
+   "example_uk": "Як ти визначаєш успіх?"
+  },
+  {
+   "word": "profit",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈprɑːfɪt/",
+   "translation": "прибуток",
+   "translation_alt": "вигода; отримувати прибуток",
+   "example_en": "The company made a big profit last year.",
+   "example_uk": "Торік компанія отримала великий прибуток."
+  },
+  {
+   "word": "advantage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ədˈvæntɪdʒ/",
+   "translation": "перевага",
+   "translation_alt": "користь",
+   "example_en": "One advantage of living here is the quiet.",
+   "example_uk": "Одна з переваг життя тут — тиша."
+  },
+  {
+   "word": "mouth",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmaʊθ/",
+   "translation": "рот",
+   "translation_alt": "гирло",
+   "example_en": "The dentist asked me to open my mouth.",
+   "example_uk": "Стоматолог попросив мене відкрити рот."
+  },
+  {
+   "word": "victim",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈvɪktɪm/",
+   "translation": "жертва",
+   "translation_alt": "потерпілий",
+   "example_en": "He was the victim of a robbery.",
+   "example_uk": "Він став жертвою пограбування."
+  },
+  {
+   "word": "bottom",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɑːtəm/",
+   "translation": "дно",
+   "translation_alt": "низ; нижній; сідниці",
+   "example_en": "My phone is at the bottom of my bag.",
+   "example_uk": "Мій телефон на дні сумки."
+  },
+  {
+   "word": "ban",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbæn/",
+   "translation": "забороняти",
+   "translation_alt": "заборона",
+   "example_en": "Smoking is banned in this restaurant.",
+   "example_uk": "У цьому ресторані курити заборонено."
+  },
+  {
+   "word": "app",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈæp/",
+   "translation": "застосунок",
+   "translation_alt": "додаток",
+   "example_en": "I use this app to learn English.",
+   "example_uk": "Я вивчаю англійську за допомогою цього застосунку."
+  },
+  {
+   "word": "coffee",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkɔːfi/",
+   "translation": "кава",
+   "translation_alt": "",
+   "example_en": "Would you like a cup of coffee?",
+   "example_uk": "Хочеш чашку кави?"
+  },
+  {
+   "word": "investigation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˌvestɪˈɡeɪʃən/",
+   "translation": "розслідування",
+   "translation_alt": "дослідження; обстеження",
+   "example_en": "The police started an investigation into the fire.",
+   "example_uk": "Поліція розпочала розслідування пожежі."
+  },
+  {
+   "word": "load",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈloʊd/",
+   "translation": "вантаж",
+   "translation_alt": "завантажувати; навантаження",
+   "example_en": "The truck was carrying a heavy load.",
+   "example_uk": "Вантажівка везла важкий вантаж."
+  },
+  {
+   "word": "fix",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈfɪks/",
+   "translation": "лагодити",
+   "translation_alt": "виправляти; закріплювати; готувати",
+   "example_en": "Can you help me fix my bike?",
+   "example_uk": "Допоможеш мені полагодити велосипед?"
+  }
+ ]
+}

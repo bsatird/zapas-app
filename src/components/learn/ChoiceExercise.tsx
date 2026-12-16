@@ -7,6 +7,7 @@ import { spacing } from '../../theme';
 import type { TrainingModel } from '../../training/model';
 import { AnswerOption } from '../AnswerOption';
 import { AppText } from '../AppText';
+import { PosTag } from '../PosTag';
 import { RegisterBadge } from '../RegisterBadge';
 import { WordText } from '../WordText';
 import { Question } from './Question';
@@ -47,6 +48,7 @@ export function ChoiceExercise({ model, exercise }: { model: TrainingModel; exer
             </WordText>
             {/* Only where the translation is the question: on an option it would give a hint. */}
             {english && <RegisterBadge register={exercise.word.register} />}
+            {exercise.type === 'chooseTranslation' && exercise.twin && <PosTag pos={exercise.word.pos} />}
             {exercise.type === 'chooseTranslation' && speech && <ReplayButton onPress={replay} />}
           </>
         )}

@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "applause",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈplɔːz/",
+   "translation": "оплески",
+   "translation_alt": "",
+   "example_en": "The singer left the stage to loud applause.",
+   "example_uk": "Співачка пішла зі сцени під гучні оплески."
+  },
+  {
+   "word": "bald",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈbɔːld/",
+   "translation": "лисий",
+   "translation_alt": "",
+   "example_en": "My grandfather was completely bald by the age of forty.",
+   "example_uk": "Мій дід уже в сорок років був зовсім лисий."
+  },
+  {
+   "word": "borough",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbɝːoʊ/",
+   "translation": "район міста",
+   "translation_alt": "містечко з самоврядуванням",
+   "example_en": "Brooklyn is the New York borough with the most people.",
+   "example_uk": "Бруклін — найлюдніший район міста Нью-Йорк."
+  },
+  {
+   "word": "breakthrough",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbreɪkˌθruː/",
+   "translation": "прорив",
+   "translation_alt": "",
+   "example_en": "Scientists have made a major breakthrough in cancer treatment.",
+   "example_uk": "Науковці здійснили великий прорив у лікуванні раку."
+  },
+  {
+   "word": "critique",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/krɪˈtiːk/",
+   "translation": "критичний розбір",
+   "translation_alt": "критикувати",
+   "example_en": "The professor wrote a detailed critique of my essay.",
+   "example_uk": "Професор написав докладний критичний розбір мого есе."
+  },
+  {
+   "word": "decay",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈkeɪ/",
+   "translation": "гниття",
+   "translation_alt": "занепад; карієс; гнити",
+   "example_en": "Salt protects meat from decay.",
+   "example_uk": "Сіль захищає м’ясо від гниття."
+  },
+  {
+   "word": "depress",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈpres/",
+   "translation": "пригнічувати",
+   "translation_alt": "знижувати; натискати",
+   "example_en": "These long, dark winters always depress me.",
+   "example_uk": "Ці довгі темні зими завжди мене пригнічують."
+  },
+  {
+   "word": "discourse",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdɪskɔːrs/",
+   "translation": "дискурс",
+   "translation_alt": "обговорення; розлога промова",
+   "example_en": "Social media has changed political discourse in many countries.",
+   "example_uk": "Соціальні мережі змінили політичний дискурс у багатьох країнах."
+  },
+  {
+   "word": "dominance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdɑːmənəns/",
+   "translation": "панування",
+   "translation_alt": "перевага",
+   "example_en": "New competitors ended the company's dominance of the market.",
+   "example_uk": "Нові конкуренти поклали край пануванню компанії на ринку."
+  },
+  {
+   "word": "economically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌekəˈnɑːmɪkli/",
+   "translation": "економічно",
+   "translation_alt": "ощадливо",
+   "example_en": "The north of the country is economically stronger than the south.",
+   "example_uk": "Північ країни економічно сильніша за південь."
+  },
+  {
+   "word": "gateway",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡeɪtˌweɪ/",
+   "translation": "ворота",
+   "translation_alt": "шлях до чогось; мережевий шлюз",
+   "example_en": "This small town is the gateway to the mountains.",
+   "example_uk": "Це містечко — ворота в гори."
+  },
+  {
+   "word": "humidity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/hjuˈmɪdəti/",
+   "translation": "вологість",
+   "translation_alt": "",
+   "example_en": "I can handle the heat, but not the humidity.",
+   "example_uk": "Спеку я витримую, а от вологість — ні."
+  },
+  {
+   "word": "imagery",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɪmɪdʒri/",
+   "translation": "образність",
+   "translation_alt": "зображення",
+   "example_en": "Her poems are full of imagery drawn from nature.",
+   "example_uk": "Її вірші сповнені образності, навіяної природою."
+  },
+  {
+   "word": "inherent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈhɪrənt/",
+   "translation": "властивий",
+   "translation_alt": "невід’ємний",
+   "example_en": "Some risk is inherent in every investment.",
+   "example_uk": "Певний ризик властивий будь-якій інвестиції."
+  },
+  {
+   "word": "inland",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈɪnlænd/",
+   "translation": "углиб суходолу",
+   "translation_alt": "далеко від моря; внутрішній",
+   "example_en": "The storm moved inland and quickly lost its strength.",
+   "example_uk": "Буря рушила вглиб суходолу й швидко втратила силу."
+  },
+  {
+   "word": "innocence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪnəsəns/",
+   "translation": "невинуватість",
+   "translation_alt": "невинність; наївність",
+   "example_en": "New evidence finally proved the prisoner's innocence.",
+   "example_uk": "Нові докази нарешті підтвердили невинуватість в’язня."
+  },
+  {
+   "word": "ivy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaɪvi/",
+   "translation": "плющ",
+   "translation_alt": "",
+   "example_en": "Green ivy covered the walls of the college library.",
+   "example_uk": "Стіни бібліотеки коледжу вкривав зелений плющ."
+  },
+  {
+   "word": "justification",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌdʒʌstəfəˈkeɪʃən/",
+   "translation": "виправдання",
+   "translation_alt": "обґрунтування",
+   "example_en": "There is no justification for hitting a child.",
+   "example_uk": "Побиттю дитини немає жодного виправдання."
+  },
+  {
+   "word": "livestock",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlaɪvˌstɑːk/",
+   "translation": "худоба",
+   "translation_alt": "",
+   "example_en": "The family keeps livestock and grows vegetables.",
+   "example_uk": "Родина тримає худобу й вирощує овочі."
+  },
+  {
+   "word": "mosquito",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/məˈskiːtoʊ/",
+   "translation": "комар",
+   "translation_alt": "",
+   "example_en": "A mosquito bit me on the leg last night.",
+   "example_uk": "Уночі комар укусив мене за ногу."
+  },
+  {
+   "word": "naughty",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈnɔːti/",
+   "translation": "неслухняний",
+   "translation_alt": "непристойний",
+   "example_en": "The naughty boy hid his sister's shoes.",
+   "example_uk": "Неслухняний хлопчик сховав сестрині черевики."
+  },
+  {
+   "word": "obey",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/oʊˈbeɪ/",
+   "translation": "слухатися",
+   "translation_alt": "виконувати (наказ); дотримуватися (закону)",
+   "example_en": "Our dog obeys my dad but ignores everyone else.",
+   "example_uk": "Наш собака слухається тата, а на решту не зважає."
+  },
+  {
+   "word": "organizational",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɔːrɡənəˈzeɪʃənəl/",
+   "translation": "організаційний",
+   "translation_alt": "",
+   "example_en": "Planning a wedding takes strong organizational skills.",
+   "example_uk": "Щоб спланувати весілля, потрібні неабиякі організаційні здібності."
+  },
+  {
+   "word": "outright",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈaʊtraɪt/",
+   "translation": "відвертий",
+   "translation_alt": "цілковитий; беззаперечний",
+   "example_en": "What he told the police was an outright lie.",
+   "example_uk": "Те, що він розповів поліції, було відвертою брехнею."
+  },
+  {
+   "word": "overly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈoʊvɚli/",
+   "translation": "надміру",
+   "translation_alt": "",
+   "example_en": "Critics found the film long and overly sentimental.",
+   "example_uk": "Критики вважали фільм довгим і надміру сентиментальним."
+  }
+ ]
+}

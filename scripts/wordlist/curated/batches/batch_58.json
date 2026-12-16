@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "borrow",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈbɑːroʊ/",
+   "translation": "позичати",
+   "translation_alt": "запозичувати",
+   "example_en": "I borrowed some money from my sister.",
+   "example_uk": "Я позичив трохи грошей у сестри."
+  },
+  {
+   "word": "liability",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌlaɪəˈbɪləti/",
+   "translation": "відповідальність",
+   "translation_alt": "зобов’язання; тягар",
+   "example_en": "The company accepted full liability for the accident.",
+   "example_uk": "Компанія взяла на себе повну відповідальність за аварію."
+  },
+  {
+   "word": "dam",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdæm/",
+   "translation": "гребля",
+   "translation_alt": "загачувати",
+   "example_en": "They built a huge dam across the river.",
+   "example_uk": "Через річку збудували величезну греблю."
+  },
+  {
+   "word": "notion",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈnoʊʃən/",
+   "translation": "уявлення",
+   "translation_alt": "поняття; ідея",
+   "example_en": "He has a strange notion of what friendship means.",
+   "example_uk": "У нього дивне уявлення про те, що таке дружба."
+  },
+  {
+   "word": "span",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈspæn/",
+   "translation": "проміжок часу",
+   "translation_alt": "проліт; розмах; охоплювати",
+   "example_en": "She wrote five novels in a span of three years.",
+   "example_uk": "Вона написала п’ять романів за проміжок часу у три роки."
+  },
+  {
+   "word": "thrill",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈθrɪl/",
+   "translation": "захват",
+   "translation_alt": "трепет; захоплювати",
+   "example_en": "She felt a thrill as the plane took off.",
+   "example_uk": "Вона відчула захват, коли літак злетів."
+  },
+  {
+   "word": "rumor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈruːmɚ/",
+   "translation": "чутка",
+   "translation_alt": "плітка",
+   "example_en": "I heard a rumor that the school might close.",
+   "example_uk": "Я почув чутку, що школу можуть закрити."
+  },
+  {
+   "word": "slice",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈslaɪs/",
+   "translation": "скибка",
+   "translation_alt": "частка; нарізати",
+   "example_en": "I had a slice of bread with cheese.",
+   "example_uk": "Я з’їв скибку хліба із сиром."
+  },
+  {
+   "word": "doll",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdɑːl/",
+   "translation": "лялька",
+   "translation_alt": "",
+   "example_en": "The little girl is playing with her doll.",
+   "example_uk": "Дівчинка грається зі своєю лялькою."
+  },
+  {
+   "word": "exploit",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪkˈsplɔɪt/",
+   "translation": "експлуатувати",
+   "translation_alt": "використовувати; зловживати",
+   "example_en": "Some companies exploit workers who have no other choice.",
+   "example_uk": "Деякі компанії експлуатують працівників, які не мають іншого вибору."
+  },
+  {
+   "word": "ceiling",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsiːlɪŋ/",
+   "translation": "стеля",
+   "translation_alt": "верхня межа",
+   "example_en": "He is so tall that he can touch the ceiling.",
+   "example_uk": "Він такий високий, що дістає до стелі."
+  },
+  {
+   "word": "prediction",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/prɪˈdɪkʃən/",
+   "translation": "прогноз",
+   "translation_alt": "передбачення",
+   "example_en": "His prediction about the election was completely wrong.",
+   "example_uk": "Його прогноз щодо виборів виявився зовсім хибним."
+  },
+  {
+   "word": "reign",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪn/",
+   "translation": "правління",
+   "translation_alt": "царювати; панувати",
+   "example_en": "The country grew rich during the queen’s long reign.",
+   "example_uk": "За довгого правління королеви країна розбагатіла."
+  },
+  {
+   "word": "considerable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kənˈsɪdɚəbəl/",
+   "translation": "значний",
+   "translation_alt": "",
+   "example_en": "Learning to play the violin takes considerable effort.",
+   "example_uk": "Щоб навчитися грати на скрипці, потрібні значні зусилля."
+  },
+  {
+   "word": "conventional",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kənˈvenʃənəl/",
+   "translation": "традиційний",
+   "translation_alt": "загальноприйнятий; звичайний",
+   "example_en": "Some patients do not trust conventional medicine.",
+   "example_uk": "Деякі пацієнти не довіряють традиційній медицині."
+  },
+  {
+   "word": "deploy",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈplɔɪ/",
+   "translation": "розгортати",
+   "translation_alt": "застосовувати",
+   "example_en": "The government deployed more troops along the border.",
+   "example_uk": "Уряд розгорнув додаткові війська вздовж кордону."
+  },
+  {
+   "word": "guideline",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡaɪdˌlaɪn/",
+   "translation": "настанова",
+   "translation_alt": "рекомендація; орієнтир",
+   "example_en": "All workers must follow the new safety guidelines.",
+   "example_uk": "Усі працівники мають дотримуватися нових настанов із безпеки."
+  },
+  {
+   "word": "lonely",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈloʊnli/",
+   "translation": "самотній",
+   "translation_alt": "відлюдний",
+   "example_en": "He felt lonely in the big city.",
+   "example_uk": "У великому місті він почувався самотнім."
+  },
+  {
+   "word": "mercy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɝːsi/",
+   "translation": "милосердя",
+   "translation_alt": "пощада; милість",
+   "example_en": "The soldiers showed no mercy to their prisoners.",
+   "example_uk": "Солдати не виявили до полонених жодного милосердя."
+  },
+  {
+   "word": "nevertheless",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌnevɚðəˈles/",
+   "translation": "все-таки",
+   "translation_alt": "однак; попри це",
+   "example_en": "She was sick; nevertheless, she came to work.",
+   "example_uk": "Вона була хвора, але все-таки прийшла на роботу."
+  },
+  {
+   "word": "outer",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈaʊtɚ/",
+   "translation": "зовнішній",
+   "translation_alt": "віддалений від центру",
+   "example_en": "The outer walls of the castle are very thick.",
+   "example_uk": "Зовнішні стіни замку дуже товсті."
+  },
+  {
+   "word": "oxygen",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɑːksɪdʒən/",
+   "translation": "кисень",
+   "translation_alt": "",
+   "example_en": "People cannot live without oxygen.",
+   "example_uk": "Люди не можуть жити без кисню."
+  },
+  {
+   "word": "rude",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈruːd/",
+   "translation": "грубий",
+   "translation_alt": "нечемний; непристойний",
+   "example_en": "The waiter was very rude to us.",
+   "example_uk": "Офіціант був дуже грубий із нами."
+  },
+  {
+   "word": "seventh",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈsevənθ/",
+   "translation": "сьомий",
+   "translation_alt": "сьома частина",
+   "example_en": "Their seventh child is a girl.",
+   "example_uk": "Їхня сьома дитина — дівчинка."
+  },
+  {
+   "word": "tribute",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtrɪbjuːt/",
+   "translation": "данина пошани",
+   "translation_alt": "данина",
+   "example_en": "The concert was a tribute to the victims of the war.",
+   "example_uk": "Концерт був даниною пошани жертвам війни."
+  },
+  {
+   "word": "prohibit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/proʊˈhɪbɪt/",
+   "translation": "забороняти",
+   "translation_alt": "",
+   "example_en": "The law prohibits smoking in public buildings.",
+   "example_uk": "Закон забороняє курити в громадських будівлях."
+  },
+  {
+   "word": "melt",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈmelt/",
+   "translation": "танути",
+   "translation_alt": "розтоплювати; плавити",
+   "example_en": "The snow melts quickly in the spring sun.",
+   "example_uk": "Сніг швидко тане на весняному сонці."
+  },
+  {
+   "word": "dancer",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdænsɚ/",
+   "translation": "танцівник",
+   "translation_alt": "танцівниця",
+   "example_en": "Every dancer wore a white costume.",
+   "example_uk": "Кожен танцівник був у білому костюмі."
+  },
+  {
+   "word": "entrepreneur",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌɑːntrəprəˈnɝː/",
+   "translation": "підприємець",
+   "translation_alt": "підприємиця",
+   "example_en": "The young entrepreneur opened his first store at twenty.",
+   "example_uk": "Молодий підприємець відкрив свою першу крамницю у двадцять років."
+  },
+  {
+   "word": "deem",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈdiːm/",
+   "translation": "вважати",
+   "translation_alt": "",
+   "example_en": "The doctors deemed the operation too risky.",
+   "example_uk": "Лікарі вважали операцію надто ризикованою."
+  },
+  {
+   "word": "rod",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrɑːd/",
+   "translation": "стрижень",
+   "translation_alt": "вудка; різка",
+   "example_en": "The wall is strengthened with long steel rods.",
+   "example_uk": "Стіну укріплено довгими сталевими стрижнями."
+  },
+  {
+   "word": "initiate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪˈnɪʃiˌeɪt/",
+   "translation": "розпочинати",
+   "translation_alt": "ініціювати; посвячувати",
+   "example_en": "The company initiated legal action against its former director.",
+   "example_uk": "Компанія розпочала судовий процес проти колишнього директора."
+  },
+  {
+   "word": "induce",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈduːs/",
+   "translation": "спричиняти",
+   "translation_alt": "спонукати",
+   "example_en": "This medicine can induce deep sleep in some patients.",
+   "example_uk": "У деяких пацієнтів ці ліки можуть спричиняти глибокий сон."
+  },
+  {
+   "word": "terrify",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈterəˌfaɪ/",
+   "translation": "жахати",
+   "translation_alt": "",
+   "example_en": "Big spiders terrify my older brother.",
+   "example_uk": "Великі павуки жахають мого старшого брата."
+  },
+  {
+   "word": "interpret",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈtɝːprɪt/",
+   "translation": "тлумачити",
+   "translation_alt": "перекладати усно",
+   "example_en": "People interpret this poem in many different ways.",
+   "example_uk": "Люди тлумачать цей вірш по-різному."
+  },
+  {
+   "word": "specify",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈspesəˌfaɪ/",
+   "translation": "зазначати",
+   "translation_alt": "уточнювати; визначати",
+   "example_en": "Please specify the size and color you need.",
+   "example_uk": "Зазначте, будь ласка, потрібний розмір і колір."
+  },
+  {
+   "word": "whip",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɪp/",
+   "translation": "батіг",
+   "translation_alt": "шмагати; збивати",
+   "example_en": "The driver cracked his whip, and the horses ran.",
+   "example_uk": "Візник ляснув батогом, і коні побігли."
+  },
+  {
+   "word": "cartoon",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/kɑːrˈtuːn/",
+   "translation": "мультфільм",
+   "translation_alt": "карикатура",
+   "example_en": "The children watch cartoons every morning.",
+   "example_uk": "Діти щоранку дивляться мультфільми."
+  },
+  {
+   "word": "freeze",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈfriːz/",
+   "translation": "замерзати",
+   "translation_alt": "заморожувати; завмирати",
+   "example_en": "This lake usually freezes in January.",
+   "example_uk": "Це озеро зазвичай замерзає в січні."
+  },
+  {
+   "word": "carpet",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɑːrpɪt/",
+   "translation": "килим",
+   "translation_alt": "килимове покриття",
+   "example_en": "The old carpet was full of dust.",
+   "example_uk": "Старий килим був повний пилу."
+  },
+  {
+   "word": "enhance",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈhæns/",
+   "translation": "поліпшувати",
+   "translation_alt": "посилювати; підвищувати",
+   "example_en": "Fresh herbs enhance the flavor of this soup.",
+   "example_uk": "Свіжа зелень поліпшує смак цього супу."
+  },
+  {
+   "word": "accuracy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈækjɚəsi/",
+   "translation": "точність",
+   "translation_alt": "влучність",
+   "example_en": "Scientists checked the accuracy of the test results.",
+   "example_uk": "Науковці перевірили точність результатів тесту."
+  },
+  {
+   "word": "artificial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɑːrtɪˈfɪʃəl/",
+   "translation": "штучний",
+   "translation_alt": "удаваний",
+   "example_en": "The flowers on the table are artificial.",
+   "example_uk": "Квіти на столі штучні."
+  },
+  {
+   "word": "beneath",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/bɪˈniːθ/",
+   "translation": "під",
+   "translation_alt": "нижче",
+   "example_en": "The treasure was buried beneath an old oak tree.",
+   "example_uk": "Скарб був закопаний під старим дубом."
+  },
+  {
+   "word": "consistently",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/kənˈsɪstəntli/",
+   "translation": "стабільно",
+   "translation_alt": "послідовно",
+   "example_en": "She consistently gets high grades in math.",
+   "example_uk": "Вона стабільно отримує високі оцінки з математики."
+  },
+  {
+   "word": "copyright",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːpiˌraɪt/",
+   "translation": "авторське право",
+   "translation_alt": "",
+   "example_en": "Who owns the copyright to this song?",
+   "example_uk": "Кому належить авторське право на цю пісню?"
+  },
+  {
+   "word": "dirt",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdɝːt/",
+   "translation": "бруд",
+   "translation_alt": "земля; компромат (розм.)",
+   "example_en": "Wash the dirt off your hands.",
+   "example_uk": "Змий бруд із рук."
+  },
+  {
+   "word": "diverse",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/daɪˈvɝːs/",
+   "translation": "різноманітний",
+   "translation_alt": "",
+   "example_en": "The museum has a diverse collection of modern art.",
+   "example_uk": "Музей має різноманітну колекцію сучасного мистецтва."
+  },
+  {
+   "word": "divine",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈvaɪn/",
+   "translation": "божественний",
+   "translation_alt": "чудовий",
+   "example_en": "Ancient kings often claimed to have divine power.",
+   "example_uk": "Давні царі часто стверджували, що мають божественну силу."
+  },
+  {
+   "word": "exclusively",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪkˈskluːsɪvli/",
+   "translation": "винятково",
+   "translation_alt": "ексклюзивно",
+   "example_en": "This parking lot is exclusively for hotel guests.",
+   "example_uk": "Ця парковка призначена винятково для гостей готелю."
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "screw",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈskruː/",
+   "translation": "прикручувати",
+   "translation_alt": "закручувати; гвинт; трахати (вульг.)",
+   "example_en": "He screwed the shelf to the wall.",
+   "example_uk": "Він прикрутив полицю до стіни."
+  },
+  {
+   "word": "leak",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈliːk/",
+   "translation": "протікати",
+   "translation_alt": "витікати; витік",
+   "example_en": "The roof leaks every time it rains.",
+   "example_uk": "Дах протікає щоразу, коли йде дощ."
+  },
+  {
+   "word": "objective",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əbˈdʒektɪv/",
+   "translation": "мета",
+   "translation_alt": "ціль; об’єктивний",
+   "example_en": "Our main objective is to finish the project on time.",
+   "example_uk": "Наша головна мета — вчасно завершити проєкт."
+  },
+  {
+   "word": "preserve",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/prɪˈzɝːv/",
+   "translation": "зберігати",
+   "translation_alt": "консервувати; охороняти; заповідник",
+   "example_en": "The town works hard to preserve its old buildings.",
+   "example_uk": "Місто докладає чимало зусиль, щоб зберегти свої старі будинки."
+  },
+  {
+   "word": "arrangement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈreɪndʒmənt/",
+   "translation": "домовленість",
+   "translation_alt": "розташування; аранжування; підготовка",
+   "example_en": "We have an arrangement to share the car.",
+   "example_uk": "У нас є домовленість користуватися машиною по черзі."
+  },
+  {
+   "word": "advertising",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈædvɚˌtaɪzɪŋ/",
+   "translation": "реклама",
+   "translation_alt": "рекламна справа",
+   "example_en": "The company spends a lot of money on advertising.",
+   "example_uk": "Компанія витрачає багато грошей на рекламу."
+  },
+  {
+   "word": "constant",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkɑːnstənt/",
+   "translation": "постійний",
+   "translation_alt": "незмінний; константа",
+   "example_en": "The baby needs constant attention.",
+   "example_uk": "Немовля потребує постійної уваги."
+  },
+  {
+   "word": "exciting",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ɪkˈsaɪtɪŋ/",
+   "translation": "захопливий",
+   "translation_alt": "хвилювальний; цікавий",
+   "example_en": "The football match was really exciting.",
+   "example_uk": "Футбольний матч був справді захопливим."
+  },
+  {
+   "word": "expansion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈspænʃən/",
+   "translation": "розширення",
+   "translation_alt": "експансія; зростання",
+   "example_en": "The company announced a major expansion into Europe.",
+   "example_uk": "Компанія оголосила про масштабне розширення діяльності в Європі."
+  },
+  {
+   "word": "heavily",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈhevɪli/",
+   "translation": "сильно",
+   "translation_alt": "важко; значною мірою; рясно",
+   "example_en": "It rained heavily all night.",
+   "example_uk": "Усю ніч сильно дощило."
+  },
+  {
+   "word": "significantly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/sɪɡˈnɪfɪkəntli/",
+   "translation": "значно",
+   "translation_alt": "суттєво; багатозначно",
+   "example_en": "Prices have risen significantly this year.",
+   "example_uk": "Цього року ціни значно зросли."
+  },
+  {
+   "word": "wet",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈwet/",
+   "translation": "мокрий",
+   "translation_alt": "вологий; дощовий; мочити",
+   "example_en": "My shoes are wet from the rain.",
+   "example_uk": "Моє взуття мокре від дощу."
+  },
+  {
+   "word": "widely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈwaɪdli/",
+   "translation": "широко",
+   "translation_alt": "повсюдно; значною мірою",
+   "example_en": "This medicine is widely used in hospitals.",
+   "example_uk": "Ці ліки широко застосовують у лікарнях."
+  },
+  {
+   "word": "worldwide",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌwɝːldˈwaɪd/",
+   "translation": "по всьому світу",
+   "translation_alt": "всесвітній; світовий",
+   "example_en": "The song quickly became famous worldwide.",
+   "example_uk": "Пісня швидко стала відомою по всьому світу."
+  },
+  {
+   "word": "bush",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʊʃ/",
+   "translation": "кущ",
+   "translation_alt": "чагарник; хащі",
+   "example_en": "A small bird was hiding in the bush.",
+   "example_uk": "Маленька пташка ховалася в кущі."
+  },
+  {
+   "word": "trigger",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtrɪɡɚ/",
+   "translation": "спричиняти",
+   "translation_alt": "викликати; запускати; спусковий гачок",
+   "example_en": "Stress can trigger a bad headache.",
+   "example_uk": "Стрес може спричинити сильний головний біль."
+  },
+  {
+   "word": "plain",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpleɪn/",
+   "translation": "простий",
+   "translation_alt": "звичайний; однотонний; рівнина",
+   "example_en": "She wore a plain white shirt.",
+   "example_uk": "Вона була в простій білій сорочці."
+  },
+  {
+   "word": "cousin",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkʌzən/",
+   "translation": "двоюрідний брат",
+   "translation_alt": "двоюрідна сестра; кузен",
+   "example_en": "My cousin lives in another city.",
+   "example_uk": "Мій двоюрідний брат живе в іншому місті."
+  },
+  {
+   "word": "boost",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbuːst/",
+   "translation": "підвищувати",
+   "translation_alt": "посилювати; стимулювати; поштовх",
+   "example_en": "The new ad boosted sales by ten percent.",
+   "example_uk": "Нова реклама підвищила продажі на десять відсотків."
+  },
+  {
+   "word": "warrior",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɔːriɚ/",
+   "translation": "воїн",
+   "translation_alt": "боєць",
+   "example_en": "The old warrior told stories about his battles.",
+   "example_uk": "Старий воїн розповідав про свої битви."
+  },
+  {
+   "word": "achievement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈtʃiːvmənt/",
+   "translation": "досягнення",
+   "translation_alt": "здобуток; успіх",
+   "example_en": "Winning the prize was a great achievement for her.",
+   "example_uk": "Перемога в конкурсі стала для неї великим досягненням."
+  },
+  {
+   "word": "vessel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvesəl/",
+   "translation": "судно",
+   "translation_alt": "посудина; судина",
+   "example_en": "The vessel left the port early in the morning.",
+   "example_uk": "Судно вийшло з порту рано-вранці."
+  },
+  {
+   "word": "employer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪmˈplɔɪɚ/",
+   "translation": "роботодавець",
+   "translation_alt": "наймач",
+   "example_en": "My employer pays for my English lessons.",
+   "example_uk": "Мій роботодавець оплачує мої уроки англійської."
+  },
+  {
+   "word": "sin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɪn/",
+   "translation": "гріх",
+   "translation_alt": "грішити",
+   "example_en": "He believes that lying is a sin.",
+   "example_uk": "Він вважає, що брехати — гріх."
+  },
+  {
+   "word": "suggestion",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/səɡˈdʒestʃən/",
+   "translation": "пропозиція",
+   "translation_alt": "порада; натяк",
+   "example_en": "Do you have any suggestions for the party?",
+   "example_uk": "Маєш якісь пропозиції щодо вечірки?"
+  },
+  {
+   "word": "intention",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪnˈtenʃən/",
+   "translation": "намір",
+   "translation_alt": "задум; мета",
+   "example_en": "I had no intention of hurting you.",
+   "example_uk": "Я не мав наміру тебе образити."
+  },
+  {
+   "word": "disorder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪsˈɔːrdɚ/",
+   "translation": "розлад",
+   "translation_alt": "безлад; заворушення; порушення",
+   "example_en": "She suffers from a sleep disorder.",
+   "example_uk": "Вона страждає на розлад сну."
+  },
+  {
+   "word": "cheer",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈtʃɪr/",
+   "translation": "радісно вигукувати",
+   "translation_alt": "підбадьорювати; вболівати; радість",
+   "example_en": "The crowd cheered when the team scored.",
+   "example_uk": "Натовп радісно закричав, коли команда забила гол."
+  },
+  {
+   "word": "flood",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈflʌd/",
+   "translation": "повінь",
+   "translation_alt": "потоп; наплив; затоплювати",
+   "example_en": "The flood destroyed many homes in the village.",
+   "example_uk": "Повінь зруйнувала багато будинків у селі."
+  },
+  {
+   "word": "bedroom",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbedruːm/",
+   "translation": "спальня",
+   "translation_alt": "",
+   "example_en": "My bedroom is next to the bathroom.",
+   "example_uk": "Моя спальня поруч із ванною кімнатою."
+  },
+  {
+   "word": "enterprise",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈentɚˌpraɪz/",
+   "translation": "підприємство",
+   "translation_alt": "ініціатива; заповзятливість; починання",
+   "example_en": "She runs a small family enterprise.",
+   "example_uk": "Вона керує невеликим сімейним підприємством."
+  },
+  {
+   "word": "interaction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌɪntɚˈækʃən/",
+   "translation": "взаємодія",
+   "translation_alt": "спілкування",
+   "example_en": "Children learn through interaction with other people.",
+   "example_uk": "Діти вчаться через взаємодію з іншими людьми."
+  },
+  {
+   "word": "sand",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsænd/",
+   "translation": "пісок",
+   "translation_alt": "шліфувати",
+   "example_en": "The children played in the sand all day.",
+   "example_uk": "Діти цілий день гралися в піску."
+  },
+  {
+   "word": "anniversary",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌænəˈvɝːsəri/",
+   "translation": "річниця",
+   "translation_alt": "ювілей",
+   "example_en": "Tomorrow is my parents' wedding anniversary.",
+   "example_uk": "Завтра в моїх батьків річниця весілля."
+  },
+  {
+   "word": "attractive",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/əˈtræktɪv/",
+   "translation": "привабливий",
+   "translation_alt": "вродливий; вигідний",
+   "example_en": "She has a very attractive smile.",
+   "example_uk": "У неї дуже приваблива усмішка."
+  },
+  {
+   "word": "closely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈkloʊsli/",
+   "translation": "тісно",
+   "translation_alt": "уважно; ретельно; близько",
+   "example_en": "We work closely with local schools.",
+   "example_uk": "Ми тісно співпрацюємо з місцевими школами."
+  },
+  {
+   "word": "constantly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈkɑːnstəntli/",
+   "translation": "постійно",
+   "translation_alt": "безперервно; весь час",
+   "example_en": "My little brother constantly asks questions.",
+   "example_uk": "Мій молодший брат постійно ставить запитання."
+  },
+  {
+   "word": "hardly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈhɑːrdli/",
+   "translation": "ледве",
+   "translation_alt": "навряд чи; майже не",
+   "example_en": "I could hardly hear what she said.",
+   "example_uk": "Я ледве чув, що вона сказала."
+  },
+  {
+   "word": "officially",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/əˈfɪʃəli/",
+   "translation": "офіційно",
+   "translation_alt": "",
+   "example_en": "The new bridge will officially open next week.",
+   "example_uk": "Новий міст офіційно відкриють наступного тижня."
+  },
+  {
+   "word": "raw",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrɔː/",
+   "translation": "сирий",
+   "translation_alt": "необроблений; недосвідчений",
+   "example_en": "You should never eat raw chicken.",
+   "example_uk": "Ніколи не можна їсти сиру курятину."
+  },
+  {
+   "word": "retirement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈtaɪɚmənt/",
+   "translation": "вихід на пенсію",
+   "translation_alt": "пенсія; відставка",
+   "example_en": "My grandfather took up gardening after his retirement.",
+   "example_uk": "Після виходу на пенсію дідусь захопився садівництвом."
+  },
+  {
+   "word": "secondary",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsekənˌderi/",
+   "translation": "другорядний",
+   "translation_alt": "вторинний; побічний",
+   "example_en": "Price is a secondary concern for us.",
+   "example_uk": "Ціна для нас — другорядне питання."
+  },
+  {
+   "word": "solar",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsoʊlɚ/",
+   "translation": "сонячний",
+   "translation_alt": "",
+   "example_en": "We put solar panels on our roof.",
+   "example_uk": "Ми встановили сонячні панелі на даху."
+  },
+  {
+   "word": "somehow",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsʌmˌhaʊ/",
+   "translation": "якось",
+   "translation_alt": "так чи інакше; чомусь",
+   "example_en": "Somehow we managed to finish on time.",
+   "example_uk": "Якось ми встигли закінчити вчасно."
+  },
+  {
+   "word": "ultimate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈʌltəmət/",
+   "translation": "кінцевий",
+   "translation_alt": "остаточний; найвищий; найкращий",
+   "example_en": "Our ultimate goal is to win the championship.",
+   "example_uk": "Наша кінцева мета — виграти чемпіонат."
+  },
+  {
+   "word": "unknown",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈnoʊn/",
+   "translation": "невідомий",
+   "translation_alt": "незнайомий",
+   "example_en": "The cause of the fire is still unknown.",
+   "example_uk": "Причина пожежі досі невідома."
+  },
+  {
+   "word": "eliminate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪˈlɪməˌneɪt/",
+   "translation": "усувати",
+   "translation_alt": "ліквідувати; виключати; вибивати",
+   "example_en": "We must eliminate all errors before printing.",
+   "example_uk": "Ми мусимо усунути всі помилки перед друком."
+  },
+  {
+   "word": "decrease",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈkriːs/",
+   "translation": "зменшуватися",
+   "translation_alt": "знижуватися; зменшувати",
+   "example_en": "The number of visitors decreased last year.",
+   "example_uk": "Торік кількість відвідувачів зменшилася."
+  },
+  {
+   "key": "decrease#noun",
+   "word": "decrease",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdiːkriːs/",
+   "translation": "зменшення",
+   "translation_alt": "зниження; спад",
+   "example_en": "There was a sharp decrease in sales.",
+   "example_uk": "Спостерігалося різке зменшення продажів."
+  },
+  {
+   "word": "math",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmæθ/",
+   "translation": "математика",
+   "translation_alt": "",
+   "example_en": "Math is my favorite subject at school.",
+   "example_uk": "Математика — мій улюблений предмет у школі."
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "salute",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/səˈluːt/",
+   "translation": "віддавати честь",
+   "translation_alt": "вітати; салют",
+   "example_en": "The soldiers saluted the flag every morning.",
+   "example_uk": "Солдати щоранку віддавали честь прапору."
+  },
+  {
+   "word": "scum",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈskʌm/",
+   "translation": "покидьок (груб.)",
+   "translation_alt": "накип; піна",
+   "example_en": "Those scum stole money from old people.",
+   "example_uk": "Ці покидьки крали гроші в старих людей."
+  },
+  {
+   "word": "severity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səˈverəti/",
+   "translation": "тяжкість",
+   "translation_alt": "суворість; серйозність",
+   "example_en": "Fines depend on the severity of the offense.",
+   "example_uk": "Розмір штрафу залежить від тяжкості порушення."
+  },
+  {
+   "word": "shady",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈʃeɪdi/",
+   "translation": "підозрілий (розм.)",
+   "translation_alt": "тінистий",
+   "example_en": "He made money through some shady deals.",
+   "example_uk": "Він заробляв гроші на якихось підозрілих угодах."
+  },
+  {
+   "word": "slack",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈslæk/",
+   "translation": "ослаблений",
+   "translation_alt": "млявий; недбалий; слабина",
+   "example_en": "The tent ropes were slack after the rain.",
+   "example_uk": "Після дощу мотузки намету були ослаблені."
+  },
+  {
+   "word": "slick",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈslɪk/",
+   "translation": "слизький",
+   "translation_alt": "спритний; вправний; гладкий",
+   "example_en": "The road was slick with rain.",
+   "example_uk": "Дорога була слизька від дощу."
+  },
+  {
+   "word": "stove",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈstoʊv/",
+   "translation": "плита",
+   "translation_alt": "піч",
+   "example_en": "Don't leave the stove on when you go out.",
+   "example_uk": "Не залишай плиту ввімкненою, коли виходиш."
+  },
+  {
+   "word": "tract",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtrækt/",
+   "translation": "ділянка",
+   "translation_alt": "тракт; брошура",
+   "example_en": "They bought a large tract of land near the river.",
+   "example_uk": "Вони купили велику ділянку землі біля річки."
+  },
+  {
+   "word": "unexpectedly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌʌnɪkˈspektɪdli/",
+   "translation": "несподівано",
+   "translation_alt": "раптово",
+   "example_en": "My uncle arrived unexpectedly on Sunday morning.",
+   "example_uk": "Мій дядько несподівано приїхав у неділю вранці."
+  },
+  {
+   "word": "upward",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈʌpwɚd/",
+   "translation": "вгору",
+   "translation_alt": "висхідний",
+   "example_en": "The balloon floated upward into the sky.",
+   "example_uk": "Повітряна кулька полетіла вгору, у небо."
+  },
+  {
+   "word": "volcanic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/vɑːlˈkænɪk/",
+   "translation": "вулканічний",
+   "translation_alt": "",
+   "example_en": "The island is made of volcanic rock.",
+   "example_uk": "Острів складається з вулканічних порід."
+  },
+  {
+   "word": "wildly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈwaɪldli/",
+   "translation": "шалено",
+   "translation_alt": "дико; несамовито; вкрай",
+   "example_en": "The dog barked wildly at the mail carrier.",
+   "example_uk": "Пес шалено гавкав на листоношу."
+  },
+  {
+   "word": "breeder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbriːdɚ/",
+   "translation": "заводчик",
+   "translation_alt": "селекціонер",
+   "example_en": "We bought our puppy from a local dog breeder.",
+   "example_uk": "Ми купили цуценя в місцевого заводчика собак."
+  },
+  {
+   "word": "revolve",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈvɑːlv/",
+   "translation": "обертатися",
+   "translation_alt": "зосереджуватися",
+   "example_en": "The Earth revolves around the Sun.",
+   "example_uk": "Земля обертається навколо Сонця."
+  },
+  {
+   "word": "moan",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmoʊn/",
+   "translation": "стогнати",
+   "translation_alt": "нарікати; стогін",
+   "example_en": "The injured man moaned in pain.",
+   "example_uk": "Поранений чоловік стогнав від болю."
+  },
+  {
+   "word": "robber",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrɑːbɚ/",
+   "translation": "грабіжник",
+   "translation_alt": "розбійник",
+   "example_en": "The police caught the bank robber yesterday.",
+   "example_uk": "Учора поліція спіймала грабіжника банку."
+  },
+  {
+   "word": "akin",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/əˈkɪn/",
+   "translation": "схожий",
+   "translation_alt": "споріднений",
+   "example_en": "His feeling was akin to fear.",
+   "example_uk": "Його почуття було схоже на страх."
+  },
+  {
+   "word": "apprentice",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈprentɪs/",
+   "translation": "учень",
+   "translation_alt": "підмайстер; стажист",
+   "example_en": "He worked as an apprentice to a carpenter.",
+   "example_uk": "Він працював учнем у теслі."
+  },
+  {
+   "word": "baseline",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbeɪslaɪn/",
+   "translation": "вихідний рівень",
+   "translation_alt": "базова лінія; задня лінія",
+   "example_en": "We measured each patient's blood pressure as a baseline.",
+   "example_uk": "Ми виміряли тиск кожного пацієнта, щоб мати вихідний рівень."
+  },
+  {
+   "word": "beware",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/bɪˈwer/",
+   "translation": "остерігатися",
+   "translation_alt": "",
+   "example_en": "Beware of the dog in the yard.",
+   "example_uk": "Остерігайтеся собаки у дворі."
+  },
+  {
+   "word": "captive",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkæptɪv/",
+   "translation": "полонений",
+   "translation_alt": "невільний",
+   "example_en": "The captives were released after three months.",
+   "example_uk": "Полонених звільнили через три місяці."
+  },
+  {
+   "word": "cinnamon",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsɪnəmən/",
+   "translation": "кориця",
+   "translation_alt": "",
+   "example_en": "Sprinkle cinnamon on top of the apple pie.",
+   "example_uk": "Посипте яблучний пиріг зверху корицею."
+  },
+  {
+   "word": "compulsory",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kəmˈpʌlsɚi/",
+   "translation": "обов’язковий",
+   "translation_alt": "примусовий",
+   "example_en": "Military service is compulsory in many countries.",
+   "example_uk": "У багатьох країнах військова служба обов’язкова."
+  },
+  {
+   "word": "confederate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈfedɚət/",
+   "translation": "спільник",
+   "translation_alt": "конфедерат; конфедеративний",
+   "example_en": "The thief and his confederate were arrested at the station.",
+   "example_uk": "Злодія та його спільника заарештували на вокзалі."
+  },
+  {
+   "word": "contaminate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈtæmɪneɪt/",
+   "translation": "забруднювати",
+   "translation_alt": "заражати",
+   "example_en": "Chemicals from the factory contaminated the river.",
+   "example_uk": "Хімікати з фабрики забруднили річку."
+  }
+ ]
+}

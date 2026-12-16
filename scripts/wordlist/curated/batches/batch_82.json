@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "neat",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈniːt/",
+   "translation": "охайний",
+   "translation_alt": "класний (розм.); нерозбавлений",
+   "example_en": "His handwriting is so neat that anyone can read it.",
+   "example_uk": "У нього такий охайний почерк, що його прочитає будь-хто."
+  },
+  {
+   "word": "quarterly",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkwɔːrtɚli/",
+   "translation": "квартальний",
+   "translation_alt": "щокварталу",
+   "example_en": "Investors were disappointed by the company's quarterly report.",
+   "example_uk": "Інвесторів розчарував квартальний звіт компанії."
+  },
+  {
+   "word": "resistant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/rɪˈzɪstənt/",
+   "translation": "стійкий",
+   "translation_alt": "який чинить опір",
+   "example_en": "Some bacteria have become resistant to common antibiotics.",
+   "example_uk": "Деякі бактерії стали стійкими до поширених антибіотиків."
+  },
+  {
+   "word": "skinny",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈskɪni/",
+   "translation": "худий",
+   "translation_alt": "вузький; знежирений",
+   "example_en": "I was a skinny kid, but I ate a lot.",
+   "example_uk": "Я був худим хлопчиком, але їв багато."
+  },
+  {
+   "word": "sore",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsɔːr/",
+   "translation": "болючий",
+   "translation_alt": "виразка; ображений (розм.)",
+   "example_en": "The nurse gently touched the sore spot on my shoulder.",
+   "example_uk": "Медсестра обережно торкнулася болючого місця на моєму плечі."
+  },
+  {
+   "word": "steep",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈstiːp/",
+   "translation": "крутий",
+   "translation_alt": "різкий; завищений; настоювати",
+   "example_en": "We pushed our bikes up the steep hill.",
+   "example_uk": "Ми штовхали велосипеди вгору крутим схилом."
+  },
+  {
+   "word": "straw",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstrɔː/",
+   "translation": "соломинка",
+   "translation_alt": "солома; солом’яний",
+   "example_en": "Tom drank his iced tea through a paper straw.",
+   "example_uk": "Том пив холодний чай через паперову соломинку."
+  },
+  {
+   "word": "uncertain",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈsɝːtən/",
+   "translation": "непевний",
+   "translation_alt": "невпевнений; мінливий",
+   "example_en": "After the fire, the future of the factory is uncertain.",
+   "example_uk": "Після пожежі майбутнє заводу непевне."
+  },
+  {
+   "word": "whatsoever",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˌwʌtsoʊˈevɚ/",
+   "translation": "зовсім",
+   "translation_alt": "",
+   "example_en": "I have no interest whatsoever in politics.",
+   "example_uk": "Політика мене зовсім не цікавить."
+  },
+  {
+   "word": "wicked",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈwɪkɪd/",
+   "translation": "лихий",
+   "translation_alt": "пустотливий; класний (жарг.)",
+   "example_en": "In the story, a wicked queen locks the princess in a tower.",
+   "example_uk": "У казці лиха королева замикає принцесу у вежі."
+  },
+  {
+   "word": "trademark",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtreɪdˌmɑːrk/",
+   "translation": "торговельна марка",
+   "translation_alt": "характерна риса",
+   "example_en": "They registered the logo as a trademark last year.",
+   "example_uk": "Торік вони зареєстрували логотип як торговельну марку."
+  },
+  {
+   "word": "tow",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtoʊ/",
+   "translation": "буксирувати",
+   "translation_alt": "буксирування",
+   "example_en": "A farmer towed our broken car to the nearest garage.",
+   "example_uk": "Фермер відбуксирував нашу зламану машину до найближчої майстерні."
+  },
+  {
+   "word": "repeal",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈpiːl/",
+   "translation": "скасовувати",
+   "translation_alt": "скасування",
+   "example_en": "Voters want Congress to repeal the unpopular tax law.",
+   "example_uk": "Виборці хочуть, щоб Конгрес скасував непопулярний податковий закон."
+  },
+  {
+   "word": "memoir",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmemˌwɑːr/",
+   "translation": "мемуари",
+   "translation_alt": "",
+   "example_en": "The retired general wrote a memoir about the war.",
+   "example_uk": "Генерал у відставці написав мемуари про війну."
+  },
+  {
+   "word": "distinguish",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈstɪŋɡwɪʃ/",
+   "translation": "розрізняти",
+   "translation_alt": "вирізняти; розгледіти",
+   "example_en": "Newborn babies cannot distinguish day from night.",
+   "example_uk": "Новонароджені немовлята не розрізняють дня й ночі."
+  },
+  {
+   "word": "explorer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪkˈsplɔːrɚ/",
+   "translation": "дослідник",
+   "translation_alt": "першовідкривач",
+   "example_en": "The explorers crossed the desert on camels.",
+   "example_uk": "Дослідники перетнули пустелю на верблюдах."
+  },
+  {
+   "word": "whistle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɪsəl/",
+   "translation": "свисток",
+   "translation_alt": "свист; свистіти",
+   "example_en": "The referee blew his whistle and stopped the game.",
+   "example_uk": "Суддя дмухнув у свисток і зупинив гру."
+  },
+  {
+   "word": "absorb",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əbˈzɔːrb/",
+   "translation": "вбирати",
+   "translation_alt": "засвоювати; поглинати",
+   "example_en": "Sandy soil absorbs rainwater within minutes.",
+   "example_uk": "Піщаний ґрунт вбирає дощову воду за лічені хвилини."
+  },
+  {
+   "word": "restrict",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈstrɪkt/",
+   "translation": "обмежувати",
+   "translation_alt": "",
+   "example_en": "Many schools restrict the use of phones in class.",
+   "example_uk": "Багато шкіл обмежують користування телефонами на уроках."
+  },
+  {
+   "word": "headphone",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhedˌfoʊn/",
+   "translation": "навушник",
+   "translation_alt": "",
+   "example_en": "I can't hear anything in my left headphone.",
+   "example_uk": "Я нічого не чую в лівому навушнику."
+  },
+  {
+   "word": "spear",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspɪr/",
+   "translation": "спис",
+   "translation_alt": "простромлювати",
+   "example_en": "Ancient hunters killed large animals with spears.",
+   "example_uk": "Стародавні мисливці вбивали великих тварин списами."
+  },
+  {
+   "word": "consolidate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈsɑːləˌdeɪt/",
+   "translation": "об’єднувати",
+   "translation_alt": "зміцнювати",
+   "example_en": "Maria consolidated all her debts into one loan.",
+   "example_uk": "Марія об’єднала всі свої борги в один кредит."
+  },
+  {
+   "word": "absent",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈæbsənt/",
+   "translation": "відсутній",
+   "translation_alt": "неуважний",
+   "example_en": "Three students were absent on Monday because of the flu.",
+   "example_uk": "У понеділок через грип були відсутні троє учнів."
+  },
+  {
+   "word": "compelling",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/kəmˈpelɪŋ/",
+   "translation": "переконливий",
+   "translation_alt": "захопливий; нездоланний",
+   "example_en": "The lawyer gave the jury a compelling argument.",
+   "example_uk": "Адвокат навів присяжним переконливий аргумент."
+  },
+  {
+   "word": "crowded",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkraʊdɪd/",
+   "translation": "переповнений",
+   "translation_alt": "людний",
+   "example_en": "The bus was so crowded that we decided to walk.",
+   "example_uk": "Автобус був такий переповнений, що ми вирішили йти пішки."
+  }
+ ]
+}

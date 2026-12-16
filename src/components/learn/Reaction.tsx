@@ -9,7 +9,7 @@ import { motion } from '../../theme';
 import { spring, timing } from '../../theme/motion';
 
 // `again`: a new value repeats the same reaction (the same synonym typed twice).
-type Props = { kind: 'right' | 'wrong' | null; again?: number; children: ReactNode; style?: StyleProp<ViewStyle> };
+type Props = { kind: 'right' | 'wrong' | null; again?: number; children?: ReactNode; style?: StyleProp<ViewStyle> };
 
 export function Reaction({ kind, again, children, style }: Props) {
   const scale = useSharedValue(1);

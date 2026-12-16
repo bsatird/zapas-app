@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "bounty",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbaʊnti/",
+   "translation": "винагорода",
+   "translation_alt": "щедрість; достаток",
+   "example_en": "The hunter collected a bounty for every wolf.",
+   "example_uk": "Мисливець отримував винагороду за кожного вовка."
+  },
+  {
+   "word": "cereal",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsɪriəl/",
+   "translation": "пластівці",
+   "translation_alt": "злак; каша",
+   "example_en": "This box of cereal is full of sugar.",
+   "example_uk": "У цій коробці пластівців повно цукру."
+  },
+  {
+   "word": "challenger",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtʃælɪndʒɚ/",
+   "translation": "претендент",
+   "translation_alt": "суперник",
+   "example_en": "The young challenger beat the champion in three rounds.",
+   "example_uk": "Молодий претендент переміг чемпіона за три раунди."
+  },
+  {
+   "word": "clergy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈklɝːdʒi/",
+   "translation": "духовенство",
+   "translation_alt": "",
+   "example_en": "Members of the clergy attended the funeral.",
+   "example_uk": "На похорон прийшли представники духовенства."
+  },
+  {
+   "word": "comfortably",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈkʌmftɚbli/",
+   "translation": "зручно",
+   "translation_alt": "заможно; легко",
+   "example_en": "She was sitting comfortably in her armchair.",
+   "example_uk": "Вона зручно сиділа у своєму кріслі."
+  },
+  {
+   "word": "contempt",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈtempt/",
+   "translation": "зневага",
+   "translation_alt": "неповага",
+   "example_en": "He looked at them with open contempt.",
+   "example_uk": "Він дивився на них із відкритою зневагою."
+  },
+  {
+   "word": "credential",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/krəˈdenʃəl/",
+   "translation": "посвідчення",
+   "translation_alt": "кваліфікація; облікові дані",
+   "example_en": "The reporter showed her press credentials at the gate.",
+   "example_uk": "Журналістка показала на вході своє посвідчення преси."
+  },
+  {
+   "word": "disappearance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌdɪsəˈpɪrəns/",
+   "translation": "зникнення",
+   "translation_alt": "",
+   "example_en": "Police are investigating the disappearance of a local girl.",
+   "example_uk": "Поліція розслідує зникнення місцевої дівчини."
+  },
+  {
+   "word": "emergence",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪˈmɝːdʒəns/",
+   "translation": "поява",
+   "translation_alt": "",
+   "example_en": "The emergence of new technology changed the industry.",
+   "example_uk": "Поява нових технологій змінила галузь."
+  },
+  {
+   "word": "endurance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈdʊrəns/",
+   "translation": "витривалість",
+   "translation_alt": "терпіння; стійкість",
+   "example_en": "Running a marathon requires great endurance.",
+   "example_uk": "Біг на марафонську дистанцію вимагає великої витривалості."
+  },
+  {
+   "word": "exceptionally",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ɪkˈsepʃənəli/",
+   "translation": "надзвичайно",
+   "translation_alt": "як виняток",
+   "example_en": "She is an exceptionally talented young pianist.",
+   "example_uk": "Вона надзвичайно талановита молода піаністка."
+  },
+  {
+   "word": "folder",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfoʊldɚ/",
+   "translation": "папка",
+   "translation_alt": "",
+   "example_en": "Save the file in a new folder.",
+   "example_uk": "Збережи файл у новій папці."
+  },
+  {
+   "word": "groove",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡruːv/",
+   "translation": "жолобок",
+   "translation_alt": "ритм",
+   "example_en": "The door slides along a groove in the floor.",
+   "example_uk": "Двері ковзають по жолобку в підлозі."
+  },
+  {
+   "word": "hedge",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhedʒ/",
+   "translation": "живопліт",
+   "translation_alt": "страховка; ухилятися",
+   "example_en": "He trimmed the hedge in front of the house.",
+   "example_uk": "Він підстриг живопліт перед будинком."
+  },
+  {
+   "word": "ironically",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/aɪˈrɑːnɪkli/",
+   "translation": "за іронією долі",
+   "translation_alt": "іронічно",
+   "example_en": "Ironically, the safety inspector slipped and broke his leg.",
+   "example_uk": "За іронією долі, інспектор із безпеки посковзнувся й зламав ногу."
+  },
+  {
+   "word": "jealousy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒeləsi/",
+   "translation": "ревнощі",
+   "translation_alt": "заздрість",
+   "example_en": "His jealousy ruined their relationship.",
+   "example_uk": "Його ревнощі зруйнували їхні стосунки."
+  },
+  {
+   "word": "laden",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈleɪdən/",
+   "translation": "навантажений",
+   "translation_alt": "обтяжений",
+   "example_en": "The trucks were laden with fresh fruit.",
+   "example_uk": "Вантажівки були навантажені свіжими фруктами."
+  },
+  {
+   "word": "notebook",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈnoʊtbʊk/",
+   "translation": "зошит",
+   "translation_alt": "блокнот; ноутбук",
+   "example_en": "Write the new words in your notebook.",
+   "example_uk": "Запиши нові слова у свій зошит."
+  },
+  {
+   "word": "overweight",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌoʊvɚˈweɪt/",
+   "translation": "огрядний",
+   "translation_alt": "із зайвою вагою; перевантажений",
+   "example_en": "My doctor said I was slightly overweight.",
+   "example_uk": "Лікар сказав, що я трохи огрядний."
+  },
+  {
+   "word": "pneumonia",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/nuˈmoʊnjə/",
+   "translation": "пневмонія",
+   "translation_alt": "",
+   "example_en": "My grandfather was in the hospital with pneumonia.",
+   "example_uk": "Мій дідусь лежав у лікарні з пневмонією."
+  },
+  {
+   "word": "potent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈpoʊtənt/",
+   "translation": "потужний",
+   "translation_alt": "сильнодійний; впливовий",
+   "example_en": "Fear is a potent weapon in politics.",
+   "example_uk": "Страх — потужна зброя в політиці."
+  },
+  {
+   "word": "rainy",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈreɪni/",
+   "translation": "дощовий",
+   "translation_alt": "",
+   "example_en": "It was a cold and rainy day.",
+   "example_uk": "Був холодний дощовий день."
+  },
+  {
+   "word": "reverend",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrevɚənd/",
+   "translation": "священик",
+   "translation_alt": "преподобний",
+   "example_en": "The reverend spoke to the family after the service.",
+   "example_uk": "Після служби священик поговорив із родиною."
+  },
+  {
+   "word": "rust",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrʌst/",
+   "translation": "іржа",
+   "translation_alt": "іржавіти",
+   "example_en": "Rust had eaten through the bottom of the bucket.",
+   "example_uk": "Іржа проїла дно відра."
+  },
+  {
+   "word": "salty",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsɔːlti/",
+   "translation": "солоний",
+   "translation_alt": "",
+   "example_en": "The sea water tasted very salty.",
+   "example_uk": "Морська вода була дуже солона на смак."
+  }
+ ]
+}

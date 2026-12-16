@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "examination",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪɡˌzæməˈneɪʃən/",
+   "translation": "обстеження",
+   "translation_alt": "іспит; огляд",
+   "example_en": "The doctor did a full examination of my heart.",
+   "example_uk": "Лікар провів повне обстеження мого серця."
+  },
+  {
+   "word": "pile",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpaɪl/",
+   "translation": "купа",
+   "translation_alt": "стос; складати в купу",
+   "example_en": "There was a pile of dirty clothes on the floor.",
+   "example_uk": "На підлозі лежала купа брудного одягу."
+  },
+  {
+   "word": "equip",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪˈkwɪp/",
+   "translation": "оснащувати",
+   "translation_alt": "споряджати",
+   "example_en": "They equipped the classroom with new computers.",
+   "example_uk": "Вони оснастили клас новими комп’ютерами."
+  },
+  {
+   "word": "mall",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmɔːl/",
+   "translation": "торговельний центр",
+   "translation_alt": "",
+   "example_en": "We bought these shoes at the mall.",
+   "example_uk": "Ми купили ці черевики в торговельному центрі."
+  },
+  {
+   "word": "negotiation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+   "translation": "переговори",
+   "translation_alt": "",
+   "example_en": "After long negotiations, both sides signed the contract.",
+   "example_uk": "Після довгих переговорів обидві сторони підписали договір."
+  },
+  {
+   "word": "violate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈvaɪəleɪt/",
+   "translation": "порушувати",
+   "translation_alt": "оскверняти; ґвалтувати",
+   "example_en": "The company violated the law and paid a fine.",
+   "example_uk": "Компанія порушила закон і сплатила штраф."
+  },
+  {
+   "word": "contractor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːntræktɚ/",
+   "translation": "підрядник",
+   "translation_alt": "",
+   "example_en": "We hired a contractor to fix the roof.",
+   "example_uk": "Ми найняли підрядника, щоб полагодити дах."
+  },
+  {
+   "word": "dump",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdʌmp/",
+   "translation": "скидати",
+   "translation_alt": "звалище; кидати когось (розм.)",
+   "example_en": "Someone dumped old tires near the river.",
+   "example_uk": "Хтось скинув старі шини біля річки."
+  },
+  {
+   "word": "punish",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈpʌnɪʃ/",
+   "translation": "карати",
+   "translation_alt": "",
+   "example_en": "My parents never punished me for bad grades.",
+   "example_uk": "Батьки ніколи не карали мене за погані оцінки."
+  },
+  {
+   "word": "flee",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈfliː/",
+   "translation": "тікати",
+   "translation_alt": "покидати",
+   "example_en": "They had to flee their country during the war.",
+   "example_uk": "Під час війни їм довелося тікати зі своєї країни."
+  },
+  {
+   "word": "rifle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈraɪfəl/",
+   "translation": "гвинтівка",
+   "translation_alt": "",
+   "example_en": "The soldier cleaned his rifle every evening.",
+   "example_uk": "Солдат щовечора чистив свою гвинтівку."
+  },
+  {
+   "word": "offense",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈfens/",
+   "translation": "правопорушення",
+   "translation_alt": "образа; напад",
+   "example_en": "Driving without a license is a serious offense.",
+   "example_uk": "Водіння без прав — це серйозне правопорушення."
+  },
+  {
+   "word": "oppose",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈpoʊz/",
+   "translation": "виступати проти",
+   "translation_alt": "протидіяти",
+   "example_en": "Many residents oppose the new highway.",
+   "example_uk": "Багато мешканців виступають проти нової автостради."
+  },
+  {
+   "word": "insult",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈsʌlt/",
+   "translation": "ображати",
+   "translation_alt": "",
+   "example_en": "He insulted her in front of everyone.",
+   "example_uk": "Він образив її перед усіма."
+  },
+  {
+   "key": "insult#noun",
+   "word": "insult",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪnsʌlt/",
+   "translation": "образа",
+   "translation_alt": "",
+   "example_en": "He took my words as an insult.",
+   "example_uk": "Він сприйняв мої слова як образу."
+  },
+  {
+   "word": "evaluate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪˈvæljueɪt/",
+   "translation": "оцінювати",
+   "translation_alt": "",
+   "example_en": "We evaluate the results at the end of each month.",
+   "example_uk": "Ми оцінюємо результати наприкінці кожного місяця."
+  },
+  {
+   "word": "fluid",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfluːɪd/",
+   "translation": "рідина",
+   "translation_alt": "плинний; плавний",
+   "example_en": "Drink plenty of fluids when you are sick.",
+   "example_uk": "Пийте багато рідини, коли хворієте."
+  },
+  {
+   "word": "lung",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlʌŋ/",
+   "translation": "легеня",
+   "translation_alt": "",
+   "example_en": "Smoking is very bad for your lungs.",
+   "example_uk": "Куріння дуже шкодить легеням."
+  },
+  {
+   "word": "weed",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwiːd/",
+   "translation": "бур’ян",
+   "translation_alt": "травка, марихуана (розм.); полоти",
+   "example_en": "The garden was full of weeds after the rain.",
+   "example_uk": "Після дощу в саду було повно бур’янів."
+  },
+  {
+   "word": "absence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæbsəns/",
+   "translation": "відсутність",
+   "translation_alt": "брак",
+   "example_en": "Nobody noticed her absence at the meeting.",
+   "example_uk": "Ніхто не помітив її відсутності на зборах."
+  },
+  {
+   "word": "agricultural",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌæɡrɪˈkʌltʃərəl/",
+   "translation": "сільськогосподарський",
+   "translation_alt": "",
+   "example_en": "This region is famous for its agricultural products.",
+   "example_uk": "Цей регіон славиться своєю сільськогосподарською продукцією."
+  },
+  {
+   "word": "asshole",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæshoʊl/",
+   "translation": "мудак (вульг.)",
+   "translation_alt": "анус (вульг.)",
+   "example_en": "My old boss was a real asshole.",
+   "example_uk": "Мій колишній начальник був справжнім мудаком."
+  },
+  {
+   "word": "delicious",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/dɪˈlɪʃəs/",
+   "translation": "дуже смачний",
+   "translation_alt": "",
+   "example_en": "Thank you, the soup was delicious.",
+   "example_uk": "Дякую, суп був дуже смачний."
+  },
+  {
+   "word": "ease",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈiːz/",
+   "translation": "полегшувати",
+   "translation_alt": "послаблювати; легкість; невимушеність",
+   "example_en": "A hot bath eased the pain in her back.",
+   "example_uk": "Гаряча ванна полегшила біль у її спині."
+  },
+  {
+   "word": "glasses",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡlæsɪz/",
+   "translation": "окуляри",
+   "translation_alt": "",
+   "example_en": "I can't read without my glasses.",
+   "example_uk": "Я не можу читати без окулярів."
+  },
+  {
+   "word": "instant",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɪnstənt/",
+   "translation": "миттєвий",
+   "translation_alt": "розчинний; мить",
+   "example_en": "The song was an instant success.",
+   "example_uk": "Пісня мала миттєвий успіх."
+  },
+  {
+   "word": "rapidly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈræpɪdli/",
+   "translation": "стрімко",
+   "translation_alt": "",
+   "example_en": "The city is growing rapidly.",
+   "example_uk": "Місто стрімко зростає."
+  },
+  {
+   "word": "upcoming",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈʌpˌkʌmɪŋ/",
+   "translation": "майбутній",
+   "translation_alt": "",
+   "example_en": "She is preparing for the upcoming election.",
+   "example_uk": "Вона готується до майбутніх виборів."
+  },
+  {
+   "word": "pill",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɪl/",
+   "translation": "пігулка",
+   "translation_alt": "протизаплідний засіб",
+   "example_en": "Take one pill after breakfast every day.",
+   "example_uk": "Приймайте одну пігулку щодня після сніданку."
+  },
+  {
+   "word": "negotiate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/nɪˈɡoʊʃieɪt/",
+   "translation": "вести переговори",
+   "translation_alt": "домовлятися",
+   "example_en": "The government refused to negotiate with the terrorists.",
+   "example_uk": "Уряд відмовився вести переговори з терористами."
+  },
+  {
+   "word": "defender",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈfendɚ/",
+   "translation": "захисник",
+   "translation_alt": "",
+   "example_en": "The defenders of the city did not give up.",
+   "example_uk": "Захисники міста не здалися."
+  },
+  {
+   "word": "weakness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwiːknəs/",
+   "translation": "слабкість",
+   "translation_alt": "слабке місце; вада",
+   "example_en": "Some people think that crying is a sign of weakness.",
+   "example_uk": "Дехто вважає, що сльози — це ознака слабкості."
+  },
+  {
+   "word": "jam",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒæm/",
+   "translation": "варення",
+   "translation_alt": "затор; застрягати",
+   "example_en": "I like bread with butter and strawberry jam.",
+   "example_uk": "Я люблю хліб із маслом і полуничним варенням."
+  },
+  {
+   "word": "resume",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈzuːm/",
+   "translation": "відновлювати",
+   "translation_alt": "продовжувати після перерви",
+   "example_en": "The two countries resumed peace talks on Monday.",
+   "example_uk": "У понеділок дві країни відновили мирні переговори."
+  },
+  {
+   "word": "acquire",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈkwaɪɚ/",
+   "translation": "набувати",
+   "translation_alt": "придбавати; засвоювати",
+   "example_en": "She acquired many useful skills at her first job.",
+   "example_uk": "На першій роботі вона набула багатьох корисних навичок."
+  },
+  {
+   "word": "outline",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaʊtlaɪn/",
+   "translation": "план",
+   "translation_alt": "обрис; окреслювати",
+   "example_en": "Write a short outline before you start your essay.",
+   "example_uk": "Складіть короткий план, перш ніж писати есе."
+  },
+  {
+   "word": "shark",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃɑːrk/",
+   "translation": "акула",
+   "translation_alt": "",
+   "example_en": "We saw a big shark near the boat.",
+   "example_uk": "Ми побачили велику акулу біля човна."
+  },
+  {
+   "word": "clue",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkluː/",
+   "translation": "підказка",
+   "translation_alt": "зачіпка; доказ",
+   "example_en": "I can't guess the answer, so give me a clue.",
+   "example_uk": "Я не можу вгадати відповідь, тож дай мені підказку."
+  },
+  {
+   "word": "verse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvɝːs/",
+   "translation": "куплет",
+   "translation_alt": "строфа; поезія; вірш Біблії",
+   "example_en": "I only know the first verse of this song.",
+   "example_uk": "Я знаю лише перший куплет цієї пісні."
+  },
+  {
+   "word": "workshop",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɝːkʃɑːp/",
+   "translation": "майстерня",
+   "translation_alt": "практичний семінар; цех",
+   "example_en": "My grandfather makes furniture in his workshop.",
+   "example_uk": "Мій дідусь робить меблі у своїй майстерні."
+  },
+  {
+   "word": "lifestyle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlaɪfstaɪl/",
+   "translation": "спосіб життя",
+   "translation_alt": "",
+   "example_en": "She has a healthy lifestyle and runs every morning.",
+   "example_uk": "Вона веде здоровий спосіб життя й щоранку бігає."
+  },
+  {
+   "word": "charter",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtʃɑːrtɚ/",
+   "translation": "статут",
+   "translation_alt": "хартія; фрахтувати; чартерний",
+   "example_en": "The city charter limits the power of the mayor.",
+   "example_uk": "Статут міста обмежує владу мера."
+  },
+  {
+   "word": "barrel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbærəl/",
+   "translation": "бочка",
+   "translation_alt": "ствол; барель",
+   "example_en": "They keep the wine in large wooden barrels.",
+   "example_uk": "Вони зберігають вино у великих дерев’яних бочках."
+  },
+  {
+   "word": "pupil",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpjuːpəl/",
+   "translation": "учень",
+   "translation_alt": "учениця; зіниця",
+   "example_en": "The school has fewer than a hundred pupils.",
+   "example_uk": "У школі менше ніж сто учнів."
+  },
+  {
+   "word": "explosion",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪkˈsploʊʒən/",
+   "translation": "вибух",
+   "translation_alt": "стрімке зростання",
+   "example_en": "The explosion broke all the windows in the building.",
+   "example_uk": "Вибух вибив усі вікна в будівлі."
+  },
+  {
+   "word": "obligation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌɑːbləˈɡeɪʃən/",
+   "translation": "обов’язок",
+   "translation_alt": "зобов’язання",
+   "example_en": "Parents have an obligation to take care of their children.",
+   "example_uk": "Батьки мають обов’язок дбати про своїх дітей."
+  },
+  {
+   "word": "framework",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfreɪmwɝːk/",
+   "translation": "основа",
+   "translation_alt": "каркас; рамки; система",
+   "example_en": "The agreement provides a framework for future cooperation.",
+   "example_uk": "Угода створює основу для майбутньої співпраці."
+  },
+  {
+   "word": "mature",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/məˈtʃʊr/",
+   "translation": "зрілий",
+   "translation_alt": "витриманий; дорослішати",
+   "example_en": "He is not mature enough to live alone.",
+   "example_uk": "Він ще недостатньо зрілий, щоб жити самостійно."
+  },
+  {
+   "word": "bee",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbiː/",
+   "translation": "бджола",
+   "translation_alt": "",
+   "example_en": "A bee is sitting on the yellow flower.",
+   "example_uk": "На жовтій квітці сидить бджола."
+  },
+  {
+   "word": "drum",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdrʌm/",
+   "translation": "барабан",
+   "translation_alt": "металева бочка; барабанити",
+   "example_en": "He bought his son a small red drum.",
+   "example_uk": "Він купив синові маленький червоний барабан."
+  }
+ ]
+}

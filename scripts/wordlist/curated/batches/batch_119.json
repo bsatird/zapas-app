@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "conception",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈsepʃən/",
+   "translation": "уявлення",
+   "translation_alt": "зачаття; задум",
+   "example_en": "She had no conception of how hard the job was.",
+   "example_uk": "Вона не мала уявлення, наскільки важка ця робота."
+  },
+  {
+   "word": "disciplinary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈdɪsəpləˌneri/",
+   "translation": "дисциплінарний",
+   "translation_alt": "",
+   "example_en": "The company took disciplinary action against two workers.",
+   "example_uk": "Компанія вжила дисциплінарних заходів проти двох працівників."
+  },
+  {
+   "word": "dwarf",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdwɔːrf/",
+   "translation": "гном",
+   "translation_alt": "карлик; затьмарювати",
+   "example_en": "The old fairy tale is about seven dwarfs and a princess.",
+   "example_uk": "Ця стара казка — про сімох гномів і принцесу."
+  },
+  {
+   "word": "eighty",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈeɪti/",
+   "translation": "вісімдесят",
+   "translation_alt": "",
+   "example_en": "The old oak tree is about eighty feet tall.",
+   "example_uk": "Старий дуб заввишки близько вісімдесяти футів."
+  },
+  {
+   "word": "eligibility",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌelɪdʒəˈbɪləti/",
+   "translation": "відповідність вимогам",
+   "translation_alt": "право на участь; придатність",
+   "example_en": "Check your eligibility before you apply for the loan.",
+   "example_uk": "Перевірте свою відповідність вимогам, перш ніж подавати заявку на кредит."
+  },
+  {
+   "word": "endorsement",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈdɔːrsmənt/",
+   "translation": "схвалення",
+   "translation_alt": "підтримка; рекламна угода",
+   "example_en": "The new drug still needs the endorsement of health experts.",
+   "example_uk": "Новий препарат досі потребує схвалення медичних експертів."
+  },
+  {
+   "word": "finite",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈfaɪnaɪt/",
+   "translation": "обмежений",
+   "translation_alt": "скінченний",
+   "example_en": "The planet has a finite amount of fresh water.",
+   "example_uk": "На планеті обмежена кількість прісної води."
+  },
+  {
+   "word": "flagship",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈflæɡʃɪp/",
+   "translation": "флагман",
+   "translation_alt": "флагманський",
+   "example_en": "This phone is the company's new flagship.",
+   "example_uk": "Цей телефон — новий флагман компанії."
+  },
+  {
+   "word": "forensic",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/fəˈrensɪk/",
+   "translation": "криміналістичний",
+   "translation_alt": "судово-медичний; судовий",
+   "example_en": "The forensic lab tested the knife for traces of blood.",
+   "example_uk": "Криміналістична лабораторія перевірила ніж на сліди крові."
+  },
+  {
+   "word": "forthcoming",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌfɔːrθˈkʌmɪŋ/",
+   "translation": "майбутній",
+   "translation_alt": "відвертий; доступний",
+   "example_en": "Details will be announced in the forthcoming report.",
+   "example_uk": "Подробиці буде оприлюднено в майбутньому звіті."
+  },
+  {
+   "word": "gown",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡaʊn/",
+   "translation": "сукня",
+   "translation_alt": "мантія; халат",
+   "example_en": "The bride's gown was covered in tiny pearls.",
+   "example_uk": "Сукня нареченої була розшита дрібними перлинами."
+  },
+  {
+   "word": "greedy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɡriːdi/",
+   "translation": "жадібний",
+   "translation_alt": "ненажерливий",
+   "example_en": "Don't be greedy — leave some cake for the others.",
+   "example_uk": "Не будь жадібним — залиш трохи торта іншим."
+  },
+  {
+   "word": "ideally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/aɪˈdiːəli/",
+   "translation": "в ідеалі",
+   "translation_alt": "ідеально",
+   "example_en": "Ideally, we should leave before seven in the morning.",
+   "example_uk": "В ідеалі нам слід виїхати до сьомої ранку."
+  },
+  {
+   "word": "infamous",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈɪnfəməs/",
+   "translation": "сумнозвісний",
+   "translation_alt": "ганебний",
+   "example_en": "The prison became infamous for its terrible conditions.",
+   "example_uk": "Ця в’язниця стала сумнозвісною через жахливі умови."
+  },
+  {
+   "word": "inspirational",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪnspəˈreɪʃənəl/",
+   "translation": "надихальний",
+   "translation_alt": "",
+   "example_en": "Her speech at the graduation was truly inspirational.",
+   "example_uk": "Її промова на випускному була справді надихальною."
+  },
+  {
+   "word": "internally",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ɪnˈtɝːnəli/",
+   "translation": "всередині",
+   "translation_alt": "внутрішньо",
+   "example_en": "The issue will be discussed internally first.",
+   "example_uk": "Спершу це питання обговорять всередині компанії."
+  },
+  {
+   "word": "lateral",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈlætərəl/",
+   "translation": "бічний",
+   "translation_alt": "горизонтальний",
+   "example_en": "The knee injury limited his lateral movement.",
+   "example_uk": "Травма коліна обмежила його бічні рухи."
+  },
+  {
+   "word": "lifelong",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlaɪflɔːŋ/",
+   "translation": "довічний",
+   "translation_alt": "давній",
+   "example_en": "The accident left him with a lifelong disability.",
+   "example_uk": "Через аварію він отримав довічну інвалідність."
+  },
+  {
+   "word": "limestone",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlaɪmˌstoʊn/",
+   "translation": "вапняк",
+   "translation_alt": "",
+   "example_en": "The old church was built of white limestone.",
+   "example_uk": "Стару церкву збудували з білого вапняку."
+  },
+  {
+   "word": "mortar",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmɔːrtɚ/",
+   "translation": "будівельний розчин",
+   "translation_alt": "міномет; ступка",
+   "example_en": "The workers mixed mortar to lay the bricks.",
+   "example_uk": "Робітники замісили будівельний розчин, щоб класти цеглу."
+  },
+  {
+   "word": "noticeable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈnoʊtɪsəbəl/",
+   "translation": "помітний",
+   "translation_alt": "відчутний",
+   "example_en": "There has been a noticeable improvement in his work.",
+   "example_uk": "У його роботі є помітне покращення."
+  },
+  {
+   "word": "relevance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈreləvəns/",
+   "translation": "доречність",
+   "translation_alt": "актуальність; значущість",
+   "example_en": "I question the relevance of these examples to our topic.",
+   "example_uk": "Я сумніваюся в доречності цих прикладів для нашої теми."
+  },
+  {
+   "word": "remotely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/rɪˈmoʊtli/",
+   "translation": "дистанційно",
+   "translation_alt": "віддалено; хоч трохи",
+   "example_en": "The doctor can now check patients remotely.",
+   "example_uk": "Тепер лікар може оглядати пацієнтів дистанційно."
+  },
+  {
+   "word": "rigid",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈrɪdʒɪd/",
+   "translation": "жорсткий",
+   "translation_alt": "негнучкий; суворий",
+   "example_en": "The school has very rigid rules about uniforms.",
+   "example_uk": "У школі дуже жорсткі правила щодо форми."
+  },
+  {
+   "word": "spacecraft",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspeɪsˌkræft/",
+   "translation": "космічний корабель",
+   "translation_alt": "",
+   "example_en": "The spacecraft landed safely on the surface of the moon.",
+   "example_uk": "Космічний корабель успішно сів на поверхню Місяця."
+  }
+ ]
+}

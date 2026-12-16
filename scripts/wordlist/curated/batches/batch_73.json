@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "specimen",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈspesəmən/",
+   "translation": "зразок",
+   "translation_alt": "екземпляр",
+   "example_en": "The lab tested a blood specimen for the virus.",
+   "example_uk": "У лабораторії перевірили зразок крові на вірус."
+  },
+  {
+   "word": "entertain",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌentɚˈteɪn/",
+   "translation": "розважати",
+   "translation_alt": "приймати гостей; обмірковувати",
+   "example_en": "A magician entertained the children at the birthday party.",
+   "example_uk": "На дні народження дітей розважав фокусник."
+  },
+  {
+   "word": "vow",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvaʊ/",
+   "translation": "обітниця",
+   "translation_alt": "присягатися",
+   "example_en": "The couple wrote their own wedding vows.",
+   "example_uk": "Наречені самі написали свої весільні обітниці."
+  },
+  {
+   "word": "feather",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfeðɚ/",
+   "translation": "перо",
+   "translation_alt": "",
+   "example_en": "A blue feather floated down from the tree.",
+   "example_uk": "З дерева плавно злетіло блакитне перо."
+  },
+  {
+   "word": "accusation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌækjəˈzeɪʃən/",
+   "translation": "звинувачення",
+   "translation_alt": "",
+   "example_en": "Such serious accusations need solid proof.",
+   "example_uk": "Такі серйозні звинувачення потребують вагомих доказів."
+  },
+  {
+   "word": "flaw",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈflɔː/",
+   "translation": "вада",
+   "translation_alt": "слабке місце",
+   "example_en": "Engineers found a serious flaw in the bridge's design.",
+   "example_uk": "Інженери виявили серйозну ваду в проєкті мосту."
+  },
+  {
+   "word": "refund",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈriːfʌnd/",
+   "translation": "повернення грошей",
+   "translation_alt": "",
+   "example_en": "I asked for a refund because the shoes didn't fit.",
+   "example_uk": "Я попросила про повернення грошей, бо взуття не підійшло."
+  },
+  {
+   "key": "refund#verb",
+   "word": "refund",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈfʌnd/",
+   "translation": "повертати гроші",
+   "translation_alt": "відшкодовувати",
+   "example_en": "The airline refunded us after the flight was canceled.",
+   "example_uk": "Авіакомпанія повернула нам гроші після скасування рейсу."
+  },
+  {
+   "word": "scam",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskæm/",
+   "translation": "шахрайство",
+   "translation_alt": "ошукувати",
+   "example_en": "That email about winning a free cruise was a scam.",
+   "example_uk": "Той лист про виграний круїз виявився шахрайством."
+  },
+  {
+   "word": "backwards",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈbækwɚdz/",
+   "translation": "назад",
+   "translation_alt": "задом наперед; у зворотному порядку",
+   "example_en": "He took two steps backwards and nearly fell.",
+   "example_uk": "Він ступив два кроки назад і мало не впав."
+  },
+  {
+   "word": "collar",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːlɚ/",
+   "translation": "комір",
+   "translation_alt": "нашийник",
+   "example_en": "Dad loosened his tie and unbuttoned his collar.",
+   "example_uk": "Тато послабив краватку й розстебнув комір."
+  },
+  {
+   "word": "comply",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəmˈplaɪ/",
+   "translation": "дотримуватися",
+   "translation_alt": "підкорятися; відповідати вимогам",
+   "example_en": "Restaurants must comply with strict hygiene rules.",
+   "example_uk": "Ресторани мусять дотримуватися суворих правил гігієни."
+  },
+  {
+   "word": "creepy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkriːpi/",
+   "translation": "моторошний",
+   "translation_alt": "відразливий",
+   "example_en": "A creepy old doll was sitting in the attic.",
+   "example_uk": "На горищі сиділа моторошна стара лялька."
+  },
+  {
+   "word": "cum",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkʌm/",
+   "translation": "сперма (вульг.)",
+   "translation_alt": "кінчати (вульг.)",
+   "example_en": "She noticed a cum stain on the hotel sheets.",
+   "example_uk": "Вона помітила пляму сперми на готельному простирадлі."
+  },
+  {
+   "word": "emotionally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪˈmoʊʃənəli/",
+   "translation": "емоційно",
+   "translation_alt": "",
+   "example_en": "The divorce left him emotionally exhausted.",
+   "example_uk": "Після розлучення він був емоційно виснажений."
+  },
+  {
+   "word": "ignorance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪɡnərəns/",
+   "translation": "невігластво",
+   "translation_alt": "необізнаність",
+   "example_en": "Fear of other cultures often comes from ignorance.",
+   "example_uk": "Страх перед іншими культурами часто виникає через невігластво."
+  },
+  {
+   "word": "intermediate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪntɚˈmiːdiət/",
+   "translation": "середній",
+   "translation_alt": "проміжний",
+   "example_en": "This Spanish course is for students at an intermediate level.",
+   "example_uk": "Цей курс іспанської — для студентів із середнім рівнем."
+  },
+  {
+   "word": "leap",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈliːp/",
+   "translation": "стрибати",
+   "translation_alt": "стрибок",
+   "example_en": "This frog can leap more than three meters.",
+   "example_uk": "Ця жаба може стрибати більш ніж на три метри."
+  },
+  {
+   "word": "likewise",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈlaɪkˌwaɪz/",
+   "translation": "так само",
+   "translation_alt": "також; навзаєм",
+   "example_en": "Emma refused to sign, and her brother did likewise.",
+   "example_uk": "Емма відмовилася підписувати, і її брат зробив так само."
+  },
+  {
+   "word": "lineup",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlaɪnˌʌp/",
+   "translation": "склад команди",
+   "translation_alt": "перелік виконавців; ряд підозрюваних для впізнання",
+   "example_en": "The coach announced the starting lineup before the game.",
+   "example_uk": "Перед грою тренер оголосив стартовий склад команди."
+  },
+  {
+   "word": "magnificent",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/mæɡˈnɪfəsənt/",
+   "translation": "величний",
+   "translation_alt": "чудовий; розкішний",
+   "example_en": "The king built a magnificent palace for his wife.",
+   "example_uk": "Король збудував для дружини величний палац."
+  },
+  {
+   "word": "meantime",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈmiːnˌtaɪm/",
+   "translation": "тим часом",
+   "translation_alt": "",
+   "example_en": "The pasta is cooking; meantime, I'll make a salad.",
+   "example_uk": "Макарони варяться, а я тим часом зроблю салат."
+  },
+  {
+   "word": "nonetheless",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˌnʌnðəˈles/",
+   "translation": "попри це",
+   "translation_alt": "однак; усе ж таки",
+   "example_en": "The movie was slow; nonetheless, nobody left early.",
+   "example_uk": "Фільм був затягнутий, та попри це ніхто не пішов раніше."
+  },
+  {
+   "word": "nut",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnʌt/",
+   "translation": "горіх",
+   "translation_alt": "гайка; псих (розм.)",
+   "example_en": "Squirrels hide nuts in the ground for winter.",
+   "example_uk": "Білки ховають горіхи в землю на зиму."
+  },
+  {
+   "word": "placement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpleɪsmənt/",
+   "translation": "розміщення",
+   "translation_alt": "працевлаштування; стажування",
+   "example_en": "Good placement of lamps can make a room feel bigger.",
+   "example_uk": "Завдяки вдалому розміщенню ламп кімната може здаватися більшою."
+  }
+ ]
+}

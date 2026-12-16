@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "authorize",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɔːθɚˌaɪz/",
+   "translation": "уповноважувати",
+   "translation_alt": "дозволяти; санкціонувати",
+   "example_en": "She authorized her lawyer to sign the contract.",
+   "example_uk": "Вона уповноважила свого адвоката підписати контракт."
+  },
+  {
+   "word": "suburb",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsʌbɝːb/",
+   "translation": "передмістя",
+   "translation_alt": "",
+   "example_en": "Many families move to the suburbs for bigger houses.",
+   "example_uk": "Багато родин переїжджають у передмістя заради більших будинків."
+  },
+  {
+   "word": "incorporate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈkɔːrpɚˌeɪt/",
+   "translation": "включати",
+   "translation_alt": "об’єднувати; реєструвати як корпорацію",
+   "example_en": "The new design incorporates many of our ideas.",
+   "example_uk": "Новий дизайн включає багато наших ідей."
+  },
+  {
+   "word": "infant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪnfənt/",
+   "translation": "немовля",
+   "translation_alt": "",
+   "example_en": "The infant was sleeping in her mother's arms.",
+   "example_uk": "Немовля спало на руках у матері."
+  },
+  {
+   "word": "opt",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɑːpt/",
+   "translation": "обирати",
+   "translation_alt": "вирішувати",
+   "example_en": "Many students opt for online courses.",
+   "example_uk": "Багато студентів обирають онлайн-курси."
+  },
+  {
+   "word": "anytime",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈeniˌtaɪm/",
+   "translation": "будь-коли",
+   "translation_alt": "нема за що",
+   "example_en": "You can call me anytime if you need help.",
+   "example_uk": "Можеш дзвонити мені будь-коли, якщо потрібна допомога."
+  },
+  {
+   "word": "beside",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/bɪˈsaɪd/",
+   "translation": "біля",
+   "translation_alt": "порівняно з",
+   "example_en": "There is a small table beside the bed.",
+   "example_uk": "Біля ліжка стоїть маленький столик."
+  },
+  {
+   "word": "bulk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbʌlk/",
+   "translation": "основна частина",
+   "translation_alt": "великий обсяг; маса; гуртовий",
+   "example_en": "The bulk of the work is already done.",
+   "example_uk": "Основна частина роботи вже зроблена."
+  },
+  {
+   "word": "cargo",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːrɡoʊ/",
+   "translation": "вантаж",
+   "translation_alt": "",
+   "example_en": "The ship was carrying a cargo of grain.",
+   "example_uk": "Корабель перевозив вантаж зерна."
+  },
+  {
+   "word": "census",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsensəs/",
+   "translation": "перепис населення",
+   "translation_alt": "",
+   "example_en": "The country holds a census every ten years.",
+   "example_uk": "Країна проводить перепис населення кожні десять років."
+  },
+  {
+   "word": "coastal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkoʊstəl/",
+   "translation": "прибережний",
+   "translation_alt": "",
+   "example_en": "We spent the summer in a small coastal town.",
+   "example_uk": "Ми провели літо в маленькому прибережному містечку."
+  },
+  {
+   "word": "confusion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈfjuːʒən/",
+   "translation": "плутанина",
+   "translation_alt": "розгубленість; сум’яття",
+   "example_en": "There was some confusion about the date of the meeting.",
+   "example_uk": "Виникла плутанина з датою зустрічі."
+  },
+  {
+   "word": "corn",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɔːrn/",
+   "translation": "кукурудза",
+   "translation_alt": "мозоль",
+   "example_en": "The farmer grows corn and potatoes.",
+   "example_uk": "Фермер вирощує кукурудзу й картоплю."
+  },
+  {
+   "word": "destiny",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdestəni/",
+   "translation": "доля",
+   "translation_alt": "призначення",
+   "example_en": "He believes that we control our own destiny.",
+   "example_uk": "Він вірить, що ми самі керуємо своєю долею."
+  },
+  {
+   "word": "emphasis",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈemfəsɪs/",
+   "translation": "наголос",
+   "translation_alt": "особлива увага",
+   "example_en": "The course puts emphasis on speaking skills.",
+   "example_uk": "Курс робить наголос на навичках мовлення."
+  },
+  {
+   "word": "excitement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪkˈsaɪtmənt/",
+   "translation": "захват",
+   "translation_alt": "хвилювання; збудження",
+   "example_en": "Her hands were shaking with excitement.",
+   "example_uk": "Її руки тремтіли від захвату."
+  },
+  {
+   "word": "exploration",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌekspləˈreɪʃən/",
+   "translation": "дослідження",
+   "translation_alt": "розвідування надр",
+   "example_en": "Space exploration costs a lot of money.",
+   "example_uk": "Дослідження космосу коштує багато грошей."
+  },
+  {
+   "word": "explosive",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪkˈsploʊsɪv/",
+   "translation": "вибуховий",
+   "translation_alt": "вибухівка; запальний",
+   "example_en": "Keep explosive materials away from fire.",
+   "example_uk": "Тримайте вибухові матеріали подалі від вогню."
+  },
+  {
+   "word": "overnight",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌoʊvɚˈnaɪt/",
+   "translation": "на ніч",
+   "translation_alt": "за ніч; миттєво; нічний",
+   "example_en": "The soup tastes better if you leave it overnight.",
+   "example_uk": "Суп смачніший, якщо лишити його на ніч."
+  },
+  {
+   "word": "partially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈpɑːrʃəli/",
+   "translation": "частково",
+   "translation_alt": "",
+   "example_en": "The road was partially blocked by a fallen tree.",
+   "example_uk": "Дорогу частково перекрило повалене дерево."
+  },
+  {
+   "word": "practically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈpræktɪkli/",
+   "translation": "майже",
+   "translation_alt": "на практиці",
+   "example_en": "After the repair, the bike is practically new.",
+   "example_uk": "Після ремонту велосипед майже новий."
+  },
+  {
+   "word": "respective",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/rɪˈspektɪv/",
+   "translation": "відповідний",
+   "translation_alt": "власний",
+   "example_en": "The winners received medals in their respective categories.",
+   "example_uk": "Переможці отримали медалі у відповідних категоріях."
+  },
+  {
+   "word": "sandy",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsændi/",
+   "translation": "піщаний",
+   "translation_alt": "рудувато-жовтий",
+   "example_en": "This plant grows well in dry, sandy soil.",
+   "example_uk": "Ця рослина добре росте в сухому піщаному ґрунті."
+  },
+  {
+   "word": "sheep",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈʃiːp/",
+   "translation": "вівця",
+   "translation_alt": "",
+   "example_en": "The farmer has twenty sheep and two dogs.",
+   "example_uk": "Фермер має двадцять овець і двох собак."
+  },
+  {
+   "word": "sustainable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/səˈsteɪnəbəl/",
+   "translation": "сталий",
+   "translation_alt": "екологічно безпечний; життєздатний",
+   "example_en": "The city needs a plan for sustainable development.",
+   "example_uk": "Місту потрібен план сталого розвитку."
+  },
+  {
+   "word": "uncomfortable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈkʌmftɚbəl/",
+   "translation": "незручний",
+   "translation_alt": "ніяковий; неприємний",
+   "example_en": "I can't walk far in these uncomfortable shoes.",
+   "example_uk": "Я не можу далеко ходити в цьому незручному взутті."
+  },
+  {
+   "word": "widespread",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌwaɪdˈspred/",
+   "translation": "поширений",
+   "translation_alt": "масовий",
+   "example_en": "This disease is widespread in hot countries.",
+   "example_uk": "Ця хвороба поширена в спекотних країнах."
+  },
+  {
+   "word": "reminder",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/rɪˈmaɪndɚ/",
+   "translation": "нагадування",
+   "translation_alt": "",
+   "example_en": "The dentist sent me a reminder about my appointment.",
+   "example_uk": "Стоматолог надіслав мені нагадування про прийом."
+  },
+  {
+   "word": "facilitate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/fəˈsɪləˌteɪt/",
+   "translation": "сприяти",
+   "translation_alt": "полегшувати; модерувати",
+   "example_en": "The agreement will facilitate trade between the two countries.",
+   "example_uk": "Угода сприятиме торгівлі між двома країнами."
+  },
+  {
+   "word": "indication",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪndɪˈkeɪʃən/",
+   "translation": "ознака",
+   "translation_alt": "вказівка; показання",
+   "example_en": "There is no indication that the situation will change.",
+   "example_uk": "Немає жодних ознак того, що ситуація зміниться."
+  },
+  {
+   "word": "pursuit",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/pɚˈsuːt/",
+   "translation": "прагнення",
+   "translation_alt": "переслідування; заняття",
+   "example_en": "His pursuit of success left no time for friends.",
+   "example_uk": "Через прагнення до успіху в нього не лишалося часу на друзів."
+  },
+  {
+   "word": "ridge",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrɪdʒ/",
+   "translation": "гірський хребет",
+   "translation_alt": "гребінь; виступ",
+   "example_en": "We walked along the ridge and looked at the valley below.",
+   "example_uk": "Ми йшли гірським хребтом і дивилися на долину внизу."
+  },
+  {
+   "word": "whale",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈweɪl/",
+   "translation": "кит",
+   "translation_alt": "",
+   "example_en": "Whales are mammals, not fish.",
+   "example_uk": "Кити — це ссавці, а не риби."
+  },
+  {
+   "word": "disagree",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˌdɪsəˈɡriː/",
+   "translation": "не погоджуватися",
+   "translation_alt": "не збігатися",
+   "example_en": "I'm sorry, but I disagree with you.",
+   "example_uk": "Вибачте, але я з вами не погоджуюся."
+  },
+  {
+   "word": "ace",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈeɪs/",
+   "translation": "туз",
+   "translation_alt": "ас; ейс",
+   "example_en": "He had two aces and won the game.",
+   "example_uk": "У нього було два тузи, і він виграв гру."
+  },
+  {
+   "word": "pine",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpaɪn/",
+   "translation": "сосна",
+   "translation_alt": "тужити",
+   "example_en": "They cut down an old pine in the yard.",
+   "example_uk": "У дворі зрубали стару сосну."
+  },
+  {
+   "word": "emphasize",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈemfəˌsaɪz/",
+   "translation": "підкреслювати",
+   "translation_alt": "виділяти",
+   "example_en": "The doctor emphasized the importance of regular exercise.",
+   "example_uk": "Лікар підкреслив важливість регулярних фізичних вправ."
+  },
+  {
+   "word": "depict",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈpɪkt/",
+   "translation": "зображати",
+   "translation_alt": "описувати",
+   "example_en": "The painting depicts a battle at sea.",
+   "example_uk": "Картина зображає морську битву."
+  },
+  {
+   "word": "recipient",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈsɪpiənt/",
+   "translation": "одержувач",
+   "translation_alt": "лауреат; реципієнт",
+   "example_en": "The package was returned because the recipient had moved.",
+   "example_uk": "Посилку повернули, бо одержувач переїхав."
+  },
+  {
+   "word": "artwork",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːrtˌwɝːk/",
+   "translation": "твір мистецтва",
+   "translation_alt": "художнє оформлення",
+   "example_en": "The museum bought a valuable artwork last year.",
+   "example_uk": "Торік музей придбав цінний твір мистецтва."
+  },
+  {
+   "word": "keyboard",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkiːˌbɔːrd/",
+   "translation": "клавіатура",
+   "translation_alt": "клавішний інструмент",
+   "example_en": "I need a new keyboard for my computer.",
+   "example_uk": "Мені потрібна нова клавіатура для комп’ютера."
+  },
+  {
+   "word": "sibling",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɪblɪŋ/",
+   "translation": "брат або сестра",
+   "translation_alt": "",
+   "example_en": "Each child may bring one sibling to the party.",
+   "example_uk": "Кожна дитина може привести на свято брата або сестру."
+  },
+  {
+   "word": "concentrate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈkɑːnsənˌtreɪt/",
+   "translation": "зосереджуватися",
+   "translation_alt": "концентрат",
+   "example_en": "I can't concentrate when the music is so loud.",
+   "example_uk": "Я не можу зосередитися, коли музика така гучна."
+  },
+  {
+   "word": "closure",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkloʊʒɚ/",
+   "translation": "закриття",
+   "translation_alt": "відчуття завершеності",
+   "example_en": "The closure of the factory left many people without jobs.",
+   "example_uk": "Через закриття заводу багато людей лишилися без роботи."
+  },
+  {
+   "word": "rental",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrentəl/",
+   "translation": "оренда",
+   "translation_alt": "прокат; орендна плата; орендований",
+   "example_en": "The price includes car rental for three days.",
+   "example_uk": "Ціна включає оренду автомобіля на три дні."
+  },
+  {
+   "word": "bargain",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɑːrɡən/",
+   "translation": "вигідна покупка",
+   "translation_alt": "угода; торгуватися",
+   "example_en": "This coat was a real bargain at twenty dollars.",
+   "example_uk": "Це пальто за двадцять доларів — справді вигідна покупка."
+  },
+  {
+   "word": "password",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpæsˌwɝːd/",
+   "translation": "пароль",
+   "translation_alt": "",
+   "example_en": "I forgot the password to my email.",
+   "example_uk": "Я забув пароль від своєї пошти."
+  },
+  {
+   "word": "confuse",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kənˈfjuːz/",
+   "translation": "заплутувати",
+   "translation_alt": "плутати",
+   "example_en": "These road signs always confuse new drivers.",
+   "example_uk": "Ці дорожні знаки завжди заплутують нових водіїв."
+  },
+  {
+   "word": "snack",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsnæk/",
+   "translation": "перекус",
+   "translation_alt": "перекушувати",
+   "example_en": "An apple is a healthy snack for children.",
+   "example_uk": "Яблуко — це корисний перекус для дітей."
+  },
+  {
+   "word": "tent",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtent/",
+   "translation": "намет",
+   "translation_alt": "",
+   "example_en": "We slept in a tent near the lake.",
+   "example_uk": "Ми спали в наметі біля озера."
+  }
+ ]
+}

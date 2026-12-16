@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "everyday",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈevriˌdeɪ/",
+   "translation": "повсякденний",
+   "translation_alt": "звичайний",
+   "example_en": "These shoes are perfect for everyday use.",
+   "example_uk": "Це взуття ідеальне для повсякденного носіння."
+  },
+  {
+   "word": "extent",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈstent/",
+   "translation": "масштаб",
+   "translation_alt": "ступінь; протяжність",
+   "example_en": "We still don't know the full extent of the damage.",
+   "example_uk": "Ми досі не знаємо повного масштабу збитків."
+  },
+  {
+   "word": "healthcare",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhelθˌker/",
+   "translation": "охорона здоров’я",
+   "translation_alt": "",
+   "example_en": "The government plans to spend more on healthcare.",
+   "example_uk": "Уряд планує витрачати більше на охорону здоров’я."
+  },
+  {
+   "word": "impressive",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪmˈpresɪv/",
+   "translation": "вражальний",
+   "translation_alt": "",
+   "example_en": "Her test results were really impressive.",
+   "example_uk": "Її результати тесту були справді вражальними."
+  },
+  {
+   "word": "membership",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmembɚˌʃɪp/",
+   "translation": "членство",
+   "translation_alt": "кількість членів",
+   "example_en": "Club membership is free for students under eighteen.",
+   "example_uk": "Членство в клубі безкоштовне для учнів до вісімнадцяти років."
+  },
+  {
+   "word": "recognition",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌrekəɡˈnɪʃən/",
+   "translation": "визнання",
+   "translation_alt": "розпізнавання",
+   "example_en": "The nurses finally received recognition for their hard work.",
+   "example_uk": "Медсестри нарешті здобули визнання за свою важку працю."
+  },
+  {
+   "word": "shortly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈʃɔːrtli/",
+   "translation": "незабаром",
+   "translation_alt": "різко",
+   "example_en": "Please take a seat, the doctor will see you shortly.",
+   "example_uk": "Сідайте, будь ласка, лікар незабаром вас прийме."
+  },
+  {
+   "word": "strongly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈstrɔːŋli/",
+   "translation": "сильно",
+   "translation_alt": "рішуче; твердо",
+   "example_en": "The whole room smelled strongly of fresh paint.",
+   "example_uk": "В усій кімнаті сильно пахло свіжою фарбою."
+  },
+  {
+   "word": "thin",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈθɪn/",
+   "translation": "тонкий",
+   "translation_alt": "худий; рідкий",
+   "example_en": "You need a thin needle to sew silk.",
+   "example_uk": "Щоб шити шовк, потрібна тонка голка."
+  },
+  {
+   "word": "sequence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsiːkwəns/",
+   "translation": "послідовність",
+   "translation_alt": "епізод",
+   "example_en": "Press the buttons in the correct sequence.",
+   "example_uk": "Натискайте кнопки в правильній послідовності."
+  },
+  {
+   "word": "mortgage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɔːrɡɪdʒ/",
+   "translation": "іпотека",
+   "translation_alt": "віддавати в заставу",
+   "example_en": "It took them twenty years to pay off the mortgage.",
+   "example_uk": "Їм знадобилося двадцять років, щоб виплатити іпотеку."
+  },
+  {
+   "word": "desk",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdesk/",
+   "translation": "письмовий стіл",
+   "translation_alt": "парта; стійка",
+   "example_en": "She sat down at her desk and opened the laptop.",
+   "example_uk": "Вона сіла за письмовий стіл і відкрила ноутбук."
+  },
+  {
+   "word": "output",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaʊtˌpʊt/",
+   "translation": "обсяг виробництва",
+   "translation_alt": "вихідні дані; виведення даних",
+   "example_en": "The factory doubled its output last year.",
+   "example_uk": "Торік завод подвоїв обсяг виробництва."
+  },
+  {
+   "word": "pipe",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpaɪp/",
+   "translation": "труба",
+   "translation_alt": "люлька; сопілка",
+   "example_en": "Water was leaking from a pipe under the sink.",
+   "example_uk": "З труби під раковиною текла вода."
+  },
+  {
+   "word": "float",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈfloʊt/",
+   "translation": "плавати",
+   "translation_alt": "ширяти; поплавець",
+   "example_en": "Wood floats because it is lighter than water.",
+   "example_uk": "Деревина плаває, бо вона легша за воду."
+  },
+  {
+   "word": "alarm",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/əˈlɑːrm/",
+   "translation": "сигналізація",
+   "translation_alt": "будильник; тривога; тривожити",
+   "example_en": "The alarm went off when someone broke the window.",
+   "example_uk": "Коли хтось розбив вікно, спрацювала сигналізація."
+  },
+  {
+   "word": "friendship",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfrendʃɪp/",
+   "translation": "дружба",
+   "translation_alt": "",
+   "example_en": "Their friendship began in elementary school.",
+   "example_uk": "Їхня дружба почалася ще в початковій школі."
+  },
+  {
+   "word": "sword",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɔːrd/",
+   "translation": "меч",
+   "translation_alt": "шпага",
+   "example_en": "The knight pulled out his sword and attacked.",
+   "example_uk": "Лицар вихопив меч і кинувся в атаку."
+  },
+  {
+   "word": "resort",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈzɔːrt/",
+   "translation": "курорт",
+   "translation_alt": "вдаватися",
+   "example_en": "We spent a week at a ski resort.",
+   "example_uk": "Ми провели тиждень на гірськолижному курорті."
+  },
+  {
+   "word": "tail",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈteɪl/",
+   "translation": "хвіст",
+   "translation_alt": "стежити",
+   "example_en": "The dog wagged its tail when I came home.",
+   "example_uk": "Коли я прийшов додому, собака завиляв хвостом."
+  },
+  {
+   "word": "awful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɔːfəl/",
+   "translation": "жахливий",
+   "translation_alt": "",
+   "example_en": "The weather was awful, so we canceled the picnic.",
+   "example_uk": "Погода була жахлива, тож ми скасували пікнік."
+  },
+  {
+   "word": "carefully",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈkerfəli/",
+   "translation": "обережно",
+   "translation_alt": "уважно; ретельно",
+   "example_en": "Drive carefully, the roads are icy tonight.",
+   "example_uk": "Їдь обережно, сьогодні ввечері на дорогах ожеледиця."
+  },
+  {
+   "word": "elsewhere",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈelsˌwer/",
+   "translation": "деінде",
+   "translation_alt": "",
+   "example_en": "The restaurant was full, so we ate elsewhere.",
+   "example_uk": "У ресторані не було місць, тож ми поїли деінде."
+  },
+  {
+   "word": "loose",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈluːs/",
+   "translation": "вільний",
+   "translation_alt": "хиткий; розпущений",
+   "example_en": "He wears loose shirts in hot weather.",
+   "example_uk": "У спеку він носить вільні сорочки."
+  },
+  {
+   "word": "offensive",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈfensɪv/",
+   "translation": "образливий",
+   "translation_alt": "наступальний; наступ",
+   "example_en": "Several viewers complained about his offensive jokes.",
+   "example_uk": "Кілька глядачів поскаржилися на його образливі жарти."
+  },
+  {
+   "word": "poverty",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɑːvɚti/",
+   "translation": "бідність",
+   "translation_alt": "",
+   "example_en": "Millions of children around the world live in poverty.",
+   "example_uk": "Мільйони дітей в усьому світі живуть у бідності."
+  },
+  {
+   "word": "ridiculous",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/rɪˈdɪkjələs/",
+   "translation": "безглуздий",
+   "translation_alt": "сміховинний",
+   "example_en": "Who came up with this ridiculous rule?",
+   "example_uk": "Хто вигадав це безглузде правило?"
+  },
+  {
+   "word": "violent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈvaɪələnt/",
+   "translation": "насильницький",
+   "translation_alt": "жорстокий; шалений",
+   "example_en": "Police say he has a history of violent crime.",
+   "example_uk": "За даними поліції, він уже скоював насильницькі злочини."
+  },
+  {
+   "word": "recruit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈkruːt/",
+   "translation": "набирати",
+   "translation_alt": "вербувати; новобранець",
+   "example_en": "The company recruits young engineers every spring.",
+   "example_uk": "Щовесни компанія набирає молодих інженерів."
+  },
+  {
+   "word": "reduction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈdʌkʃən/",
+   "translation": "зменшення",
+   "translation_alt": "скорочення; знижка",
+   "example_en": "Doctors recommend a reduction in salt and sugar.",
+   "example_uk": "Лікарі рекомендують зменшення кількості солі й цукру."
+  },
+  {
+   "word": "dare",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈder/",
+   "translation": "наважуватися",
+   "translation_alt": "підбивати; виклик",
+   "example_en": "Nobody dared to argue with the boss.",
+   "example_uk": "Ніхто не наважувався сперечатися з начальником."
+  },
+  {
+   "word": "satisfy",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsætɪsˌfaɪ/",
+   "translation": "задовольняти",
+   "translation_alt": "переконувати",
+   "example_en": "His short answer did not satisfy the reporters.",
+   "example_uk": "Його коротка відповідь не задовольнила журналістів."
+  },
+  {
+   "word": "imply",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪmˈplaɪ/",
+   "translation": "натякати",
+   "translation_alt": "означати",
+   "example_en": "Are you implying that I stole the money?",
+   "example_uk": "Ви натякаєте, що я вкрав гроші?"
+  },
+  {
+   "word": "cure",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkjʊr/",
+   "translation": "ліки",
+   "translation_alt": "виліковувати; зцілення",
+   "example_en": "There is still no cure for this disease.",
+   "example_uk": "Від цієї хвороби досі немає ліків."
+  },
+  {
+   "word": "narrative",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈnærətɪv/",
+   "translation": "розповідь",
+   "translation_alt": "наратив; оповідний",
+   "example_en": "The narrative jumps between the past and the present.",
+   "example_uk": "Розповідь перескакує між минулим і теперішнім."
+  },
+  {
+   "word": "allege",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈledʒ/",
+   "translation": "стверджувати",
+   "translation_alt": "",
+   "example_en": "The workers allege that the company hid the danger.",
+   "example_uk": "Працівники стверджують, що компанія приховала небезпеку."
+  },
+  {
+   "word": "characteristic",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkærəktəˈrɪstɪk/",
+   "translation": "риса",
+   "translation_alt": "характеристика; характерний",
+   "example_en": "Patience is an important characteristic of a good teacher.",
+   "example_uk": "Терпіння — важлива риса доброго вчителя."
+  },
+  {
+   "word": "frequency",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfriːkwənsi/",
+   "translation": "частота",
+   "translation_alt": "",
+   "example_en": "The frequency of forest fires has increased recently.",
+   "example_uk": "Останнім часом частота лісових пожеж зросла."
+  },
+  {
+   "word": "hack",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhæk/",
+   "translation": "зламувати",
+   "translation_alt": "рубати; лайфхак (розм.)",
+   "example_en": "Someone hacked my email and sent strange messages.",
+   "example_uk": "Хтось зламав мою пошту й розіслав дивні повідомлення."
+  },
+  {
+   "word": "charm",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtʃɑːrm/",
+   "translation": "чарівність",
+   "translation_alt": "талісман; чарувати",
+   "example_en": "Everyone at the party fell for his charm and humor.",
+   "example_uk": "Усіх на вечірці підкорили його чарівність і гумор."
+  },
+  {
+   "word": "rapid",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈræpɪd/",
+   "translation": "стрімкий",
+   "translation_alt": "швидкий",
+   "example_en": "Rapid population growth has caused a housing shortage.",
+   "example_uk": "Стрімке зростання населення спричинило нестачу житла."
+  },
+  {
+   "word": "fry",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈfraɪ/",
+   "translation": "смажити",
+   "translation_alt": "",
+   "example_en": "Fry the onions until they turn golden.",
+   "example_uk": "Смажте цибулю, доки вона не стане золотистою."
+  },
+  {
+   "word": "vacation",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/veɪˈkeɪʃən/",
+   "translation": "відпустка",
+   "translation_alt": "канікули",
+   "example_en": "I'm taking a two-week vacation in August.",
+   "example_uk": "У серпні я беру двотижневу відпустку."
+  },
+  {
+   "word": "shine",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈʃaɪn/",
+   "translation": "світити",
+   "translation_alt": "блищати; блиск",
+   "example_en": "The sun was shining, and the birds were singing.",
+   "example_uk": "Світило сонце, і співали птахи."
+  },
+  {
+   "word": "preparation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌprepəˈreɪʃən/",
+   "translation": "підготовка",
+   "translation_alt": "приготування; препарат",
+   "example_en": "Good preparation helped her do well in the interview.",
+   "example_uk": "Добра підготовка допомогла їй успішно пройти співбесіду."
+  },
+  {
+   "word": "anger",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈæŋɡɚ/",
+   "translation": "гнів",
+   "translation_alt": "сердити",
+   "example_en": "His voice was shaking with anger.",
+   "example_uk": "Його голос тремтів від гніву."
+  },
+  {
+   "word": "collapse",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kəˈlæps/",
+   "translation": "обвалюватися",
+   "translation_alt": "непритомніти; крах",
+   "example_en": "The old roof collapsed under the heavy snow.",
+   "example_uk": "Старий дах обвалився під вагою снігу."
+  },
+  {
+   "word": "alongside",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/əˌlɔːŋˈsaɪd/",
+   "translation": "поруч із",
+   "translation_alt": "нарівні з; уздовж",
+   "example_en": "She worked alongside her father for ten years.",
+   "example_uk": "Десять років вона працювала поруч із батьком."
+  },
+  {
+   "word": "anxiety",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/æŋˈzaɪəti/",
+   "translation": "тривога",
+   "translation_alt": "тривожність",
+   "example_en": "Deep breathing can help you deal with anxiety.",
+   "example_uk": "Глибоке дихання може допомогти впоратися з тривогою."
+  },
+  {
+   "word": "curious",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkjʊriəs/",
+   "translation": "допитливий",
+   "translation_alt": "дивний",
+   "example_en": "Curious children ask their parents a lot of questions.",
+   "example_uk": "Допитливі діти ставлять батькам багато запитань."
+  }
+ ]
+}

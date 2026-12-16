@@ -9,12 +9,13 @@ import ReanimatedSwipeable, {
 import type { Word, WordStatus } from '../../db/types';
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing, type ColorName } from '../../theme';
-import { spring, useReducedMotion } from '../../theme/motion';
+import { stableSpring, useReducedMotion } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
 import { actionsFor, type WordAction } from '../../words/model';
 import { AppText } from '../AppText';
 import { PressableScale } from '../PressableScale';
 import { WordText } from '../WordText';
+import { PosTag } from '../PosTag';
 import { RegisterBadge } from '../RegisterBadge';
 import { LevelBadge } from './LevelBadge';
 import { showActions } from './showActions';
@@ -27,6 +28,7 @@ type Props = {
   done: number; // training steps, for learning words
   total: number;
   sessionOpen: boolean;
+  twin: boolean; // another word has the same spelling: show the part of speech
   onAction: (wordId: number, action: WordAction) => Promise<void>;
   onOpen: (wordId: number) => void;
 };
@@ -61,7 +63,7 @@ function SwipeAction({ action }: { action: WordAction }) {
 }
 
 export const WordRow = memo(function WordRow(props: Props) {
-  const { word, status, done, total, sessionOpen, onAction, onOpen } = props;
+  const { word, status, done, total, sessionOpen, twin, onAction, onOpen } = props;
   const theme = useTheme();
   const styles = useStyles.sheetOf(theme);
   const { colors } = theme;
@@ -72,14 +74,21 @@ export const WordRow = memo(function WordRow(props: Props) {
   const right = allowed(SWIPES[status].right);
   const left = allowed(SWIPES[status].left);
 
-  // The list reuses row views: never show one word with another word's open swipe.
-  useLayoutEffect(() => {
+  // Set from the first movement until the row is closed again.
+  const swiped = useRef(false);
+  const closeSwipe = () => {
+    if (!swiped.current) return;
+    swiped.current = false;
     swipe.current?.reset();
-  }, [word.id, status]);
+  };
+
+  // The list reuses row views: never show one word with another word's open swipe. A row that was
+  // not swiped is left alone: a fling passes thousands of them, and every reset goes to the UI thread.
+  useLayoutEffect(closeSwipe, [word.id, status]);
 
   const run = (action: WordAction) => {
     Keyboard.dismiss(); // the undo button must not stay behind the keyboard
-    onAction(word.id, action).finally(() => swipe.current?.reset());
+    onAction(word.id, action).finally(closeSwipe);
   };
 
   return (
@@ -91,11 +100,18 @@ export const WordRow = memo(function WordRow(props: Props) {
       rightThreshold={sizes.swipeAction / 2}
       overshootLeft={false}
       overshootRight={false}
-      animationOptions={spring('gentle')}
+      // A new object here would set up the row's gestures again on every render.
+      animationOptions={stableSpring('gentle')}
       // The card shape: the swipe action shows through the same rounded corners.
       containerStyle={styles.card}
       renderLeftActions={right && (() => <SwipeAction action={right} />)}
       renderRightActions={left && (() => <SwipeAction action={left} />)}
+      onSwipeableOpenStartDrag={() => {
+        swiped.current = true;
+      }}
+      onSwipeableClose={() => {
+        swiped.current = false;
+      }}
       onSwipeableOpen={(direction) => {
         const action = direction === SwipeDirection.RIGHT ? right : left;
         if (action) run(action);
@@ -106,6 +122,7 @@ export const WordRow = memo(function WordRow(props: Props) {
           accessibilityRole="button"
           accessibilityLabel={uk.words.row([
             word.word,
+            ...(twin ? [uk.pos[word.pos]] : []),
             ...(word.register === 'none' ? [] : [uk.register.full[word.register]]),
             status === 'new' ? word.level : status === 'learning' ? uk.words.step(done, total) : uk.words.knownMark,
           ])}
@@ -119,6 +136,7 @@ export const WordRow = memo(function WordRow(props: Props) {
           <WordText variant="wordList" english style={styles.word}>
             {word.word}
           </WordText>
+          {twin && <PosTag pos={word.pos} />}
           <RegisterBadge register={word.register} />
           {status === 'new' && <LevelBadge level={word.level} />}
           {status === 'learning' && <StageRing done={done} total={total} />}

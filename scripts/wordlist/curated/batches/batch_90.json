@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "drawer",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdrɔːr/",
+   "translation": "шухляда",
+   "translation_alt": "",
+   "example_en": "The spoons are in the top drawer.",
+   "example_uk": "Ложки лежать у верхній шухляді."
+  },
+  {
+   "word": "undermine",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌʌndɚˈmaɪn/",
+   "translation": "підривати",
+   "translation_alt": "послаблювати; підмивати",
+   "example_en": "Constant criticism can undermine a child's confidence.",
+   "example_uk": "Постійна критика може підривати впевненість дитини в собі."
+  },
+  {
+   "word": "conceal",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈsiːl/",
+   "translation": "приховувати",
+   "translation_alt": "маскувати",
+   "example_en": "He tried to conceal his debts from his wife.",
+   "example_uk": "Він намагався приховувати свої борги від дружини."
+  },
+  {
+   "word": "lace",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈleɪs/",
+   "translation": "мереживо",
+   "translation_alt": "шнурок; шнурувати",
+   "example_en": "Her wedding dress was trimmed with white lace.",
+   "example_uk": "Її весільна сукня була оздоблена білим мереживом."
+  },
+  {
+   "word": "suppress",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/səˈpres/",
+   "translation": "придушувати",
+   "translation_alt": "стримувати; замовчувати",
+   "example_en": "The army was sent to suppress the revolt.",
+   "example_uk": "Військо послали придушувати повстання."
+  },
+  {
+   "word": "assurance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈʃʊrəns/",
+   "translation": "запевнення",
+   "translation_alt": "упевненість; гарантія",
+   "example_en": "Despite the company's assurances, two hundred workers lost their jobs.",
+   "example_uk": "Попри запевнення компанії, двісті працівників втратили роботу."
+  },
+  {
+   "word": "pillar",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɪlɚ/",
+   "translation": "колона",
+   "translation_alt": "стовп; опора",
+   "example_en": "Eight stone pillars support the roof of the temple.",
+   "example_uk": "Дах храму тримають вісім кам’яних колон."
+  },
+  {
+   "word": "postpone",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/poʊstˈpoʊn/",
+   "translation": "відкладати",
+   "translation_alt": "",
+   "example_en": "We had to postpone the picnic because of rain.",
+   "example_uk": "Через дощ нам довелося відкласти пікнік."
+  },
+  {
+   "word": "automotive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɔːtəˈmoʊtɪv/",
+   "translation": "автомобільний",
+   "translation_alt": "",
+   "example_en": "Thousands of people here work in the automotive industry.",
+   "example_uk": "Тисячі людей тут працюють в автомобільній промисловості."
+  },
+  {
+   "word": "battlefield",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbætəlˌfiːld/",
+   "translation": "поле бою",
+   "translation_alt": "",
+   "example_en": "Medics carried wounded soldiers off the battlefield.",
+   "example_uk": "Медики виносили поранених солдатів із поля бою."
+  },
+  {
+   "word": "conjunction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈdʒʌŋkʃən/",
+   "translation": "сполучник",
+   "translation_alt": "поєднання; збіг",
+   "example_en": "Use a conjunction to join these two short sentences.",
+   "example_uk": "З’єднайте ці два короткі речення сполучником."
+  },
+  {
+   "word": "costly",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkɔːstli/",
+   "translation": "дорогий",
+   "translation_alt": "згубний",
+   "example_en": "Repairs after the flood were slow and costly.",
+   "example_uk": "Ремонт після повені був довгим і дорогим."
+  },
+  {
+   "word": "descent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈsent/",
+   "translation": "спуск",
+   "translation_alt": "походження; зниження",
+   "example_en": "The descent into the cave was steep and slippery.",
+   "example_uk": "Спуск у печеру був крутий і слизький."
+  },
+  {
+   "word": "desktop",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdeskˌtɑːp/",
+   "translation": "робочий стіл",
+   "translation_alt": "настільний комп’ютер; настільний",
+   "example_en": "I saved your photos in a folder on the desktop.",
+   "example_uk": "Я зберіг твої фото в папці на робочому столі."
+  },
+  {
+   "word": "dial",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdaɪəl/",
+   "translation": "набирати номер",
+   "translation_alt": "циферблат; шкала",
+   "example_en": "With shaking hands, he dialed his sister's number.",
+   "example_uk": "Тремтячими руками він набрав номер сестри."
+  },
+  {
+   "word": "directory",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dəˈrektɚi/",
+   "translation": "довідник",
+   "translation_alt": "каталог; папка",
+   "example_en": "You can find her office number in the staff directory.",
+   "example_uk": "Її робочий номер можна знайти в довіднику працівників."
+  },
+  {
+   "word": "elimination",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪˌlɪməˈneɪʃən/",
+   "translation": "усунення",
+   "translation_alt": "вибування зі змагань; знищення",
+   "example_en": "The elimination of bugs took longer than we expected.",
+   "example_uk": "Усунення помилок забрало більше часу, ніж ми очікували."
+  },
+  {
+   "word": "ginger",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʒɪndʒɚ/",
+   "translation": "імбир",
+   "translation_alt": "рудий",
+   "example_en": "Hot tea with ginger helps me when I have a cold.",
+   "example_uk": "Гарячий чай з імбиром допомагає мені від застуди."
+  },
+  {
+   "word": "guild",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡɪld/",
+   "translation": "гільдія",
+   "translation_alt": "цех",
+   "example_en": "In medieval towns, each craft had its own guild.",
+   "example_uk": "У середньовічних містах кожне ремесло мало свою гільдію."
+  },
+  {
+   "word": "inability",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪnəˈbɪləti/",
+   "translation": "нездатність",
+   "translation_alt": "невміння",
+   "example_en": "His inability to listen ruined their marriage.",
+   "example_uk": "Його нездатність слухати зруйнувала їхній шлюб."
+  },
+  {
+   "word": "incoming",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɪnˌkʌmɪŋ/",
+   "translation": "вхідний",
+   "translation_alt": "новообраний; який наближається",
+   "example_en": "My phone blocks all incoming calls at night.",
+   "example_uk": "Уночі мій телефон блокує всі вхідні дзвінки."
+  },
+  {
+   "word": "litigation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌlɪtɪˈɡeɪʃən/",
+   "translation": "судовий процес",
+   "translation_alt": "",
+   "example_en": "Both companies want to avoid years of expensive litigation.",
+   "example_uk": "Обидві компанії хочуть уникнути багаторічного дорогого судового процесу."
+  },
+  {
+   "word": "merchandise",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmɝːtʃənˌdaɪz/",
+   "translation": "товар",
+   "translation_alt": "сувенірна продукція",
+   "example_en": "The store returned the damaged merchandise to the supplier.",
+   "example_uk": "Магазин повернув постачальникові пошкоджений товар."
+  },
+  {
+   "word": "prone",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈproʊn/",
+   "translation": "схильний",
+   "translation_alt": "який лежить долілиць",
+   "example_en": "Tired drivers are more prone to making mistakes.",
+   "example_uk": "Утомлені водії більш схильні до помилок."
+  },
+  {
+   "word": "readily",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈredəli/",
+   "translation": "охоче",
+   "translation_alt": "легко; швидко",
+   "example_en": "She readily agreed to help us with the move.",
+   "example_uk": "Вона охоче погодилася допомогти нам із переїздом."
+  }
+ ]
+}

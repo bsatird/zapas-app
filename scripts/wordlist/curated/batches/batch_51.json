@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "thirty",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈθɝːti/",
+   "translation": "тридцять",
+   "translation_alt": "",
+   "example_en": "The bus leaves in thirty minutes.",
+   "example_uk": "Автобус вирушає через тридцять хвилин."
+  },
+  {
+   "word": "valid",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈvælɪd/",
+   "translation": "дійсний",
+   "translation_alt": "обґрунтований",
+   "example_en": "Is this ticket still valid after midnight?",
+   "example_uk": "Цей квиток ще дійсний після півночі?"
+  },
+  {
+   "word": "vital",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈvaɪtəl/",
+   "translation": "життєво важливий",
+   "translation_alt": "життєвий",
+   "example_en": "Clean water is vital for people in the camp.",
+   "example_uk": "Чиста вода життєво важлива для людей у таборі."
+  },
+  {
+   "word": "loop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈluːp/",
+   "translation": "петля",
+   "translation_alt": "цикл; кружляти",
+   "example_en": "Make a loop with the rope and pull it tight.",
+   "example_uk": "Зробіть з мотузки петлю й туго її затягніть."
+  },
+  {
+   "word": "venture",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈventʃɚ/",
+   "translation": "бізнес-проєкт",
+   "translation_alt": "ризикована справа; наважуватися",
+   "example_en": "Their first business venture failed within a year.",
+   "example_uk": "Їхній перший бізнес-проєкт провалився менш ніж за рік."
+  },
+  {
+   "word": "tribe",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtraɪb/",
+   "translation": "плем’я",
+   "translation_alt": "",
+   "example_en": "The tribe has lived by this river for centuries.",
+   "example_uk": "Це плем’я живе біля цієї річки вже кілька століть."
+  },
+  {
+   "word": "violation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌvaɪəˈleɪʃən/",
+   "translation": "порушення",
+   "translation_alt": "",
+   "example_en": "Parking here is a violation of city rules.",
+   "example_uk": "Паркування тут — порушення міських правил."
+  },
+  {
+   "word": "pit",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɪt/",
+   "translation": "яма",
+   "translation_alt": "шахта; кісточка плоду",
+   "example_en": "The workers dug a deep pit behind the barn.",
+   "example_uk": "Робітники викопали за сараєм глибоку яму."
+  },
+  {
+   "word": "railroad",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈreɪlˌroʊd/",
+   "translation": "залізниця",
+   "translation_alt": "",
+   "example_en": "My grandfather worked on the railroad all his life.",
+   "example_uk": "Мій дідусь усе життя працював на залізниці."
+  },
+  {
+   "word": "fence",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfens/",
+   "translation": "паркан",
+   "translation_alt": "обгороджувати; фехтувати",
+   "example_en": "Our neighbor is painting his fence green.",
+   "example_uk": "Наш сусід фарбує свій паркан у зелений колір."
+  },
+  {
+   "word": "smash",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsmæʃ/",
+   "translation": "розбивати",
+   "translation_alt": "врізатися",
+   "example_en": "Someone smashed the car window and stole my bag.",
+   "example_uk": "Хтось розбив вікно машини й украв мою сумку."
+  },
+  {
+   "word": "drain",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdreɪn/",
+   "translation": "зливати",
+   "translation_alt": "осушувати; виснажувати; водостік",
+   "example_en": "Drain the water before you add the sauce.",
+   "example_uk": "Злийте воду, перш ніж додавати соус."
+  },
+  {
+   "word": "rebel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrebəl/",
+   "translation": "повстанець",
+   "translation_alt": "бунтар",
+   "example_en": "The rebels captured the radio station at dawn.",
+   "example_uk": "На світанку повстанці захопили радіостанцію."
+  },
+  {
+   "key": "rebel#verb",
+   "word": "rebel",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈbel/",
+   "translation": "повставати",
+   "translation_alt": "бунтувати",
+   "example_en": "The peasants rebelled against the king's new taxes.",
+   "example_uk": "Селяни повстали проти нових королівських податків."
+  },
+  {
+   "word": "delight",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈlaɪt/",
+   "translation": "захват",
+   "translation_alt": "насолода; радувати",
+   "example_en": "He watched the fireworks with pure delight.",
+   "example_uk": "Він дивився на феєрверк зі щирим захватом."
+  },
+  {
+   "word": "resist",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈzɪst/",
+   "translation": "опиратися",
+   "translation_alt": "утримуватися",
+   "example_en": "The small town resisted the invaders for three months.",
+   "example_uk": "Маленьке місто три місяці опиралося загарбникам."
+  },
+  {
+   "word": "lend",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈlend/",
+   "translation": "позичати",
+   "translation_alt": "надавати",
+   "example_en": "Could you lend me your umbrella until tomorrow?",
+   "example_uk": "Можеш позичити мені свою парасольку до завтра?"
+  },
+  {
+   "word": "transmission",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/trænzˈmɪʃən/",
+   "translation": "передавання",
+   "translation_alt": "коробка передач; трансляція",
+   "example_en": "The new cable makes data transmission much faster.",
+   "example_uk": "Новий кабель значно пришвидшує передавання даних."
+  },
+  {
+   "word": "pig",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpɪɡ/",
+   "translation": "свиня",
+   "translation_alt": "ненажера (розм.)",
+   "example_en": "The farmer keeps ten pigs and a few cows.",
+   "example_uk": "Фермер тримає десять свиней і кілька корів."
+  },
+  {
+   "word": "tire",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtaɪɚ/",
+   "translation": "шина",
+   "translation_alt": "втомлювати; втомлюватися",
+   "example_en": "We got a flat tire on the way to the airport.",
+   "example_uk": "Дорогою до аеропорту в нас спустила шина."
+  },
+  {
+   "word": "spare",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsper/",
+   "translation": "запасний",
+   "translation_alt": "вільний; щадити; приділяти",
+   "example_en": "There is a spare key under the flowerpot.",
+   "example_uk": "Під вазоном лежить запасний ключ."
+  },
+  {
+   "word": "fleet",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfliːt/",
+   "translation": "флот",
+   "translation_alt": "автопарк",
+   "example_en": "The fishing fleet returned to port before the storm.",
+   "example_uk": "Риболовецький флот повернувся в порт до початку шторму."
+  },
+  {
+   "word": "pregnancy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpreɡnənsi/",
+   "translation": "вагітність",
+   "translation_alt": "",
+   "example_en": "She stopped drinking coffee during her pregnancy.",
+   "example_uk": "Під час вагітності вона перестала пити каву."
+  },
+  {
+   "word": "engagement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈɡeɪdʒmənt/",
+   "translation": "заручини",
+   "translation_alt": "залученість; домовлена зустріч; сутичка",
+   "example_en": "She called her parents to tell them about the engagement.",
+   "example_uk": "Вона подзвонила батькам, щоб розповісти про заручини."
+  },
+  {
+   "word": "signature",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɪɡnətʃɚ/",
+   "translation": "підпис",
+   "translation_alt": "фірмовий",
+   "example_en": "We need your signature on the last page.",
+   "example_uk": "Нам потрібен ваш підпис на останній сторінці."
+  },
+  {
+   "word": "spider",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈspaɪdɚ/",
+   "translation": "павук",
+   "translation_alt": "",
+   "example_en": "There's a big spider in the bathtub!",
+   "example_uk": "У ванні сидить великий павук!"
+  },
+  {
+   "word": "agriculture",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæɡrɪˌkʌltʃɚ/",
+   "translation": "сільське господарство",
+   "translation_alt": "",
+   "example_en": "Agriculture uses most of the region's fresh water.",
+   "example_uk": "Сільське господарство споживає більшу частину прісної води регіону."
+  },
+  {
+   "word": "cop",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːp/",
+   "translation": "поліцейський (розм.)",
+   "translation_alt": "",
+   "example_en": "A cop stopped us for driving too fast.",
+   "example_uk": "Поліцейський зупинив нас за перевищення швидкості."
+  },
+  {
+   "word": "creek",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkriːk/",
+   "translation": "струмок",
+   "translation_alt": "",
+   "example_en": "We crossed the creek by stepping on the rocks.",
+   "example_uk": "Ми перейшли струмок, ступаючи по каменях."
+  },
+  {
+   "word": "fraud",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfrɔːd/",
+   "translation": "шахрайство",
+   "translation_alt": "шахрай",
+   "example_en": "He went to prison for credit card fraud.",
+   "example_uk": "Він сів у в’язницю за шахрайство з кредитними картками."
+  },
+  {
+   "word": "legacy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈleɡəsi/",
+   "translation": "спадщина",
+   "translation_alt": "застарілий",
+   "example_en": "The old theater is part of our cultural legacy.",
+   "example_uk": "Старий театр — частина нашої культурної спадщини."
+  },
+  {
+   "word": "merely",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈmɪrli/",
+   "translation": "лише",
+   "translation_alt": "",
+   "example_en": "He merely nodded and went back to his book.",
+   "example_uk": "Він лише кивнув і знову взявся за книжку."
+  },
+  {
+   "word": "scary",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈskeri/",
+   "translation": "страшний",
+   "translation_alt": "",
+   "example_en": "I can't sleep after watching scary movies.",
+   "example_uk": "Я не можу заснути після страшних фільмів."
+  },
+  {
+   "word": "survival",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/sɚˈvaɪvəl/",
+   "translation": "виживання",
+   "translation_alt": "пережиток",
+   "example_en": "Without a fire, their chances of survival were low.",
+   "example_uk": "Без вогню їхні шанси на виживання були малі."
+  },
+  {
+   "word": "passage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpæsɪdʒ/",
+   "translation": "уривок",
+   "translation_alt": "прохід; плин; ухвалення закону",
+   "example_en": "Read the passage and answer the questions below.",
+   "example_uk": "Прочитайте уривок і дайте відповіді на запитання нижче."
+  },
+  {
+   "word": "outfit",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈaʊtˌfɪt/",
+   "translation": "вбрання",
+   "translation_alt": "споряджати",
+   "example_en": "She bought a new outfit for the job interview.",
+   "example_uk": "Вона купила нове вбрання для співбесіди."
+  },
+  {
+   "word": "bean",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbiːn/",
+   "translation": "квасоля",
+   "translation_alt": "біб; кавове зерно",
+   "example_en": "I usually add black beans to this soup.",
+   "example_uk": "Зазвичай я додаю до цього супу чорну квасолю."
+  },
+  {
+   "word": "acre",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈeɪkɚ/",
+   "translation": "акр",
+   "translation_alt": "",
+   "example_en": "Their farm covers about two hundred acres.",
+   "example_uk": "Їхня ферма займає близько двохсот акрів."
+  },
+  {
+   "word": "manual",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmænjuəl/",
+   "translation": "інструкція",
+   "translation_alt": "посібник; ручний; фізичний",
+   "example_en": "I read the manual, but the printer still doesn't work.",
+   "example_uk": "Я прочитав інструкцію, але принтер однаково не працює."
+  },
+  {
+   "word": "arise",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈraɪz/",
+   "translation": "виникати",
+   "translation_alt": "випливати",
+   "example_en": "Conflicts often arise when people don't talk openly.",
+   "example_uk": "Конфлікти часто виникають, коли люди не говорять відверто."
+  },
+  {
+   "word": "faculty",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfækəlti/",
+   "translation": "викладацький склад",
+   "translation_alt": "факультет; здатність",
+   "example_en": "The faculty voted against the new exam rules.",
+   "example_uk": "Викладацький склад проголосував проти нових правил іспитів."
+  },
+  {
+   "word": "follower",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɑːloʊɚ/",
+   "translation": "підписник",
+   "translation_alt": "послідовник",
+   "example_en": "Her travel blog has over ten thousand followers.",
+   "example_uk": "Її блог про подорожі має понад десять тисяч підписників."
+  },
+  {
+   "word": "acquisition",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌækwəˈzɪʃən/",
+   "translation": "придбання",
+   "translation_alt": "засвоєння; поглинання компанії",
+   "example_en": "The museum's latest acquisition is a medieval map.",
+   "example_uk": "Останнє придбання музею — середньовічна мапа."
+  },
+  {
+   "word": "patch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpætʃ/",
+   "translation": "латка",
+   "translation_alt": "ділянка; пластир; оновлення програми",
+   "example_en": "Grandma sewed a patch on my old jeans.",
+   "example_uk": "Бабуся пришила латку на мої старі джинси."
+  },
+  {
+   "word": "hug",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈhʌɡ/",
+   "translation": "обіймати",
+   "translation_alt": "обійми",
+   "example_en": "He hugs his daughter every morning before work.",
+   "example_uk": "Щоранку перед роботою він обіймає доньку."
+  },
+  {
+   "word": "ash",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæʃ/",
+   "translation": "попіл",
+   "translation_alt": "ясен",
+   "example_en": "After the fire, gray ash covered everything.",
+   "example_uk": "Після пожежі все вкрив сірий попіл."
+  },
+  {
+   "word": "servant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɝːvənt/",
+   "translation": "слуга",
+   "translation_alt": "служниця",
+   "example_en": "The old servant opened the door and bowed.",
+   "example_uk": "Старий слуга відчинив двері й уклонився."
+  },
+  {
+   "word": "breed",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbriːd/",
+   "translation": "порода",
+   "translation_alt": "розводити; розмножуватися; породжувати",
+   "example_en": "What breed is your dog?",
+   "example_uk": "Якої породи твій собака?"
+  },
+  {
+   "word": "remark",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈmɑːrk/",
+   "translation": "зауваження",
+   "translation_alt": "зауважувати",
+   "example_en": "His rude remark about her accent shocked the guests.",
+   "example_uk": "Його грубе зауваження про її акцент шокувало гостей."
+  },
+  {
+   "word": "blade",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbleɪd/",
+   "translation": "лезо",
+   "translation_alt": "лопать; травинка",
+   "example_en": "He wiped the blade clean and put the sword away.",
+   "example_uk": "Він начисто витер лезо й сховав меч."
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "splendid",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsplendɪd/",
+   "translation": "чудовий",
+   "translation_alt": "розкішний; пишний",
+   "example_en": "We had a splendid view of the lake from our window.",
+   "example_uk": "З нашого вікна відкривався чудовий вид на озеро."
+  },
+  {
+   "word": "thickness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈθɪknəs/",
+   "translation": "товщина",
+   "translation_alt": "густота",
+   "example_en": "Measure the thickness of the wall first.",
+   "example_uk": "Спочатку виміряйте товщину стіни."
+  },
+  {
+   "word": "tray",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtreɪ/",
+   "translation": "таця",
+   "translation_alt": "лоток",
+   "example_en": "She brought coffee on a small tray.",
+   "example_uk": "Вона принесла каву на маленькій таці."
+  },
+  {
+   "word": "unreasonable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈriːzənəbəl/",
+   "translation": "необґрунтований",
+   "translation_alt": "нерозумний; надмірний",
+   "example_en": "I think your demands are completely unreasonable.",
+   "example_uk": "Думаю, ваші вимоги цілком необґрунтовані."
+  },
+  {
+   "word": "unsure",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈʃʊr/",
+   "translation": "невпевнений",
+   "translation_alt": "",
+   "example_en": "She was unsure about the new job.",
+   "example_uk": "Вона була невпевнена щодо нової роботи."
+  },
+  {
+   "word": "valuation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌvæljuˈeɪʃən/",
+   "translation": "оцінка",
+   "translation_alt": "оцінна вартість",
+   "example_en": "The company's valuation doubled in one year.",
+   "example_uk": "За рік оцінка компанії подвоїлася."
+  },
+  {
+   "word": "veterinary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈvetɚəˌneri/",
+   "translation": "ветеринарний",
+   "translation_alt": "",
+   "example_en": "She wants to study veterinary medicine.",
+   "example_uk": "Вона хоче вивчати ветеринарну медицину."
+  },
+  {
+   "word": "villager",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈvɪlɪdʒɚ/",
+   "translation": "житель села",
+   "translation_alt": "селянин",
+   "example_en": "The villagers rebuilt the bridge after the flood.",
+   "example_uk": "Жителі села відбудували міст після повені."
+  },
+  {
+   "word": "vivid",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈvɪvɪd/",
+   "translation": "яскравий",
+   "translation_alt": "живий; виразний",
+   "example_en": "I still have vivid memories of that summer.",
+   "example_uk": "У мене досі яскраві спогади про те літо."
+  },
+  {
+   "word": "alteration",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɔːltəˈreɪʃən/",
+   "translation": "зміна",
+   "translation_alt": "переробка; перешивання",
+   "example_en": "We made a few alterations to the plan.",
+   "example_uk": "Ми внесли кілька змін у план."
+  },
+  {
+   "word": "plunge",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈplʌndʒ/",
+   "translation": "різко падати",
+   "translation_alt": "занурювати; пірнати; кидатися",
+   "example_en": "Oil prices plunged sharply last week.",
+   "example_uk": "Минулого тижня ціни на нафту різко впали."
+  },
+  {
+   "word": "beetle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbiːtəl/",
+   "translation": "жук",
+   "translation_alt": "",
+   "example_en": "A small black beetle crawled across the floor.",
+   "example_uk": "Підлогою повз маленький чорний жук."
+  },
+  {
+   "word": "redeem",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈdiːm/",
+   "translation": "обмінювати",
+   "translation_alt": "викупляти; спокутувати; погашати",
+   "example_en": "You can redeem your points for free flights.",
+   "example_uk": "Бали можна обміняти на безкоштовні перельоти."
+  },
+  {
+   "word": "commute",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kəˈmjuːt/",
+   "translation": "їздити на роботу",
+   "translation_alt": "дорога на роботу; пом’якшувати вирок",
+   "example_en": "Many people commute two hours a day to the city.",
+   "example_uk": "Багато людей щодня по дві години їздять на роботу до міста."
+  },
+  {
+   "word": "shorten",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈʃɔːrtən/",
+   "translation": "скорочувати",
+   "translation_alt": "укорочувати",
+   "example_en": "They shortened the meeting to thirty minutes.",
+   "example_uk": "Нараду скоротили до тридцяти хвилин."
+  },
+  {
+   "word": "unleash",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ʌnˈliːʃ/",
+   "translation": "розв’язувати",
+   "translation_alt": "вивільняти; спускати з повідка",
+   "example_en": "Nobody wanted to unleash another world war.",
+   "example_uk": "Ніхто не хотів розв’язувати ще одну світову війну."
+  },
+  {
+   "word": "inscription",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈskrɪpʃən/",
+   "translation": "напис",
+   "translation_alt": "присвята",
+   "example_en": "The old stone has a Latin inscription.",
+   "example_uk": "На старому камені є латинський напис."
+  },
+  {
+   "word": "allocation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌæləˈkeɪʃən/",
+   "translation": "розподіл",
+   "translation_alt": "виділення; частка",
+   "example_en": "The allocation of funds caused a heated debate.",
+   "example_uk": "Розподіл коштів викликав гарячу суперечку."
+  },
+  {
+   "word": "amusement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈmjuːzmənt/",
+   "translation": "розвага",
+   "translation_alt": "веселощі; втіха",
+   "example_en": "We went to an amusement park on Sunday.",
+   "example_uk": "У неділю ми ходили до парку розваг."
+  },
+  {
+   "word": "anticipation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ænˌtɪsəˈpeɪʃən/",
+   "translation": "очікування",
+   "translation_alt": "передбачення",
+   "example_en": "The fans waited in excited anticipation.",
+   "example_uk": "Уболівальники чекали в радісному очікуванні."
+  },
+  {
+   "word": "appropriately",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/əˈproʊpriətli/",
+   "translation": "належно",
+   "translation_alt": "доречно; відповідно",
+   "example_en": "Please dress appropriately for the interview.",
+   "example_uk": "Будь ласка, вдягніться на співбесіду належно."
+  },
+  {
+   "word": "arrogant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈærəɡənt/",
+   "translation": "зарозумілий",
+   "translation_alt": "пихатий",
+   "example_en": "His arrogant tone annoyed everyone at the meeting.",
+   "example_uk": "Його зарозумілий тон дратував усіх на нараді."
+  },
+  {
+   "word": "auxiliary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɔːɡˈzɪljɚi/",
+   "translation": "допоміжний",
+   "translation_alt": "запасний",
+   "example_en": "The hospital switched to its auxiliary power supply.",
+   "example_uk": "Лікарня перейшла на допоміжне джерело живлення."
+  },
+  {
+   "word": "beacon",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbiːkən/",
+   "translation": "маяк",
+   "translation_alt": "сигнальний вогонь; дороговказ",
+   "example_en": "The beacon guided ships safely into the harbor.",
+   "example_uk": "Маяк безпечно вказував кораблям шлях до гавані."
+  }
+ ]
+}

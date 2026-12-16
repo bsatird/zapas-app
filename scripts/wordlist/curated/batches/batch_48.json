@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "electricity",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ɪˌlekˈtrɪsəti/",
+   "translation": "електрика",
+   "translation_alt": "електроенергія",
+   "example_en": "The storm left the whole town without electricity.",
+   "example_uk": "Через бурю все місто лишилося без електрики."
+  },
+  {
+   "word": "gym",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdʒɪm/",
+   "translation": "спортзал",
+   "translation_alt": "урок фізкультури",
+   "example_en": "The new gym near our office opens at six.",
+   "example_uk": "Новий спортзал біля нашого офісу відчиняється о шостій."
+  },
+  {
+   "word": "helpful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈhelpfəl/",
+   "translation": "корисний",
+   "translation_alt": "готовий допомогти",
+   "example_en": "Thanks, that was very helpful advice.",
+   "example_uk": "Дякую, це була дуже корисна порада."
+  },
+  {
+   "word": "naked",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈneɪkɪd/",
+   "translation": "голий",
+   "translation_alt": "неприкритий",
+   "example_en": "The little boy ran naked along the beach.",
+   "example_uk": "Маленький хлопчик бігав голий по пляжу."
+  },
+  {
+   "word": "rear",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈrɪr/",
+   "translation": "задній",
+   "translation_alt": "задня частина; тил; виховувати",
+   "example_en": "One of the rear wheels came off the truck.",
+   "example_uk": "У вантажівки відпало одне із задніх коліс."
+  },
+  {
+   "word": "swimming",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈswɪmɪŋ/",
+   "translation": "плавання",
+   "translation_alt": "",
+   "example_en": "Swimming is good for your back.",
+   "example_uk": "Плавання корисне для спини."
+  },
+  {
+   "word": "welfare",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwelfer/",
+   "translation": "добробут",
+   "translation_alt": "соціальна допомога",
+   "example_en": "Parents worry about the welfare of their children.",
+   "example_uk": "Батьки дбають про добробут своїх дітей."
+  },
+  {
+   "word": "spy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈspaɪ/",
+   "translation": "шпигун",
+   "translation_alt": "шпигувати",
+   "example_en": "Nobody knew that the quiet neighbor was a spy.",
+   "example_uk": "Ніхто не знав, що тихий сусід — шпигун."
+  },
+  {
+   "word": "bug",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʌɡ/",
+   "translation": "комаха",
+   "translation_alt": "помилка в програмі; прослуховувальний пристрій; набридати (розм.)",
+   "example_en": "There is a big green bug on your shirt.",
+   "example_uk": "У тебе на сорочці велика зелена комаха."
+  },
+  {
+   "word": "liberty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlɪbɚti/",
+   "translation": "свобода",
+   "translation_alt": "",
+   "example_en": "They fought for liberty and equal rights.",
+   "example_uk": "Вони боролися за свободу й рівні права."
+  },
+  {
+   "word": "react",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/riˈækt/",
+   "translation": "реагувати",
+   "translation_alt": "",
+   "example_en": "How do people usually react to your jokes?",
+   "example_uk": "Як люди зазвичай реагують на твої жарти?"
+  },
+  {
+   "word": "stem",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstem/",
+   "translation": "стебло",
+   "translation_alt": "ніжка; основа слова; походити",
+   "example_en": "Cut the stems before you put the roses in water.",
+   "example_uk": "Підріж стебла, перш ніж ставити троянди у воду."
+  },
+  {
+   "word": "holder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhoʊldɚ/",
+   "translation": "власник",
+   "translation_alt": "тримач; підставка",
+   "example_en": "Ticket holders can enter through the side door.",
+   "example_uk": "Власники квитків можуть зайти через бічні двері."
+  },
+  {
+   "word": "input",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪnpʊt/",
+   "translation": "внесок",
+   "translation_alt": "введення даних; вхід; вводити",
+   "example_en": "We value the input of every team member.",
+   "example_uk": "Ми цінуємо внесок кожного учасника команди."
+  },
+  {
+   "word": "lyric",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɪrɪk/",
+   "translation": "текст пісні",
+   "translation_alt": "ліричний вірш; ліричний",
+   "example_en": "He writes the music, and she writes the lyrics.",
+   "example_uk": "Він пише музику, а вона — тексти пісень."
+  },
+  {
+   "word": "yell",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈjel/",
+   "translation": "кричати",
+   "translation_alt": "крик",
+   "example_en": "Stop yelling, the baby is asleep!",
+   "example_uk": "Не кричи, дитина спить!"
+  },
+  {
+   "word": "entrance",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈentrəns/",
+   "translation": "вхід",
+   "translation_alt": "вступ; поява",
+   "example_en": "Let's meet at the main entrance to the museum.",
+   "example_uk": "Зустріньмося біля головного входу до музею."
+  },
+  {
+   "word": "celebration",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌseləˈbreɪʃən/",
+   "translation": "святкування",
+   "translation_alt": "вшанування",
+   "example_en": "The whole family came to the birthday celebration.",
+   "example_uk": "На святкування дня народження приїхала вся родина."
+  },
+  {
+   "word": "routine",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ruːˈtiːn/",
+   "translation": "розпорядок",
+   "translation_alt": "рутина; плановий; буденний",
+   "example_en": "The baby's arrival completely changed our morning routine.",
+   "example_uk": "З появою малюка наш ранковий розпорядок цілком змінився."
+  },
+  {
+   "word": "pour",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈpɔːr/",
+   "translation": "наливати",
+   "translation_alt": "литися; насипати",
+   "example_en": "He was pouring coffee when the phone rang.",
+   "example_uk": "Він наливав каву, коли задзвонив телефон."
+  },
+  {
+   "word": "sweep",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈswiːp/",
+   "translation": "підмітати",
+   "translation_alt": "змітати; проноситися",
+   "example_en": "Could you sweep the kitchen floor while I wash the dishes?",
+   "example_uk": "Підметеш підлогу на кухні, поки я мию посуд?"
+  },
+  {
+   "word": "donate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈdoʊneɪt/",
+   "translation": "жертвувати",
+   "translation_alt": "бути донором",
+   "example_en": "She donates money to an animal shelter every month.",
+   "example_uk": "Вона щомісяця жертвує гроші притулку для тварин."
+  },
+  {
+   "word": "utility",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/juːˈtɪləti/",
+   "translation": "комунальна послуга",
+   "translation_alt": "корисність; утиліта",
+   "example_en": "Are utilities included in the rent?",
+   "example_uk": "Чи входять комунальні послуги у вартість оренди?"
+  },
+  {
+   "word": "afterwards",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈæftɚwɚdz/",
+   "translation": "потім",
+   "translation_alt": "",
+   "example_en": "We watched a movie and went for pizza afterwards.",
+   "example_uk": "Ми подивилися фільм, а потім пішли на піцу."
+  },
+  {
+   "word": "behalf",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/bɪˈhæf/",
+   "translation": "від імені",
+   "translation_alt": "в інтересах; заради",
+   "example_en": "I am writing on behalf of all the parents.",
+   "example_uk": "Я пишу від імені всіх батьків."
+  },
+  {
+   "word": "disappointed",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "translation": "розчарований",
+   "translation_alt": "",
+   "example_en": "The fans went home tired and disappointed.",
+   "example_uk": "Уболівальники пішли додому втомлені й розчаровані."
+  },
+  {
+   "word": "efficient",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈfɪʃənt/",
+   "translation": "ефективний",
+   "translation_alt": "вправний",
+   "example_en": "We need a more efficient way to heat the house.",
+   "example_uk": "Нам потрібен ефективніший спосіб опалювати будинок."
+  },
+  {
+   "word": "electrical",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪˈlektrɪkəl/",
+   "translation": "електричний",
+   "translation_alt": "електротехнічний",
+   "example_en": "An electrical fault caused the fire in the basement.",
+   "example_uk": "Пожежу в підвалі спричинила електрична несправність."
+  },
+  {
+   "word": "essentially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪˈsenʃəli/",
+   "translation": "по суті",
+   "translation_alt": "",
+   "example_en": "The two plans are essentially the same.",
+   "example_uk": "Ці два плани, по суті, однакові."
+  },
+  {
+   "word": "nervous",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈnɝːvəs/",
+   "translation": "знервований",
+   "translation_alt": "нервовий; полохливий",
+   "example_en": "She was too nervous to eat before the interview.",
+   "example_uk": "Перед співбесідою вона була надто знервована, щоб їсти."
+  },
+  {
+   "word": "newly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈnuːli/",
+   "translation": "нещодавно",
+   "translation_alt": "по-новому",
+   "example_en": "The newly opened café is already very popular.",
+   "example_uk": "Нещодавно відкрита кав’ярня вже дуже популярна."
+  },
+  {
+   "word": "odd",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɑːd/",
+   "translation": "дивний",
+   "translation_alt": "непарний; випадковий",
+   "example_en": "I heard an odd noise coming from the basement.",
+   "example_uk": "Я почув дивний звук із підвалу."
+  },
+  {
+   "word": "ordinary",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɔːrdəneri/",
+   "translation": "звичайний",
+   "translation_alt": "посередній",
+   "example_en": "It was just an ordinary day at the office.",
+   "example_uk": "Це був просто звичайний день в офісі."
+  },
+  {
+   "word": "rarely",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈrerli/",
+   "translation": "рідко",
+   "translation_alt": "",
+   "example_en": "We rarely eat out because it is expensive.",
+   "example_uk": "Ми рідко їмо в ресторанах, бо це дорого."
+  },
+  {
+   "word": "stomach",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈstʌmək/",
+   "translation": "шлунок",
+   "translation_alt": "живіт",
+   "example_en": "Don't take this medicine on an empty stomach.",
+   "example_uk": "Не пий ці ліки на порожній шлунок."
+  },
+  {
+   "word": "trash",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtræʃ/",
+   "translation": "сміття",
+   "translation_alt": "нісенітниця; трощити (розм.)",
+   "example_en": "Please take out the trash before dinner.",
+   "example_uk": "Винеси, будь ласка, сміття перед вечерею."
+  },
+  {
+   "word": "ugly",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈʌɡli/",
+   "translation": "потворний",
+   "translation_alt": "неприємний; загрозливий",
+   "example_en": "Why did you buy such an ugly lamp?",
+   "example_uk": "Навіщо ти купила таку потворну лампу?"
+  },
+  {
+   "word": "whoever",
+   "pos": "pronoun",
+   "level": "B1",
+   "ipa": "/huːˈevɚ/",
+   "translation": "хоч би хто",
+   "translation_alt": "той, хто; хто завгодно",
+   "example_en": "Whoever calls, tell them I am busy.",
+   "example_uk": "Хоч би хто дзвонив, кажи, що я зайнятий."
+  },
+  {
+   "word": "rally",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈræli/",
+   "translation": "мітинг",
+   "translation_alt": "ралі; згуртовувати; відновлюватися",
+   "example_en": "Thousands of workers joined the rally in the square.",
+   "example_uk": "Тисячі робітників долучилися до мітингу на площі."
+  },
+  {
+   "word": "tongue",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʌŋ/",
+   "translation": "язик",
+   "translation_alt": "мова",
+   "example_en": "The soup was so hot that I burned my tongue.",
+   "example_uk": "Суп був такий гарячий, що я обпік язик."
+  },
+  {
+   "word": "raid",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪd/",
+   "translation": "рейд",
+   "translation_alt": "наліт; облава; здійснювати наліт",
+   "example_en": "Police found the stolen cars during a night raid.",
+   "example_uk": "Під час нічного рейду поліція знайшла викрадені автомобілі."
+  },
+  {
+   "word": "devil",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdevəl/",
+   "translation": "диявол",
+   "translation_alt": "чорт",
+   "example_en": "In the old story, a farmer tricks the devil.",
+   "example_uk": "У старій казці селянин обдурює диявола."
+  },
+  {
+   "word": "restriction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈstrɪkʃən/",
+   "translation": "обмеження",
+   "translation_alt": "",
+   "example_en": "There are no age restrictions for this course.",
+   "example_uk": "Для цього курсу немає вікових обмежень."
+  },
+  {
+   "word": "venue",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvenjuː/",
+   "translation": "місце проведення",
+   "translation_alt": "майданчик",
+   "example_en": "The concert venue was changed at the last minute.",
+   "example_uk": "Місце проведення концерту змінили в останню мить."
+  },
+  {
+   "word": "physician",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/fɪˈzɪʃən/",
+   "translation": "лікар",
+   "translation_alt": "терапевт",
+   "example_en": "Ask your physician before you start this diet.",
+   "example_uk": "Порадьтеся зі своїм лікарем, перш ніж сідати на цю дієту."
+  },
+  {
+   "word": "provider",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/prəˈvaɪdɚ/",
+   "translation": "постачальник",
+   "translation_alt": "провайдер; годувальник",
+   "example_en": "Last year we switched to a cheaper energy provider.",
+   "example_uk": "Торік ми перейшли до дешевшого постачальника електроенергії."
+  },
+  {
+   "word": "detect",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈtekt/",
+   "translation": "виявляти",
+   "translation_alt": "помічати",
+   "example_en": "This device detects gas leaks in seconds.",
+   "example_uk": "Цей прилад за секунди виявляє витік газу."
+  },
+  {
+   "word": "nerve",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnɝːv/",
+   "translation": "нерв",
+   "translation_alt": "сміливість; нахабство",
+   "example_en": "The dentist said the nerve was badly damaged.",
+   "example_uk": "Стоматолог сказав, що нерв сильно пошкоджений."
+  },
+  {
+   "word": "rat",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈræt/",
+   "translation": "щур",
+   "translation_alt": "зрадник (розм.); доносити (жарг.)",
+   "example_en": "A huge rat ran across the kitchen floor.",
+   "example_uk": "Через кухню пробіг величезний щур."
+  },
+  {
+   "word": "ambassador",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/æmˈbæsədɚ/",
+   "translation": "посол",
+   "translation_alt": "представник",
+   "example_en": "The ambassador will meet the president on Friday.",
+   "example_uk": "Посол зустрінеться з президентом у п’ятницю."
+  }
+ ]
+}

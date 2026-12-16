@@ -1,0 +1,500 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "few",
+   "pos": "determiner",
+   "level": "A2",
+   "ipa": "/ˈfjuː/",
+   "translation": "мало",
+   "translation_alt": "небагато; кілька",
+   "example_en": "Few people came to the meeting yesterday.",
+   "example_uk": "Учора на збори прийшло мало людей."
+  },
+  {
+   "word": "line",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlaɪn/",
+   "translation": "лінія",
+   "translation_alt": "черга; рядок; шеренга",
+   "example_en": "Draw a straight line under your name.",
+   "example_uk": "Проведи пряму лінію під своїм ім’ям."
+  },
+  {
+   "word": "until",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/ənˈtɪl/",
+   "translation": "до",
+   "translation_alt": "доки; поки не",
+   "example_en": "The store is open until nine.",
+   "example_uk": "Магазин працює до дев’ятої."
+  },
+  {
+   "word": "however",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/haʊˈevɚ/",
+   "translation": "проте",
+   "translation_alt": "однак; хоч як",
+   "example_en": "It was raining. However, we went for a walk.",
+   "example_uk": "Ішов дощ. Проте ми пішли гуляти."
+  },
+  {
+   "word": "anything",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈeniθɪŋ/",
+   "translation": "щось",
+   "translation_alt": "що-небудь; будь-що; нічого",
+   "example_en": "Do you need anything from the store?",
+   "example_uk": "Тобі щось треба з магазину?"
+  },
+  {
+   "word": "nothing",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈnʌθɪŋ/",
+   "translation": "нічого",
+   "translation_alt": "ніщо; дрібниця",
+   "example_en": "There is nothing in the fridge.",
+   "example_uk": "У холодильнику нічого немає."
+  },
+  {
+   "word": "enough",
+   "pos": "determiner",
+   "level": "A2",
+   "ipa": "/ɪˈnʌf/",
+   "translation": "достатньо",
+   "translation_alt": "досить",
+   "example_en": "We have enough chairs for everyone.",
+   "example_uk": "У нас достатньо стільців для всіх."
+  },
+  {
+   "word": "everything",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈevriθɪŋ/",
+   "translation": "усе",
+   "translation_alt": "найголовніше",
+   "example_en": "Thank you for everything you did.",
+   "example_uk": "Дякую за все, що ти зробив."
+  },
+  {
+   "word": "yet",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈjet/",
+   "translation": "ще",
+   "translation_alt": "уже; проте; однак",
+   "example_en": "I haven't finished my homework yet.",
+   "example_uk": "Я ще не закінчив домашнє завдання."
+  },
+  {
+   "word": "though",
+   "pos": "conjunction",
+   "level": "B1",
+   "ipa": "/ˈðoʊ/",
+   "translation": "хоч",
+   "translation_alt": "проте; утім",
+   "example_en": "Though it was late, we kept working.",
+   "example_uk": "Хоч було пізно, ми працювали далі."
+  },
+  {
+   "word": "shit",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃɪt/",
+   "translation": "лайно (вульг.)",
+   "translation_alt": "мотлох (вульг.); нісенітниця (вульг.)",
+   "example_en": "Don't step in the dog shit on the sidewalk.",
+   "example_uk": "Не вступи в собаче лайно на тротуарі."
+  },
+  {
+   "word": "everyone",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈevriwʌn/",
+   "translation": "усі",
+   "translation_alt": "кожен",
+   "example_en": "Everyone in the class passed the test.",
+   "example_uk": "Усі в класі склали тест."
+  },
+  {
+   "word": "within",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/wɪˈðɪn/",
+   "translation": "протягом",
+   "translation_alt": "у межах; всередині",
+   "example_en": "Please answer the email within two days.",
+   "example_uk": "Будь ласка, дайте відповідь на лист протягом двох днів."
+  },
+  {
+   "word": "fuck",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈfʌk/",
+   "translation": "трахати (вульг.)",
+   "translation_alt": "бля (вульг.)",
+   "example_en": "He told me they fucked on their first date.",
+   "example_uk": "Він сказав, що вони трахнулися на першому побаченні."
+  },
+  {
+   "word": "several",
+   "pos": "determiner",
+   "level": "A2",
+   "ipa": "/ˈsevrəl/",
+   "translation": "кілька",
+   "translation_alt": "",
+   "example_en": "I have read this book several times.",
+   "example_uk": "Я прочитав цю книжку кілька разів."
+  },
+  {
+   "word": "along",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/əˈlɔːŋ/",
+   "translation": "уздовж",
+   "translation_alt": "разом; вперед",
+   "example_en": "We walked along the river after dinner.",
+   "example_uk": "Після вечері ми гуляли вздовж річки."
+  },
+  {
+   "word": "anyone",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/ˈeniwʌn/",
+   "translation": "хтось",
+   "translation_alt": "будь-хто; ніхто",
+   "example_en": "Does anyone know where my keys are?",
+   "example_uk": "Хтось знає, де мої ключі?"
+  },
+  {
+   "word": "near",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/ˈnɪr/",
+   "translation": "біля",
+   "translation_alt": "близько; поблизу; близький",
+   "example_en": "We live near the park.",
+   "example_uk": "Ми живемо біля парку."
+  },
+  {
+   "word": "whether",
+   "pos": "conjunction",
+   "level": "B1",
+   "ipa": "/ˈweðɚ/",
+   "translation": "чи",
+   "translation_alt": "незалежно від того, чи",
+   "example_en": "I don't know whether he will come.",
+   "example_uk": "Я не знаю, чи він прийде."
+  },
+  {
+   "word": "myself",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/maɪˈself/",
+   "translation": "себе",
+   "translation_alt": "сам; собі",
+   "example_en": "I looked at myself in the mirror.",
+   "example_uk": "Я подивився на себе в дзеркало."
+  },
+  {
+   "word": "yourself",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/jɚˈself/",
+   "translation": "себе",
+   "translation_alt": "сам; собі",
+   "example_en": "You should take better care of yourself.",
+   "example_uk": "Тобі варто краще дбати про себе."
+  },
+  {
+   "word": "although",
+   "pos": "conjunction",
+   "level": "B1",
+   "ipa": "/ɔːlˈðoʊ/",
+   "translation": "хоча",
+   "translation_alt": "проте",
+   "example_en": "Although it was cold, we went swimming.",
+   "example_uk": "Хоча було холодно, ми пішли купатися."
+  },
+  {
+   "word": "behind",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/bɪˈhaɪnd/",
+   "translation": "за",
+   "translation_alt": "позаду; ззаду",
+   "example_en": "The cat is hiding behind the sofa.",
+   "example_uk": "Кіт ховається за диваном."
+  },
+  {
+   "word": "fan",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfæn/",
+   "translation": "уболівальник",
+   "translation_alt": "шанувальник; вентилятор; віяло",
+   "example_en": "He is a big fan of this soccer team.",
+   "example_uk": "Він палкий уболівальник цієї футбольної команди."
+  },
+  {
+   "word": "match",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmætʃ/",
+   "translation": "матч",
+   "translation_alt": "сірник; пасувати; відповідати",
+   "example_en": "We watched the tennis match on TV.",
+   "example_uk": "Ми дивилися тенісний матч по телевізору."
+  },
+  {
+   "word": "self",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈself/",
+   "translation": "власне я",
+   "translation_alt": "особистість; сутність",
+   "example_en": "Be honest and show your true self.",
+   "example_uk": "Будь чесним і покажи своє справжнє я."
+  },
+  {
+   "word": "across",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/əˈkrɔːs/",
+   "translation": "через",
+   "translation_alt": "упоперек; на тому боці",
+   "example_en": "We swam across the river.",
+   "example_uk": "Ми перепливли через річку."
+  },
+  {
+   "word": "himself",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/hɪmˈself/",
+   "translation": "себе",
+   "translation_alt": "сам; собі",
+   "example_en": "He was angry with himself for being late.",
+   "example_uk": "Він сердився на себе за запізнення."
+  },
+  {
+   "word": "outside",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌaʊtˈsaɪd/",
+   "translation": "надворі",
+   "translation_alt": "назовні; за межами; зовнішній",
+   "example_en": "The children are playing outside.",
+   "example_uk": "Діти граються надворі."
+  },
+  {
+   "word": "director",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɚˈektɚ/",
+   "translation": "директор",
+   "translation_alt": "режисер; керівник",
+   "example_en": "She became the director of a small company.",
+   "example_uk": "Вона стала директоркою невеликої компанії."
+  },
+  {
+   "word": "practice",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpræktɪs/",
+   "translation": "практика",
+   "translation_alt": "тренування; звичай; тренуватися",
+   "example_en": "Learning a language takes a lot of practice.",
+   "example_uk": "Вивчення мови потребує багато практики."
+  },
+  {
+   "word": "above",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/əˈbʌv/",
+   "translation": "над",
+   "translation_alt": "вище; понад",
+   "example_en": "There is a lamp above the table.",
+   "example_uk": "Над столом висить лампа."
+  },
+  {
+   "word": "inside",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌɪnˈsaɪd/",
+   "translation": "усередині",
+   "translation_alt": "всередину; внутрішній",
+   "example_en": "It is cold outside, but warm inside.",
+   "example_uk": "Надворі холодно, а всередині тепло."
+  },
+  {
+   "word": "themselves",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/ðəmˈselvz/",
+   "translation": "себе",
+   "translation_alt": "самі; собі",
+   "example_en": "They should be proud of themselves.",
+   "example_uk": "Вони мають пишатися собою."
+  },
+  {
+   "word": "round",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈraʊnd/",
+   "translation": "круглий",
+   "translation_alt": "раунд; навколо; тур",
+   "example_en": "We sat at a round table by the window.",
+   "example_uk": "Ми сиділи за круглим столом біля вікна."
+  },
+  {
+   "word": "patient",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpeɪʃənt/",
+   "translation": "пацієнт",
+   "translation_alt": "хворий; терплячий",
+   "example_en": "The doctor is talking to a patient.",
+   "example_uk": "Лікар розмовляє з пацієнтом."
+  },
+  {
+   "word": "whatever",
+   "pos": "pronoun",
+   "level": "B1",
+   "ipa": "/wʌˈtevɚ/",
+   "translation": "що завгодно",
+   "translation_alt": "будь-який; байдуже (розм.)",
+   "example_en": "You can eat whatever you want.",
+   "example_uk": "Можеш їсти що завгодно."
+  },
+  {
+   "word": "upon",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/əˈpɑːn/",
+   "translation": "на",
+   "translation_alt": "після; по",
+   "example_en": "She placed the crown upon his head.",
+   "example_uk": "Вона поклала корону йому на голову."
+  },
+  {
+   "word": "itself",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/ɪtˈself/",
+   "translation": "себе",
+   "translation_alt": "сам; саме",
+   "example_en": "The company calls itself a family business.",
+   "example_uk": "Компанія називає себе сімейним бізнесом."
+  },
+  {
+   "word": "address",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈædres/",
+   "translation": "адреса",
+   "translation_alt": "промова",
+   "example_en": "Please write your address on the envelope.",
+   "example_uk": "Будь ласка, напишіть свою адресу на конверті."
+  },
+  {
+   "word": "bar",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbɑːr/",
+   "translation": "бар",
+   "translation_alt": "плитка; брусок; стійка",
+   "example_en": "We met at a small bar near the station.",
+   "example_uk": "Ми зустрілися в невеликому барі біля вокзалу."
+  },
+  {
+   "word": "damn",
+   "pos": "interjection",
+   "level": "B1",
+   "ipa": "/ˈdæm/",
+   "translation": "чорт (груб.)",
+   "translation_alt": "клятий (груб.); проклинати",
+   "example_en": "Damn, I missed the last bus!",
+   "example_uk": "Чорт, я пропустив останній автобус!"
+  },
+  {
+   "word": "whose",
+   "pos": "pronoun",
+   "level": "B1",
+   "ipa": "/ˈhuːz/",
+   "translation": "чий",
+   "translation_alt": "якого; котрого",
+   "example_en": "Whose bag is this on the chair?",
+   "example_uk": "Чия це сумка на стільці?"
+  },
+  {
+   "word": "below",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/bɪˈloʊ/",
+   "translation": "нижче",
+   "translation_alt": "під; унизу",
+   "example_en": "The temperature fell below zero last night.",
+   "example_uk": "Минулої ночі температура впала нижче нуля."
+  },
+  {
+   "word": "specific",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/spəˈsɪfɪk/",
+   "translation": "конкретний",
+   "translation_alt": "певний; особливий; специфічний",
+   "example_en": "Do you have a specific date in mind?",
+   "example_uk": "У тебе є на думці конкретна дата?"
+  },
+  {
+   "word": "artist",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɑːrtɪst/",
+   "translation": "художник",
+   "translation_alt": "митець; артист",
+   "example_en": "The artist painted a picture of the sea.",
+   "example_uk": "Художник намалював картину моря."
+  },
+  {
+   "word": "interview",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪntɚvjuː/",
+   "translation": "співбесіда",
+   "translation_alt": "інтерв’ю; опитування",
+   "example_en": "I have a job interview tomorrow morning.",
+   "example_uk": "Завтра вранці в мене співбесіда."
+  },
+  {
+   "word": "gas",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡæs/",
+   "translation": "газ",
+   "translation_alt": "бензин; пальне",
+   "example_en": "Turn off the gas when you finish cooking.",
+   "example_uk": "Вимкни газ, коли закінчиш готувати."
+  },
+  {
+   "word": "ass",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈæs/",
+   "translation": "дупа (вульг.)",
+   "translation_alt": "осел; дурень (вульг.)",
+   "example_en": "I slipped on the ice and fell on my ass.",
+   "example_uk": "Я посковзнувся на льоду і впав на дупу."
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "recreation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌrekriˈeɪʃən/",
+   "translation": "відпочинок",
+   "translation_alt": "дозвілля; розвага",
+   "example_en": "Fishing is a popular form of recreation here.",
+   "example_uk": "Риболовля тут — популярний вид відпочинку."
+  },
+  {
+   "word": "shallow",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈʃæloʊ/",
+   "translation": "мілкий",
+   "translation_alt": "поверховий",
+   "example_en": "Children were splashing in the shallow end of the pool.",
+   "example_uk": "Діти хлюпалися в мілкій частині басейну."
+  },
+  {
+   "word": "shitty",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈʃɪti/",
+   "translation": "паршивий (груб.)",
+   "translation_alt": "підлий (груб.)",
+   "example_en": "I had a shitty day at work.",
+   "example_uk": "У мене був паршивий день на роботі."
+  },
+  {
+   "word": "soda",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsoʊdə/",
+   "translation": "газований напій",
+   "translation_alt": "содова; сода",
+   "example_en": "He ordered a burger, fries, and a large soda.",
+   "example_uk": "Він замовив бургер, картоплю фрі та великий газований напій."
+  },
+  {
+   "word": "spite",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspaɪt/",
+   "translation": "злість",
+   "translation_alt": "робити на зло",
+   "example_en": "He deleted all her photos out of spite.",
+   "example_uk": "Він зі злості видалив усі її фотографії."
+  },
+  {
+   "word": "sunset",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsʌnˌset/",
+   "translation": "захід сонця",
+   "translation_alt": "",
+   "example_en": "We watched the sunset from the beach.",
+   "example_uk": "Ми дивилися на захід сонця з пляжу."
+  },
+  {
+   "word": "workplace",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɝːkˌpleɪs/",
+   "translation": "робоче місце",
+   "translation_alt": "",
+   "example_en": "Smoking is not allowed in the workplace.",
+   "example_uk": "На робочому місці курити заборонено."
+  },
+  {
+   "word": "confession",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈfeʃən/",
+   "translation": "зізнання",
+   "translation_alt": "сповідь",
+   "example_en": "The police got a full confession from the thief.",
+   "example_uk": "Поліція домоглася від злодія повного зізнання."
+  },
+  {
+   "word": "weaken",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈwiːkən/",
+   "translation": "послаблювати",
+   "translation_alt": "слабшати",
+   "example_en": "Lack of sleep can weaken your immune system.",
+   "example_uk": "Нестача сну може послаблювати імунітет."
+  },
+  {
+   "word": "nickname",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnɪkˌneɪm/",
+   "translation": "прізвисько",
+   "translation_alt": "давати прізвисько",
+   "example_en": "His friends gave him the nickname \"Bear.\"",
+   "example_uk": "Друзі дали йому прізвисько «Ведмідь»."
+  },
+  {
+   "word": "cub",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkʌb/",
+   "translation": "дитинча",
+   "translation_alt": "ведмежа; левеня",
+   "example_en": "The tiger at the zoo has three healthy cubs.",
+   "example_uk": "У тигриці в зоопарку троє здорових дитинчат."
+  },
+  {
+   "word": "fixture",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfɪkstʃɚ/",
+   "translation": "вбудоване обладнання",
+   "translation_alt": "світильник; невід’ємна частина",
+   "example_en": "The house was sold with all its fixtures.",
+   "example_uk": "Будинок продали з усім вбудованим обладнанням."
+  },
+  {
+   "word": "cleaner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkliːnɚ/",
+   "translation": "прибиральник",
+   "translation_alt": "прибиральниця; засіб для чищення",
+   "example_en": "The cleaners arrive after all the office workers leave.",
+   "example_uk": "Прибиральники приходять, коли всі працівники офісу вже пішли."
+  },
+  {
+   "word": "bracket",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbrækɪt/",
+   "translation": "дужка",
+   "translation_alt": "категорія; кронштейн",
+   "example_en": "Put the missing word in square brackets.",
+   "example_uk": "Візьміть пропущене слово у квадратні дужки."
+  },
+  {
+   "word": "sixty",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈsɪksti/",
+   "translation": "шістдесят",
+   "translation_alt": "",
+   "example_en": "The speed limit here is sixty miles an hour.",
+   "example_uk": "Обмеження швидкості тут — шістдесят миль на годину."
+  },
+  {
+   "word": "objection",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əbˈdʒekʃən/",
+   "translation": "заперечення",
+   "translation_alt": "",
+   "example_en": "Nobody raised any objections to the new plan.",
+   "example_uk": "Ніхто не висловив заперечень проти нового плану."
+  },
+  {
+   "word": "enzyme",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈenˌzaɪm/",
+   "translation": "фермент",
+   "translation_alt": "",
+   "example_en": "This enzyme helps the body digest milk.",
+   "example_uk": "Цей фермент допомагає організму перетравлювати молоко."
+  },
+  {
+   "word": "wagon",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwæɡən/",
+   "translation": "віз",
+   "translation_alt": "фургон; дитячий візок",
+   "example_en": "The settlers loaded the wagon with food and tools.",
+   "example_uk": "Переселенці навантажили віз харчами й знаряддям."
+  },
+  {
+   "word": "raven",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪvən/",
+   "translation": "крук",
+   "translation_alt": "",
+   "example_en": "A black raven landed on the cemetery gate.",
+   "example_uk": "Чорний крук сів на цвинтарну браму."
+  },
+  {
+   "word": "landmark",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlændˌmɑːrk/",
+   "translation": "визначна пам’ятка",
+   "translation_alt": "орієнтир; віха",
+   "example_en": "The old lighthouse is the town's most famous landmark.",
+   "example_uk": "Старий маяк — найвідоміша визначна пам’ятка міста."
+  },
+  {
+   "word": "penguin",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpeŋɡwɪn/",
+   "translation": "пінгвін",
+   "translation_alt": "",
+   "example_en": "Penguins can swim, but they can't fly.",
+   "example_uk": "Пінгвіни вміють плавати, але не літають."
+  },
+  {
+   "word": "trim",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtrɪm/",
+   "translation": "підстригати",
+   "translation_alt": "скорочувати; оздоблення",
+   "example_en": "My husband trims his beard on Sundays.",
+   "example_uk": "Мій чоловік підстригає бороду щонеділі."
+  },
+  {
+   "word": "chapel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtʃæpəl/",
+   "translation": "каплиця",
+   "translation_alt": "",
+   "example_en": "They got married in a small chapel by the lake.",
+   "example_uk": "Вони обвінчалися в маленькій каплиці біля озера."
+  },
+  {
+   "word": "cloth",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈklɔːθ/",
+   "translation": "тканина",
+   "translation_alt": "ганчірка; скатертина",
+   "example_en": "She bought some blue cloth to make a dress.",
+   "example_uk": "Вона купила синьої тканини, щоб пошити сукню."
+  },
+  {
+   "word": "dimensional",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈmenʃənəl/",
+   "translation": "об’ємний",
+   "translation_alt": "розмірний",
+   "example_en": "Shadows give the flat drawing a more dimensional look.",
+   "example_uk": "Тіні надають плоскому малюнку більш об’ємного вигляду."
+  }
+ ]
+}

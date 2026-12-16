@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "grandparent",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡrænˌperənt/",
+   "translation": "дідусь або бабуся",
+   "translation_alt": "",
+   "example_en": "Each child invited a grandparent to the school concert.",
+   "example_uk": "Кожна дитина запросила на шкільний концерт дідуся або бабусю."
+  },
+  {
+   "word": "header",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhedɚ/",
+   "translation": "верхній колонтитул",
+   "translation_alt": "заголовок; удар головою",
+   "example_en": "Put your name and the page number in the header.",
+   "example_uk": "Вкажіть своє ім’я та номер сторінки у верхньому колонтитулі."
+  },
+  {
+   "word": "immense",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪˈmens/",
+   "translation": "величезний",
+   "translation_alt": "",
+   "example_en": "The new doctors are under immense pressure.",
+   "example_uk": "Нові лікарі працюють під величезним тиском."
+  },
+  {
+   "word": "intersection",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌɪntɚˈsekʃən/",
+   "translation": "перехрестя",
+   "translation_alt": "перетин",
+   "example_en": "There was an accident at the intersection this morning.",
+   "example_uk": "Сьогодні вранці на перехресті сталася аварія."
+  },
+  {
+   "word": "juvenile",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈdʒuːvənəl/",
+   "translation": "підлітковий",
+   "translation_alt": "неповнолітній; інфантильний",
+   "example_en": "Juvenile crime has fallen since the youth center opened.",
+   "example_uk": "Відколи відкрився молодіжний центр, підліткова злочинність знизилася."
+  },
+  {
+   "word": "leverage",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈlevərɪdʒ/",
+   "translation": "важіль впливу",
+   "translation_alt": "кредитне плече; використовувати з вигодою",
+   "example_en": "The strike gave workers some leverage over the company.",
+   "example_uk": "Страйк дав працівникам важіль впливу на компанію."
+  },
+  {
+   "word": "mankind",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌmænˈkaɪnd/",
+   "translation": "людство",
+   "translation_alt": "",
+   "example_en": "The discovery of fire changed the history of mankind.",
+   "example_uk": "Відкриття вогню змінило історію людства."
+  },
+  {
+   "word": "militia",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/məˈlɪʃə/",
+   "translation": "ополчення",
+   "translation_alt": "воєнізоване угруповання",
+   "example_en": "Local farmers formed a militia to defend the town.",
+   "example_uk": "Місцеві фермери створили ополчення, щоб боронити містечко."
+  },
+  {
+   "word": "opener",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈoʊpənɚ/",
+   "translation": "відкривачка",
+   "translation_alt": "перша гра сезону; перший номер програми",
+   "example_en": "We brought cold beer but forgot the bottle opener.",
+   "example_uk": "Ми взяли холодне пиво, але забули відкривачку."
+  },
+  {
+   "word": "overwhelm",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌoʊvɚˈwelm/",
+   "translation": "приголомшувати",
+   "translation_alt": "переповнювати; перевантажувати; розбивати вщент",
+   "example_en": "The beauty of the mountains overwhelmed us.",
+   "example_uk": "Краса гір нас приголомшила."
+  },
+  {
+   "word": "pointless",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈpɔɪntləs/",
+   "translation": "безглуздий",
+   "translation_alt": "",
+   "example_en": "I wasted two hours in another pointless meeting.",
+   "example_uk": "Я змарнував дві години на черговій безглуздій нараді."
+  },
+  {
+   "word": "proximity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/prɑːkˈsɪməti/",
+   "translation": "близькість",
+   "translation_alt": "",
+   "example_en": "They chose the apartment for its proximity to the subway.",
+   "example_uk": "Вони вибрали цю квартиру через близькість до метро."
+  },
+  {
+   "word": "reunite",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌriːjuˈnaɪt/",
+   "translation": "возз’єднуватися",
+   "translation_alt": "возз’єднувати",
+   "example_en": "After the war, he finally reunited with his family.",
+   "example_uk": "Після війни він нарешті возз’єднався з родиною."
+  },
+  {
+   "word": "sadness",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsædnəs/",
+   "translation": "смуток",
+   "translation_alt": "",
+   "example_en": "He smiled, but I saw sadness in his eyes.",
+   "example_uk": "Він усміхався, але в його очах я бачила смуток."
+  },
+  {
+   "word": "shiny",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈʃaɪni/",
+   "translation": "блискучий",
+   "translation_alt": "",
+   "example_en": "My little brother loves collecting shiny stones.",
+   "example_uk": "Мій братик любить збирати блискучі камінці."
+  },
+  {
+   "word": "sour",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsaʊɚ/",
+   "translation": "кислий",
+   "translation_alt": "скислий; скисати",
+   "example_en": "My kids love sour candies more than sweet ones.",
+   "example_uk": "Мої діти люблять кислі цукерки більше, ніж солодкі."
+  },
+  {
+   "word": "spoon",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈspuːn/",
+   "translation": "ложка",
+   "translation_alt": "",
+   "example_en": "The baby is learning to eat with a spoon.",
+   "example_uk": "Малюк учиться їсти ложкою."
+  },
+  {
+   "word": "stressful",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈstresfəl/",
+   "translation": "стресовий",
+   "translation_alt": "",
+   "example_en": "Moving to a new country was very stressful for me.",
+   "example_uk": "Переїзд до нової країни був для мене дуже стресовим."
+  },
+  {
+   "word": "undoubtedly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ʌnˈdaʊtɪdli/",
+   "translation": "безсумнівно",
+   "translation_alt": "",
+   "example_en": "This is undoubtedly her best novel so far.",
+   "example_uk": "Це, безсумнівно, її найкращий роман на сьогодні."
+  },
+  {
+   "word": "yearly",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈjɪrli/",
+   "translation": "щорічний",
+   "translation_alt": "річний; щороку",
+   "example_en": "It's time for your yearly eye exam.",
+   "example_uk": "Вам час пройти щорічну перевірку зору."
+  },
+  {
+   "word": "transcript",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtrænˌskrɪpt/",
+   "translation": "стенограма",
+   "translation_alt": "виписка з оцінками",
+   "example_en": "The lawyer read the full transcript of the phone call.",
+   "example_uk": "Адвокатка прочитала повну стенограму телефонної розмови."
+  },
+  {
+   "word": "fisherman",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfɪʃɚmən/",
+   "translation": "рибалка",
+   "translation_alt": "",
+   "example_en": "The fisherman caught nothing and went home hungry.",
+   "example_uk": "Рибалка нічого не впіймав і пішов додому голодний."
+  },
+  {
+   "word": "inspect",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈspekt/",
+   "translation": "оглядати",
+   "translation_alt": "перевіряти; інспектувати",
+   "example_en": "A mechanic inspected the car before we bought it.",
+   "example_uk": "Перш ніж ми купили машину, її оглянув механік."
+  },
+  {
+   "word": "aide",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈeɪd/",
+   "translation": "помічник",
+   "translation_alt": "помічниця",
+   "example_en": "An aide to the president spoke with reporters on Monday.",
+   "example_uk": "У понеділок помічник президента поспілкувався з журналістами."
+  },
+  {
+   "word": "nun",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnʌn/",
+   "translation": "черниця",
+   "translation_alt": "",
+   "example_en": "Her aunt became a nun and lives in a convent.",
+   "example_uk": "Її тітка стала черницею і живе в монастирі."
+  }
+ ]
+}

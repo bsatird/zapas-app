@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "educational",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌedʒəˈkeɪʃənəl/",
+   "translation": "освітній",
+   "translation_alt": "навчальний; пізнавальний",
+   "example_en": "We watched an educational film about the ocean.",
+   "example_uk": "Ми подивилися пізнавальний фільм про океан."
+  },
+  {
+   "word": "entertainment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌentɚˈteɪnmənt/",
+   "translation": "розваги",
+   "translation_alt": "розвага; дозвілля",
+   "example_en": "The hotel offers live entertainment every evening.",
+   "example_uk": "Готель щовечора пропонує розваги з живою музикою."
+  },
+  {
+   "word": "goods",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡʊdz/",
+   "translation": "товари",
+   "translation_alt": "вантаж; майно",
+   "example_en": "The shop sells goods from local farmers.",
+   "example_uk": "Крамниця продає товари місцевих фермерів."
+  },
+  {
+   "word": "mainly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈmeɪnli/",
+   "translation": "переважно",
+   "translation_alt": "головним чином; здебільшого",
+   "example_en": "The visitors were mainly students from nearby towns.",
+   "example_uk": "Відвідувачами були переважно студенти з сусідніх міст."
+  },
+  {
+   "word": "encounter",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈkaʊntɚ/",
+   "translation": "стикатися",
+   "translation_alt": "випадково зустрічати; зустріч",
+   "example_en": "We encountered many problems during the trip.",
+   "example_uk": "Під час подорожі ми зіткнулися з багатьма проблемами."
+  },
+  {
+   "word": "creation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kriˈeɪʃən/",
+   "translation": "створення",
+   "translation_alt": "творіння; витвір",
+   "example_en": "The creation of the new park took two years.",
+   "example_uk": "Створення нового парку тривало два роки."
+  },
+  {
+   "word": "tone",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtoʊn/",
+   "translation": "тон",
+   "translation_alt": "інтонація; відтінок",
+   "example_en": "I didn't like the tone of his voice.",
+   "example_uk": "Мені не сподобався тон його голосу."
+  },
+  {
+   "word": "gear",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡɪr/",
+   "translation": "спорядження",
+   "translation_alt": "передача; механізм",
+   "example_en": "Bring your camping gear and warm clothes.",
+   "example_uk": "Візьміть туристичне спорядження й теплий одяг."
+  },
+  {
+   "word": "sheet",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃiːt/",
+   "translation": "аркуш",
+   "translation_alt": "простирадло; лист",
+   "example_en": "Please give me a clean sheet of paper.",
+   "example_uk": "Дай мені, будь ласка, чистий аркуш паперу."
+  },
+  {
+   "word": "singer",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsɪŋɚ/",
+   "translation": "співак",
+   "translation_alt": "співачка; виконавець",
+   "example_en": "My brother wants to be a singer.",
+   "example_uk": "Мій брат хоче стати співаком."
+  },
+  {
+   "word": "conclude",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈkluːd/",
+   "translation": "робити висновок",
+   "translation_alt": "завершувати; укладати",
+   "example_en": "The doctors concluded that the patient needed rest.",
+   "example_uk": "Лікарі зробили висновок, що пацієнтові потрібен відпочинок."
+  },
+  {
+   "word": "pray",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈpreɪ/",
+   "translation": "молитися",
+   "translation_alt": "благати",
+   "example_en": "Her grandmother prays every night before bed.",
+   "example_uk": "Її бабуся молиться щовечора перед сном."
+  },
+  {
+   "word": "prayer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈprer/",
+   "translation": "молитва",
+   "translation_alt": "прохання",
+   "example_en": "The old man said a short prayer.",
+   "example_uk": "Старий чоловік промовив коротку молитву."
+  },
+  {
+   "word": "climb",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈklaɪm/",
+   "translation": "підніматися",
+   "translation_alt": "лазити; дертися; зростати",
+   "example_en": "We climbed the hill to watch the sunset.",
+   "example_uk": "Ми піднялися на пагорб, щоб подивитися на захід сонця."
+  },
+  {
+   "word": "piss",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpɪs/",
+   "translation": "сцяти (вульг.)",
+   "translation_alt": "сеча (вульг.)",
+   "example_en": "The dog pissed on my new shoes.",
+   "example_uk": "Пес насцяв на мої нові черевики."
+  },
+  {
+   "word": "bathroom",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbæθruːm/",
+   "translation": "ванна кімната",
+   "translation_alt": "туалет; вбиральня",
+   "example_en": "Our bathroom is next to the bedroom.",
+   "example_uk": "Наша ванна кімната поруч зі спальнею."
+  },
+  {
+   "word": "shower",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈʃaʊɚ/",
+   "translation": "душ",
+   "translation_alt": "злива; приймати душ",
+   "example_en": "I take a shower every morning.",
+   "example_uk": "Я щоранку приймаю душ."
+  },
+  {
+   "word": "roof",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈruːf/",
+   "translation": "дах",
+   "translation_alt": "покрівля",
+   "example_en": "There is a cat on the roof.",
+   "example_uk": "На даху сидить кіт."
+  },
+  {
+   "word": "prisoner",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈprɪzənɚ/",
+   "translation": "в’язень",
+   "translation_alt": "полонений; ув’язнений",
+   "example_en": "The prisoner escaped during the night.",
+   "example_uk": "В’язень утік уночі."
+  },
+  {
+   "word": "disappear",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˌdɪsəˈpɪr/",
+   "translation": "зникати",
+   "translation_alt": "щезати; пропадати",
+   "example_en": "The sun disappeared behind the clouds.",
+   "example_uk": "Сонце зникло за хмарами."
+  },
+  {
+   "word": "rely",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈlaɪ/",
+   "translation": "покладатися",
+   "translation_alt": "залежати; довіряти",
+   "example_en": "You can always rely on your friends.",
+   "example_uk": "Ти завжди можеш покластися на друзів."
+  },
+  {
+   "word": "settlement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsetəlmənt/",
+   "translation": "поселення",
+   "translation_alt": "угода; врегулювання",
+   "example_en": "The small settlement had only twenty houses.",
+   "example_uk": "Невелике поселення мало лише двадцять будинків."
+  },
+  {
+   "word": "examine",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪɡˈzæmɪn/",
+   "translation": "оглядати",
+   "translation_alt": "досліджувати; екзаменувати",
+   "example_en": "The doctor examined my knee carefully.",
+   "example_uk": "Лікар уважно оглянув моє коліно."
+  },
+  {
+   "word": "shadow",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃædoʊ/",
+   "translation": "тінь",
+   "translation_alt": "затінок",
+   "example_en": "My little dog barks at its own shadow.",
+   "example_uk": "Мій песик гавкає на власну тінь."
+  },
+  {
+   "word": "annoy",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈnɔɪ/",
+   "translation": "дратувати",
+   "translation_alt": "набридати; докучати",
+   "example_en": "His loud music annoys the neighbors.",
+   "example_uk": "Його гучна музика дратує сусідів."
+  },
+  {
+   "word": "aside",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/əˈsaɪd/",
+   "translation": "убік",
+   "translation_alt": "осторонь; окрім",
+   "example_en": "She put the book aside and closed her eyes.",
+   "example_uk": "Вона відклала книжку вбік і заплющила очі."
+  },
+  {
+   "word": "assistance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsɪstəns/",
+   "translation": "допомога",
+   "translation_alt": "сприяння; підтримка",
+   "example_en": "Please call us if you need assistance.",
+   "example_uk": "Зателефонуйте нам, якщо потрібна допомога."
+  },
+  {
+   "word": "careful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkerfəl/",
+   "translation": "обережний",
+   "translation_alt": "уважний; ретельний",
+   "example_en": "Be careful when you cross the street.",
+   "example_uk": "Будь обережний, коли переходиш вулицю."
+  },
+  {
+   "word": "nurse",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈnɝːs/",
+   "translation": "медсестра",
+   "translation_alt": "медбрат; доглядати",
+   "example_en": "The nurse brought me a glass of water.",
+   "example_uk": "Медсестра принесла мені склянку води."
+  },
+  {
+   "word": "reasonable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈriːzənəbəl/",
+   "translation": "розумний",
+   "translation_alt": "прийнятний; помірний; слушний",
+   "example_en": "Moving closer to work was a reasonable decision.",
+   "example_uk": "Переїхати ближче до роботи було розумним рішенням."
+  },
+  {
+   "word": "rural",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrʊrəl/",
+   "translation": "сільський",
+   "translation_alt": "провінційний",
+   "example_en": "Many young people leave rural areas for cities.",
+   "example_uk": "Багато молодих людей їдуть із сільської місцевості до міст."
+  },
+  {
+   "word": "universe",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈjuːnəvɝːs/",
+   "translation": "всесвіт",
+   "translation_alt": "світ",
+   "example_en": "Scientists still know little about the universe.",
+   "example_uk": "Науковці досі мало знають про всесвіт."
+  },
+  {
+   "word": "wednesday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈwenzdeɪ/",
+   "translation": "середа",
+   "translation_alt": "",
+   "example_en": "We have a math test on Wednesday.",
+   "example_uk": "У середу в нас контрольна з математики."
+  },
+  {
+   "word": "engage",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈɡeɪdʒ/",
+   "translation": "залучати",
+   "translation_alt": "займатися; брати участь; заручатися",
+   "example_en": "Good teachers engage students in the lesson.",
+   "example_uk": "Хороші вчителі залучають учнів до уроку."
+  },
+  {
+   "word": "abandon",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈbændən/",
+   "translation": "покидати",
+   "translation_alt": "кидати; відмовлятися",
+   "example_en": "They had to abandon the car in the snow.",
+   "example_uk": "Їм довелося покинути машину в снігу."
+  },
+  {
+   "word": "pretend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/prɪˈtend/",
+   "translation": "вдавати",
+   "translation_alt": "прикидатися",
+   "example_en": "He pretended to be asleep.",
+   "example_uk": "Він удавав, що спить."
+  },
+  {
+   "word": "manufacturer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌmænjəˈfæktʃərɚ/",
+   "translation": "виробник",
+   "translation_alt": "фабрикант",
+   "example_en": "The manufacturer promised to fix the problem.",
+   "example_uk": "Виробник пообіцяв виправити проблему."
+  },
+  {
+   "word": "comparison",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/kəmˈperəsən/",
+   "translation": "порівняння",
+   "translation_alt": "зіставлення",
+   "example_en": "In comparison with last year, prices are higher.",
+   "example_uk": "Порівняно з минулим роком ціни вищі."
+  },
+  {
+   "word": "pump",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpʌmp/",
+   "translation": "насос",
+   "translation_alt": "помпа; качати",
+   "example_en": "We need a pump for the bicycle tires.",
+   "example_uk": "Нам потрібен насос для велосипедних шин."
+  },
+  {
+   "word": "highway",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhaɪweɪ/",
+   "translation": "шосе",
+   "translation_alt": "автомагістраль; траса",
+   "example_en": "The highway was closed because of the accident.",
+   "example_uk": "Шосе закрили через аварію."
+  },
+  {
+   "word": "assault",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsɔːlt/",
+   "translation": "напад",
+   "translation_alt": "штурм; нападати",
+   "example_en": "He was arrested for assault after the fight.",
+   "example_uk": "Його заарештували за напад після бійки."
+  },
+  {
+   "word": "expense",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈspens/",
+   "translation": "витрата",
+   "translation_alt": "кошти; рахунок",
+   "example_en": "Food is our biggest monthly expense.",
+   "example_uk": "Їжа — наша найбільша щомісячна витрата."
+  },
+  {
+   "word": "convert",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈvɝːt/",
+   "translation": "перетворювати",
+   "translation_alt": "переводити; навертати",
+   "example_en": "They converted the old barn into a house.",
+   "example_uk": "Вони перетворили стару стодолу на будинок."
+  },
+  {
+   "word": "hook",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhʊk/",
+   "translation": "гачок",
+   "translation_alt": "гак; вішак; чіпляти",
+   "example_en": "He put a worm on the hook and started fishing.",
+   "example_uk": "Він насадив черв’яка на гачок і почав рибалити."
+  },
+  {
+   "word": "string",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstrɪŋ/",
+   "translation": "мотузка",
+   "translation_alt": "струна; низка; шнурок",
+   "example_en": "Tie the box with a piece of string.",
+   "example_uk": "Обв’яжи коробку шматком мотузки."
+  },
+  {
+   "word": "praise",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpreɪz/",
+   "translation": "хвалити",
+   "translation_alt": "похвала; славити",
+   "example_en": "The teacher praised her for the excellent essay.",
+   "example_uk": "Учителька похвалила її за чудовий твір."
+  },
+  {
+   "word": "mirror",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmɪrɚ/",
+   "translation": "дзеркало",
+   "translation_alt": "відображати",
+   "example_en": "There is a big mirror in our bathroom.",
+   "example_uk": "У нашій ванній висить велике дзеркало."
+  },
+  {
+   "word": "independence",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌɪndɪˈpendəns/",
+   "translation": "незалежність",
+   "translation_alt": "самостійність",
+   "example_en": "The country celebrates its independence in August.",
+   "example_uk": "Країна святкує свою незалежність у серпні."
+  },
+  {
+   "word": "random",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrændəm/",
+   "translation": "випадковий",
+   "translation_alt": "довільний",
+   "example_en": "The computer chooses a random number.",
+   "example_uk": "Комп’ютер вибирає випадкове число."
+  },
+  {
+   "word": "recovery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈkʌvəri/",
+   "translation": "одужання",
+   "translation_alt": "відновлення; повернення",
+   "example_en": "After the operation, her recovery was quick.",
+   "example_uk": "Після операції її одужання було швидким."
+  }
+ ]
+}

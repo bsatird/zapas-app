@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "unpopular",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈpɑːpjəlɚ/",
+   "translation": "непопулярний",
+   "translation_alt": "нелюбий",
+   "example_en": "The new tax was very unpopular with voters.",
+   "example_uk": "Новий податок був дуже непопулярним серед виборців."
+  },
+  {
+   "word": "volatile",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈvɑːlətəl/",
+   "translation": "нестабільний",
+   "translation_alt": "мінливий; леткий; вибухонебезпечний",
+   "example_en": "Cryptocurrency is a very volatile investment.",
+   "example_uk": "Криптовалюта — дуже нестабільна інвестиція."
+  },
+  {
+   "word": "voluntarily",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌvɑːlənˈterəli/",
+   "translation": "добровільно",
+   "translation_alt": "",
+   "example_en": "He left the company voluntarily last spring.",
+   "example_uk": "Минулої весни він добровільно пішов з компанії."
+  },
+  {
+   "word": "remnant",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈremnənt/",
+   "translation": "залишок",
+   "translation_alt": "пережиток; відріз",
+   "example_en": "This wall is a remnant of the old castle.",
+   "example_uk": "Ця стіна — залишок старого замку."
+  },
+  {
+   "word": "fingerprint",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɪŋɡɚˌprɪnt/",
+   "translation": "відбиток пальця",
+   "translation_alt": "",
+   "example_en": "Every person has a unique fingerprint.",
+   "example_uk": "Кожна людина має унікальний відбиток пальця."
+  },
+  {
+   "word": "relic",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrelɪk/",
+   "translation": "реліквія",
+   "translation_alt": "пережиток; мощі",
+   "example_en": "The small museum keeps a relic from the war.",
+   "example_uk": "Невеликий музей зберігає реліквію часів війни."
+  },
+  {
+   "word": "quotation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kwoʊˈteɪʃən/",
+   "translation": "цитата",
+   "translation_alt": "кошторис; котирування",
+   "example_en": "She began her speech with a famous quotation.",
+   "example_uk": "Вона почала свою промову з відомої цитати."
+  },
+  {
+   "word": "beneficiary",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌbenəˈfɪʃiˌeri/",
+   "translation": "бенефіціар",
+   "translation_alt": "спадкоємець",
+   "example_en": "Small businesses were the main beneficiaries of the new law.",
+   "example_uk": "Головними бенефіціарами нового закону стали малі підприємства."
+  },
+  {
+   "word": "bidder",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbɪdɚ/",
+   "translation": "учасник торгів",
+   "translation_alt": "",
+   "example_en": "The old painting was sold to the highest bidder.",
+   "example_uk": "Стару картину продали учасникові торгів, який запропонував найбільше."
+  },
+  {
+   "word": "bribe",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbraɪb/",
+   "translation": "хабар",
+   "translation_alt": "підкуп; давати хабар",
+   "example_en": "The official was arrested for taking a bribe.",
+   "example_uk": "Чиновника заарештували за те, що він узяв хабар."
+  },
+  {
+   "word": "disperse",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈspɝːs/",
+   "translation": "розганяти",
+   "translation_alt": "розсіювати; розходитися; поширювати",
+   "example_en": "Riot police dispersed the protesters within an hour.",
+   "example_uk": "Поліція за годину розігнала протестувальників."
+  },
+  {
+   "word": "enrich",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈrɪtʃ/",
+   "translation": "збагачувати",
+   "translation_alt": "",
+   "example_en": "Reading good books can enrich your vocabulary.",
+   "example_uk": "Читання хороших книжок може збагатити твій словниковий запас."
+  },
+  {
+   "word": "lash",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈlæʃ/",
+   "translation": "хльостати",
+   "translation_alt": "прив’язувати; вія; удар батогом",
+   "example_en": "Heavy rain lashed the windows all night.",
+   "example_uk": "Сильний дощ усю ніч хльостав у вікна."
+  },
+  {
+   "word": "bruise",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbruːz/",
+   "translation": "синець",
+   "translation_alt": "забій",
+   "example_en": "She had a big bruise on her knee.",
+   "example_uk": "У неї був великий синець на коліні."
+  },
+  {
+   "word": "sinner",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɪnɚ/",
+   "translation": "грішник",
+   "translation_alt": "грішниця",
+   "example_en": "The priest said that we are all sinners.",
+   "example_uk": "Священник сказав, що всі ми грішники."
+  },
+  {
+   "word": "ample",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈæmpəl/",
+   "translation": "достатній",
+   "translation_alt": "рясний; просторий; пишний",
+   "example_en": "There is ample evidence that he was there.",
+   "example_uk": "Є достатні докази того, що він там був."
+  },
+  {
+   "word": "apex",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈeɪpeks/",
+   "translation": "вершина",
+   "translation_alt": "верхівка",
+   "example_en": "Lions are at the apex of the food chain.",
+   "example_uk": "Леви перебувають на вершині харчового ланцюга."
+  },
+  {
+   "word": "backward",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈbækwɚd/",
+   "translation": "відсталий",
+   "translation_alt": "зворотний; назад",
+   "example_en": "It was a poor and backward region.",
+   "example_uk": "Це був бідний і відсталий край."
+  },
+  {
+   "word": "badass",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈbædæs/",
+   "translation": "крутий (розм.)",
+   "translation_alt": "задирака (розм.)",
+   "example_en": "My grandma rides a motorcycle and is totally badass.",
+   "example_uk": "Моя бабуся їздить на мотоциклі — вона реально крута."
+  },
+  {
+   "word": "boulder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈboʊldɚ/",
+   "translation": "валун",
+   "translation_alt": "брила",
+   "example_en": "A huge boulder blocked the mountain road.",
+   "example_uk": "Величезний валун перегородив гірську дорогу."
+  },
+  {
+   "word": "consolidation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˌsɑːləˈdeɪʃən/",
+   "translation": "консолідація",
+   "translation_alt": "зміцнення; об’єднання",
+   "example_en": "The consolidation of the two banks took a year.",
+   "example_uk": "Консолідація двох банків тривала рік."
+  },
+  {
+   "word": "continuation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˌtɪnjuˈeɪʃən/",
+   "translation": "продовження",
+   "translation_alt": "",
+   "example_en": "This book is a continuation of her first novel.",
+   "example_uk": "Ця книжка — продовження її першого роману."
+  },
+  {
+   "word": "cork",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɔːrk/",
+   "translation": "корок",
+   "translation_alt": "закорковувати",
+   "example_en": "He pulled the cork out of the bottle.",
+   "example_uk": "Він витягнув корок із пляшки."
+  },
+  {
+   "word": "digest",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/daɪˈdʒest/",
+   "translation": "перетравлювати",
+   "translation_alt": "засвоювати; осмислювати",
+   "example_en": "Some people cannot digest milk very easily.",
+   "example_uk": "Деякі люди погано перетравлюють молоко."
+  },
+  {
+   "word": "disruption",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪsˈrʌpʃən/",
+   "translation": "порушення",
+   "translation_alt": "зрив; перебій",
+   "example_en": "The strike caused serious disruption to train services.",
+   "example_uk": "Страйк спричинив серйозне порушення руху поїздів."
+  }
+ ]
+}

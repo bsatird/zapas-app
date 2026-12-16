@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "songwriter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɔːŋˌraɪtɚ/",
+   "translation": "автор пісень",
+   "translation_alt": "пісняр",
+   "example_en": "He became famous as a singer and songwriter.",
+   "example_uk": "Він прославився як співак і автор пісень."
+  },
+  {
+   "word": "stylish",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈstaɪlɪʃ/",
+   "translation": "стильний",
+   "translation_alt": "модний; елегантний",
+   "example_en": "She always wears stylish clothes to work.",
+   "example_uk": "Вона завжди вдягає на роботу стильний одяг."
+  },
+  {
+   "word": "tidal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈtaɪdəl/",
+   "translation": "припливний",
+   "translation_alt": "",
+   "example_en": "A huge tidal wave destroyed the coastal village.",
+   "example_uk": "Величезна припливна хвиля зруйнувала прибережне село."
+  },
+  {
+   "word": "trousers",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtraʊzɚz/",
+   "translation": "штани",
+   "translation_alt": "",
+   "example_en": "He spilled coffee on his gray trousers.",
+   "example_uk": "Він розлив каву на свої сірі штани."
+  },
+  {
+   "word": "unwilling",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈwɪlɪŋ/",
+   "translation": "неохочий",
+   "translation_alt": "",
+   "example_en": "Teachers often struggle with unwilling students.",
+   "example_uk": "Учителям часто важко з неохочими учнями."
+  },
+  {
+   "word": "validity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/vəˈlɪdəti/",
+   "translation": "обґрунтованість",
+   "translation_alt": "чинність; достовірність",
+   "example_en": "Scientists questioned the validity of the new study.",
+   "example_uk": "Науковці поставили під сумнів обґрунтованість нового дослідження."
+  },
+  {
+   "word": "varsity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvɑːrsəti/",
+   "translation": "збірна школи чи коледжу",
+   "translation_alt": "університет (брит.)",
+   "example_en": "He played on the varsity for three years.",
+   "example_uk": "Він три роки грав у збірній школи."
+  },
+  {
+   "word": "vulnerability",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌvʌlnɚəˈbɪləti/",
+   "translation": "вразливість",
+   "translation_alt": "слабке місце",
+   "example_en": "Hackers found a serious vulnerability in the software.",
+   "example_uk": "Хакери знайшли серйозну вразливість у програмі."
+  },
+  {
+   "word": "whichever",
+   "pos": "determiner",
+   "level": "B2",
+   "ipa": "/wɪˈtʃevɚ/",
+   "translation": "будь-який",
+   "translation_alt": "який би не",
+   "example_en": "Choose whichever color you prefer.",
+   "example_uk": "Вибери будь-який колір, який тобі більше подобається."
+  },
+  {
+   "word": "wrath",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈræθ/",
+   "translation": "гнів",
+   "translation_alt": "лють",
+   "example_en": "The villagers feared the wrath of the gods.",
+   "example_uk": "Селяни боялися гніву богів."
+  },
+  {
+   "word": "escalate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈeskəˌleɪt/",
+   "translation": "загострюватися",
+   "translation_alt": "посилюватися; зростати",
+   "example_en": "The conflict escalated after the attack on the border.",
+   "example_uk": "Конфлікт загострився після нападу на кордоні."
+  },
+  {
+   "word": "widen",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈwaɪdən/",
+   "translation": "розширювати",
+   "translation_alt": "збільшувати",
+   "example_en": "The city plans to widen the main road.",
+   "example_uk": "Місто планує розширити головну дорогу."
+  },
+  {
+   "word": "grieve",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɡriːv/",
+   "translation": "сумувати",
+   "translation_alt": "горювати; оплакувати",
+   "example_en": "She is still grieving for her late husband.",
+   "example_uk": "Вона досі сумує за покійним чоловіком."
+  },
+  {
+   "word": "unfold",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ʌnˈfoʊld/",
+   "translation": "розгортати",
+   "translation_alt": "відбуватися; розкриватися",
+   "example_en": "He unfolded the map on the table.",
+   "example_uk": "Він розгорнув мапу на столі."
+  },
+  {
+   "word": "leftover",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈleftˌoʊvɚ/",
+   "translation": "залишок",
+   "translation_alt": "рештки",
+   "example_en": "We ate leftovers from last night's dinner for lunch.",
+   "example_uk": "На обід ми доїли залишки вчорашньої вечері."
+  },
+  {
+   "word": "shred",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈʃred/",
+   "translation": "подрібнювати",
+   "translation_alt": "рвати на шматки; клапоть",
+   "example_en": "She shredded all the old documents before moving.",
+   "example_uk": "Перед переїздом вона подрібнила всі старі документи."
+  },
+  {
+   "word": "validate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈvælɪˌdeɪt/",
+   "translation": "підтверджувати",
+   "translation_alt": "перевіряти; затверджувати",
+   "example_en": "The results were validated by independent experts.",
+   "example_uk": "Результати підтвердили незалежні експерти."
+  },
+  {
+   "word": "weep",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈwiːp/",
+   "translation": "плакати",
+   "translation_alt": "ридати; сочитися",
+   "example_en": "She wept quietly when she heard the news.",
+   "example_uk": "Вона тихо плакала, коли почула новину."
+  },
+  {
+   "word": "allegiance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈliːdʒəns/",
+   "translation": "вірність",
+   "translation_alt": "відданість; підданство",
+   "example_en": "Every morning at school we pledged allegiance to the flag.",
+   "example_uk": "Щоранку в школі ми присягали на вірність прапору."
+  },
+  {
+   "word": "apt",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈæpt/",
+   "translation": "влучний",
+   "translation_alt": "доречний; схильний; здібний",
+   "example_en": "That was an apt description of the situation.",
+   "example_uk": "Це був влучний опис ситуації."
+  },
+  {
+   "word": "blaze",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbleɪz/",
+   "translation": "пожежа",
+   "translation_alt": "полум’я; палати; спалах",
+   "example_en": "Firefighters fought the blaze for several hours.",
+   "example_uk": "Пожежники кілька годин гасили пожежу."
+  },
+  {
+   "word": "bumper",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌmpɚ/",
+   "translation": "бампер",
+   "translation_alt": "рекордний",
+   "example_en": "Someone hit the back bumper of my car.",
+   "example_uk": "Хтось ударив у задній бампер моєї машини."
+  },
+  {
+   "word": "chalk",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʃɔːk/",
+   "translation": "крейда",
+   "translation_alt": "",
+   "example_en": "The kids drew pictures on the sidewalk with chalk.",
+   "example_uk": "Діти малювали крейдою на тротуарі."
+  },
+  {
+   "word": "coaster",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkoʊstɚ/",
+   "translation": "підставка під склянку",
+   "translation_alt": "американські гірки",
+   "example_en": "Please put your glass on a coaster.",
+   "example_uk": "Будь ласка, постав склянку на підставку."
+  },
+  {
+   "word": "contingent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/kənˈtɪndʒənt/",
+   "translation": "залежний",
+   "translation_alt": "контингент; можливий; випадковий",
+   "example_en": "The final payment is contingent on the work being finished.",
+   "example_uk": "Остаточна оплата залежна від завершення роботи."
+  }
+ ]
+}

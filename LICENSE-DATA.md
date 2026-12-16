@@ -47,6 +47,13 @@ corrected by hand. The levels are this project's own estimate, not an official C
 
 ## Tools used to build the data
 
+**CMUdict** (Carnegie Mellon Pronouncing Dictionary, © 1993–2015 Carnegie Mellon University,
+all rights reserved; BSD-style licence, text in the `LICENSE` file of
+[github.com/cmusphinx/cmudict](https://github.com/cmusphinx/cmudict)) is used only to find
+homographs and to check the generated IPA of entries. Its pronunciations are not copied into the
+data, and the dictionary is not included in this repository or in the app (it is downloaded into
+the uncommitted `scripts/wordlist/data/raw/cmudict/`; see `docs/14-stage-10b.md`).
+
 The pipeline lemmatises words with [LemmInflect](https://github.com/bjascob/LemmInflect)
 (MIT, © 2019 Brad Jascob), which incorporates data from the SPECIALIST NLP Tools,
 [2019 release](https://data.lhncbc.nlm.nih.gov/public/lsg/lexicon/2020/web/release/2019.html),

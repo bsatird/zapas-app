@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "fresh",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈfreʃ/",
+   "translation": "свіжий",
+   "translation_alt": "новий; щойно зроблений",
+   "example_en": "I buy fresh bread every morning.",
+   "example_uk": "Я щоранку купую свіжий хліб."
+  },
+  {
+   "word": "mental",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmentəl/",
+   "translation": "психічний",
+   "translation_alt": "розумовий; душевний",
+   "example_en": "Sleep is important for your mental health.",
+   "example_uk": "Сон важливий для психічного здоров’я."
+  },
+  {
+   "word": "mostly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈmoʊstli/",
+   "translation": "здебільшого",
+   "translation_alt": "",
+   "example_en": "The students in my class are mostly girls.",
+   "example_uk": "У моєму класі здебільшого дівчата."
+  },
+  {
+   "word": "previously",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈpriːviəsli/",
+   "translation": "раніше",
+   "translation_alt": "до того; попередньо",
+   "example_en": "She previously worked as a nurse.",
+   "example_uk": "Раніше вона працювала медсестрою."
+  },
+  {
+   "word": "totally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈtoʊtəli/",
+   "translation": "повністю",
+   "translation_alt": "зовсім; звісно (розм.)",
+   "example_en": "The old bridge was totally destroyed.",
+   "example_uk": "Старий міст був повністю зруйнований."
+  },
+  {
+   "word": "ensure",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈʃʊr/",
+   "translation": "забезпечувати",
+   "translation_alt": "гарантувати; переконуватися",
+   "example_en": "We must ensure the safety of our children.",
+   "example_uk": "Ми маємо забезпечити безпеку наших дітей."
+  },
+  {
+   "word": "tough",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈtʌf/",
+   "translation": "важкий",
+   "translation_alt": "міцний; жорсткий; суворий",
+   "example_en": "It was a tough decision for our family.",
+   "example_uk": "Для нашої родини це було важке рішення."
+  },
+  {
+   "word": "mix",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈmɪks/",
+   "translation": "змішувати",
+   "translation_alt": "суміш; поєднувати",
+   "example_en": "Mix the flour with two eggs.",
+   "example_uk": "Змішайте борошно з двома яйцями."
+  },
+  {
+   "word": "length",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈleŋθ/",
+   "translation": "довжина",
+   "translation_alt": "тривалість; відрізок",
+   "example_en": "What is the length of this river?",
+   "example_uk": "Яка довжина цієї річки?"
+  },
+  {
+   "word": "plane",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpleɪn/",
+   "translation": "літак",
+   "translation_alt": "площина; рубанок",
+   "example_en": "Our plane landed early in the morning.",
+   "example_uk": "Наш літак приземлився рано-вранці."
+  },
+  {
+   "word": "rank",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈræŋk/",
+   "translation": "звання",
+   "translation_alt": "ранг; ряд; посідати місце",
+   "example_en": "He reached the rank of colonel in the army.",
+   "example_uk": "Він дослужився до звання полковника в армії."
+  },
+  {
+   "word": "witness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɪtnəs/",
+   "translation": "свідок",
+   "translation_alt": "бути свідком; засвідчувати",
+   "example_en": "The police are looking for a witness to the accident.",
+   "example_uk": "Поліція шукає свідка аварії."
+  },
+  {
+   "word": "affair",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈfer/",
+   "translation": "справа",
+   "translation_alt": "роман; подія",
+   "example_en": "The minister is in charge of foreign affairs.",
+   "example_uk": "Міністр відповідає за закордонні справи."
+  },
+  {
+   "word": "magazine",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmæɡəˌziːn/",
+   "translation": "журнал",
+   "translation_alt": "",
+   "example_en": "I read an interesting article in a magazine.",
+   "example_uk": "Я прочитав цікаву статтю в журналі."
+  },
+  {
+   "word": "inspire",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈspaɪɚ/",
+   "translation": "надихати",
+   "translation_alt": "викликати; спонукати",
+   "example_en": "Her story inspired me to learn English.",
+   "example_uk": "Її історія надихнула мене вивчати англійську."
+  },
+  {
+   "word": "apple",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈæpəl/",
+   "translation": "яблуко",
+   "translation_alt": "",
+   "example_en": "I eat an apple every day.",
+   "example_uk": "Я щодня їм яблуко."
+  },
+  {
+   "word": "fee",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfiː/",
+   "translation": "плата",
+   "translation_alt": "внесок; гонорар; збір",
+   "example_en": "The entrance fee is ten dollars.",
+   "example_uk": "Плата за вхід — десять доларів."
+  },
+  {
+   "word": "faith",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfeɪθ/",
+   "translation": "віра",
+   "translation_alt": "довіра; релігія",
+   "example_en": "She never lost faith in her son.",
+   "example_uk": "Вона ніколи не втрачала віри в сина."
+  },
+  {
+   "word": "survey",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɝːveɪ/",
+   "translation": "опитування",
+   "translation_alt": "огляд; обстеження",
+   "example_en": "The survey shows that most people like the park.",
+   "example_uk": "Опитування показує, що більшості людей подобається парк."
+  },
+  {
+   "word": "accident",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈæksədənt/",
+   "translation": "аварія",
+   "translation_alt": "нещасний випадок; випадковість",
+   "example_en": "He broke his leg in a car accident.",
+   "example_uk": "Він зламав ногу в автомобільній аварії."
+  },
+  {
+   "word": "wild",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈwaɪld/",
+   "translation": "дикий",
+   "translation_alt": "шалений; бурхливий",
+   "example_en": "Wild animals live in this forest.",
+   "example_uk": "У цьому лісі живуть дикі тварини."
+  },
+  {
+   "word": "rain",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈreɪn/",
+   "translation": "дощ",
+   "translation_alt": "",
+   "example_en": "We stayed at home because of the rain.",
+   "example_uk": "Ми лишилися вдома через дощ."
+  },
+  {
+   "word": "cast",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkæst/",
+   "translation": "кидати",
+   "translation_alt": "акторський склад; гіпс; відливати",
+   "example_en": "The tree cast a long shadow on the grass.",
+   "example_uk": "Дерево кидало довгу тінь на траву."
+  },
+  {
+   "word": "warm",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈwɔːrm/",
+   "translation": "теплий",
+   "translation_alt": "гріти; сердечний",
+   "example_en": "Put on a warm jacket, it's cold outside.",
+   "example_uk": "Вдягни теплу куртку, надворі холодно."
+  },
+  {
+   "word": "desire",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈzaɪɚ/",
+   "translation": "бажання",
+   "translation_alt": "бажати; пристрасть",
+   "example_en": "He had a strong desire to travel the world.",
+   "example_uk": "Він мав сильне бажання подорожувати світом."
+  },
+  {
+   "word": "variety",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/vəˈraɪəti/",
+   "translation": "різноманітність",
+   "translation_alt": "різновид; сорт",
+   "example_en": "I like the variety of food in this city.",
+   "example_uk": "Мені подобається різноманітність їжі в цьому місті."
+  },
+  {
+   "word": "argument",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɑːrɡjəmənt/",
+   "translation": "суперечка",
+   "translation_alt": "аргумент; сварка",
+   "example_en": "My parents had an argument about money.",
+   "example_uk": "Між батьками сталася суперечка через гроші."
+  },
+  {
+   "word": "task",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtæsk/",
+   "translation": "завдання",
+   "translation_alt": "доручення; робота",
+   "example_en": "Cleaning the kitchen is not an easy task.",
+   "example_uk": "Прибирання кухні — нелегке завдання."
+  },
+  {
+   "word": "background",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbækˌɡraʊnd/",
+   "translation": "тло",
+   "translation_alt": "походження; освіта; досвід",
+   "example_en": "I took a photo of her with the sea in the background.",
+   "example_uk": "Я сфотографував її на тлі моря."
+  },
+  {
+   "word": "capture",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkæptʃɚ/",
+   "translation": "захоплювати",
+   "translation_alt": "ловити; фіксувати; полонити",
+   "example_en": "The soldiers captured the town after a long battle.",
+   "example_uk": "Після довгого бою солдати захопили місто."
+  },
+  {
+   "word": "abuse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈbjuːs/",
+   "translation": "зловживання",
+   "translation_alt": "жорстоке поводження; насильство; лайка",
+   "example_en": "Alcohol abuse is a serious problem.",
+   "example_uk": "Зловживання алкоголем — серйозна проблема."
+  },
+  {
+   "key": "abuse#verb",
+   "word": "abuse",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈbjuːz/",
+   "translation": "зловживати",
+   "translation_alt": "кривдити; ображати; знущатися",
+   "example_en": "He abused his power as a manager.",
+   "example_uk": "Він зловживав своєю владою керівника."
+  },
+  {
+   "word": "hang",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈhæŋ/",
+   "translation": "вішати",
+   "translation_alt": "висіти; зависати",
+   "example_en": "Hang your coat on the hook by the door.",
+   "example_uk": "Повісь пальто на гачок біля дверей."
+  },
+  {
+   "word": "basis",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbeɪsɪs/",
+   "translation": "основа",
+   "translation_alt": "підстава; база",
+   "example_en": "Trust is the basis of every good friendship.",
+   "example_uk": "Довіра — основа кожної доброї дружби."
+  },
+  {
+   "word": "prime",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈpraɪm/",
+   "translation": "головний",
+   "translation_alt": "найкращий; першокласний; розквіт",
+   "example_en": "Safety is our prime concern.",
+   "example_uk": "Безпека — наша головна турбота."
+  },
+  {
+   "word": "silver",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsɪlvɚ/",
+   "translation": "срібло",
+   "translation_alt": "срібний",
+   "example_en": "Her ring is made of silver.",
+   "example_uk": "Її каблучка зі срібла."
+  },
+  {
+   "word": "obtain",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əbˈteɪn/",
+   "translation": "отримувати",
+   "translation_alt": "здобувати; набувати",
+   "example_en": "You must obtain a visa before you travel.",
+   "example_uk": "Перед поїздкою треба отримати візу."
+  },
+  {
+   "word": "bitch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɪtʃ/",
+   "translation": "сука (образл.)",
+   "translation_alt": "самка собаки; нити (розм.)",
+   "example_en": "The word \"bitch\" is offensive, so please don't say it.",
+   "example_uk": "Слово «сука» образливе, тому, будь ласка, не вживай його."
+  },
+  {
+   "word": "guest",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡest/",
+   "translation": "гість",
+   "translation_alt": "відвідувач; постоялець",
+   "example_en": "We have guests for dinner tonight.",
+   "example_uk": "Сьогодні в нас гості на вечерю."
+  },
+  {
+   "word": "defend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈfend/",
+   "translation": "захищати",
+   "translation_alt": "обороняти; відстоювати",
+   "example_en": "The dog defended the child from the stranger.",
+   "example_uk": "Пес захистив дитину від незнайомця."
+  },
+  {
+   "word": "audience",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɔːdiəns/",
+   "translation": "публіка",
+   "translation_alt": "аудиторія; глядачі; слухачі",
+   "example_en": "The audience clapped at the end of the show.",
+   "example_uk": "Наприкінці вистави публіка аплодувала."
+  },
+  {
+   "word": "shoe",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈʃuː/",
+   "translation": "черевик",
+   "translation_alt": "туфля; взуття",
+   "example_en": "I need new shoes for school.",
+   "example_uk": "Мені потрібні нові черевики до школи."
+  },
+  {
+   "word": "fellow",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfeloʊ/",
+   "translation": "хлопець",
+   "translation_alt": "товариш; колега; співвітчизник",
+   "example_en": "He seems like a nice fellow.",
+   "example_uk": "Він здається славним хлопцем."
+  },
+  {
+   "word": "van",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈvæn/",
+   "translation": "фургон",
+   "translation_alt": "мікроавтобус",
+   "example_en": "The workers loaded the boxes into a van.",
+   "example_uk": "Робітники завантажили коробки у фургон."
+  },
+  {
+   "word": "net",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnet/",
+   "translation": "сітка",
+   "translation_alt": "сіть; мережа; чистий",
+   "example_en": "The ball hit the net.",
+   "example_uk": "М’яч влучив у сітку."
+  },
+  {
+   "word": "download",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈdaʊnˌloʊd/",
+   "translation": "завантажувати",
+   "translation_alt": "завантаження; скачувати (розм.)",
+   "example_en": "You can download the app for free.",
+   "example_uk": "Застосунок можна завантажити безкоштовно."
+  },
+  {
+   "word": "contribute",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈtrɪbjut/",
+   "translation": "робити внесок",
+   "translation_alt": "сприяти; жертвувати; дописувати",
+   "example_en": "Everyone contributed to the success of the project.",
+   "example_uk": "Кожен зробив внесок в успіх проєкту."
+  },
+  {
+   "word": "ignore",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪɡˈnɔːr/",
+   "translation": "ігнорувати",
+   "translation_alt": "не зважати; не помічати",
+   "example_en": "She ignored my message all day.",
+   "example_uk": "Вона цілий день ігнорувала моє повідомлення."
+  },
+  {
+   "word": "dinner",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdɪnɚ/",
+   "translation": "вечеря",
+   "translation_alt": "обід",
+   "example_en": "We usually have dinner at seven.",
+   "example_uk": "Зазвичай у нас вечеря о сьомій."
+  },
+  {
+   "word": "birth",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɝːθ/",
+   "translation": "народження",
+   "translation_alt": "пологи; походження",
+   "example_en": "Please write your date of birth here.",
+   "example_uk": "Будь ласка, напишіть тут дату народження."
+  }
+ ]
+}

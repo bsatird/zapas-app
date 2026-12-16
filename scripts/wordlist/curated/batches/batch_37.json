@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "aircraft",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈerˌkræft/",
+   "translation": "літак",
+   "translation_alt": "повітряне судно",
+   "example_en": "The aircraft landed safely despite the strong wind.",
+   "example_uk": "Літак безпечно приземлився, попри сильний вітер."
+  },
+  {
+   "word": "friendly",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈfrendli/",
+   "translation": "дружній",
+   "translation_alt": "привітний; доброзичливий",
+   "example_en": "Our new neighbors are very friendly people.",
+   "example_uk": "Наші нові сусіди — дуже дружні люди."
+  },
+  {
+   "word": "properly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈprɑːpɚli/",
+   "translation": "належно",
+   "translation_alt": "правильно; як слід",
+   "example_en": "Make sure the door is properly locked.",
+   "example_uk": "Переконайся, що двері належно замкнені."
+  },
+  {
+   "word": "pure",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpjʊr/",
+   "translation": "чистий",
+   "translation_alt": "цілковитий; справжній",
+   "example_en": "This ring is made of pure gold.",
+   "example_uk": "Цей перстень зроблено з чистого золота."
+  },
+  {
+   "word": "strange",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈstreɪndʒ/",
+   "translation": "дивний",
+   "translation_alt": "незнайомий; чужий",
+   "example_en": "I heard a strange noise in the kitchen.",
+   "example_uk": "Я почув дивний шум на кухні."
+  },
+  {
+   "word": "crown",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkraʊn/",
+   "translation": "корона",
+   "translation_alt": "коронка; коронувати",
+   "example_en": "The queen wore a golden crown.",
+   "example_uk": "Королева носила золоту корону."
+  },
+  {
+   "word": "submit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/səbˈmɪt/",
+   "translation": "подавати",
+   "translation_alt": "здавати; підкорятися",
+   "example_en": "Please submit your application before Friday.",
+   "example_uk": "Будь ласка, подайте заявку до п’ятниці."
+  },
+  {
+   "word": "favor",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfeɪvɚ/",
+   "translation": "послуга",
+   "translation_alt": "прихильність; підтримувати",
+   "example_en": "Could you do me a small favor?",
+   "example_uk": "Можеш зробити мені невелику послугу?"
+  },
+  {
+   "word": "delivery",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈlɪvɚi/",
+   "translation": "доставка",
+   "translation_alt": "пологи; подача",
+   "example_en": "Delivery is free for orders over fifty dollars.",
+   "example_uk": "Доставка безкоштовна для замовлень понад п’ятдесят доларів."
+  },
+  {
+   "word": "personality",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌpɝːsəˈnæləti/",
+   "translation": "особистість",
+   "translation_alt": "характер; знаменитість",
+   "example_en": "She has a strong and cheerful personality.",
+   "example_uk": "Вона сильна й життєрадісна особистість."
+  },
+  {
+   "word": "wash",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/ˈwɑːʃ/",
+   "translation": "мити",
+   "translation_alt": "прати; митися",
+   "example_en": "Dad washes the car every Saturday.",
+   "example_uk": "Тато миє машину щосуботи."
+  },
+  {
+   "word": "seal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsiːl/",
+   "translation": "печатка",
+   "translation_alt": "тюлень; пломба; запечатувати",
+   "example_en": "The letter had the king's seal on it.",
+   "example_uk": "На листі була королівська печатка."
+  },
+  {
+   "word": "cloud",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈklaʊd/",
+   "translation": "хмара",
+   "translation_alt": "затьмарювати",
+   "example_en": "Dark clouds covered the sky this morning.",
+   "example_uk": "Сьогодні вранці темні хмари вкрили небо."
+  },
+  {
+   "word": "heaven",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhevən/",
+   "translation": "рай",
+   "translation_alt": "небеса",
+   "example_en": "She believes her grandmother is in heaven now.",
+   "example_uk": "Вона вірить, що її бабуся тепер у раю."
+  },
+  {
+   "word": "implement",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɪmpləˌment/",
+   "translation": "впроваджувати",
+   "translation_alt": "виконувати; реалізовувати",
+   "example_en": "The government plans to implement new rules next year.",
+   "example_uk": "Уряд планує впровадити нові правила наступного року."
+  },
+  {
+   "word": "tag",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtæɡ/",
+   "translation": "бирка",
+   "translation_alt": "мітка; тег; позначати",
+   "example_en": "Check the price tag before you buy it.",
+   "example_uk": "Перевір бирку з ціною, перш ніж купувати."
+  },
+  {
+   "word": "household",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhaʊsˌhoʊld/",
+   "translation": "домогосподарство",
+   "translation_alt": "родина; домашній",
+   "example_en": "Almost every household in the town has a car.",
+   "example_uk": "Майже кожне домогосподарство в місті має автомобіль."
+  },
+  {
+   "word": "complain",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kəmˈpleɪn/",
+   "translation": "скаржитися",
+   "translation_alt": "нарікати",
+   "example_en": "He always complains about the weather.",
+   "example_uk": "Він завжди скаржиться на погоду."
+  },
+  {
+   "word": "adventure",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ədˈventʃɚ/",
+   "translation": "пригода",
+   "translation_alt": "",
+   "example_en": "Our trip to the mountains was a real adventure.",
+   "example_uk": "Наша подорож у гори була справжньою пригодою."
+  },
+  {
+   "word": "upset",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌpˈset/",
+   "translation": "засмучений",
+   "translation_alt": "засмучувати; розладнаний",
+   "example_en": "She was upset because she missed the bus.",
+   "example_uk": "Вона була засмучена, бо спізнилася на автобус."
+  },
+  {
+   "word": "layer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈleɪɚ/",
+   "translation": "шар",
+   "translation_alt": "прошарок",
+   "example_en": "A thin layer of snow covered the road.",
+   "example_uk": "Тонкий шар снігу вкрив дорогу."
+  },
+  {
+   "word": "basically",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈbeɪsɪkli/",
+   "translation": "по суті",
+   "translation_alt": "загалом; в основному",
+   "example_en": "Basically, we need more time to finish.",
+   "example_uk": "По суті, нам потрібно більше часу, щоб закінчити."
+  },
+  {
+   "word": "besides",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/bɪˈsaɪdz/",
+   "translation": "крім того",
+   "translation_alt": "окрім",
+   "example_en": "It's too late to go out. Besides, I'm tired.",
+   "example_uk": "Уже надто пізно виходити. Крім того, я втомився."
+  },
+  {
+   "word": "coverage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkʌvɚɪdʒ/",
+   "translation": "висвітлення",
+   "translation_alt": "охоплення; покриття",
+   "example_en": "The election got a lot of media coverage.",
+   "example_uk": "Вибори отримали широке висвітлення в медіа."
+  },
+  {
+   "word": "false",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈfɔːls/",
+   "translation": "хибний",
+   "translation_alt": "неправдивий; фальшивий",
+   "example_en": "Decide if each sentence is true or false.",
+   "example_uk": "Визнач, чи кожне речення правдиве, чи хибне."
+  },
+  {
+   "word": "incredible",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪnˈkredəbəl/",
+   "translation": "неймовірний",
+   "translation_alt": "дивовижний",
+   "example_en": "The view from the top was incredible.",
+   "example_uk": "Краєвид згори був неймовірний."
+  },
+  {
+   "word": "obvious",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɑːbviəs/",
+   "translation": "очевидний",
+   "translation_alt": "явний",
+   "example_en": "The answer seemed obvious to everyone.",
+   "example_uk": "Відповідь здавалася очевидною для всіх."
+  },
+  {
+   "word": "slowly",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈsloʊli/",
+   "translation": "повільно",
+   "translation_alt": "поступово",
+   "example_en": "Please speak slowly, I'm still learning English.",
+   "example_uk": "Будь ласка, говори повільно, я ще вчу англійську."
+  },
+  {
+   "word": "tuesday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtuːzdeɪ/",
+   "translation": "вівторок",
+   "translation_alt": "",
+   "example_en": "We have a math test on Tuesday.",
+   "example_uk": "У вівторок у нас контрольна з математики."
+  },
+  {
+   "word": "whenever",
+   "pos": "conjunction",
+   "level": "B1",
+   "ipa": "/wenˈevɚ/",
+   "translation": "щоразу, коли",
+   "translation_alt": "будь-коли",
+   "example_en": "Whenever I hear that song, I smile.",
+   "example_uk": "Щоразу, коли я чую цю пісню, я усміхаюся."
+  },
+  {
+   "word": "worried",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈwɝːid/",
+   "translation": "стурбований",
+   "translation_alt": "схвильований",
+   "example_en": "My parents are worried about my exams.",
+   "example_uk": "Мої батьки стурбовані через мої іспити."
+  },
+  {
+   "word": "zero",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈzɪroʊ/",
+   "translation": "нуль",
+   "translation_alt": "",
+   "example_en": "The temperature dropped below zero last night.",
+   "example_uk": "Минулої ночі температура опустилася нижче нуля."
+  },
+  {
+   "word": "reject",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈdʒekt/",
+   "translation": "відхиляти",
+   "translation_alt": "відкидати; відмовляти",
+   "example_en": "The company rejected his job application.",
+   "example_uk": "Компанія відхилила його заявку на роботу."
+  },
+  {
+   "word": "extend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪkˈstend/",
+   "translation": "продовжувати",
+   "translation_alt": "розширювати; простягати",
+   "example_en": "We decided to extend our vacation by three days.",
+   "example_uk": "Ми вирішили продовжити відпустку на три дні."
+  },
+  {
+   "word": "trap",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtræp/",
+   "translation": "пастка",
+   "translation_alt": "заманювати в пастку",
+   "example_en": "The mouse got caught in a trap.",
+   "example_uk": "Миша потрапила в пастку."
+  },
+  {
+   "word": "motion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmoʊʃən/",
+   "translation": "рух",
+   "translation_alt": "пропозиція; клопотання",
+   "example_en": "The motion of the boat made me feel sick.",
+   "example_uk": "Від руху човна мене знудило."
+  },
+  {
+   "word": "custom",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkʌstəm/",
+   "translation": "звичай",
+   "translation_alt": "зроблений на замовлення",
+   "example_en": "It is a local custom to bring flowers.",
+   "example_uk": "Тут є місцевий звичай приносити квіти."
+  },
+  {
+   "word": "collect",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/kəˈlekt/",
+   "translation": "збирати",
+   "translation_alt": "колекціонувати; забирати",
+   "example_en": "The kids collected shells on the beach.",
+   "example_uk": "Діти збирали мушлі на пляжі."
+  },
+  {
+   "word": "salt",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsɔːlt/",
+   "translation": "сіль",
+   "translation_alt": "солити",
+   "example_en": "Can you pass me the salt, please?",
+   "example_uk": "Передай мені, будь ласка, сіль."
+  },
+  {
+   "word": "manner",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmænɚ/",
+   "translation": "манера",
+   "translation_alt": "спосіб; манери",
+   "example_en": "He spoke in a calm and friendly manner.",
+   "example_uk": "Він говорив у спокійній і дружній манері."
+  },
+  {
+   "word": "marine",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/məˈriːn/",
+   "translation": "морський",
+   "translation_alt": "морський піхотинець",
+   "example_en": "Scientists study marine life near the coast.",
+   "example_uk": "Науковці вивчають морське життя біля узбережжя."
+  },
+  {
+   "word": "occasion",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈkeɪʒən/",
+   "translation": "нагода",
+   "translation_alt": "подія; випадок",
+   "example_en": "I'm saving this dress for a special occasion.",
+   "example_uk": "Я бережу цю сукню для особливої нагоди."
+  },
+  {
+   "word": "pocket",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpɑːkɪt/",
+   "translation": "кишеня",
+   "translation_alt": "кишеньковий",
+   "example_en": "He put his phone in his pocket.",
+   "example_uk": "Він поклав телефон у кишеню."
+  },
+  {
+   "word": "quit",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈkwɪt/",
+   "translation": "кидати",
+   "translation_alt": "звільнятися; виходити",
+   "example_en": "My father quit smoking ten years ago.",
+   "example_uk": "Мій батько кинув курити десять років тому."
+  },
+  {
+   "word": "tower",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtaʊɚ/",
+   "translation": "вежа",
+   "translation_alt": "башта",
+   "example_en": "You can see the whole city from the tower.",
+   "example_uk": "З вежі видно все місто."
+  },
+  {
+   "word": "stretch",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈstretʃ/",
+   "translation": "розтягувати",
+   "translation_alt": "тягнутися; простягатися",
+   "example_en": "Always stretch your muscles before running.",
+   "example_uk": "Завжди розтягуй м’язи перед бігом."
+  },
+  {
+   "word": "prefer",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/prɪˈfɝː/",
+   "translation": "віддавати перевагу",
+   "translation_alt": "воліти",
+   "example_en": "I prefer tea to coffee in the morning.",
+   "example_uk": "Уранці я віддаю перевагу чаю, а не каві."
+  },
+  {
+   "word": "counter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkaʊntɚ/",
+   "translation": "прилавок",
+   "translation_alt": "стільниця; лічильник; протидіяти",
+   "example_en": "Please pay at the counter near the door.",
+   "example_uk": "Будь ласка, заплатіть біля прилавка при дверях."
+  },
+  {
+   "word": "emerge",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪˈmɝːdʒ/",
+   "translation": "з’являтися",
+   "translation_alt": "виникати; виринати",
+   "example_en": "A man emerged from the dark forest.",
+   "example_uk": "З темного лісу з’явився чоловік."
+  },
+  {
+   "word": "poll",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpoʊl/",
+   "translation": "опитування",
+   "translation_alt": "голосування",
+   "example_en": "A recent poll shows support for the new law.",
+   "example_uk": "Нещодавнє опитування показує підтримку нового закону."
+  }
+ ]
+}

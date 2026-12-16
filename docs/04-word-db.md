@@ -1,59 +1,7 @@
 # 04. База слів
 
-## Джерела та ліцензії (перевірено 2026-12-13)
-
-| Джерело | Ліцензія | Рішення |
-|---|---|---|
-| **wordfreq** (rspeer) — код | Apache 2.0 | використовуємо в скриптах |
-| **wordfreq** — дані частотності | CC BY-SA 4.0 | **основне джерело** рангу слів |
-| SUBTLEX-US (Brysbaert, New) напряму | CC BY-NC-ND 3.0 (некомерційне, без похідних) | **не використовуємо напряму** — блокує монетизацію |
-| SUBTLEX у складі wordfreq | автор wordfreq отримав дозвіл на будь-яке використання за умови атрибуції авторів SUBTLEX | покривається атрибуцією wordfreq |
-
-Наслідки:
-- В «Про застосунок» — атрибуція: wordfreq (Robyn Speer), CC BY-SA 4.0, з переліком
-  джерел (зокрема SUBTLEX — Brysbaert, New та ін.) і поміткою, що SUBTLEX — вільно
-  доступні дані.
-- Уся база слів (слова, ранги, переклади, приклади, IPA, рівні) поширюється під CC BY-SA 4.0
-  (`LICENSE-DATA.md`); код — під MIT, SA його не зачіпає.
-- wordfreq більше не оновлюється (дані заморожені) — для частотного рангу це прийнятно.
-- Це не юридична консультація.
-
-### Звірка за першоджерелом (2026-12-13, етап 2)
-
-Прочитано: `github.com/rspeer/wordfreq` гілка `master` — LICENSE.txt, NOTICE.md, SUNSET.md,
-README; розділ License у метаданих встановленого пакета **wordfreq 3.1.1** (PyPI). Тегу
-`v3.1.1` у репозиторії немає (є `v3.0.2`, `v3.2`); текст ліцензії в пакеті 3.1.1 дослівно
-збігається з NOTICE.md у `master`. Висновки вище підтверджено, без розбіжностей:
-- код — Apache 2.0 («This license applies to the code only»);
-- дані — «may be redistributed under a Creative Commons Attribution-ShareAlike 4.0 license»;
-- SUBTLEX: дозвіл M. Brysbaert «to be used for any purpose» за умов «must credit the
-  SUBTLEX authors» і «It must remain clear that SUBTLEX is freely available data»;
-- дані заморожені: «a snapshot of language usage through about 2021».
-
-Доповнення до атрибуції в «Про застосунок» (обов'язково): автор — **Robyn Speer** (саме так);
-**OpenSubtitles** («may be used with attribution to OpenSubtitles»); SUBTLEX (Brysbaert, New
-та ін.). Бажано: Google Books Ngrams (з посиланням), Leeds Internet Corpus, Wikipedia, ParaCrawl.
-
-**lemminflect 0.2.4** (`github.com/bjascob/LemmInflect`): код — MIT (© 2019 Brad Jascob).
-Містить дані SPECIALIST NLP Tools (випуск 2019, NLM, NIH). Лематизатор працює лише в пайплайні;
-ні його, ні лексикону в репозиторії немає.
-
-**SPECIALIST (перевірено 2026-12-14):** [умови](https://lhncbc.nlm.nih.gov/LSG/Projects/lexicon/current/web/termsAndConditions.html)
-— безкоштовно; при поширенні самих інструментів — разом з умовами; називати джерело з випуском і
-датою й описувати зміни; не заявляти прав власності; не використовувати назви NLM, NIH для
-реклами; без гарантій. Про похідні дані окремо нічого. Рішення: лишаємо lemminflect і називаємо
-джерело (п. 99).
-
-### Вимоги до атрибуції (обов'язково до публікації)
-
-1. В «Про застосунок» і в `meta.source_attribution` бази: «wordfreq — **Robyn Speer**» (ім'я
-   саме так, без інших варіантів), CC BY-SA 4.0, посилання на репозиторій.
-2. **OpenSubtitles** — окремим рядком: «містить дані OpenSubtitles» (умова: «may be used with
-   attribution to OpenSubtitles»).
-3. SUBTLEX (Brysbaert, New та ін.) з поміткою, що це вільно доступні дані.
-4. `wordlist.csv` постачається з `wordlist.LICENSE.txt` (CC BY-SA 4.0 + ці ж атрибуції).
-5. Повний перелік джерел — у `LICENSE-DATA.md` і в «Про застосунок» (зокрема NewsCrawl,
-   GlobalVoices, OSCAR, Twitter, Reddit) і LemmInflect зі SPECIALIST NLP Tools.
+Джерела, ліцензії й вимоги до атрибуції — [13-word-sources](13-word-sources.md) (wordfreq — Robyn
+Speer, CC BY-SA 4.0; OpenSubtitles; SUBTLEX; LemmInflect зі SPECIALIST NLP Tools).
 
 ## Пайплайн (`scripts/wordlist/`)
 
@@ -68,7 +16,7 @@ README; розділ License у метаданих встановленого п
 3. **filter** — прибрати стоп-список `curated/too_basic.txt` і слова з прапорцями
    **скринінгу** `curated/screen/NN.json` (LLM, за рангом, частинами по 500): `too_basic`,
    `cognate` (manager, business…), `proper`, `abbrev`, `profanity`, `not_lemma`, `nonword`.
-   Решта отримує попередній рівень; лишаються перші 5000. Вилучені — `out/excluded.csv`.
+   Решта отримує попередній рівень; лишаються перші 5062 (10b: 5000 + 62 повернених на рескринінгу, щоб не витіснити прості слова хвоста). Вилучені — `out/excluded.csv`.
    **sample** — етап (10a: 1000): слова з id закріплені (пілот 300 — ще й знімком
    `pilot_ids.snapshot.csv`); решта — найчастіші слова за рангом, без квот за рівнями
    (`STAGE_BY_LEVEL`; з квотами в 1000 не потрапляли house, family, water); відкладені
@@ -79,7 +27,12 @@ README; розділ License у метаданих встановленого п
    `id` — з `curated/ids.csv` (лише доповнюється, id не змінюються).
 5. **validate** — автоматичні перевірки: схема й enum'и, IPA лише з допустимих символів,
    приклад містить слово (або його форму), немає дублікатів `word+pos`, довжина полів,
-   кирилиця в UK-полях і латиниця в EN-полях.
+   кирилиця в UK-полях і латиниця в EN-полях. З 10b (`steps/norm.py`, рішення 106): пакет
+   з `meta.norm = "US"` (PROMPT v4) — американська норма: британське написання із
+   `curated/spelling_variants.csv` у заголовку чи прикладі — помилка, IPA — GA без `ɒ əʊ ɪə eə ʊə`;
+   у старих пакетах (`mixed`) — попередження. IPA US-записів звіряється з CMUdict (приголосні й
+   наголошений склад, `steps/cmudict.py`; лише попередження). Позначка стилю в alt — окрема
+   примітка в кінці пункту; найсильніша — колонка `alt_register`.
 6. **review** — `review_<batch>.csv` для вибіркової перевірки (рекомендовано 10–15%
    кожного пакета + усі слова з прапорцями). Правки — у `overrides.csv`, який
    застосовується поверх генерації і не перезаписується при повторному запуску.
@@ -115,6 +68,7 @@ Oxford чи інших власницьких джерел, навіть з па
 | `translation` | TEXT | основний переклад |
 | `translation_alt` | TEXT NULL | додаткові варіанти через `; ` |
 | `register` | TEXT NOT NULL | none (типово), colloq, vulgar, rude, offensive (CHECK) — стиль перекладу, бейдж; з позначки в `translation` або з `overrides.csv` |
+| `alt_register` | TEXT NOT NULL | ті самі значення (10b) — найсильніша позначка серед `translation_alt` |
 | `example_en` | TEXT | приклад речення |
 | `example_uk` | TEXT | переклад прикладу |
 | `freq_rank` | INTEGER | ранг у wordfreq |
@@ -130,6 +84,10 @@ Oxford чи інших власницьких джерел, навіть з па
 Індекси: `level`, `pos`, `freq_rank`, `word`.
 
 Одне слово = один запис з основною частиною мови; багатозначність — через `translation_alt`.
+Виняток (10b, рішення 104): омограф із різною вимовою за частиною мови має ще запис-«близнюк»
+(`curated/homographs.csv`). Ключ близнюка в `ids.csv`, `overrides.csv` і `sample.csv` — `word#pos`,
+у пакеті — поле `"key"`; основний запис лишає ключ `word` і свій id. Збірка не дає id
+омографа змінити частину мови (`check_twin_pos`).
 
 ## Схема `user.db` (прогрес, з міграціями)
 

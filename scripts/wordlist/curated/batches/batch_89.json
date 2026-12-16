@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "peasant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpezənt/",
+   "translation": "селянин",
+   "translation_alt": "селянка; селюк (зневажл.)",
+   "example_en": "The peasants paid the king with grain.",
+   "example_uk": "Селяни платили королю зерном."
+  },
+  {
+   "word": "strawberry",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈstrɔːˌberi/",
+   "translation": "полуниця",
+   "translation_alt": "суниця; полуничний",
+   "example_en": "We picked strawberries in my grandmother's garden.",
+   "example_uk": "Ми збирали полуницю в бабусиному саду."
+  },
+  {
+   "word": "aggregate",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈæɡrɪɡət/",
+   "translation": "сукупний",
+   "translation_alt": "сукупність",
+   "example_en": "Aggregate demand fell sharply during the crisis.",
+   "example_uk": "Під час кризи сукупний попит різко впав."
+  },
+  {
+   "word": "anal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈeɪnəl/",
+   "translation": "анальний",
+   "translation_alt": "",
+   "example_en": "The doctor prescribed a cream for an anal fissure.",
+   "example_uk": "Лікар призначив крем від анальної тріщини."
+  },
+  {
+   "word": "chess",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʃes/",
+   "translation": "шахи",
+   "translation_alt": "",
+   "example_en": "My grandfather taught me to play chess.",
+   "example_uk": "Дідусь навчив мене грати в шахи."
+  },
+  {
+   "word": "consequently",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈkɑːnsəˌkwentli/",
+   "translation": "як наслідок",
+   "translation_alt": "отже; тому",
+   "example_en": "The road flooded, and consequently the school stayed closed.",
+   "example_uk": "Дорогу затопило, і, як наслідок, школа не працювала."
+  },
+  {
+   "word": "dull",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdʌl/",
+   "translation": "нудний",
+   "translation_alt": "тупий; тьмяний; глухий",
+   "example_en": "Factory work can be dull, but the pay is good.",
+   "example_uk": "Робота на заводі буває нудна, зате платять добре."
+  },
+  {
+   "word": "grind",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɡraɪnd/",
+   "translation": "молоти",
+   "translation_alt": "точити; скреготати; виснажлива праця",
+   "example_en": "He grinds the coffee beans by hand.",
+   "example_uk": "Він меле кавові зерна вручну."
+  },
+  {
+   "word": "gum",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡʌm/",
+   "translation": "жуйка",
+   "translation_alt": "ясна; камедь",
+   "example_en": "Someone stuck gum under the bus seat.",
+   "example_uk": "Хтось приліпив жуйку під сидіння в автобусі."
+  },
+  {
+   "word": "incorrect",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˌɪnkəˈrekt/",
+   "translation": "неправильний",
+   "translation_alt": "некоректний",
+   "example_en": "Two of your answers were incorrect.",
+   "example_uk": "Дві твої відповіді були неправильні."
+  },
+  {
+   "word": "junction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdʒʌŋkʃən/",
+   "translation": "перехрестя",
+   "translation_alt": "залізничний вузол; з’єднання",
+   "example_en": "There is a gas station at the junction of the two roads.",
+   "example_uk": "На перехресті двох доріг є заправка."
+  },
+  {
+   "word": "overtime",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈoʊvɚˌtaɪm/",
+   "translation": "понаднормова робота",
+   "translation_alt": "понаднормово; додатковий час",
+   "example_en": "Nurses at this hospital get paid for overtime.",
+   "example_uk": "Медсестрам у цій лікарні платять за понаднормову роботу."
+  },
+  {
+   "word": "postal",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpoʊstəl/",
+   "translation": "поштовий",
+   "translation_alt": "",
+   "example_en": "Postal workers are on strike this week.",
+   "example_uk": "Цього тижня поштові працівники страйкують."
+  },
+  {
+   "word": "risky",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrɪski/",
+   "translation": "ризикований",
+   "translation_alt": "",
+   "example_en": "Investing all your savings in one company is risky.",
+   "example_uk": "Вкладати всі заощадження в одну компанію — ризикована справа."
+  },
+  {
+   "word": "robust",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/roʊˈbʌst/",
+   "translation": "надійний",
+   "translation_alt": "міцний; дужий; насичений",
+   "example_en": "Banks need robust protection against hackers.",
+   "example_uk": "Банкам потрібен надійний захист від хакерів."
+  },
+  {
+   "word": "sober",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsoʊbɚ/",
+   "translation": "тверезий",
+   "translation_alt": "серйозний; стриманий",
+   "example_en": "I'm driving tonight, so I have to stay sober.",
+   "example_uk": "Сьогодні ввечері я за кермом, тож маю бути тверезим."
+  },
+  {
+   "word": "supervision",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌsuːpɚˈvɪʒən/",
+   "translation": "нагляд",
+   "translation_alt": "керівництво",
+   "example_en": "Children may swim here only under adult supervision.",
+   "example_uk": "Дітям можна плавати тут лише під наглядом дорослих."
+  },
+  {
+   "word": "terrain",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/təˈreɪn/",
+   "translation": "місцевість",
+   "translation_alt": "рельєф",
+   "example_en": "The soldiers moved slowly across the rocky terrain.",
+   "example_uk": "Солдати повільно просувалися кам’янистою місцевістю."
+  },
+  {
+   "word": "tick",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtɪk/",
+   "translation": "кліщ",
+   "translation_alt": "цокання; цокати; галочка (брит.)",
+   "example_en": "After the hike, I found a tick on my leg.",
+   "example_uk": "Після походу я знайшла в себе на нозі кліща."
+  },
+  {
+   "word": "unconscious",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈkɑːnʃəs/",
+   "translation": "непритомний",
+   "translation_alt": "несвідомий; підсвідомий",
+   "example_en": "Firefighters carried an unconscious man out of the house.",
+   "example_uk": "Пожежники винесли з будинку непритомного чоловіка."
+  },
+  {
+   "word": "workforce",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɝːkˌfɔːrs/",
+   "translation": "робоча сила",
+   "translation_alt": "персонал",
+   "example_en": "Women make up almost half of the country's workforce.",
+   "example_uk": "Жінки становлять майже половину робочої сили країни."
+  },
+  {
+   "word": "accountant",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈkaʊntənt/",
+   "translation": "бухгалтер",
+   "translation_alt": "бухгалтерка",
+   "example_en": "Our accountant found a mistake in the tax report.",
+   "example_uk": "Наш бухгалтер знайшов помилку в податковому звіті."
+  },
+  {
+   "word": "cyclist",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsaɪklɪst/",
+   "translation": "велосипедист",
+   "translation_alt": "велосипедистка",
+   "example_en": "A cyclist without a helmet rode past us.",
+   "example_uk": "Повз нас проїхав велосипедист без шолома."
+  },
+  {
+   "word": "flyer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈflaɪɚ/",
+   "translation": "рекламна листівка",
+   "translation_alt": "авіапасажир; льотчик",
+   "example_en": "Students were handing out flyers for a concert.",
+   "example_uk": "Студенти роздавали рекламні листівки про концерт."
+  },
+  {
+   "word": "jewel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒuːəl/",
+   "translation": "коштовний камінь",
+   "translation_alt": "коштовність; перлина",
+   "example_en": "The queen's jewels are kept in a glass case.",
+   "example_uk": "Коштовні камені королеви зберігають у скляній вітрині."
+  }
+ ]
+}

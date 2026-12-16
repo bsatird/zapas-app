@@ -96,9 +96,13 @@ function tiersFor(pool: readonly Word[], target: Word): Tiers {
   return tiers;
 }
 
+// Vulgar and offensive words come only as themselves, never as a stray wrong option (decision 105).
+const COARSE = new Set(['vulgar', 'offensive']);
+
 // Could this word also be a right answer, or look like one?
 function excluded(target: Word, targetMeanings: Set<string>, candidate: Word, mode: DistractorMode): boolean {
   if (candidate.id === target.id) return true;
+  if (COARSE.has(candidate.register)) return true;
   if (meanings(candidate).some((m) => targetMeanings.has(m))) return true;
   const own = keysOf(target);
   const other = keysOf(candidate);

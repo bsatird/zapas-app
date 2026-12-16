@@ -125,6 +125,22 @@ describe('pickDistractors', () => {
     }
   });
 
+  it('never offers a vulgar or offensive word as a wrong option (decision 105)', () => {
+    const target = testWord(1, { pos: 'noun' });
+    const pool = testWords(8).map((w, i) => ({
+      ...w,
+      pos: 'noun' as const,
+      register: (['none', 'none', 'vulgar', 'offensive', 'rude', 'colloq', 'none', 'none'] as const)[i],
+    }));
+    for (let seed = 0; seed < 40; seed += 1) {
+      const out = pickDistractors(target, pool, 'word', createRng(seed));
+      expect(ids(out)).not.toContain(3);
+      expect(ids(out)).not.toContain(4);
+    }
+    // A coarse word still gets wrong options of its own.
+    expect(pickDistractors(pool[2], pool, 'translation', createRng(1))).toHaveLength(3);
+  });
+
   it('never offers a word with the same root', () => {
     const t = testWord(1, { word: 'teach' });
     const pool = [

@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "disability",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌdɪsəˈbɪləti/",
+   "translation": "інвалідність",
+   "translation_alt": "порушення",
+   "example_en": "The building is easy to enter for people with disabilities.",
+   "example_uk": "До будівлі легко зайти людям з інвалідністю."
+  },
+  {
+   "word": "capability",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkeɪpəˈbɪləti/",
+   "translation": "спроможність",
+   "translation_alt": "можливість",
+   "example_en": "The country is rapidly expanding its military capability.",
+   "example_uk": "Країна швидко нарощує свою військову спроможність."
+  },
+  {
+   "word": "consideration",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˌsɪdəˈreɪʃən/",
+   "translation": "розгляд",
+   "translation_alt": "міркування; чинник; уважність",
+   "example_en": "After careful consideration, we rejected their offer.",
+   "example_uk": "Після ретельного розгляду ми відхилили їхню пропозицію."
+  },
+  {
+   "word": "stake",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsteɪk/",
+   "translation": "ставка",
+   "translation_alt": "частка в компанії; кілок; ставити на кон",
+   "example_en": "The stakes are too high to make a mistake now.",
+   "example_uk": "Ставки надто високі, щоб зараз помилятися."
+  },
+  {
+   "word": "bully",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʊli/",
+   "translation": "кривдник",
+   "translation_alt": "задирака; цькувати; залякувати",
+   "example_en": "The bully at school always picked on smaller kids.",
+   "example_uk": "Шкільний кривдник завжди чіплявся до менших дітей."
+  },
+  {
+   "word": "pole",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpoʊl/",
+   "translation": "стовп",
+   "translation_alt": "жердина; полюс",
+   "example_en": "A truck slid off the road and hit a telephone pole.",
+   "example_uk": "Вантажівка злетіла з дороги й урізалася в телефонний стовп."
+  },
+  {
+   "word": "ranger",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪndʒɚ/",
+   "translation": "рейнджер",
+   "translation_alt": "лісник; доглядач парку",
+   "example_en": "The ranger warned us about bears near the camp.",
+   "example_uk": "Рейнджер попередив нас про ведмедів біля табору."
+  },
+  {
+   "word": "database",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdeɪtəˌbeɪs/",
+   "translation": "база даних",
+   "translation_alt": "",
+   "example_en": "All customer names are stored in a secure database.",
+   "example_uk": "Імена всіх клієнтів зберігаються в захищеній базі даних."
+  },
+  {
+   "word": "brush",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbrʌʃ/",
+   "translation": "щітка",
+   "translation_alt": "пензель; чистити щіткою; чагарник",
+   "example_en": "I need a bigger brush to clean this carpet.",
+   "example_uk": "Мені потрібна більша щітка, щоб почистити цей килим."
+  },
+  {
+   "word": "exclude",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪkˈskluːd/",
+   "translation": "виключати",
+   "translation_alt": "не допускати; відкидати",
+   "example_en": "They excluded him from the team after the fight.",
+   "example_uk": "Після бійки його виключили з команди."
+  },
+  {
+   "word": "beast",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbiːst/",
+   "translation": "звір",
+   "translation_alt": "чудовисько",
+   "example_en": "A huge beast came out of the dark forest.",
+   "example_uk": "Із темного лісу вийшов величезний звір."
+  },
+  {
+   "word": "abroad",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/əˈbrɔːd/",
+   "translation": "за кордоном",
+   "translation_alt": "за кордон",
+   "example_en": "My sister has lived abroad for five years.",
+   "example_uk": "Моя сестра вже п’ять років живе за кордоном."
+  },
+  {
+   "word": "cricket",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkrɪkɪt/",
+   "translation": "цвіркун",
+   "translation_alt": "крикет",
+   "example_en": "A cricket in the kitchen kept me awake all night.",
+   "example_uk": "Цвіркун на кухні не давав мені спати всю ніч."
+  },
+  {
+   "word": "equally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈiːkwəli/",
+   "translation": "однаково",
+   "translation_alt": "порівну; так само",
+   "example_en": "Sleep and good food are equally important for your health.",
+   "example_uk": "Сон і добра їжа однаково важливі для здоров’я."
+  },
+  {
+   "word": "evolve",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪˈvɑːlv/",
+   "translation": "розвиватися",
+   "translation_alt": "еволюціонувати; перетворюватися",
+   "example_en": "Languages evolve as people start using new words.",
+   "example_uk": "Мови розвиваються, коли люди починають уживати нові слова."
+  },
+  {
+   "word": "intense",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈtens/",
+   "translation": "сильний",
+   "translation_alt": "напружений; інтенсивний",
+   "example_en": "The heat was so intense that we stayed inside.",
+   "example_uk": "Спека була така сильна, що ми не виходили з дому."
+  },
+  {
+   "word": "lifetime",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlaɪfˌtaɪm/",
+   "translation": "життя",
+   "translation_alt": "тривалість життя; строк служби",
+   "example_en": "She wrote more than forty books in her lifetime.",
+   "example_uk": "За своє життя вона написала понад сорок книжок."
+  },
+  {
+   "word": "makeup",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmeɪkˌʌp/",
+   "translation": "макіяж",
+   "translation_alt": "косметика; грим; склад",
+   "example_en": "She always removes her makeup before going to bed.",
+   "example_uk": "Перед сном вона завжди змиває макіяж."
+  },
+  {
+   "word": "potentially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/pəˈtenʃəli/",
+   "translation": "потенційно",
+   "translation_alt": "можливо",
+   "example_en": "This is a potentially dangerous situation for everyone on board.",
+   "example_uk": "Це потенційно небезпечна ситуація для всіх на борту."
+  },
+  {
+   "word": "shade",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃeɪd/",
+   "translation": "тінь",
+   "translation_alt": "відтінок; абажур; затіняти",
+   "example_en": "Let's sit in the shade under that tree.",
+   "example_uk": "Сядьмо в тінь під тим деревом."
+  },
+  {
+   "word": "silly",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsɪli/",
+   "translation": "дурний",
+   "translation_alt": "кумедний; несерйозний",
+   "example_en": "It was a silly mistake, and I feel embarrassed.",
+   "example_uk": "Це була дурна помилка, і мені соромно."
+  },
+  {
+   "word": "visible",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈvɪzəbəl/",
+   "translation": "видимий",
+   "translation_alt": "помітний; очевидний",
+   "example_en": "The disease has no visible symptoms in its early stages.",
+   "example_uk": "На ранніх стадіях ця хвороба не має видимих симптомів."
+  },
+  {
+   "word": "skip",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈskɪp/",
+   "translation": "пропускати",
+   "translation_alt": "прогулювати; підстрибувати",
+   "example_en": "You shouldn't skip breakfast before a long hike.",
+   "example_uk": "Не варто пропускати сніданок перед довгим походом."
+  },
+  {
+   "word": "runner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈrʌnɚ/",
+   "translation": "бігун",
+   "translation_alt": "бігунка; килимова доріжка",
+   "example_en": "The fastest runner fell just before the finish line.",
+   "example_uk": "Найшвидший бігун упав перед самим фінішем."
+  },
+  {
+   "word": "guardian",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡɑːrdiən/",
+   "translation": "опікун",
+   "translation_alt": "охоронець; захисник",
+   "example_en": "When his parents died, his uncle became his legal guardian.",
+   "example_uk": "Коли його батьки померли, законним опікуном став дядько."
+  },
+  {
+   "word": "bore",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbɔːr/",
+   "translation": "навівати нудьгу",
+   "translation_alt": "набридати; свердлити; нудна людина",
+   "example_en": "His long stories bore everyone at the table.",
+   "example_uk": "Його довгі історії навівають нудьгу на всіх за столом."
+  },
+  {
+   "word": "punishment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpʌnɪʃmənt/",
+   "translation": "покарання",
+   "translation_alt": "",
+   "example_en": "Ten years in prison is a fair punishment for this crime.",
+   "example_uk": "Десять років в’язниці — справедливе покарання за цей злочин."
+  },
+  {
+   "word": "warrant",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈwɔːrənt/",
+   "translation": "ордер",
+   "translation_alt": "підстава; виправдовувати",
+   "example_en": "The police can't search the house without a warrant.",
+   "example_uk": "Без ордера поліція не може обшукати будинок."
+  },
+  {
+   "word": "consume",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈsuːm/",
+   "translation": "споживати",
+   "translation_alt": "поглинати; знищувати",
+   "example_en": "Old refrigerators consume a lot of electricity.",
+   "example_uk": "Старі холодильники споживають багато електроенергії."
+  },
+  {
+   "word": "brick",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbrɪk/",
+   "translation": "цегла",
+   "translation_alt": "цегляний",
+   "example_en": "They built the garden wall with old red bricks.",
+   "example_uk": "Садовий мур вони збудували зі старої червоної цегли."
+  },
+  {
+   "word": "inquiry",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈkwaɪri/",
+   "translation": "розслідування",
+   "translation_alt": "запит; дослідження",
+   "example_en": "The Senate has launched an inquiry into the accident.",
+   "example_uk": "Сенат розпочав розслідування цієї аварії."
+  },
+  {
+   "word": "snake",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsneɪk/",
+   "translation": "змія",
+   "translation_alt": "підступна людина; зміїтися",
+   "example_en": "Be careful, there's a snake under that rock!",
+   "example_uk": "Обережно, під тим каменем змія!"
+  },
+  {
+   "word": "stroke",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstroʊk/",
+   "translation": "інсульт",
+   "translation_alt": "гладити; мазок; удар",
+   "example_en": "Her grandfather had a stroke last winter.",
+   "example_uk": "Минулої зими в її дідуся стався інсульт."
+  },
+  {
+   "word": "fortune",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɔːrtʃən/",
+   "translation": "статок",
+   "translation_alt": "удача; доля",
+   "example_en": "He made a fortune selling used cars.",
+   "example_uk": "Він нажив статок, продаючи вживані машини."
+  },
+  {
+   "word": "destination",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌdestəˈneɪʃən/",
+   "translation": "пункт призначення",
+   "translation_alt": "туристичний напрямок",
+   "example_en": "We finally reached our destination just before midnight.",
+   "example_uk": "Перед самою північчю ми нарешті дісталися до пункту призначення."
+  },
+  {
+   "word": "duck",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdʌk/",
+   "translation": "качка",
+   "translation_alt": "пригинатися; качатина",
+   "example_en": "A duck and her babies were crossing the road.",
+   "example_uk": "Дорогу переходила качка з каченятами."
+  },
+  {
+   "word": "lean",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈliːn/",
+   "translation": "спиратися",
+   "translation_alt": "нахилятися; худорлявий; нежирний",
+   "example_en": "Don't lean on that door, it doesn't close properly.",
+   "example_uk": "Не спирайся на ті двері, вони погано зачиняються."
+  },
+  {
+   "word": "scratch",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈskrætʃ/",
+   "translation": "дряпати",
+   "translation_alt": "чухати; подряпина",
+   "example_en": "The cat keeps scratching our new sofa.",
+   "example_uk": "Кіт постійно дряпає наш новий диван."
+  },
+  {
+   "word": "rival",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈraɪvəl/",
+   "translation": "суперник",
+   "translation_alt": "конкурент; суперниця; суперничати",
+   "example_en": "The two old rivals met again in the final.",
+   "example_uk": "Двоє давніх суперників знову зустрілися у фіналі."
+  },
+  {
+   "word": "commonly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈkɑːmənli/",
+   "translation": "часто",
+   "translation_alt": "зазвичай",
+   "example_en": "This plant is commonly used in folk medicine.",
+   "example_uk": "Цю рослину часто використовують у народній медицині."
+  },
+  {
+   "word": "defensive",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dɪˈfensɪv/",
+   "translation": "оборонний",
+   "translation_alt": "захисний",
+   "example_en": "The army built a defensive line along the river.",
+   "example_uk": "Армія збудувала оборонну лінію вздовж річки."
+  },
+  {
+   "word": "efficiency",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈfɪʃənsi/",
+   "translation": "ефективність",
+   "translation_alt": "продуктивність; коефіцієнт корисної дії",
+   "example_en": "The new software doubled the efficiency of our team.",
+   "example_uk": "Нова програма подвоїла ефективність нашої команди."
+  },
+  {
+   "word": "grass",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡræs/",
+   "translation": "трава",
+   "translation_alt": "газон; марихуана (жарг.)",
+   "example_en": "The kids were lying on the grass, watching the clouds.",
+   "example_uk": "Діти лежали на траві й дивилися на хмари."
+  },
+  {
+   "word": "hence",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈhens/",
+   "translation": "тому",
+   "translation_alt": "звідси; отже",
+   "example_en": "The roof is very old, hence the need for repairs.",
+   "example_uk": "Дах дуже старий, тому потрібен ремонт."
+  },
+  {
+   "word": "increasingly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪnˈkriːsɪŋli/",
+   "translation": "дедалі більше",
+   "translation_alt": "усе частіше",
+   "example_en": "Local farmers are increasingly worried about the dry weather.",
+   "example_uk": "Місцевих фермерів дедалі більше непокоїть посуха."
+  },
+  {
+   "word": "incredibly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ɪnˈkredəbli/",
+   "translation": "неймовірно",
+   "translation_alt": "як не дивно",
+   "example_en": "The soup was incredibly good, so I had two bowls.",
+   "example_uk": "Суп був неймовірно смачний, тож я з’їв дві тарілки."
+  },
+  {
+   "word": "observation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌɑːbzɚˈveɪʃən/",
+   "translation": "спостереження",
+   "translation_alt": "зауваження",
+   "example_en": "The doctors kept him under observation overnight.",
+   "example_uk": "Лікарі залишили його на ніч під спостереженням."
+  },
+  {
+   "word": "pope",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpoʊp/",
+   "translation": "папа римський",
+   "translation_alt": "",
+   "example_en": "Thousands of people came to the square to see the pope.",
+   "example_uk": "Тисячі людей прийшли на площу, щоб побачити папу римського."
+  },
+  {
+   "word": "suitable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsuːtəbəl/",
+   "translation": "відповідний",
+   "translation_alt": "придатний",
+   "example_en": "We're still looking for a suitable place for the wedding.",
+   "example_uk": "Ми досі шукаємо відповідне місце для весілля."
+  },
+  {
+   "word": "tap",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈtæp/",
+   "translation": "легенько стукати",
+   "translation_alt": "торкатися екрана; кран; прослуховувати",
+   "example_en": "Someone was tapping on my window in the middle of the night.",
+   "example_uk": "Посеред ночі хтось легенько стукав у моє вікно."
+  }
+ ]
+}

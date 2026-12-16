@@ -7,6 +7,7 @@ import { spacing } from '../../theme';
 import { AnswerOption } from '../AnswerOption';
 import { Question } from '../learn/Question';
 import { ReplayButton } from '../learn/ReplayButton';
+import { PosTag } from '../PosTag';
 import { WordText } from '../WordText';
 
 export function QuizQuestionView({ model }: { model: QuizModel }) {
@@ -22,6 +23,7 @@ export function QuizQuestionView({ model }: { model: QuizModel }) {
         <WordText variant="wordDisplay" lines={3} english accessibilityRole="header" style={styles.prompt}>
           {question.prompt}
         </WordText>
+        {question.twin && <PosTag pos={question.word.pos} />}
         {speech && <ReplayButton onPress={replay} />}
       </Question>
 

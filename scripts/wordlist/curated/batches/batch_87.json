@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "tricky",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈtrɪki/",
+   "translation": "складний",
+   "translation_alt": "хитрий; делікатний",
+   "example_en": "The last question on the test was tricky.",
+   "example_uk": "Останнє запитання в тесті було складним."
+  },
+  {
+   "word": "underwear",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʌndɚwer/",
+   "translation": "спідня білизна",
+   "translation_alt": "",
+   "example_en": "Pack warm socks and clean underwear for the trip.",
+   "example_uk": "Візьми в поїздку теплі шкарпетки й чисту спідню білизну."
+  },
+  {
+   "word": "viable",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈvaɪəbəl/",
+   "translation": "життєздатний",
+   "translation_alt": "здійсненний",
+   "example_en": "Without new investors, the project is not viable.",
+   "example_uk": "Без нових інвесторів цей проєкт не життєздатний."
+  },
+  {
+   "word": "waist",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈweɪst/",
+   "translation": "талія",
+   "translation_alt": "пояс",
+   "example_en": "He put his arm around her waist.",
+   "example_uk": "Він обійняв її за талію."
+  },
+  {
+   "word": "vine",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvaɪn/",
+   "translation": "виноградна лоза",
+   "translation_alt": "витка рослина",
+   "example_en": "Farmers cut back the vines in late winter.",
+   "example_uk": "Фермери обрізають виноградну лозу наприкінці зими."
+  },
+  {
+   "word": "royalty",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrɔɪəlti/",
+   "translation": "члени королівської родини",
+   "translation_alt": "роялті; королівська влада",
+   "example_en": "The hotel has hosted royalty and movie stars.",
+   "example_uk": "У цьому готелі зупинялися члени королівської родини й кінозірки."
+  },
+  {
+   "word": "swan",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈswɑːn/",
+   "translation": "лебідь",
+   "translation_alt": "",
+   "example_en": "Two white swans were swimming across the lake.",
+   "example_uk": "Два білі лебеді пливли через озеро."
+  },
+  {
+   "word": "charger",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʃɑːrdʒɚ/",
+   "translation": "зарядний пристрій",
+   "translation_alt": "бойовий кінь",
+   "example_en": "I left my phone charger at the hotel.",
+   "example_uk": "Я залишив зарядний пристрій для телефона в готелі."
+  },
+  {
+   "word": "lender",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈlendɚ/",
+   "translation": "кредитор",
+   "translation_alt": "",
+   "example_en": "The lender asked for proof of their income.",
+   "example_uk": "Кредитор попросив підтвердити їхні доходи."
+  },
+  {
+   "word": "peach",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpiːtʃ/",
+   "translation": "персик",
+   "translation_alt": "персиковий колір",
+   "example_en": "These peaches are so sweet and juicy!",
+   "example_uk": "Ці персики такі солодкі й соковиті!"
+  },
+  {
+   "word": "reef",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːf/",
+   "translation": "риф",
+   "translation_alt": "",
+   "example_en": "Their boat hit a reef near the island.",
+   "example_uk": "Їхній човен наскочив на риф біля острова."
+  },
+  {
+   "word": "cue",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkjuː/",
+   "translation": "сигнал",
+   "translation_alt": "підказка; більярдний кий",
+   "example_en": "The actor missed his cue and came out late.",
+   "example_uk": "Актор пропустив свій сигнал і вийшов на сцену запізно."
+  },
+  {
+   "word": "stripe",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstraɪp/",
+   "translation": "смуга",
+   "translation_alt": "нашивка",
+   "example_en": "Every zebra has its own pattern of stripes.",
+   "example_uk": "Кожна зебра має власний візерунок зі смуг."
+  },
+  {
+   "word": "policeman",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/pəˈliːsmən/",
+   "translation": "поліцейський",
+   "translation_alt": "",
+   "example_en": "A policeman stopped our car near the bridge.",
+   "example_uk": "Поліцейський зупинив нашу машину біля мосту."
+  },
+  {
+   "word": "instruct",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈstrʌkt/",
+   "translation": "давати вказівки",
+   "translation_alt": "навчати",
+   "example_en": "The captain is instructing the crew over the radio.",
+   "example_uk": "Капітан дає екіпажу вказівки по радіо."
+  },
+  {
+   "word": "moron",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɔːrɑːn/",
+   "translation": "придурок (груб.)",
+   "translation_alt": "",
+   "example_en": "I felt like a complete moron after that mistake.",
+   "example_uk": "Після тієї помилки я почувався повним придурком."
+  },
+  {
+   "word": "pitcher",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɪtʃɚ/",
+   "translation": "глечик",
+   "translation_alt": "пітчер",
+   "example_en": "The waiter brought us a pitcher of cold lemonade.",
+   "example_uk": "Офіціант приніс нам глечик холодного лимонаду."
+  },
+  {
+   "word": "amid",
+   "pos": "preposition",
+   "level": "C1",
+   "ipa": "/əˈmɪd/",
+   "translation": "на тлі",
+   "translation_alt": "серед; під час",
+   "example_en": "Oil prices rose amid fears of a new war.",
+   "example_uk": "Ціни на нафту зросли на тлі побоювань нової війни."
+  },
+  {
+   "word": "cab",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkæb/",
+   "translation": "таксі",
+   "translation_alt": "кабіна",
+   "example_en": "It's raining, so let's take a cab home.",
+   "example_uk": "Іде дощ, тож поїдьмо додому на таксі."
+  },
+  {
+   "word": "corpse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɔːrps/",
+   "translation": "труп",
+   "translation_alt": "",
+   "example_en": "Detectives found a corpse in the basement.",
+   "example_uk": "Детективи знайшли в підвалі труп."
+  },
+  {
+   "word": "dramatically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/drəˈmætɪkli/",
+   "translation": "різко",
+   "translation_alt": "драматично; театрально",
+   "example_en": "The weather changed dramatically within an hour.",
+   "example_uk": "За годину погода різко змінилася."
+  },
+  {
+   "word": "feast",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfiːst/",
+   "translation": "бенкет",
+   "translation_alt": "релігійне свято; бенкетувати",
+   "example_en": "The king held a great feast after the victory.",
+   "example_uk": "Після перемоги король влаштував пишний бенкет."
+  },
+  {
+   "word": "herald",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈherəld/",
+   "translation": "провіщати",
+   "translation_alt": "вісник; герольд",
+   "example_en": "Dark clouds heralded the coming storm.",
+   "example_uk": "Темні хмари провіщали бурю."
+  },
+  {
+   "word": "hollow",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhɑːloʊ/",
+   "translation": "порожнистий",
+   "translation_alt": "запалий; нещирий; западина",
+   "example_en": "The statue is hollow, so it weighs very little.",
+   "example_uk": "Статуя порожниста, тому важить зовсім мало."
+  },
+  {
+   "word": "homeland",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhoʊmlænd/",
+   "translation": "батьківщина",
+   "translation_alt": "",
+   "example_en": "Many refugees dream of returning to their homeland.",
+   "example_uk": "Багато біженців мріють повернутися на батьківщину."
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "aid",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈeɪd/",
+   "translation": "допомога",
+   "translation_alt": "підтримка; допоміжний засіб",
+   "example_en": "The country sent food aid after the flood.",
+   "example_uk": "Після повені країна надіслала продовольчу допомогу."
+  },
+  {
+   "word": "grade",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡreɪd/",
+   "translation": "оцінка",
+   "translation_alt": "клас; сорт; ступінь",
+   "example_en": "She got a good grade on her math test.",
+   "example_uk": "Вона отримала добру оцінку за контрольну з математики."
+  },
+  {
+   "word": "garden",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡɑːrdən/",
+   "translation": "сад",
+   "translation_alt": "город",
+   "example_en": "My grandmother grows tomatoes in her garden.",
+   "example_uk": "Моя бабуся вирощує помідори у своєму саду."
+  },
+  {
+   "word": "winter",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈwɪntɚ/",
+   "translation": "зима",
+   "translation_alt": "",
+   "example_en": "It snows a lot here in winter.",
+   "example_uk": "Узимку тут часто йде сніг."
+  },
+  {
+   "word": "stick",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈstɪk/",
+   "translation": "приклеювати",
+   "translation_alt": "липнути; встромляти; палиця",
+   "example_en": "She stuck a note on the fridge.",
+   "example_uk": "Вона приклеїла записку на холодильник."
+  },
+  {
+   "word": "recommend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˌrekəˈmend/",
+   "translation": "радити",
+   "translation_alt": "рекомендувати",
+   "example_en": "Can you recommend a good hotel near the beach?",
+   "example_uk": "Можете порадити добрий готель біля пляжу?"
+  },
+  {
+   "word": "lake",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈleɪk/",
+   "translation": "озеро",
+   "translation_alt": "",
+   "example_en": "We went swimming in the lake.",
+   "example_uk": "Ми ходили купатися в озері."
+  },
+  {
+   "word": "anyway",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈeniˌweɪ/",
+   "translation": "у будь-якому разі",
+   "translation_alt": "так чи інакше; однаково; втім",
+   "example_en": "It was raining, but we went out anyway.",
+   "example_uk": "Ішов дощ, але ми однаково вийшли надвір."
+  },
+  {
+   "word": "easily",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈiːzəli/",
+   "translation": "легко",
+   "translation_alt": "без сумніву",
+   "example_en": "He passed the exam easily.",
+   "example_uk": "Він легко склав іспит."
+  },
+  {
+   "word": "grand",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɡrænd/",
+   "translation": "величний",
+   "translation_alt": "грандіозний; великий; тисяча доларів (розм.)",
+   "example_en": "They walked into a grand old hotel.",
+   "example_uk": "Вони зайшли до величного старого готелю."
+  },
+  {
+   "word": "luck",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlʌk/",
+   "translation": "удача",
+   "translation_alt": "щастя; везіння",
+   "example_en": "Good luck with your exam tomorrow!",
+   "example_uk": "Удачі тобі завтра на іспиті!"
+  },
+  {
+   "word": "necessary",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈnesəˌseri/",
+   "translation": "необхідний",
+   "translation_alt": "потрібний; неминучий",
+   "example_en": "Is it necessary to book a table?",
+   "example_uk": "Чи потрібно бронювати столик?"
+  },
+  {
+   "word": "thus",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈðʌs/",
+   "translation": "таким чином",
+   "translation_alt": "отже; так",
+   "example_en": "The road was closed, thus we were late.",
+   "example_uk": "Дорогу перекрили, тож ми запізнилися."
+  },
+  {
+   "word": "yesterday",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈjestɚdeɪ/",
+   "translation": "учора",
+   "translation_alt": "",
+   "example_en": "I saw him at the store yesterday.",
+   "example_uk": "Я бачив його вчора в магазині."
+  },
+  {
+   "word": "wake",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈweɪk/",
+   "translation": "прокидатися",
+   "translation_alt": "будити; поминки",
+   "example_en": "I usually wake up at seven.",
+   "example_uk": "Я зазвичай прокидаюся о сьомій."
+  },
+  {
+   "word": "hall",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhɔːl/",
+   "translation": "зал",
+   "translation_alt": "коридор; передпокій",
+   "example_en": "The concert hall was full of people.",
+   "example_uk": "Концертний зал був повний людей."
+  },
+  {
+   "word": "achieve",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈtʃiːv/",
+   "translation": "досягати",
+   "translation_alt": "здобувати",
+   "example_en": "She worked hard to achieve her goals.",
+   "example_uk": "Вона наполегливо працювала, щоб досягти своїх цілей."
+  },
+  {
+   "word": "village",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈvɪlɪdʒ/",
+   "translation": "село",
+   "translation_alt": "",
+   "example_en": "My parents live in a small village.",
+   "example_uk": "Мої батьки живуть у маленькому селі."
+  },
+  {
+   "word": "soul",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsoʊl/",
+   "translation": "душа",
+   "translation_alt": "людина",
+   "example_en": "He put his heart and soul into the work.",
+   "example_uk": "Він вклав у цю роботу всю душу."
+  },
+  {
+   "word": "surface",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɝːfɪs/",
+   "translation": "поверхня",
+   "translation_alt": "спливати; зовнішній бік",
+   "example_en": "Leaves were floating on the surface of the water.",
+   "example_uk": "Листя плавало на поверхні води."
+  },
+  {
+   "word": "scale",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskeɪl/",
+   "translation": "масштаб",
+   "translation_alt": "шкала; ваги; луска",
+   "example_en": "Nobody expected a disaster on this scale.",
+   "example_uk": "Ніхто не очікував катастрофи такого масштабу."
+  },
+  {
+   "word": "ticket",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtɪkɪt/",
+   "translation": "квиток",
+   "translation_alt": "штраф; талон",
+   "example_en": "I bought two tickets for the concert.",
+   "example_uk": "Я купив два квитки на концерт."
+  },
+  {
+   "word": "argue",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈɑːrɡjuː/",
+   "translation": "сперечатися",
+   "translation_alt": "сваритися; стверджувати",
+   "example_en": "My brother and I often argue about money.",
+   "example_uk": "Ми з братом часто сперечаємося через гроші."
+  },
+  {
+   "word": "joke",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒoʊk/",
+   "translation": "жарт",
+   "translation_alt": "анекдот; жартувати",
+   "example_en": "He told a funny joke at dinner.",
+   "example_uk": "За вечерею він розповів кумедний жарт."
+  },
+  {
+   "word": "refuse",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈfjuːz/",
+   "translation": "відмовлятися",
+   "translation_alt": "відмовляти",
+   "example_en": "He refused to answer my question.",
+   "example_uk": "Він відмовився відповідати на моє запитання."
+  },
+  {
+   "key": "refuse#noun",
+   "word": "refuse",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrefjuːs/",
+   "translation": "сміття",
+   "translation_alt": "відходи",
+   "example_en": "Piles of refuse lay in the street after the strike.",
+   "example_uk": "Після страйку на вулиці лежали купи сміття."
+  },
+  {
+   "word": "directly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/dɪˈrektli/",
+   "translation": "прямо",
+   "translation_alt": "безпосередньо; одразу",
+   "example_en": "This bus goes directly to the airport.",
+   "example_uk": "Цей автобус їде прямо до аеропорту."
+  },
+  {
+   "word": "glad",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɡlæd/",
+   "translation": "радий",
+   "translation_alt": "задоволений",
+   "example_en": "I'm glad you came to the party.",
+   "example_uk": "Я радий, що ти прийшов на вечірку."
+  },
+  {
+   "word": "overall",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈoʊvɚˌɔːl/",
+   "translation": "загальний",
+   "translation_alt": "сукупний",
+   "example_en": "The overall cost of the trip was low.",
+   "example_uk": "Загальна вартість поїздки була невелика."
+  },
+  {
+   "word": "speech",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈspiːtʃ/",
+   "translation": "промова",
+   "translation_alt": "мовлення; мова",
+   "example_en": "The president gave a short speech.",
+   "example_uk": "Президент виголосив коротку промову."
+  },
+  {
+   "word": "blow",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbloʊ/",
+   "translation": "дути",
+   "translation_alt": "видувати; удар",
+   "example_en": "A cold wind was blowing from the north.",
+   "example_uk": "Із півночі дув холодний вітер."
+  },
+  {
+   "word": "primary",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpraɪˌmeri/",
+   "translation": "основний",
+   "translation_alt": "головний; початковий; первинний",
+   "example_en": "Our primary goal is to help children.",
+   "example_uk": "Наша основна мета — допомагати дітям."
+  },
+  {
+   "word": "soldier",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsoʊldʒɚ/",
+   "translation": "солдат",
+   "translation_alt": "воїн; військовий",
+   "example_en": "Two soldiers were standing at the gate.",
+   "example_uk": "Біля воріт стояли двоє солдатів."
+  },
+  {
+   "word": "bet",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbet/",
+   "translation": "робити ставку",
+   "translation_alt": "битися об заклад; ставка",
+   "example_en": "He bet fifty dollars on the black horse.",
+   "example_uk": "Він поставив п’ятдесят доларів на чорного коня."
+  },
+  {
+   "word": "smart",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsmɑːrt/",
+   "translation": "розумний",
+   "translation_alt": "кмітливий; елегантний",
+   "example_en": "She is a very smart student.",
+   "example_uk": "Вона дуже розумна студентка."
+  },
+  {
+   "word": "traffic",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtræfɪk/",
+   "translation": "дорожній рух",
+   "translation_alt": "транспорт; затори; трафік",
+   "example_en": "There is a lot of traffic in the city center.",
+   "example_uk": "У центрі міста дуже жвавий рух."
+  },
+  {
+   "word": "meaning",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmiːnɪŋ/",
+   "translation": "значення",
+   "translation_alt": "сенс; зміст",
+   "example_en": "What is the meaning of this word?",
+   "example_uk": "Яке значення цього слова?"
+  },
+  {
+   "word": "suit",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsuːt/",
+   "translation": "костюм",
+   "translation_alt": "пасувати; позов",
+   "example_en": "He wore a dark suit to the wedding.",
+   "example_uk": "Він одягнув на весілля темний костюм."
+  },
+  {
+   "word": "connection",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/kəˈnekʃən/",
+   "translation": "зв’язок",
+   "translation_alt": "з’єднання; пересадка",
+   "example_en": "Police found a connection between the two crimes.",
+   "example_uk": "Поліція знайшла зв’язок між двома злочинами."
+  },
+  {
+   "word": "bus",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbʌs/",
+   "translation": "автобус",
+   "translation_alt": "",
+   "example_en": "I take the bus to work every day.",
+   "example_uk": "Я щодня їжджу на роботу автобусом."
+  },
+  {
+   "word": "guard",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡɑːrd/",
+   "translation": "охоронець",
+   "translation_alt": "варта; охороняти",
+   "example_en": "A guard stopped us at the door.",
+   "example_uk": "Біля дверей нас зупинив охоронець."
+  },
+  {
+   "word": "bear",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈber/",
+   "translation": "ведмідь",
+   "translation_alt": "терпіти; нести; народжувати",
+   "example_en": "We saw a brown bear in the forest.",
+   "example_uk": "Ми бачили в лісі бурого ведмедя."
+  },
+  {
+   "word": "fully",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈfʊli/",
+   "translation": "повністю",
+   "translation_alt": "цілком",
+   "example_en": "The hotel is fully booked this weekend.",
+   "example_uk": "Цими вихідними готель повністю заброньований."
+  },
+  {
+   "word": "highly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈhaɪli/",
+   "translation": "дуже",
+   "translation_alt": "високо; вельми",
+   "example_en": "This book is highly recommended for beginners.",
+   "example_uk": "Цю книжку дуже рекомендують початківцям."
+  },
+  {
+   "word": "recognize",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈrekəɡˌnaɪz/",
+   "translation": "впізнавати",
+   "translation_alt": "визнавати; розпізнавати",
+   "example_en": "I didn't recognize her with short hair.",
+   "example_uk": "Я не впізнав її з коротким волоссям."
+  },
+  {
+   "word": "citizen",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɪtɪzən/",
+   "translation": "громадянин",
+   "translation_alt": "мешканець",
+   "example_en": "Every citizen has the right to vote.",
+   "example_uk": "Кожен громадянин має право голосувати."
+  },
+  {
+   "word": "evening",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈiːvnɪŋ/",
+   "translation": "вечір",
+   "translation_alt": "",
+   "example_en": "We usually watch movies in the evening.",
+   "example_uk": "Ми зазвичай дивимося фільми ввечері."
+  },
+  {
+   "word": "freedom",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfriːdəm/",
+   "translation": "свобода",
+   "translation_alt": "воля",
+   "example_en": "People fought for their freedom.",
+   "example_uk": "Люди боролися за свою свободу."
+  },
+  {
+   "word": "coast",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkoʊst/",
+   "translation": "узбережжя",
+   "translation_alt": "берег",
+   "example_en": "We drove along the coast to the south.",
+   "example_uk": "Ми їхали вздовж узбережжя на південь."
+  },
+  {
+   "word": "conversation",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌkɑːnvɚˈseɪʃən/",
+   "translation": "розмова",
+   "translation_alt": "бесіда",
+   "example_en": "We had a long conversation about our plans.",
+   "example_uk": "Ми довго розмовляли про наші плани."
+  }
+ ]
+}

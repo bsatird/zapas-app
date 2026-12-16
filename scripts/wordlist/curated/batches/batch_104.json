@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "dispose",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈspoʊz/",
+   "translation": "позбуватися",
+   "translation_alt": "утилізувати; схиляти",
+   "example_en": "Few people know how to dispose of old batteries safely.",
+   "example_uk": "Мало хто знає, як безпечно позбуватися старих батарейок."
+  },
+  {
+   "word": "pest",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpest/",
+   "translation": "шкідник",
+   "translation_alt": "причепа (розм.)",
+   "example_en": "Farmers lost half the crop to insects and other pests.",
+   "example_uk": "Через комах та інших шкідників фермери втратили половину врожаю."
+  },
+  {
+   "word": "planner",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈplænɚ/",
+   "translation": "планувальник",
+   "translation_alt": "організатор; щоденник",
+   "example_en": "City planners want more trees along the main street.",
+   "example_uk": "Міські планувальники хочуть, щоб на головній вулиці було більше дерев."
+  },
+  {
+   "word": "cardiac",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈkɑːrdiˌæk/",
+   "translation": "серцевий",
+   "translation_alt": "",
+   "example_en": "Regular exercise strengthens the cardiac muscle.",
+   "example_uk": "Регулярні вправи зміцнюють серцевий м’яз."
+  },
+  {
+   "word": "daylight",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdeɪˌlaɪt/",
+   "translation": "денне світло",
+   "translation_alt": "світанок",
+   "example_en": "These colors look completely different in daylight.",
+   "example_uk": "За денного світла ці кольори мають зовсім інший вигляд."
+  },
+  {
+   "word": "envy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈenvi/",
+   "translation": "заздрість",
+   "translation_alt": "заздрити",
+   "example_en": "He felt a little envy when his friend got promoted.",
+   "example_uk": "Він відчув легку заздрість, коли друга підвищили."
+  },
+  {
+   "word": "hut",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhʌt/",
+   "translation": "хатина",
+   "translation_alt": "",
+   "example_en": "The hikers spent the night in a small wooden hut.",
+   "example_uk": "Туристи переночували в маленькій дерев’яній хатині."
+  },
+  {
+   "word": "intern",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪntɚn/",
+   "translation": "стажер",
+   "translation_alt": "лікар-інтерн",
+   "example_en": "Our new intern is still studying at college.",
+   "example_uk": "Наш новий стажер ще навчається в коледжі."
+  },
+  {
+   "word": "nationally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈnæʃənəli/",
+   "translation": "в усій країні",
+   "translation_alt": "на державному рівні",
+   "example_en": "The show will be broadcast nationally next month.",
+   "example_uk": "Наступного місяця шоу транслюватимуть в усій країні."
+  },
+  {
+   "word": "paperwork",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpeɪpɚˌwɝːk/",
+   "translation": "паперова робота",
+   "translation_alt": "документи",
+   "example_en": "Doctors complain that paperwork takes up half their day.",
+   "example_uk": "Лікарі скаржаться, що паперова робота забирає в них пів дня."
+  },
+  {
+   "word": "promptly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈprɑːmptli/",
+   "translation": "негайно",
+   "translation_alt": "пунктуально",
+   "example_en": "Please report any lost bank cards promptly.",
+   "example_uk": "Про втрату банківської картки повідомляйте негайно."
+  },
+  {
+   "word": "renewal",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈnuːəl/",
+   "translation": "поновлення",
+   "translation_alt": "продовження; відродження",
+   "example_en": "Your membership is due for renewal next month.",
+   "example_uk": "Наступного місяця настає строк поновлення вашого членства."
+  },
+  {
+   "word": "sincere",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/sɪnˈsɪr/",
+   "translation": "щирий",
+   "translation_alt": "",
+   "example_en": "His apology sounded sincere, so I forgave him.",
+   "example_uk": "Його вибачення здалося щирим, тож я йому пробачила."
+  },
+  {
+   "word": "steadily",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈstedəli/",
+   "translation": "неухильно",
+   "translation_alt": "рівномірно; твердо",
+   "example_en": "The number of visitors has grown steadily since May.",
+   "example_uk": "З травня кількість відвідувачів неухильно зростає."
+  },
+  {
+   "word": "tasty",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈteɪsti/",
+   "translation": "смачний",
+   "translation_alt": "",
+   "example_en": "Thanks for the soup, it was really tasty!",
+   "example_uk": "Дякую за суп, він був дуже смачний!"
+  },
+  {
+   "word": "urine",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈjʊrən/",
+   "translation": "сеча",
+   "translation_alt": "",
+   "example_en": "The nurse asked me for a urine sample.",
+   "example_uk": "Медсестра попросила мене здати сечу на аналіз."
+  },
+  {
+   "word": "violet",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvaɪələt/",
+   "translation": "фіалка",
+   "translation_alt": "фіолетовий",
+   "example_en": "Wild violets bloom in the forest in April.",
+   "example_uk": "У квітні в лісі цвітуть дикі фіалки."
+  },
+  {
+   "word": "nerd",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnɝːd/",
+   "translation": "ботанік (розм.)",
+   "translation_alt": "фанат (розм.)",
+   "example_en": "Kids called him a nerd because he loved math.",
+   "example_uk": "Діти дражнили його ботаніком, бо він любив математику."
+  },
+  {
+   "word": "diver",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdaɪvɚ/",
+   "translation": "водолаз",
+   "translation_alt": "дайвер; стрибун у воду",
+   "example_en": "Police divers found the stolen car in the lake.",
+   "example_uk": "Поліцейські водолази знайшли в озері викрадену машину."
+  },
+  {
+   "word": "sidewalk",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsaɪdˌwɔːk/",
+   "translation": "тротуар",
+   "translation_alt": "",
+   "example_en": "Don't ride your bike on the sidewalk.",
+   "example_uk": "Не їзди на велосипеді тротуаром."
+  },
+  {
+   "word": "coward",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkaʊɚd/",
+   "translation": "боягуз",
+   "translation_alt": "",
+   "example_en": "Only a coward would leave his friends in danger.",
+   "example_uk": "Лише боягуз покинув би друзів у небезпеці."
+  },
+  {
+   "word": "hostility",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/hɑːˈstɪləti/",
+   "translation": "ворожість",
+   "translation_alt": "",
+   "example_en": "The newcomers faced open hostility from some neighbors.",
+   "example_uk": "Новоприбулі зіткнулися з відкритою ворожістю деяких сусідів."
+  },
+  {
+   "word": "orphan",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɔːrfən/",
+   "translation": "сирота",
+   "translation_alt": "",
+   "example_en": "The war left thousands of orphans without a home.",
+   "example_uk": "Через війну тисячі сиріт лишилися без домівки."
+  },
+  {
+   "word": "biscuit",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɪskɪt/",
+   "translation": "м’яка булочка",
+   "translation_alt": "печиво (брит.)",
+   "example_en": "Grandma serves fried chicken with warm biscuits and butter.",
+   "example_uk": "Бабуся подає смажену курку з теплими м’якими булочками й маслом."
+  },
+  {
+   "word": "brewer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbruːɚ/",
+   "translation": "пивовар",
+   "translation_alt": "пивоварна компанія",
+   "example_en": "The brewer adds hops to give the beer its bitter taste.",
+   "example_uk": "Пивовар додає хміль, щоб надати пиву гіркого смаку."
+  }
+ ]
+}

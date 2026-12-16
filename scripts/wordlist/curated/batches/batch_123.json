@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "relocate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌriːˈloʊkeɪt/",
+   "translation": "переїжджати",
+   "translation_alt": "переносити; переселяти",
+   "example_en": "Our company is relocating to Texas next year.",
+   "example_uk": "Наступного року наша компанія переїжджає до Техасу."
+  },
+  {
+   "word": "acceleration",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ækˌseləˈreɪʃən/",
+   "translation": "прискорення",
+   "translation_alt": "розгін",
+   "example_en": "The car has impressive acceleration for its size.",
+   "example_uk": "Як на свій розмір, ця машина має вражаюче прискорення."
+  },
+  {
+   "word": "aerospace",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈeroʊˌspeɪs/",
+   "translation": "аерокосмічна галузь",
+   "translation_alt": "",
+   "example_en": "The city's economy depends on aerospace and tourism.",
+   "example_uk": "Економіка міста залежить від аерокосмічної галузі й туризму."
+  },
+  {
+   "word": "arcade",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɑːrˈkeɪd/",
+   "translation": "зал ігрових автоматів",
+   "translation_alt": "аркада; пасаж",
+   "example_en": "We spent the afternoon playing games at the arcade.",
+   "example_uk": "Ми провели пообіддя, граючи в залі ігрових автоматів."
+  },
+  {
+   "word": "bankrupt",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈbæŋkrʌpt/",
+   "translation": "збанкрутілий",
+   "translation_alt": "доводити до банкрутства",
+   "example_en": "The bankrupt company closed all its stores.",
+   "example_uk": "Збанкрутіла компанія закрила всі свої магазини."
+  },
+  {
+   "word": "blink",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈblɪŋk/",
+   "translation": "кліпати",
+   "translation_alt": "блимати; мить",
+   "example_en": "She blinked a few times in the bright light.",
+   "example_uk": "Від яскравого світла вона кілька разів кліпнула."
+  },
+  {
+   "word": "childish",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈtʃaɪldɪʃ/",
+   "translation": "інфантильний",
+   "translation_alt": "дитячий",
+   "example_en": "Stop being so childish and say sorry.",
+   "example_uk": "Не будь таким інфантильним і перепроси."
+  },
+  {
+   "word": "contention",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈtenʃən/",
+   "translation": "суперечка",
+   "translation_alt": "твердження; суперництво",
+   "example_en": "The new rule became a point of contention.",
+   "example_uk": "Нове правило стало предметом суперечки."
+  },
+  {
+   "word": "covenant",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkʌvənənt/",
+   "translation": "угода",
+   "translation_alt": "завіт; зобов’язання",
+   "example_en": "Both sides broke the covenant within a year.",
+   "example_uk": "Обидві сторони порушили угоду вже за рік."
+  },
+  {
+   "word": "devotion",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈvoʊʃən/",
+   "translation": "відданість",
+   "translation_alt": "побожність",
+   "example_en": "Her devotion to her family is truly amazing.",
+   "example_uk": "Її відданість родині справді вражає."
+  },
+  {
+   "word": "disgrace",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪsˈɡreɪs/",
+   "translation": "ганьба",
+   "translation_alt": "немилість; ганьбити",
+   "example_en": "The way they treated the workers is a disgrace.",
+   "example_uk": "Те, як вони поводилися з працівниками, — це ганьба."
+  },
+  {
+   "word": "ethnicity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/eθˈnɪsəti/",
+   "translation": "етнічна належність",
+   "translation_alt": "",
+   "example_en": "The survey asks about age, gender, and ethnicity.",
+   "example_uk": "В анкеті питають про вік, стать і етнічну належність."
+  },
+  {
+   "word": "eventual",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪˈventʃuəl/",
+   "translation": "остаточний",
+   "translation_alt": "",
+   "example_en": "The eventual cost of the bridge was twice the estimate.",
+   "example_uk": "Остаточна вартість мосту вдвічі перевищила кошторис."
+  },
+  {
+   "word": "excel",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪkˈsel/",
+   "translation": "відзначатися",
+   "translation_alt": "перевершувати",
+   "example_en": "She has always excelled in sports.",
+   "example_uk": "Вона завжди відзначалася в спорті."
+  },
+  {
+   "word": "firstly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈfɝːstli/",
+   "translation": "по-перше",
+   "translation_alt": "",
+   "example_en": "Firstly, check that the device is turned off.",
+   "example_uk": "По-перше, переконайтеся, що пристрій вимкнено."
+  },
+  {
+   "word": "greed",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡriːd/",
+   "translation": "жадібність",
+   "translation_alt": "",
+   "example_en": "His greed made him lose all his friends.",
+   "example_uk": "Через жадібність він утратив усіх друзів."
+  },
+  {
+   "word": "hose",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhoʊz/",
+   "translation": "шланг",
+   "translation_alt": "поливати зі шланга",
+   "example_en": "Dad used the garden hose to wash the car.",
+   "example_uk": "Тато помив машину із садового шланга."
+  },
+  {
+   "word": "longtime",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlɔːŋˌtaɪm/",
+   "translation": "давній",
+   "translation_alt": "багаторічний",
+   "example_en": "He is a longtime friend of our family.",
+   "example_uk": "Він давній друг нашої родини."
+  },
+  {
+   "word": "paramount",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈperəˌmaʊnt/",
+   "translation": "першорядний",
+   "translation_alt": "найважливіший; верховний",
+   "example_en": "Safety is paramount when working with electricity.",
+   "example_uk": "Під час роботи з електрикою безпека має першорядне значення."
+  },
+  {
+   "word": "quantitative",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈkwɑːntəˌteɪtɪv/",
+   "translation": "кількісний",
+   "translation_alt": "",
+   "example_en": "The study used both quantitative and qualitative methods.",
+   "example_uk": "У дослідженні застосовували і кількісні, і якісні методи."
+  },
+  {
+   "word": "revolt",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈvoʊlt/",
+   "translation": "повстання",
+   "translation_alt": "бунт; повставати",
+   "example_en": "The peasants started a revolt against the king.",
+   "example_uk": "Селяни підняли повстання проти короля."
+  },
+  {
+   "word": "rightly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈraɪtli/",
+   "translation": "справедливо",
+   "translation_alt": "слушно; правильно",
+   "example_en": "She was rightly proud of her children.",
+   "example_uk": "Вона справедливо пишалася своїми дітьми."
+  },
+  {
+   "word": "saddle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsædəl/",
+   "translation": "сідло",
+   "translation_alt": "сідлати; обтяжувати",
+   "example_en": "She climbed into the saddle and took the reins.",
+   "example_uk": "Вона сіла в сідло й узяла поводи."
+  },
+  {
+   "word": "shrine",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈʃraɪn/",
+   "translation": "святиня",
+   "translation_alt": "гробниця; каплиця",
+   "example_en": "Thousands of pilgrims visit the shrine every year.",
+   "example_uk": "Щороку цю святиню відвідують тисячі паломників."
+  },
+  {
+   "word": "solitary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈsɑːləˌteri/",
+   "translation": "самотній",
+   "translation_alt": "поодинокий; відлюдний",
+   "example_en": "He lived a solitary life in the mountains.",
+   "example_uk": "Він вів самотнє життя в горах."
+  }
+ ]
+}

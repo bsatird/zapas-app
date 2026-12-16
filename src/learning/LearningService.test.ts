@@ -358,6 +358,23 @@ describe('audio', () => {
     for (const id of [1, 2, 3, 4, 5]) await ctx.progress.save(phaseARow(id, 3));
     expect((await start(ctx)).current()!.type).toBe('chooseTranslation');
   });
+
+  // record (verb) and record (noun): the system voice says the word one way (decision 104).
+  it('no listening for any word whose spelling another word shares, the main one too', async () => {
+    const words = testWords(40);
+    words[1] = { ...words[1], word: words[0].word, pos: 'verb' };
+    const ctx = setup(40, undefined, words);
+    for (const id of [1, 2, 3, 4, 5]) await ctx.progress.save(phaseARow(id, 3));
+    const types = new Map<number, string>();
+    const session = await start(ctx);
+    for (let ex = session.current(); ex; ex = session.current()) {
+      if (!types.has(ex.word.id)) types.set(ex.word.id, ex.type);
+      await session.submit(correctAnswer(ex));
+    }
+    expect(types.get(1)).toBe('chooseTranslation');
+    expect(types.get(2)).toBe('chooseTranslation');
+    expect([types.get(3), types.get(4), types.get(5)]).toEqual(['listen', 'listen', 'listen']);
+  });
 });
 
 describe('status changes', () => {

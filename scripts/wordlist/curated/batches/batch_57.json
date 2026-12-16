@@ -1,0 +1,512 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "gut",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡʌt/",
+   "translation": "кишківник",
+   "translation_alt": "живіт; інтуїція; потрошити",
+   "example_en": "Some bacteria in the gut help us digest food.",
+   "example_uk": "Деякі бактерії в кишківнику допомагають нам перетравлювати їжу."
+  },
+  {
+   "word": "evaluation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˌvæljuˈeɪʃən/",
+   "translation": "оцінювання",
+   "translation_alt": "атестація",
+   "example_en": "The evaluation of the project will take two weeks.",
+   "example_uk": "Оцінювання проєкту триватиме два тижні."
+  },
+  {
+   "word": "comprise",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəmˈpraɪz/",
+   "translation": "складатися з",
+   "translation_alt": "охоплювати; становити",
+   "example_en": "The course comprises ten lessons and a final test.",
+   "example_uk": "Курс складається з десяти уроків і підсумкового тесту."
+  },
+  {
+   "word": "headline",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhedlaɪn/",
+   "translation": "заголовок",
+   "translation_alt": "головна новина",
+   "example_en": "I only read the headline, not the whole article.",
+   "example_uk": "Я читаю лише заголовок, а не всю статтю."
+  },
+  {
+   "word": "nominate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈnɑːməneɪt/",
+   "translation": "висувати кандидатуру",
+   "translation_alt": "номінувати; призначати",
+   "example_en": "The party nominated her for president.",
+   "example_uk": "Партія висунула її кандидатуру на посаду президента."
+  },
+  {
+   "word": "classroom",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈklæsruːm/",
+   "translation": "клас",
+   "translation_alt": "аудиторія",
+   "example_en": "Please don't run in the classroom.",
+   "example_uk": "Будь ласка, не бігайте в класі."
+  },
+  {
+   "word": "supplement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsʌpləmənt/",
+   "translation": "добавка",
+   "translation_alt": "додаток; доповнення",
+   "example_en": "The doctor told me to take a vitamin supplement.",
+   "example_uk": "Лікар порадив мені приймати вітамінну добавку."
+  },
+  {
+   "key": "supplement#verb",
+   "word": "supplement",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsʌpləment/",
+   "translation": "доповнювати",
+   "translation_alt": "",
+   "example_en": "She supplements her diet with vitamins.",
+   "example_uk": "Вона доповнює свій раціон вітамінами."
+  },
+  {
+   "word": "sail",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈseɪl/",
+   "translation": "плисти під вітрилами",
+   "translation_alt": "відпливати; вітрило",
+   "example_en": "We sailed along the coast all day.",
+   "example_uk": "Ми цілий день пливли під вітрилами вздовж узбережжя."
+  },
+  {
+   "word": "possess",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/pəˈzes/",
+   "translation": "володіти",
+   "translation_alt": "мати; опановувати",
+   "example_en": "It is illegal to possess a gun without a license.",
+   "example_uk": "Володіти зброєю без дозволу незаконно."
+  },
+  {
+   "word": "acceptable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əkˈseptəbəl/",
+   "translation": "прийнятний",
+   "translation_alt": "припустимий",
+   "example_en": "We finally found a solution acceptable to everyone.",
+   "example_uk": "Ми нарешті знайшли прийнятне для всіх рішення."
+  },
+  {
+   "word": "corps",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɔːr/",
+   "translation": "корпус",
+   "translation_alt": "рід військ",
+   "example_en": "He served in the medical corps during the war.",
+   "example_uk": "Під час війни він служив у медичному корпусі."
+  },
+  {
+   "word": "dawn",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdɔːn/",
+   "translation": "світанок",
+   "translation_alt": "зародження; світати",
+   "example_en": "We left the village at dawn.",
+   "example_uk": "Ми вирушили із села на світанку."
+  },
+  {
+   "word": "frequent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfriːkwənt/",
+   "translation": "частий",
+   "translation_alt": "",
+   "example_en": "Frequent breaks help you work better.",
+   "example_uk": "Часті перерви допомагають краще працювати."
+  },
+  {
+   "word": "hilarious",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/hɪˈleriəs/",
+   "translation": "дуже смішний",
+   "translation_alt": "",
+   "example_en": "Her hilarious story made everyone laugh.",
+   "example_uk": "Її дуже смішна історія розвеселила всіх."
+  },
+  {
+   "word": "moderate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmɑːdərət/",
+   "translation": "помірний",
+   "translation_alt": "поміркований; середній",
+   "example_en": "The village lies in a region with a moderate climate.",
+   "example_uk": "Село розташоване в краю з помірним кліматом."
+  },
+  {
+   "key": "moderate#verb",
+   "word": "moderate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmɑːdəreɪt/",
+   "translation": "модерувати",
+   "translation_alt": "стримувати; пом’якшувати",
+   "example_en": "She moderates an online forum for new parents.",
+   "example_uk": "Вона модерує онлайн-форум для молодих батьків."
+  },
+  {
+   "word": "overcome",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌoʊvɚˈkʌm/",
+   "translation": "долати",
+   "translation_alt": "охоплювати (про почуття)",
+   "example_en": "She finally overcame her fear of flying.",
+   "example_uk": "Вона нарешті подолала страх перед польотами."
+  },
+  {
+   "word": "stunning",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈstʌnɪŋ/",
+   "translation": "приголомшливий",
+   "translation_alt": "надзвичайно гарний",
+   "example_en": "The bride looked stunning in her white dress.",
+   "example_uk": "Наречена мала приголомшливий вигляд у білій сукні."
+  },
+  {
+   "word": "wherever",
+   "pos": "conjunction",
+   "level": "B1",
+   "ipa": "/werˈevɚ/",
+   "translation": "хоч би де",
+   "translation_alt": "хоч би куди; де завгодно; куди завгодно",
+   "example_en": "Wherever she lives, she always grows flowers.",
+   "example_uk": "Хоч би де вона жила, вона завжди вирощує квіти."
+  },
+  {
+   "word": "bump",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbʌmp/",
+   "translation": "ударятися",
+   "translation_alt": "ґуля; вибоїна; поштовх",
+   "example_en": "He bumped into a chair in the dark.",
+   "example_uk": "У темряві він ударився об стілець."
+  },
+  {
+   "word": "occupation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌɑːkjəˈpeɪʃən/",
+   "translation": "професія",
+   "translation_alt": "заняття; окупація",
+   "example_en": "Please write your name, age, and occupation.",
+   "example_uk": "Будь ласка, напишіть своє ім’я, вік і професію."
+  },
+  {
+   "word": "invent",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ɪnˈvent/",
+   "translation": "винаходити",
+   "translation_alt": "вигадувати",
+   "example_en": "Who invented the first telephone?",
+   "example_uk": "Хто винайшов перший телефон?"
+  },
+  {
+   "word": "hike",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhaɪk/",
+   "translation": "похід",
+   "translation_alt": "ходити в похід; різке підвищення",
+   "example_en": "We went on a long hike in the mountains.",
+   "example_uk": "Ми вирушили в довгий похід у гори."
+  },
+  {
+   "word": "penny",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpeni/",
+   "translation": "монета в один цент",
+   "translation_alt": "пенні",
+   "example_en": "She found a penny on the sidewalk.",
+   "example_uk": "Вона знайшла на тротуарі монету в один цент."
+  },
+  {
+   "word": "elephant",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈeləfənt/",
+   "translation": "слон",
+   "translation_alt": "",
+   "example_en": "Elephants are the largest animals on land.",
+   "example_uk": "Слони — найбільші тварини на суходолі."
+  },
+  {
+   "word": "heel",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhiːl/",
+   "translation": "п’ята",
+   "translation_alt": "підбор",
+   "example_en": "My left heel hurts after the long walk.",
+   "example_uk": "Після довгої прогулянки в мене болить ліва п’ята."
+  },
+  {
+   "word": "swim",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/ˈswɪm/",
+   "translation": "плавати",
+   "translation_alt": "купатися",
+   "example_en": "My daughter can swim very well.",
+   "example_uk": "Моя донька дуже добре плаває."
+  },
+  {
+   "word": "scout",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskaʊt/",
+   "translation": "розвідник",
+   "translation_alt": "скаут; шукач талантів; розвідувати",
+   "example_en": "The scout returned with news about the enemy.",
+   "example_uk": "Розвідник повернувся з новинами про ворога."
+  },
+  {
+   "word": "pepper",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpepɚ/",
+   "translation": "перець",
+   "translation_alt": "перчити",
+   "example_en": "This sauce needs more pepper.",
+   "example_uk": "Цьому соусу бракує перцю."
+  },
+  {
+   "word": "sweat",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈswet/",
+   "translation": "піт",
+   "translation_alt": "потіти",
+   "example_en": "Sweat was running down his face.",
+   "example_uk": "По його обличчю стікав піт."
+  },
+  {
+   "word": "bend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbend/",
+   "translation": "згинати",
+   "translation_alt": "нахилятися; вигин",
+   "example_en": "Bend your knees when you lift heavy boxes.",
+   "example_uk": "Згинайте коліна, коли піднімаєте важкі коробки."
+  },
+  {
+   "word": "apology",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈpɑːlədʒi/",
+   "translation": "вибачення",
+   "translation_alt": "",
+   "example_en": "He sent her flowers with a written apology.",
+   "example_uk": "Він надіслав їй квіти з письмовим вибаченням."
+  },
+  {
+   "word": "earthquake",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɝːθkweɪk/",
+   "translation": "землетрус",
+   "translation_alt": "",
+   "example_en": "We felt a small earthquake during the night.",
+   "example_uk": "Уночі ми відчули невеликий землетрус."
+  },
+  {
+   "word": "fulfill",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/fʊlˈfɪl/",
+   "translation": "виконувати",
+   "translation_alt": "здійснювати; задовольняти",
+   "example_en": "He always fulfills his promises.",
+   "example_uk": "Він завжди виконує свої обіцянки."
+  },
+  {
+   "word": "autumn",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɔːtəm/",
+   "translation": "осінь",
+   "translation_alt": "",
+   "example_en": "The weather was warm this autumn.",
+   "example_uk": "Цієї осені погода була тепла."
+  },
+  {
+   "word": "bold",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈboʊld/",
+   "translation": "сміливий",
+   "translation_alt": "зухвалий; яскравий; жирний (про шрифт)",
+   "example_en": "Quitting her job was a bold decision.",
+   "example_uk": "Звільнитися з роботи було її сміливим рішенням."
+  },
+  {
+   "word": "conspiracy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈspɪrəsi/",
+   "translation": "змова",
+   "translation_alt": "",
+   "example_en": "The police uncovered a conspiracy to kill the president.",
+   "example_uk": "Поліція викрила змову з метою вбити президента."
+  },
+  {
+   "word": "convince",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kənˈvɪns/",
+   "translation": "переконувати",
+   "translation_alt": "",
+   "example_en": "She convinced me to see a doctor.",
+   "example_uk": "Вона переконала мене піти до лікаря."
+  },
+  {
+   "word": "equality",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈkwɑːləti/",
+   "translation": "рівність",
+   "translation_alt": "рівноправ’я",
+   "example_en": "They are fighting for equality between men and women.",
+   "example_uk": "Вони борються за рівність між чоловіками й жінками."
+  },
+  {
+   "word": "fiscal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈfɪskəl/",
+   "translation": "фіскальний",
+   "translation_alt": "бюджетний; податковий; фінансовий",
+   "example_en": "The government changed its fiscal policy this year.",
+   "example_uk": "Цього року уряд змінив фіскальну політику."
+  },
+  {
+   "word": "homeless",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈhoʊmləs/",
+   "translation": "бездомний",
+   "translation_alt": "",
+   "example_en": "The city built a shelter for homeless people.",
+   "example_uk": "Місто збудувало притулок для бездомних людей."
+  },
+  {
+   "word": "mainstream",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmeɪnstriːm/",
+   "translation": "масовий",
+   "translation_alt": "загальноприйнятий; провідний; основна течія",
+   "example_en": "His films are too strange for mainstream audiences.",
+   "example_uk": "Його фільми надто дивні для масового глядача."
+  },
+  {
+   "word": "oral",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɔːrəl/",
+   "translation": "усний",
+   "translation_alt": "ротовий; оральний",
+   "example_en": "We have an oral exam in English tomorrow.",
+   "example_uk": "Завтра в нас усний іспит з англійської."
+  },
+  {
+   "word": "scope",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈskoʊp/",
+   "translation": "обсяг",
+   "translation_alt": "сфера охоплення; простір для дій; оптичний приціл",
+   "example_en": "The scope of the project is larger than we expected.",
+   "example_uk": "Обсяг проєкту більший, ніж ми очікували."
+  },
+  {
+   "word": "virtually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈvɝːtʃuəli/",
+   "translation": "майже",
+   "translation_alt": "фактично; віртуально",
+   "example_en": "The streets were virtually empty at night.",
+   "example_uk": "Уночі вулиці були майже порожні."
+  },
+  {
+   "word": "suite",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈswiːt/",
+   "translation": "номер люкс",
+   "translation_alt": "сюїта; набір; меблевий гарнітур",
+   "example_en": "They booked a suite with a view of the sea.",
+   "example_uk": "Вони забронювали номер люкс із видом на море."
+  },
+  {
+   "word": "gamble",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɡæmbəl/",
+   "translation": "грати на гроші",
+   "translation_alt": "ризикувати; ризикована справа",
+   "example_en": "He gambled every night and lost everything.",
+   "example_uk": "Він щовечора грав на гроші й усе програв."
+  },
+  {
+   "word": "explode",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪkˈsploʊd/",
+   "translation": "вибухати",
+   "translation_alt": "підривати; спалахувати гнівом",
+   "example_en": "A bomb exploded near the train station.",
+   "example_uk": "Біля вокзалу вибухнула бомба."
+  },
+  {
+   "word": "grip",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡrɪp/",
+   "translation": "хватка",
+   "translation_alt": "міцно стискати; зчеплення; контроль",
+   "example_en": "He has a very strong grip.",
+   "example_uk": "У нього дуже міцна хватка."
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "randomly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈrændəmli/",
+   "translation": "навмання",
+   "translation_alt": "безладно; ні з того ні з сього",
+   "example_en": "We randomly picked a restaurant from the list.",
+   "example_uk": "Ми навмання вибрали ресторан зі списку."
+  },
+  {
+   "word": "robbery",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrɑːbɚi/",
+   "translation": "пограбування",
+   "translation_alt": "",
+   "example_en": "Two men were arrested after the bank robbery.",
+   "example_uk": "Після пограбування банку заарештували двох чоловіків."
+  },
+  {
+   "word": "succession",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səkˈseʃən/",
+   "translation": "низка",
+   "translation_alt": "наступництво; успадкування престолу",
+   "example_en": "A succession of small failures led to the crash.",
+   "example_uk": "Низка дрібних несправностей призвела до аварії."
+  },
+  {
+   "word": "superintendent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌsuːpɚɪnˈtendənt/",
+   "translation": "керівник шкільного округу",
+   "translation_alt": "управитель будинку; наглядач",
+   "example_en": "The superintendent closed all the schools because of heavy snow.",
+   "example_uk": "Через сильний снігопад керівник шкільного округу закрив усі школи."
+  },
+  {
+   "word": "thereafter",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˌðerˈæftɚ/",
+   "translation": "відтоді",
+   "translation_alt": "надалі",
+   "example_en": "He retired in 2010 and rarely traveled thereafter.",
+   "example_uk": "Він вийшов на пенсію 2010 року й відтоді рідко подорожував."
+  },
+  {
+   "word": "thorough",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈθɝːoʊ/",
+   "translation": "ретельний",
+   "translation_alt": "ґрунтовний; цілковитий",
+   "example_en": "The doctor gave me a thorough examination.",
+   "example_uk": "Лікар провів ретельний огляд."
+  },
+  {
+   "word": "tuition",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/tuˈɪʃən/",
+   "translation": "плата за навчання",
+   "translation_alt": "викладання",
+   "example_en": "College tuition went up again this year.",
+   "example_uk": "Цього року плата за навчання в коледжі знову зросла."
+  },
+  {
+   "word": "wholesale",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈhoʊlˌseɪl/",
+   "translation": "оптовий",
+   "translation_alt": "оптом; масовий",
+   "example_en": "Small stores buy fruit at wholesale prices.",
+   "example_uk": "Невеликі крамниці купують фрукти за оптовими цінами."
+  },
+  {
+   "word": "slate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsleɪt/",
+   "translation": "сланець",
+   "translation_alt": "грифельна дошка; список кандидатів",
+   "example_en": "They covered the church roof with gray slate.",
+   "example_uk": "Дах церкви вкрили сірим сланцем."
+  },
+  {
+   "word": "falcon",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfælkən/",
+   "translation": "сокіл",
+   "translation_alt": "",
+   "example_en": "The falcon dived and caught a pigeon in the air.",
+   "example_uk": "Сокіл кинувся вниз і схопив голуба в повітрі."
+  },
+  {
+   "word": "summon",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsʌmən/",
+   "translation": "викликати",
+   "translation_alt": "скликати",
+   "example_en": "The judge summoned two more witnesses to court.",
+   "example_uk": "Суддя викликав до суду ще двох свідків."
+  },
+  {
+   "word": "bash",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbæʃ/",
+   "translation": "гатити (розм.)",
+   "translation_alt": "різко критикувати; гучна вечірка (розм.)",
+   "example_en": "He bashed on the door until somebody opened it.",
+   "example_uk": "Він гатив у двері, доки хтось не відчинив."
+  },
+  {
+   "word": "submarine",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsʌbməˌriːn/",
+   "translation": "підводний човен",
+   "translation_alt": "підводний",
+   "example_en": "The submarine stayed underwater for three months.",
+   "example_uk": "Підводний човен пробув під водою три місяці."
+  },
+  {
+   "word": "compensate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkɑːmpənˌseɪt/",
+   "translation": "компенсувати",
+   "translation_alt": "винагороджувати",
+   "example_en": "The airline compensated passengers for their lost luggage.",
+   "example_uk": "Авіакомпанія компенсувала пасажирам вартість загубленого багажу."
+  },
+  {
+   "word": "convey",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈveɪ/",
+   "translation": "передавати",
+   "translation_alt": "перевозити",
+   "example_en": "Words cannot convey how grateful I am.",
+   "example_uk": "Слова не можуть передати, який я вдячний."
+  },
+  {
+   "word": "crow",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkroʊ/",
+   "translation": "ворона",
+   "translation_alt": "кукурікати; вихвалятися",
+   "example_en": "A crow stole some bread from our picnic.",
+   "example_uk": "Ворона поцупила в нас хліб на пікніку."
+  },
+  {
+   "word": "exile",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈeɡˌzaɪl/",
+   "translation": "вигнання",
+   "translation_alt": "вигнанець; виганяти з країни",
+   "example_en": "The king died in exile, far from his country.",
+   "example_uk": "Король помер у вигнанні, далеко від своєї країни."
+  },
+  {
+   "word": "believer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/bɪˈliːvɚ/",
+   "translation": "вірянин",
+   "translation_alt": "прихильник",
+   "example_en": "Thousands of believers gathered outside the cathedral at Easter.",
+   "example_uk": "На Великдень біля собору зібралися тисячі вірян."
+  },
+  {
+   "word": "cone",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkoʊn/",
+   "translation": "конус",
+   "translation_alt": "шишка; ріжок для морозива",
+   "example_en": "From a distance, the volcano looks like a perfect cone.",
+   "example_uk": "Здалеку вулкан схожий на ідеальний конус."
+  },
+  {
+   "word": "tutorial",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/tuˈtɔːriəl/",
+   "translation": "покрокова інструкція",
+   "translation_alt": "навчальне відео; практичне заняття",
+   "example_en": "I fixed the faucet with the help of an online tutorial.",
+   "example_uk": "Я полагодив кран за покроковою інструкцією з інтернету."
+  },
+  {
+   "word": "constituent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈstɪtʃuənt/",
+   "translation": "виборець",
+   "translation_alt": "складник; складовий",
+   "example_en": "The senator answers letters from her constituents.",
+   "example_uk": "Сенаторка відповідає на листи своїх виборців."
+  },
+  {
+   "word": "goose",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡuːs/",
+   "translation": "гуска",
+   "translation_alt": "гусак",
+   "example_en": "An angry goose chased my brother across the yard.",
+   "example_uk": "Сердита гуска гналася за моїм братом через усе подвір’я."
+  },
+  {
+   "word": "revive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈvaɪv/",
+   "translation": "відроджувати",
+   "translation_alt": "приводити до тями",
+   "example_en": "Local artists are trying to revive a forgotten craft.",
+   "example_uk": "Місцеві митці намагаються відродити забуте ремесло."
+  },
+  {
+   "word": "toddler",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtɑːdlɚ/",
+   "translation": "малюк",
+   "translation_alt": "",
+   "example_en": "The toddler took a few steps and sat down.",
+   "example_uk": "Малюк ступив кілька кроків і сів."
+  },
+  {
+   "word": "subsidy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsʌbsədi/",
+   "translation": "субсидія",
+   "translation_alt": "",
+   "example_en": "Without government subsidies, many farms would go bankrupt.",
+   "example_uk": "Без державних субсидій багато ферм збанкрутувало б."
+  }
+ ]
+}

@@ -16,6 +16,7 @@ import { WordRow } from '../../src/components/words/WordRow';
 import { useWords, useWordsState } from '../../src/components/words/WordsProvider';
 import type { Word } from '../../src/db/types';
 import { uk } from '../../src/i18n/uk';
+import { hasTwin } from '../../src/learning/homographs';
 import { spacing } from '../../src/theme';
 import { themed, useTheme } from '../../src/theme/useTheme';
 import { countByStatus, listView, statusOf } from '../../src/words/select';
@@ -58,6 +59,7 @@ export default function WordsScreen() {
     [index, rows, tab, deferredQuery, levels, pos],
   );
   const counts = useMemo(() => countByStatus(index, rows), [index, rows]);
+  const all = useMemo(() => index.map((entry) => entry.word), [index]);
 
   useEffect(() => {
     list.current?.scrollToOffset({ offset: 0, animated: false });
@@ -79,12 +81,13 @@ export default function WordsScreen() {
           done={step?.done ?? 0}
           total={step?.total ?? 0}
           sessionOpen={sessionOpen}
+          twin={hasTwin(item, all)}
           onAction={act}
           onOpen={open}
         />
       );
     },
-    [rows, learning, sessionOpen, act, open],
+    [rows, learning, sessionOpen, all, act, open],
   );
 
   if (status !== 'ready') {

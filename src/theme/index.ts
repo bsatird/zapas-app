@@ -145,8 +145,9 @@ export const sizes = {
   goalRing: 96,
   goalStroke: 10,
   legendDot: 12,
-  /** The word grid: one square per word. Large squares while the base is small. */
-  grid: { large: { cell: 14, gap: 3, radius: 3 }, small: { cell: 7, gap: 2, radius: 1.5 }, largeUpTo: 1000 },
+  /** The word grid: one square per word. Large rounded squares while the base is small; plain
+   * small ones for the full base, whose path would otherwise be ≈150 KB per level. */
+  grid: { large: { cell: 14, gap: 3, radius: 3 }, small: { cell: 7, gap: 2, radius: 0 }, largeUpTo: 1000 },
 } as const;
 
 /**

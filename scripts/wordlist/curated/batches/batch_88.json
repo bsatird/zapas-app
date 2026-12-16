@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "internationally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌɪntɚˈnæʃənəli/",
+   "translation": "на міжнародному рівні",
+   "translation_alt": "",
+   "example_en": "She has competed internationally since she was fifteen.",
+   "example_uk": "Вона змагається на міжнародному рівні з п’ятнадцяти років."
+  },
+  {
+   "word": "lame",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈleɪm/",
+   "translation": "відстійний (розм.)",
+   "translation_alt": "непереконливий; кульгавий",
+   "example_en": "That was a lame joke, even for you.",
+   "example_uk": "Це був відстійний жарт, навіть як для тебе."
+  },
+  {
+   "word": "lily",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɪli/",
+   "translation": "лілія",
+   "translation_alt": "",
+   "example_en": "White lilies were growing along the edge of the pond.",
+   "example_uk": "Уздовж берега ставка росли білі лілії."
+  },
+  {
+   "word": "locker",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɑːkɚ/",
+   "translation": "шафка",
+   "translation_alt": "",
+   "example_en": "I left my sneakers in my locker at the gym.",
+   "example_uk": "Я залишив кросівки у своїй шафці в спортзалі."
+  },
+  {
+   "word": "mainland",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmeɪnˌlænd/",
+   "translation": "материк",
+   "translation_alt": "материковий",
+   "example_en": "The ferry takes an hour to reach the mainland.",
+   "example_uk": "Пором іде до материка годину."
+  },
+  {
+   "word": "purse",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpɝːs/",
+   "translation": "сумочка",
+   "translation_alt": "гаманець",
+   "example_en": "Mom always keeps tissues in her purse.",
+   "example_uk": "Мама завжди носить у сумочці серветки."
+  },
+  {
+   "word": "roommate",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈruːmˌmeɪt/",
+   "translation": "сусід по кімнаті",
+   "translation_alt": "сусідка по кімнаті; сусід по квартирі",
+   "example_en": "My college roommate snored so loudly that I couldn't sleep.",
+   "example_uk": "Мій сусід по кімнаті в коледжі так хропів, що я не міг заснути."
+  },
+  {
+   "word": "salvation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/sælˈveɪʃən/",
+   "translation": "спасіння",
+   "translation_alt": "порятунок",
+   "example_en": "They believe that faith alone leads to salvation.",
+   "example_uk": "Вони вірять, що до спасіння веде лише віра."
+  },
+  {
+   "word": "secular",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈsekjəlɚ/",
+   "translation": "світський",
+   "translation_alt": "",
+   "example_en": "Religion is not taught in the country's secular schools.",
+   "example_uk": "У світських школах цієї країни релігії не викладають."
+  },
+  {
+   "word": "sensitivity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌsensəˈtɪvəti/",
+   "translation": "чутливість",
+   "translation_alt": "вразливість; делікатність",
+   "example_en": "This toothpaste reduces sensitivity to cold drinks.",
+   "example_uk": "Ця зубна паста зменшує чутливість до холодних напоїв."
+  },
+  {
+   "word": "sixteen",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˌsɪkˈstiːn/",
+   "translation": "шістнадцять",
+   "translation_alt": "",
+   "example_en": "In many states, you can drive at sixteen.",
+   "example_uk": "У багатьох штатах можна водити машину з шістнадцяти років."
+  },
+  {
+   "word": "sovereign",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈsɑːvrən/",
+   "translation": "суверенний",
+   "translation_alt": "монарх",
+   "example_en": "Every sovereign state has the right to defend its borders.",
+   "example_uk": "Кожна суверенна держава має право захищати свої кордони."
+  },
+  {
+   "word": "tense",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈtens/",
+   "translation": "напружений",
+   "translation_alt": "граматичний час; напружувати",
+   "example_en": "Everyone was tense before the final exam results came out.",
+   "example_uk": "Перед оголошенням результатів іспиту всі були напружені."
+  },
+  {
+   "word": "wilderness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɪldɚnəs/",
+   "translation": "дика природа",
+   "translation_alt": "глушина",
+   "example_en": "They spent ten days hiking through the Alaskan wilderness.",
+   "example_uk": "Вони десять днів мандрували серед дикої природи Аляски."
+  },
+  {
+   "word": "beverage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbevrɪdʒ/",
+   "translation": "напій",
+   "translation_alt": "",
+   "example_en": "Alcoholic beverages are not allowed inside the stadium.",
+   "example_uk": "На стадіон не можна проносити алкогольні напої."
+  },
+  {
+   "word": "disguise",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪsˈɡaɪz/",
+   "translation": "маскування",
+   "translation_alt": "маскувати; приховувати",
+   "example_en": "A fake beard and glasses were his only disguise.",
+   "example_uk": "Накладна борода й окуляри були його єдиним маскуванням."
+  },
+  {
+   "word": "distraction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈstrækʃən/",
+   "translation": "відволікання",
+   "translation_alt": "розвага",
+   "example_en": "Even a short distraction can cost a driver his life.",
+   "example_uk": "Навіть коротке відволікання може коштувати водієві життя."
+  },
+  {
+   "word": "intervene",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌɪntɚˈviːn/",
+   "translation": "втручатися",
+   "translation_alt": "",
+   "example_en": "The police had to intervene when the fight started.",
+   "example_uk": "Коли почалася бійка, поліції довелося втрутитися."
+  },
+  {
+   "word": "derivative",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈrɪvətɪv/",
+   "translation": "похідна",
+   "translation_alt": "дериватив; похідне слово; неоригінальний",
+   "example_en": "The derivative of a constant is always zero.",
+   "example_uk": "Похідна сталої завжди дорівнює нулю."
+  },
+  {
+   "word": "plead",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈpliːd/",
+   "translation": "благати",
+   "translation_alt": "заявляти в суді; посилатися на",
+   "example_en": "He pleaded with her not to leave.",
+   "example_uk": "Він благав її не йти."
+  },
+  {
+   "word": "puppet",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpʌpɪt/",
+   "translation": "маріонетка",
+   "translation_alt": "театральна лялька",
+   "example_en": "The puppet's strings got tangled in the middle of the show.",
+   "example_uk": "Посеред вистави нитки маріонетки заплуталися."
+  },
+  {
+   "word": "expenditure",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪkˈspendɪtʃɚ/",
+   "translation": "витрати",
+   "translation_alt": "",
+   "example_en": "Military expenditure has doubled over the past five years.",
+   "example_uk": "За останні п’ять років військові витрати зросли вдвічі."
+  },
+  {
+   "word": "allocate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈæləˌkeɪt/",
+   "translation": "виділяти",
+   "translation_alt": "розподіляти",
+   "example_en": "The city allocated two million dollars for road repairs.",
+   "example_uk": "Місто виділило два мільйони доларів на ремонт доріг."
+  },
+  {
+   "word": "conductor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈdʌktɚ/",
+   "translation": "диригент",
+   "translation_alt": "кондуктор; провідник",
+   "example_en": "The conductor raised his baton, and the orchestra began to play.",
+   "example_uk": "Диригент підняв паличку, і оркестр заграв."
+  },
+  {
+   "word": "ribbon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrɪbən/",
+   "translation": "стрічка",
+   "translation_alt": "",
+   "example_en": "Grandma tied the gift with a red ribbon.",
+   "example_uk": "Бабуся перев’язала подарунок червоною стрічкою."
+  }
+ ]
+}

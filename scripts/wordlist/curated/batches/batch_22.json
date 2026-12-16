@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "all",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈɔːl/",
+   "translation": "усі",
+   "translation_alt": "весь; цілком",
+   "example_en": "All my friends came to the party.",
+   "example_uk": "Усі мої друзі прийшли на вечірку."
+  },
+  {
+   "word": "about",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/əˈbaʊt/",
+   "translation": "про",
+   "translation_alt": "приблизно; навколо",
+   "example_en": "We talked about the movie for an hour.",
+   "example_uk": "Ми цілу годину говорили про фільм."
+  },
+  {
+   "word": "up",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈʌp/",
+   "translation": "вгору",
+   "translation_alt": "нагорі; вище; до кінця",
+   "example_en": "She looked up at the sky.",
+   "example_uk": "Вона подивилася вгору на небо."
+  },
+  {
+   "word": "out",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈaʊt/",
+   "translation": "назовні",
+   "translation_alt": "геть; не вдома; вимкнений",
+   "example_en": "He opened the door and looked out.",
+   "example_uk": "Він відчинив двері й визирнув назовні."
+  },
+  {
+   "word": "when",
+   "pos": "conjunction",
+   "level": "A1",
+   "ipa": "/ˈwen/",
+   "translation": "коли",
+   "translation_alt": "якщо; тоді як",
+   "example_en": "Call me when you get home.",
+   "example_uk": "Подзвони мені, коли прийдеш додому."
+  },
+  {
+   "word": "more",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈmɔːr/",
+   "translation": "більше",
+   "translation_alt": "ще; додатковий",
+   "example_en": "We need more time to finish the project.",
+   "example_uk": "Нам потрібно більше часу, щоб завершити проєкт."
+  },
+  {
+   "word": "who",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈhuː/",
+   "translation": "хто",
+   "translation_alt": "який; котрий",
+   "example_en": "Who is that man at the door?",
+   "example_uk": "Хто той чоловік біля дверей?"
+  },
+  {
+   "word": "there",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈðer/",
+   "translation": "там",
+   "translation_alt": "туди; ось",
+   "example_en": "My parents live there now.",
+   "example_uk": "Мої батьки тепер живуть там."
+  },
+  {
+   "word": "which",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈwɪtʃ/",
+   "translation": "який",
+   "translation_alt": "котрий; що",
+   "example_en": "Which of these books is yours?",
+   "example_uk": "Яка з цих книжок твоя?"
+  },
+  {
+   "word": "how",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈhaʊ/",
+   "translation": "як",
+   "translation_alt": "наскільки",
+   "example_en": "How do you make this soup?",
+   "example_uk": "Як ти вариш цей суп?"
+  },
+  {
+   "word": "other",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈʌðɚ/",
+   "translation": "інший",
+   "translation_alt": "решта; другий",
+   "example_en": "The other students are already in class.",
+   "example_uk": "Інші студенти вже в аудиторії."
+  },
+  {
+   "word": "some",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈsʌm/",
+   "translation": "деякі",
+   "translation_alt": "трохи; кілька; якийсь",
+   "example_en": "Some people prefer tea to coffee.",
+   "example_uk": "Деякі люди віддають перевагу чаю, а не каві."
+  },
+  {
+   "word": "may",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈmeɪ/",
+   "translation": "могти",
+   "translation_alt": "мати дозвіл; можна",
+   "example_en": "It may rain later this afternoon.",
+   "example_uk": "Пізніше по обіді може піти дощ."
+  },
+  {
+   "key": "may#noun",
+   "word": "may",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmeɪ/",
+   "translation": "травень",
+   "translation_alt": "",
+   "example_en": "My birthday is in May.",
+   "example_uk": "Мій день народження в травні."
+  },
+  {
+   "word": "than",
+   "pos": "conjunction",
+   "level": "A2",
+   "ipa": "/ˈðæn/",
+   "translation": "ніж",
+   "translation_alt": "за; від",
+   "example_en": "My brother is taller than me.",
+   "example_uk": "Мій брат вищий, ніж я."
+  },
+  {
+   "word": "after",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/ˈæftɚ/",
+   "translation": "після",
+   "translation_alt": "за; потім",
+   "example_en": "We went for a walk after dinner.",
+   "example_uk": "Після вечері ми пішли на прогулянку."
+  },
+  {
+   "word": "into",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/ˈɪntu/",
+   "translation": "у",
+   "translation_alt": "до; на",
+   "example_en": "He jumped into the cold water.",
+   "example_uk": "Він стрибнув у холодну воду."
+  },
+  {
+   "word": "over",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/ˈoʊvɚ/",
+   "translation": "над",
+   "translation_alt": "через; понад; закінчений",
+   "example_en": "A small plane flew over our house.",
+   "example_uk": "Над нашим будинком пролетів невеликий літак."
+  },
+  {
+   "word": "any",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈeni/",
+   "translation": "будь-який",
+   "translation_alt": "якийсь; трохи; жоден",
+   "example_en": "You can take any seat you like.",
+   "example_uk": "Можете сісти на будь-яке місце."
+  },
+  {
+   "word": "then",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈðen/",
+   "translation": "потім",
+   "translation_alt": "тоді; отже",
+   "example_en": "First we had lunch, then we went shopping.",
+   "example_uk": "Спочатку ми пообідали, а потім пішли по крамницях."
+  },
+  {
+   "word": "shall",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈʃæl/",
+   "translation": "мати",
+   "translation_alt": "бути зобов’язаним",
+   "example_en": "Shall I open the window for you?",
+   "example_uk": "Відчинити вам вікно?"
+  },
+  {
+   "word": "because",
+   "pos": "conjunction",
+   "level": "A1",
+   "ipa": "/bɪˈkɔːz/",
+   "translation": "тому що",
+   "translation_alt": "бо; оскільки",
+   "example_en": "I stayed home because I was sick.",
+   "example_uk": "Я залишився вдома, тому що захворів."
+  },
+  {
+   "word": "most",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈmoʊst/",
+   "translation": "більшість",
+   "translation_alt": "найбільше",
+   "example_en": "Most people in our town work in the city.",
+   "example_uk": "Більшість людей з нашого містечка працює в місті."
+  },
+  {
+   "word": "much",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈmʌtʃ/",
+   "translation": "багато",
+   "translation_alt": "набагато; дуже",
+   "example_en": "We don't have much time left.",
+   "example_uk": "У нас лишилося не так багато часу."
+  },
+  {
+   "word": "where",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈwer/",
+   "translation": "де",
+   "translation_alt": "куди",
+   "example_en": "Where do you live now?",
+   "example_uk": "Де ти тепер живеш?"
+  },
+  {
+   "word": "here",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈhɪr/",
+   "translation": "тут",
+   "translation_alt": "сюди; ось",
+   "example_en": "I have lived here for five years.",
+   "example_uk": "Я живу тут уже п’ять років."
+  },
+  {
+   "word": "before",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/bɪˈfɔːr/",
+   "translation": "перед",
+   "translation_alt": "до; раніше; перш ніж",
+   "example_en": "Wash your hands before dinner.",
+   "example_uk": "Помий руки перед вечерею."
+  },
+  {
+   "word": "off",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈɔːf/",
+   "translation": "геть",
+   "translation_alt": "вимкнений; з; вихідний",
+   "example_en": "She waved to us and drove off.",
+   "example_uk": "Вона помахала нам і поїхала геть."
+  },
+  {
+   "word": "why",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈwaɪ/",
+   "translation": "чому",
+   "translation_alt": "навіщо",
+   "example_en": "Why are you so late today?",
+   "example_uk": "Чому ти сьогодні так запізнився?"
+  },
+  {
+   "word": "many",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈmeni/",
+   "translation": "багато",
+   "translation_alt": "численний",
+   "example_en": "There are many old houses on this street.",
+   "example_uk": "На цій вулиці багато старих будинків."
+  },
+  {
+   "word": "down",
+   "pos": "adverb",
+   "level": "A1",
+   "ipa": "/ˈdaʊn/",
+   "translation": "вниз",
+   "translation_alt": "унизу; нижче; пригнічений (розм.)",
+   "example_en": "He looked down at the street below.",
+   "example_uk": "Він подивився вниз на вулицю."
+  },
+  {
+   "word": "through",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/ˈθruː/",
+   "translation": "через",
+   "translation_alt": "крізь; протягом; завдяки",
+   "example_en": "We walked through the forest to the lake.",
+   "example_uk": "Ми пройшли через ліс до озера."
+  },
+  {
+   "word": "while",
+   "pos": "conjunction",
+   "level": "A2",
+   "ipa": "/ˈwaɪl/",
+   "translation": "поки",
+   "translation_alt": "тоді як; деякий час",
+   "example_en": "Someone called while you were out.",
+   "example_uk": "Хтось дзвонив, поки тебе не було."
+  },
+  {
+   "word": "such",
+   "pos": "determiner",
+   "level": "A2",
+   "ipa": "/ˈsʌtʃ/",
+   "translation": "такий",
+   "translation_alt": "подібний",
+   "example_en": "I have never seen such a big dog.",
+   "example_uk": "Я ніколи не бачив такого великого собаки."
+  },
+  {
+   "word": "something",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈsʌmθɪŋ/",
+   "translation": "щось",
+   "translation_alt": "дещо",
+   "example_en": "I want to tell you something important.",
+   "example_uk": "Я хочу сказати тобі щось важливе."
+  },
+  {
+   "word": "both",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈboʊθ/",
+   "translation": "обидва",
+   "translation_alt": "обоє",
+   "example_en": "Both my sisters live in Kyiv.",
+   "example_uk": "Обидві мої сестри живуть у Києві."
+  },
+  {
+   "word": "every",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈevri/",
+   "translation": "кожний",
+   "translation_alt": "усякий",
+   "example_en": "I go to the gym every morning.",
+   "example_uk": "Я ходжу до спортзалу кожного ранку."
+  },
+  {
+   "word": "around",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/əˈraʊnd/",
+   "translation": "навколо",
+   "translation_alt": "приблизно; поблизу; по",
+   "example_en": "We sat around the fire and sang songs.",
+   "example_uk": "Ми сиділи навколо вогнища й співали пісні."
+  },
+  {
+   "word": "less",
+   "pos": "determiner",
+   "level": "A2",
+   "ipa": "/ˈles/",
+   "translation": "менше",
+   "translation_alt": "мінус",
+   "example_en": "You should eat less sugar.",
+   "example_uk": "Тобі варто їсти менше цукру."
+  },
+  {
+   "word": "since",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/ˈsɪns/",
+   "translation": "з",
+   "translation_alt": "відколи; відтоді; оскільки",
+   "example_en": "She has worked at the hospital since May.",
+   "example_uk": "Вона працює в лікарні з травня."
+  },
+  {
+   "word": "another",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/əˈnʌðɚ/",
+   "translation": "ще один",
+   "translation_alt": "інший",
+   "example_en": "Can I have another cup of tea?",
+   "example_uk": "Можна мені ще одну чашку чаю?"
+  },
+  {
+   "word": "under",
+   "pos": "preposition",
+   "level": "A1",
+   "ipa": "/ˈʌndɚ/",
+   "translation": "під",
+   "translation_alt": "менше ніж",
+   "example_en": "The cat is sleeping under the table.",
+   "example_uk": "Кіт спить під столом."
+  },
+  {
+   "word": "during",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/ˈdʊrɪŋ/",
+   "translation": "під час",
+   "translation_alt": "протягом",
+   "example_en": "Please turn off your phone during the movie.",
+   "example_uk": "Будь ласка, вимкніть телефон під час фільму."
+  },
+  {
+   "word": "service",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsɝːvɪs/",
+   "translation": "послуга",
+   "translation_alt": "обслуговування; служба; богослужіння",
+   "example_en": "The bank charges a small fee for this service.",
+   "example_uk": "Банк бере невелику плату за цю послугу."
+  },
+  {
+   "word": "each",
+   "pos": "determiner",
+   "level": "A1",
+   "ipa": "/ˈiːtʃ/",
+   "translation": "кожен",
+   "translation_alt": "за штуку; один одного",
+   "example_en": "Each student has a desk and a chair.",
+   "example_uk": "Кожен учень має парту й стілець."
+  },
+  {
+   "word": "without",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/wɪˈðaʊt/",
+   "translation": "без",
+   "translation_alt": "",
+   "example_en": "I can't drink coffee without milk.",
+   "example_uk": "Я не можу пити каву без молока."
+  },
+  {
+   "word": "lot",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈlɑːt/",
+   "translation": "безліч",
+   "translation_alt": "ділянка; стоянка; жереб",
+   "example_en": "There were a lot of people at the concert.",
+   "example_uk": "На концерті була безліч людей."
+  },
+  {
+   "word": "against",
+   "pos": "preposition",
+   "level": "A2",
+   "ipa": "/əˈɡenst/",
+   "translation": "проти",
+   "translation_alt": "об; на тлі",
+   "example_en": "Our team played against a very strong team.",
+   "example_uk": "Наша команда грала проти дуже сильної команди."
+  },
+  {
+   "word": "must",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈmʌst/",
+   "translation": "мусити",
+   "translation_alt": "мати; напевно",
+   "example_en": "You must wear a seat belt in the car.",
+   "example_uk": "В автомобілі ти мусиш пристібатися пасом безпеки."
+  },
+  {
+   "word": "someone",
+   "pos": "pronoun",
+   "level": "A1",
+   "ipa": "/ˈsʌmwʌn/",
+   "translation": "хтось",
+   "translation_alt": "дехто",
+   "example_en": "Someone is knocking at the door.",
+   "example_uk": "Хтось стукає в двері."
+  }
+ ]
+}

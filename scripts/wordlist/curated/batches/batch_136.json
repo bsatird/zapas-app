@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "translator",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/trænsˈleɪtɚ/",
+   "translation": "перекладач",
+   "translation_alt": "перекладачка; програма-перекладач",
+   "example_en": "He works as a translator for a big company.",
+   "example_uk": "Він працює перекладачем у великій компанії."
+  },
+  {
+   "word": "tutor",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtuːtɚ/",
+   "translation": "репетитор",
+   "translation_alt": "наставник; викладач",
+   "example_en": "My parents hired a math tutor for me.",
+   "example_uk": "Батьки найняли мені репетитора з математики."
+  },
+  {
+   "word": "unsafe",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈseɪf/",
+   "translation": "небезпечний",
+   "translation_alt": "ненадійний",
+   "example_en": "The old bridge is unsafe for cars.",
+   "example_uk": "Старий міст небезпечний для автомобілів."
+  },
+  {
+   "word": "verge",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvɝːdʒ/",
+   "translation": "межа",
+   "translation_alt": "край; узбіччя (брит.)",
+   "example_en": "The company was on the verge of collapse.",
+   "example_uk": "Компанія була на межі краху."
+  },
+  {
+   "word": "vibrant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈvaɪbrənt/",
+   "translation": "яскравий",
+   "translation_alt": "жвавий; енергійний",
+   "example_en": "The market is full of vibrant colors.",
+   "example_uk": "Ринок сповнений яскравих кольорів."
+  },
+  {
+   "word": "yeast",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈjiːst/",
+   "translation": "дріжджі",
+   "translation_alt": "",
+   "example_en": "Add the yeast to warm water and wait.",
+   "example_uk": "Додайте дріжджі в теплу воду й зачекайте."
+  },
+  {
+   "word": "scrape",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈskreɪp/",
+   "translation": "зішкрібати",
+   "translation_alt": "шкребти; дряпати; подряпина",
+   "example_en": "Every morning he scrapes ice off his car.",
+   "example_uk": "Щоранку він зішкрібає лід зі своєї машини."
+  },
+  {
+   "word": "ache",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈeɪk/",
+   "translation": "боліти",
+   "translation_alt": "біль; тужити",
+   "example_en": "My back aches when I sit for too long.",
+   "example_uk": "У мене болить спина, коли я довго сиджу."
+  },
+  {
+   "word": "cultivate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkʌltəˌveɪt/",
+   "translation": "вирощувати",
+   "translation_alt": "обробляти; розвивати; плекати",
+   "example_en": "Farmers here cultivate rice and corn.",
+   "example_uk": "Фермери тут вирощують рис і кукурудзу."
+  },
+  {
+   "word": "denote",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈnoʊt/",
+   "translation": "позначати",
+   "translation_alt": "означати; вказувати",
+   "example_en": "The red line on the map denotes the border.",
+   "example_uk": "Червона лінія на карті позначає кордон."
+  },
+  {
+   "word": "keyword",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkiːˌwɝːd/",
+   "translation": "ключове слово",
+   "translation_alt": "",
+   "example_en": "Type a keyword into the search box.",
+   "example_uk": "Введіть ключове слово в поле пошуку."
+  },
+  {
+   "word": "withhold",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/wɪθˈhoʊld/",
+   "translation": "приховувати",
+   "translation_alt": "утримувати; не надавати",
+   "example_en": "He withheld important information from the police.",
+   "example_uk": "Він приховував важливу інформацію від поліції."
+  },
+  {
+   "word": "backlash",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbækˌlæʃ/",
+   "translation": "негативна реакція",
+   "translation_alt": "протидія; хвиля критики",
+   "example_en": "The new tax caused a huge public backlash.",
+   "example_uk": "Новий податок викликав сильну негативну реакцію суспільства."
+  },
+  {
+   "word": "brewery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbruːəri/",
+   "translation": "пивоварня",
+   "translation_alt": "",
+   "example_en": "The old brewery now houses an art gallery.",
+   "example_uk": "У старій пивоварні тепер розміщується галерея мистецтв."
+  }
+ ]
+}

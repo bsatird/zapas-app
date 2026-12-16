@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "seemingly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈsiːmɪŋli/",
+   "translation": "здавалося б",
+   "translation_alt": "на перший погляд",
+   "example_en": "She solved a seemingly impossible puzzle in ten minutes.",
+   "example_uk": "Вона за десять хвилин розв’язала, здавалося б, нерозв’язну головоломку."
+  },
+  {
+   "word": "severely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/səˈvɪrli/",
+   "translation": "сильно",
+   "translation_alt": "тяжко; суворо",
+   "example_en": "The fire severely damaged the city library.",
+   "example_uk": "Пожежа сильно пошкодила міську бібліотеку."
+  },
+  {
+   "word": "southwest",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌsaʊθˈwest/",
+   "translation": "південний захід",
+   "translation_alt": "південно-західний",
+   "example_en": "Their farm is in the southwest of the state.",
+   "example_uk": "Їхня ферма розташована на південному заході штату."
+  },
+  {
+   "word": "technically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈteknɪkli/",
+   "translation": "формально",
+   "translation_alt": "технічно",
+   "example_en": "Technically, we are still married, but we live apart.",
+   "example_uk": "Формально ми досі одружені, але живемо окремо."
+  },
+  {
+   "word": "unlimited",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈlɪmɪtɪd/",
+   "translation": "необмежений",
+   "translation_alt": "безлімітний",
+   "example_en": "The weekly ticket gives you unlimited rides.",
+   "example_uk": "Тижневий квиток дає право на необмежену кількість поїздок."
+  },
+  {
+   "word": "casualty",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkæʒuəlti/",
+   "translation": "жертва",
+   "translation_alt": "поранений; загиблий",
+   "example_en": "Luckily, the storm caused no casualties on the coast.",
+   "example_uk": "На щастя, на узбережжі шторм обійшовся без жертв."
+  },
+  {
+   "word": "cottage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːtɪdʒ/",
+   "translation": "будиночок",
+   "translation_alt": "котедж; дача",
+   "example_en": "They spent every summer in a cottage near the sea.",
+   "example_uk": "Щоліта вони жили в будиночку біля моря."
+  },
+  {
+   "word": "advertisement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌædvɚˈtaɪzmənt/",
+   "translation": "реклама",
+   "translation_alt": "оголошення",
+   "example_en": "I saw an advertisement for the concert on the bus.",
+   "example_uk": "Я побачив рекламу концерту в автобусі."
+  },
+  {
+   "word": "clause",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈklɔːz/",
+   "translation": "пункт договору",
+   "translation_alt": "частина складного речення",
+   "example_en": "Read the clause about early cancellation before you sign.",
+   "example_uk": "Прочитай пункт договору про дострокове розірвання, перш ніж підписувати."
+  },
+  {
+   "word": "balloon",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/bəˈluːn/",
+   "translation": "повітряна кулька",
+   "translation_alt": "аеростат",
+   "example_en": "The little boy cried when his balloon flew away.",
+   "example_uk": "Хлопчик заплакав, коли його повітряна кулька полетіла."
+  },
+  {
+   "word": "spike",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspaɪk/",
+   "translation": "різке зростання",
+   "translation_alt": "шип; вістря",
+   "example_en": "Doctors noticed a spike in flu cases after the holidays.",
+   "example_uk": "Після свят лікарі помітили різке зростання захворюваності на грип."
+  },
+  {
+   "word": "conquer",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkɑːŋkɚ/",
+   "translation": "завойовувати",
+   "translation_alt": "долати; підкорювати",
+   "example_en": "The Romans conquered most of Western Europe.",
+   "example_uk": "Римляни завоювали більшу частину Західної Європи."
+  },
+  {
+   "word": "persuade",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/pɚˈsweɪd/",
+   "translation": "переконувати",
+   "translation_alt": "умовляти",
+   "example_en": "He tried to persuade his boss to change the date.",
+   "example_uk": "Він намагався переконати начальника змінити дату."
+  },
+  {
+   "word": "ankle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈæŋkəl/",
+   "translation": "щиколотка",
+   "translation_alt": "",
+   "example_en": "The water in the river only reached our ankles.",
+   "example_uk": "Вода в річці сягала нам лише до щиколоток."
+  },
+  {
+   "word": "ant",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈænt/",
+   "translation": "мураха",
+   "translation_alt": "",
+   "example_en": "Ants got into the sugar during the night.",
+   "example_uk": "За ніч у цукор залізли мурахи."
+  },
+  {
+   "word": "probe",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈproʊb/",
+   "translation": "зонд",
+   "translation_alt": "розслідування; досліджувати",
+   "example_en": "The space probe sent back its first photos of Saturn.",
+   "example_uk": "Космічний зонд передав перші знімки Сатурна."
+  },
+  {
+   "word": "choke",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtʃoʊk/",
+   "translation": "давитися",
+   "translation_alt": "задихатися; душити",
+   "example_en": "Help him, he is choking on a piece of meat!",
+   "example_uk": "Допоможіть йому, він давиться шматком м’яса!"
+  },
+  {
+   "word": "starve",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈstɑːrv/",
+   "translation": "голодувати",
+   "translation_alt": "помирати з голоду; морити голодом",
+   "example_en": "Many animals starved during the long, snowy winter.",
+   "example_uk": "Довгої сніжної зими багато звірів голодувало."
+  },
+  {
+   "word": "pond",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpɑːnd/",
+   "translation": "ставок",
+   "translation_alt": "",
+   "example_en": "Grandpa keeps goldfish in a small pond behind the house.",
+   "example_uk": "Дідусь тримає золотих рибок у маленькому ставку за будинком."
+  },
+  {
+   "word": "suspicion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/səˈspɪʃən/",
+   "translation": "підозра",
+   "translation_alt": "недовіра",
+   "example_en": "The police arrested him on suspicion of robbery.",
+   "example_uk": "Поліція затримала його за підозрою в пограбуванні."
+  },
+  {
+   "word": "sneak",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsniːk/",
+   "translation": "прокрадатися",
+   "translation_alt": "проносити тайкома",
+   "example_en": "At midnight we sneaked into the kitchen for some cake.",
+   "example_uk": "Опівночі ми прокралися на кухню по торт."
+  },
+  {
+   "word": "cart",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɑːrt/",
+   "translation": "візок",
+   "translation_alt": "віз; кошик в інтернет-магазині",
+   "example_en": "She pushed her full shopping cart to the checkout.",
+   "example_uk": "Вона покотила повний візок до каси."
+  },
+  {
+   "word": "doom",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈduːm/",
+   "translation": "загибель",
+   "translation_alt": "лиха доля; прирікати",
+   "example_en": "The captain ignored the warnings and sailed to his doom.",
+   "example_uk": "Капітан знехтував попередженнями й поплив назустріч своїй загибелі."
+  },
+  {
+   "word": "bail",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbeɪl/",
+   "translation": "застава",
+   "translation_alt": "звільняти під заставу",
+   "example_en": "The judge set bail at fifty thousand dollars.",
+   "example_uk": "Суддя призначив заставу в п’ятдесят тисяч доларів."
+  },
+  {
+   "word": "devastate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈdevəˌsteɪt/",
+   "translation": "спустошувати",
+   "translation_alt": "приголомшувати",
+   "example_en": "A hurricane devastated several fishing villages on the island.",
+   "example_uk": "Ураган спустошив кілька рибальських сіл на острові."
+  },
+  {
+   "word": "hostage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhɑːstɪdʒ/",
+   "translation": "заручник",
+   "translation_alt": "заручниця",
+   "example_en": "The bank robbers released one hostage after two hours.",
+   "example_uk": "Через дві години грабіжники банку відпустили одного заручника."
+  },
+  {
+   "word": "miner",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmaɪnɚ/",
+   "translation": "шахтар",
+   "translation_alt": "",
+   "example_en": "His grandfather worked as a coal miner for thirty years.",
+   "example_uk": "Його дід тридцять років працював шахтарем."
+  },
+  {
+   "word": "anxious",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈæŋkʃəs/",
+   "translation": "стривожений",
+   "translation_alt": "тривожний; нетерплячий",
+   "example_en": "Anxious parents were waiting outside the operating room.",
+   "example_uk": "Стривожені батьки чекали біля операційної."
+  },
+  {
+   "word": "dairy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈderi/",
+   "translation": "молочний",
+   "translation_alt": "молочні продукти; молочна ферма",
+   "example_en": "My sister avoids dairy products because of an allergy.",
+   "example_uk": "Моя сестра не їсть молочних продуктів через алергію."
+  },
+  {
+   "word": "darling",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdɑːrlɪŋ/",
+   "translation": "любий",
+   "translation_alt": "люба; улюбленець; чарівний",
+   "example_en": "Darling, did you remember to lock the door?",
+   "example_uk": "Любий, ти не забув замкнути двері?"
+  },
+  {
+   "word": "governance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡʌvɚnəns/",
+   "translation": "врядування",
+   "translation_alt": "управління",
+   "example_en": "Poor governance left the city deep in debt.",
+   "example_uk": "Через погане врядування місто загрузло в боргах."
+  },
+  {
+   "word": "importantly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪmˈpɔːrtəntli/",
+   "translation": "що важливо",
+   "translation_alt": "",
+   "example_en": "The plan is cheap and, importantly, easy to explain.",
+   "example_uk": "План дешевий, і, що важливо, його легко пояснити."
+  },
+  {
+   "word": "indoor",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɪnˌdɔːr/",
+   "translation": "критий",
+   "translation_alt": "кімнатний",
+   "example_en": "Our hotel had an indoor pool and a sauna.",
+   "example_uk": "У нашому готелі були критий басейн і сауна."
+  },
+  {
+   "word": "influential",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪnfluˈenʃəl/",
+   "translation": "впливовий",
+   "translation_alt": "",
+   "example_en": "She became one of the most influential judges in the country.",
+   "example_uk": "Вона стала однією з найвпливовіших суддів країни."
+  },
+  {
+   "word": "invisible",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪnˈvɪzəbəl/",
+   "translation": "невидимий",
+   "translation_alt": "непомітний",
+   "example_en": "Most germs are invisible to the human eye.",
+   "example_uk": "Більшість мікробів невидимі для людського ока."
+  },
+  {
+   "word": "passionate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈpæʃənət/",
+   "translation": "пристрасний",
+   "translation_alt": "захоплений",
+   "example_en": "The mayor gave a passionate speech about clean water.",
+   "example_uk": "Мер виголосив пристрасну промову про чисту воду."
+  },
+  {
+   "word": "roster",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrɑːstɚ/",
+   "translation": "склад команди",
+   "translation_alt": "графік чергувань; список",
+   "example_en": "The coach added two young players to the roster.",
+   "example_uk": "Тренер додав до складу команди двох молодих гравців."
+  },
+  {
+   "word": "setup",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsetˌʌp/",
+   "translation": "налаштування",
+   "translation_alt": "облаштування; пастка (розм.)",
+   "example_en": "Setup of the new printer took only five minutes.",
+   "example_uk": "Налаштування нового принтера забрало лише п’ять хвилин."
+  },
+  {
+   "word": "surprisingly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/sɚˈpraɪzɪŋli/",
+   "translation": "напрочуд",
+   "translation_alt": "як не дивно",
+   "example_en": "The math exam was surprisingly easy this year.",
+   "example_uk": "Цього року іспит з математики був напрочуд легкий."
+  },
+  {
+   "word": "suspicious",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/səˈspɪʃəs/",
+   "translation": "підозрілий",
+   "translation_alt": "недовірливий",
+   "example_en": "Call security if you notice a suspicious package.",
+   "example_uk": "Якщо помітите підозрілий пакунок, викличте охорону."
+  },
+  {
+   "word": "thoroughly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈθɝːoʊli/",
+   "translation": "ретельно",
+   "translation_alt": "цілком",
+   "example_en": "Wash the lettuce thoroughly before you make the salad.",
+   "example_uk": "Ретельно помий салатне листя, перш ніж робити салат."
+  },
+  {
+   "word": "characterize",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkærəktəˌraɪz/",
+   "translation": "характеризувати",
+   "translation_alt": "бути характерним",
+   "example_en": "Critics characterized the film as a dark comedy.",
+   "example_uk": "Критики охарактеризували фільм як чорну комедію."
+  },
+  {
+   "word": "pillow",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpɪloʊ/",
+   "translation": "подушка",
+   "translation_alt": "",
+   "example_en": "I can't fall asleep without two soft pillows.",
+   "example_uk": "Я не можу заснути без двох м’яких подушок."
+  },
+  {
+   "word": "dolphin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdɑːlfɪn/",
+   "translation": "дельфін",
+   "translation_alt": "",
+   "example_en": "Suddenly a dolphin jumped out of the water near us.",
+   "example_uk": "Раптом неподалік від нас із води вистрибнув дельфін."
+  },
+  {
+   "word": "spice",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈspaɪs/",
+   "translation": "спеція",
+   "translation_alt": "приправляти",
+   "example_en": "Cinnamon is my favorite spice for apple pie.",
+   "example_uk": "Кориця — моя улюблена спеція для яблучного пирога."
+  },
+  {
+   "word": "vibe",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvaɪb/",
+   "translation": "атмосфера (розм.)",
+   "translation_alt": "настрій; враження",
+   "example_en": "I love the relaxed vibe in that new café.",
+   "example_uk": "Мені дуже подобається невимушена атмосфера в тій новій кав’ярні."
+  },
+  {
+   "word": "tan",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtæn/",
+   "translation": "засмага",
+   "translation_alt": "засмагати; світло-коричневий",
+   "example_en": "He came back from Florida with a deep tan.",
+   "example_uk": "Він повернувся з Флориди з темною засмагою."
+  },
+  {
+   "word": "comedian",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/kəˈmiːdiən/",
+   "translation": "комік",
+   "translation_alt": "",
+   "example_en": "The comedian joked about his own wedding.",
+   "example_uk": "Комік жартував про власне весілля."
+  },
+  {
+   "word": "neglect",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/nɪˈɡlekt/",
+   "translation": "нехтувати",
+   "translation_alt": "занедбувати; недогляд",
+   "example_en": "Don't neglect your health when work gets busy.",
+   "example_uk": "Не нехтуй здоров’ям, навіть коли багато роботи."
+  },
+  {
+   "word": "successor",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səkˈsesɚ/",
+   "translation": "наступник",
+   "translation_alt": "наступниця",
+   "example_en": "The museum director will name her successor in May.",
+   "example_uk": "Директорка музею назве свого наступника у травні."
+  }
+ ]
+}

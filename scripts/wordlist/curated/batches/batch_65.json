@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "adjustment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈdʒʌstmənt/",
+   "translation": "коригування",
+   "translation_alt": "налаштування; пристосування",
+   "example_en": "After a few small adjustments, the plan finally worked.",
+   "example_uk": "Після кількох дрібних коригувань план нарешті спрацював."
+  },
+  {
+   "word": "candle",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkændəl/",
+   "translation": "свічка",
+   "translation_alt": "",
+   "example_en": "There were forty candles on her birthday cake.",
+   "example_uk": "На її іменинному торті було сорок свічок."
+  },
+  {
+   "word": "haunt",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhɔːnt/",
+   "translation": "переслідувати",
+   "translation_alt": "з’являтися як привид; не давати спокою",
+   "example_en": "Memories of the war still haunt my grandfather.",
+   "example_uk": "Спогади про війну досі переслідують мого діда."
+  },
+  {
+   "word": "tide",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtaɪd/",
+   "translation": "приплив",
+   "translation_alt": "відплив; хвиля",
+   "example_en": "The tide came in and washed away our sandcastle.",
+   "example_uk": "Почався приплив і змив наш піщаний замок."
+  },
+  {
+   "word": "rig",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrɪɡ/",
+   "translation": "бурова установка",
+   "translation_alt": "спорядження; вантажівка з причепом; підтасовувати",
+   "example_en": "My uncle spent ten years working on an oil rig.",
+   "example_uk": "Мій дядько десять років працював на нафтовій буровій установці."
+  },
+  {
+   "word": "headache",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhedˌeɪk/",
+   "translation": "головний біль",
+   "translation_alt": "клопіт (розм.)",
+   "example_en": "I stayed in bed all day with a terrible headache.",
+   "example_uk": "Я цілий день пролежала в ліжку зі страшним головним болем."
+  },
+  {
+   "word": "slope",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsloʊp/",
+   "translation": "схил",
+   "translation_alt": "нахил; гірськолижна траса",
+   "example_en": "The skiers raced down the steep slope.",
+   "example_uk": "Лижники мчали вниз крутим схилом."
+  },
+  {
+   "word": "bacon",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbeɪkən/",
+   "translation": "бекон",
+   "translation_alt": "",
+   "example_en": "She put bacon, lettuce, and tomato on the sandwich.",
+   "example_uk": "Вона поклала на бутерброд бекон, салат і помідор."
+  },
+  {
+   "word": "cattle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkætəl/",
+   "translation": "велика рогата худоба",
+   "translation_alt": "",
+   "example_en": "The family raises cattle on a ranch in Texas.",
+   "example_uk": "Ця родина розводить велику рогату худобу на ранчо в Техасі."
+  },
+  {
+   "word": "convenient",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/kənˈviːnjənt/",
+   "translation": "зручний",
+   "translation_alt": "",
+   "example_en": "What time is convenient for you tomorrow?",
+   "example_uk": "Який час вам завтра зручний?"
+  },
+  {
+   "word": "elderly",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈeldɚli/",
+   "translation": "літній",
+   "translation_alt": "люди похилого віку",
+   "example_en": "A student helped an elderly man onto the bus.",
+   "example_uk": "Студентка допомогла літньому чоловікові сісти в автобус."
+  },
+  {
+   "word": "embarrassing",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪmˈberəsɪŋ/",
+   "translation": "незручний",
+   "translation_alt": "ганебний",
+   "example_en": "He asked her an embarrassing question about her age.",
+   "example_uk": "Він поставив їй незручне запитання про вік."
+  },
+  {
+   "word": "harbor",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɑːrbɚ/",
+   "translation": "гавань",
+   "translation_alt": "переховувати; плекати",
+   "example_en": "Fishing boats return to the harbor before sunset.",
+   "example_uk": "Рибальські човни повертаються в гавань до заходу сонця."
+  },
+  {
+   "word": "productivity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌproʊdəkˈtɪvəti/",
+   "translation": "продуктивність",
+   "translation_alt": "",
+   "example_en": "Short breaks can improve your productivity at work.",
+   "example_uk": "Короткі перерви можуть підвищити вашу продуктивність на роботі."
+  },
+  {
+   "word": "quietly",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈkwaɪətli/",
+   "translation": "тихо",
+   "translation_alt": "спокійно; непомітно",
+   "example_en": "He quietly put the letter back in the drawer.",
+   "example_uk": "Він тихо поклав листа назад у шухляду."
+  },
+  {
+   "word": "soup",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsuːp/",
+   "translation": "суп",
+   "translation_alt": "",
+   "example_en": "Mom makes chicken soup when someone is sick.",
+   "example_uk": "Мама варить курячий суп, коли хтось хворіє."
+  },
+  {
+   "word": "southeast",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌsaʊθˈiːst/",
+   "translation": "південний схід",
+   "translation_alt": "південно-східний; на південний схід",
+   "example_en": "Heavy rain is expected in the southeast tonight.",
+   "example_uk": "Сьогодні ввечері на південному сході очікують сильний дощ."
+  },
+  {
+   "word": "timeline",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtaɪmˌlaɪn/",
+   "translation": "хронологія",
+   "translation_alt": "часова шкала; графік робіт",
+   "example_en": "Detectives are trying to restore the timeline of the murder.",
+   "example_uk": "Детективи намагаються відновити хронологію вбивства."
+  },
+  {
+   "word": "urgent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɝːdʒənt/",
+   "translation": "терміновий",
+   "translation_alt": "наполегливий",
+   "example_en": "I have to answer an urgent email from a client.",
+   "example_uk": "Мені треба відповісти на терміновий лист від клієнта."
+  },
+  {
+   "word": "reside",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈzaɪd/",
+   "translation": "проживати",
+   "translation_alt": "",
+   "example_en": "Both witnesses currently reside outside the United States.",
+   "example_uk": "Обидва свідки наразі проживають за межами Сполучених Штатів."
+  },
+  {
+   "word": "swallow",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈswɑːloʊ/",
+   "translation": "ковтати",
+   "translation_alt": "поглинати; ластівка",
+   "example_en": "My throat hurts when I swallow.",
+   "example_uk": "У мене болить горло, коли я ковтаю."
+  },
+  {
+   "word": "stain",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsteɪn/",
+   "translation": "пляма",
+   "translation_alt": "плямувати; морилка",
+   "example_en": "How do you get a wine stain out of a white shirt?",
+   "example_uk": "Як вивести пляму від вина з білої сорочки?"
+  },
+  {
+   "word": "fairy",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈferi/",
+   "translation": "фея",
+   "translation_alt": "казковий",
+   "example_en": "In the story, a good fairy helps the poor girl.",
+   "example_uk": "У казці добра фея допомагає бідній дівчині."
+  },
+  {
+   "word": "observer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əbˈzɝːvɚ/",
+   "translation": "спостерігач",
+   "translation_alt": "оглядач",
+   "example_en": "International observers reported serious problems during the election.",
+   "example_uk": "Міжнародні спостерігачі повідомили про серйозні порушення під час виборів."
+  },
+  {
+   "word": "trait",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtreɪt/",
+   "translation": "риса",
+   "translation_alt": "ознака",
+   "example_en": "Patience is the trait I admire most in teachers.",
+   "example_uk": "Терплячість — риса, яку я найбільше ціную в учителях."
+  },
+  {
+   "word": "toll",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtoʊl/",
+   "translation": "плата за проїзд",
+   "translation_alt": "кількість жертв; згубні наслідки",
+   "example_en": "The toll on this bridge went up to five dollars.",
+   "example_uk": "Плата за проїзд цим мостом зросла до п’яти доларів."
+  },
+  {
+   "word": "stab",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈstæb/",
+   "translation": "ударяти ножем",
+   "translation_alt": "колоти; удар ножем; спроба (розм.)",
+   "example_en": "The robber stabbed a guard and ran away.",
+   "example_uk": "Грабіжник ударив охоронця ножем і втік."
+  },
+  {
+   "word": "compile",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəmˈpaɪl/",
+   "translation": "укладати",
+   "translation_alt": "збирати докупи; компілювати",
+   "example_en": "Scientists compiled a list of endangered birds.",
+   "example_uk": "Науковці уклали перелік птахів, яким загрожує зникнення."
+  },
+  {
+   "word": "retailer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːˌteɪlɚ/",
+   "translation": "роздрібний торговець",
+   "translation_alt": "роздрібна мережа",
+   "example_en": "Many small retailers cannot compete with online stores.",
+   "example_uk": "Багато невеликих роздрібних торговців не можуть конкурувати з інтернет-магазинами."
+  },
+  {
+   "word": "hazard",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhæzɚd/",
+   "translation": "небезпека",
+   "translation_alt": "ризик; шкідливий чинник",
+   "example_en": "Ice on the sidewalk is a hazard for pedestrians.",
+   "example_uk": "Лід на тротуарі — це небезпека для пішоходів."
+  },
+  {
+   "word": "bundle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbʌndəl/",
+   "translation": "в’язка",
+   "translation_alt": "згорток; пакет послуг; купа грошей (розм.)",
+   "example_en": "He carried a bundle of firewood into the cabin.",
+   "example_uk": "Він заніс у хатину в’язку дров."
+  },
+  {
+   "word": "performer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pɚˈfɔːrmɚ/",
+   "translation": "артист",
+   "translation_alt": "виконавець; артистка",
+   "example_en": "The crowd threw flowers to the young circus performers.",
+   "example_uk": "Глядачі кидали квіти молодим артистам цирку."
+  },
+  {
+   "word": "subscribe",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/səbˈskraɪb/",
+   "translation": "підписуватися",
+   "translation_alt": "передплачувати; поділяти думку",
+   "example_en": "Thousands of people subscribe to her cooking channel every month.",
+   "example_uk": "Щомісяця на її кулінарний канал підписуються тисячі людей."
+  },
+  {
+   "word": "wander",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈwɑːndɚ/",
+   "translation": "блукати",
+   "translation_alt": "відволікатися",
+   "example_en": "We wandered through the old town until midnight.",
+   "example_uk": "Ми блукали старим містом до опівночі."
+  },
+  {
+   "word": "withdrawal",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/wɪθˈdrɔːəl/",
+   "translation": "виведення",
+   "translation_alt": "зняття грошей; вихід; абстинентний синдром",
+   "example_en": "The president announced the withdrawal of troops from the region.",
+   "example_uk": "Президент оголосив про виведення військ із регіону."
+  },
+  {
+   "word": "aboard",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/əˈbɔːrd/",
+   "translation": "на борту",
+   "translation_alt": "на борт",
+   "example_en": "The plane landed safely with ninety passengers aboard.",
+   "example_uk": "Літак із дев’яноста пасажирами на борту благополучно приземлився."
+  },
+  {
+   "word": "addiction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈdɪkʃən/",
+   "translation": "залежність",
+   "translation_alt": "",
+   "example_en": "He lost his job because of his addiction to gambling.",
+   "example_uk": "Він втратив роботу через залежність від азартних ігор."
+  },
+  {
+   "word": "awake",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/əˈweɪk/",
+   "translation": "який не спить",
+   "translation_alt": "прокидатися",
+   "example_en": "Soldiers who were still awake heard the first shots.",
+   "example_uk": "Солдати, які ще не спали, почули перші постріли."
+  },
+  {
+   "word": "blank",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈblæŋk/",
+   "translation": "порожній",
+   "translation_alt": "незаповнений; пропуск; холостий набій",
+   "example_en": "Leave the last page blank for your notes.",
+   "example_uk": "Залиште останню сторінку порожньою для нотаток."
+  },
+  {
+   "word": "buffalo",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌfəˌloʊ/",
+   "translation": "буйвіл",
+   "translation_alt": "бізон",
+   "example_en": "In the village, a buffalo was pulling a heavy cart.",
+   "example_uk": "У селі буйвіл тягнув важкий віз."
+  },
+  {
+   "word": "depressed",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/dɪˈprest/",
+   "translation": "пригнічений",
+   "translation_alt": "хворий на депресію; занепалий",
+   "example_en": "Tom felt depressed for months after the divorce.",
+   "example_uk": "Після розлучення Том місяцями почувався пригніченим."
+  },
+  {
+   "word": "duration",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dʊˈreɪʃən/",
+   "translation": "тривалість",
+   "translation_alt": "",
+   "example_en": "The price depends on the duration of your stay.",
+   "example_uk": "Ціна залежить від тривалості вашого перебування."
+  },
+  {
+   "word": "fifteen",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˌfɪfˈtiːn/",
+   "translation": "п’ятнадцять",
+   "translation_alt": "",
+   "example_en": "The doctor saw fifteen patients before lunch.",
+   "example_uk": "До обіду лікар прийняв п’ятнадцять пацієнтів."
+  },
+  {
+   "word": "grandmother",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡrændˌmʌðɚ/",
+   "translation": "бабуся",
+   "translation_alt": "",
+   "example_en": "My grandmother tells the best bedtime stories.",
+   "example_uk": "Моя бабуся розповідає найкращі казки на ніч."
+  },
+  {
+   "word": "harsh",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhɑːrʃ/",
+   "translation": "суворий",
+   "translation_alt": "різкий; жорсткий",
+   "example_en": "Few plants survive the harsh winters of the north.",
+   "example_uk": "Мало які рослини переживають суворі північні зими."
+  },
+  {
+   "word": "hurry",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈhɝːi/",
+   "translation": "поспішати",
+   "translation_alt": "підганяти; поспіх",
+   "example_en": "Why are you hurrying? The meeting starts at ten.",
+   "example_uk": "Чому ти поспішаєш? Нарада починається о десятій."
+  },
+  {
+   "word": "intensity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈtensəti/",
+   "translation": "інтенсивність",
+   "translation_alt": "сила; напруженість",
+   "example_en": "Increase the intensity of your workouts slowly.",
+   "example_uk": "Збільшуйте інтенсивність тренувань поступово."
+  },
+  {
+   "word": "inventory",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɪnvənˌtɔːri/",
+   "translation": "товарні запаси",
+   "translation_alt": "інвентаризація; опис майна",
+   "example_en": "The store sold its entire inventory before closing for good.",
+   "example_uk": "Перед остаточним закриттям магазин розпродав усі товарні запаси."
+  },
+  {
+   "word": "judicial",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dʒuˈdɪʃəl/",
+   "translation": "судовий",
+   "translation_alt": "суддівський",
+   "example_en": "Voters are demanding reform of the judicial system.",
+   "example_uk": "Виборці вимагають реформи судової системи."
+  },
+  {
+   "word": "meaningful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmiːnɪŋfəl/",
+   "translation": "змістовний",
+   "translation_alt": "значущий; багатозначний",
+   "example_en": "They rarely talk, but their conversations are always meaningful.",
+   "example_uk": "Вони рідко спілкуються, але їхні розмови завжди змістовні."
+  }
+ ]
+}

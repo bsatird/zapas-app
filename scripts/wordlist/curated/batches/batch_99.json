@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "shove",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈʃʌv/",
+   "translation": "штовхати",
+   "translation_alt": "запихати; поштовх",
+   "example_en": "He shoved me against the wall and ran off.",
+   "example_uk": "Він штовхнув мене до стіни й утік."
+  },
+  {
+   "word": "flourish",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈflɝːɪʃ/",
+   "translation": "процвітати",
+   "translation_alt": "буйно рости; розмахувати; розчерк",
+   "example_en": "Small businesses flourished here after the war.",
+   "example_uk": "Після війни тут процвітав малий бізнес."
+  },
+  {
+   "word": "abusive",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈbjuːsɪv/",
+   "translation": "жорстокий",
+   "translation_alt": "образливий; лайливий",
+   "example_en": "It took her years to leave her abusive husband.",
+   "example_uk": "Їй знадобилися роки, щоб піти від жорстокого чоловіка."
+  },
+  {
+   "word": "alley",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæli/",
+   "translation": "провулок",
+   "translation_alt": "доріжка для боулінгу",
+   "example_en": "Our kitchen window looks out onto a narrow alley.",
+   "example_uk": "Вікно нашої кухні виходить у вузький провулок."
+  },
+  {
+   "word": "cunt",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkʌnt/",
+   "translation": "пизда (вульг.)",
+   "translation_alt": "мразота (груб.)",
+   "example_en": "Many people find the word “cunt” extremely offensive.",
+   "example_uk": "Багато хто вважає слово «пизда» вкрай образливим."
+  },
+  {
+   "word": "extensively",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ɪkˈstensɪvli/",
+   "translation": "широко",
+   "translation_alt": "докладно",
+   "example_en": "The war was covered extensively by foreign journalists.",
+   "example_uk": "Іноземні журналісти широко висвітлювали війну."
+  },
+  {
+   "word": "forehead",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfɔːrhed/",
+   "translation": "лоб",
+   "translation_alt": "",
+   "example_en": "Mom kissed the baby on the forehead.",
+   "example_uk": "Мама поцілувала малюка в лоб."
+  },
+  {
+   "word": "forgiveness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/fɚˈɡɪvnəs/",
+   "translation": "прощення",
+   "translation_alt": "списання боргу",
+   "example_en": "He asked his brother for forgiveness before he died.",
+   "example_uk": "Перед смертю він попросив у брата прощення."
+  },
+  {
+   "word": "incline",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈklaɪn/",
+   "translation": "схилятися",
+   "translation_alt": "нахиляти; спонукати",
+   "example_en": "I incline to the view that he is innocent.",
+   "example_uk": "Я схиляюся до думки, що він невинний."
+  },
+  {
+   "word": "informal",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪnˈfɔːrməl/",
+   "translation": "неофіційний",
+   "translation_alt": "невимушений; розмовний",
+   "example_en": "The two presidents had an informal meeting over lunch.",
+   "example_uk": "Двоє президентів провели неофіційну зустріч за обідом."
+  },
+  {
+   "word": "marsh",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɑːrʃ/",
+   "translation": "болото",
+   "translation_alt": "",
+   "example_en": "Thousands of birds nest in the marsh each spring.",
+   "example_uk": "Щовесни на болоті гніздяться тисячі птахів."
+  },
+  {
+   "word": "maturity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/məˈtʃʊrəti/",
+   "translation": "зрілість",
+   "translation_alt": "строк погашення",
+   "example_en": "For a boy of twelve, he shows surprising maturity.",
+   "example_uk": "Як на дванадцятирічного хлопця, він виявляє дивовижну зрілість."
+  },
+  {
+   "word": "messy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmesi/",
+   "translation": "неприбраний",
+   "translation_alt": "неохайний; заплутаний",
+   "example_en": "Sorry the kitchen is so messy, I've been baking.",
+   "example_uk": "Вибач, що кухня така неприбрана, я пекла."
+  },
+  {
+   "word": "pharmacy",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfɑːrməsi/",
+   "translation": "аптека",
+   "translation_alt": "фармація",
+   "example_en": "You can buy this medicine at any pharmacy.",
+   "example_uk": "Ці ліки можна купити в будь-якій аптеці."
+  },
+  {
+   "word": "promotional",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/prəˈmoʊʃənəl/",
+   "translation": "рекламний",
+   "translation_alt": "акційний",
+   "example_en": "The band filmed a promotional video for their new album.",
+   "example_uk": "Гурт зняв рекламний ролик до свого нового альбому."
+  },
+  {
+   "word": "prospective",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/prəˈspektɪv/",
+   "translation": "потенційний",
+   "translation_alt": "майбутній",
+   "example_en": "We showed the house to three prospective buyers.",
+   "example_uk": "Ми показали будинок трьом потенційним покупцям."
+  },
+  {
+   "word": "rubbish",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈrʌbɪʃ/",
+   "translation": "сміття (брит.)",
+   "translation_alt": "нісенітниця (розм.)",
+   "example_en": "Volunteers collected bags of rubbish from the beach.",
+   "example_uk": "Волонтери зібрали на пляжі кілька мішків сміття."
+  },
+  {
+   "word": "seventeen",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˌsevənˈtiːn/",
+   "translation": "сімнадцять",
+   "translation_alt": "",
+   "example_en": "Our team has won seventeen games in a row.",
+   "example_uk": "Наша команда виграла сімнадцять матчів поспіль."
+  },
+  {
+   "word": "sodium",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsoʊdiəm/",
+   "translation": "натрій",
+   "translation_alt": "",
+   "example_en": "Canned soups often contain too much sodium.",
+   "example_uk": "Консервовані супи часто містять забагато натрію."
+  },
+  {
+   "word": "surplus",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsɝːpləs/",
+   "translation": "надлишок",
+   "translation_alt": "профіцит; зайвий",
+   "example_en": "Farmers sell their grain surplus abroad.",
+   "example_uk": "Фермери продають надлишок зерна за кордон."
+  },
+  {
+   "word": "unacceptable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌnəkˈseptəbəl/",
+   "translation": "неприйнятний",
+   "translation_alt": "",
+   "example_en": "Such rude behavior is unacceptable in our school.",
+   "example_uk": "Така груба поведінка неприйнятна в нашій школі."
+  },
+  {
+   "word": "unaware",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌnəˈwer/",
+   "translation": "необізнаний",
+   "translation_alt": "який не підозрює",
+   "example_en": "Many tenants are unaware of their rights.",
+   "example_uk": "Багато орендарів необізнані зі своїми правами."
+  },
+  {
+   "word": "uncommon",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈkɑːmən/",
+   "translation": "рідкісний",
+   "translation_alt": "незвичайний",
+   "example_en": "Wolves are uncommon in this part of the country.",
+   "example_uk": "Вовки рідкісні в цій частині країни."
+  },
+  {
+   "word": "underway",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˌʌndɚˈweɪ/",
+   "translation": "у процесі",
+   "translation_alt": "у дорозі",
+   "example_en": "Bridge repairs are still underway, so take another road.",
+   "example_uk": "Ремонт мосту ще в процесі, тож їдьте іншою дорогою."
+  },
+  {
+   "word": "unify",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈjuːnɪfaɪ/",
+   "translation": "об’єднувати",
+   "translation_alt": "уніфікувати",
+   "example_en": "The new leader promised to unify the divided nation.",
+   "example_uk": "Новий лідер пообіцяв об’єднати розділену націю."
+  }
+ ]
+}

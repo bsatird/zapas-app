@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "collaborate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kəˈlæbəˌreɪt/",
+   "translation": "співпрацювати",
+   "translation_alt": "",
+   "example_en": "Two universities collaborated on the new vaccine.",
+   "example_uk": "Два університети співпрацювали над новою вакциною."
+  },
+  {
+   "word": "concession",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈseʃən/",
+   "translation": "поступка",
+   "translation_alt": "пільга; концесія",
+   "example_en": "The company made several concessions to end the strike.",
+   "example_uk": "Компанія пішла на кілька поступок, щоб припинити страйк."
+  },
+  {
+   "word": "vest",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈvest/",
+   "translation": "жилет",
+   "translation_alt": "",
+   "example_en": "He wore a gray vest under his jacket.",
+   "example_uk": "Під піджаком у нього був сірий жилет."
+  },
+  {
+   "word": "stitch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstɪtʃ/",
+   "translation": "шов",
+   "translation_alt": "стібок; петля; зшивати",
+   "example_en": "The cut on my knee needed five stitches.",
+   "example_uk": "На поріз на коліні довелося накласти п’ять швів."
+  },
+  {
+   "word": "accountability",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˌkaʊntəˈbɪləti/",
+   "translation": "підзвітність",
+   "translation_alt": "відповідальність",
+   "example_en": "Voters are demanding more accountability from the government.",
+   "example_uk": "Виборці вимагають від уряду більшої підзвітності."
+  },
+  {
+   "word": "aerial",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈeriəl/",
+   "translation": "повітряний",
+   "translation_alt": "антена (брит.)",
+   "example_en": "The city suffered heavy aerial attacks during the war.",
+   "example_uk": "Під час війни місто зазнало потужних повітряних атак."
+  },
+  {
+   "word": "albeit",
+   "pos": "conjunction",
+   "level": "C1",
+   "ipa": "/ɔːlˈbiːɪt/",
+   "translation": "хоч і",
+   "translation_alt": "",
+   "example_en": "The team is making progress, albeit slowly.",
+   "example_uk": "Команда просувається вперед, хоч і повільно."
+  },
+  {
+   "word": "amaze",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈmeɪz/",
+   "translation": "вражати",
+   "translation_alt": "дивувати",
+   "example_en": "Her memory for faces still amazes me.",
+   "example_uk": "Її пам’ять на обличчя досі мене вражає."
+  },
+  {
+   "word": "ammunition",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌæmjəˈnɪʃən/",
+   "translation": "боєприпаси",
+   "translation_alt": "",
+   "example_en": "The hunters bought ammunition before the season opened.",
+   "example_uk": "Перед відкриттям сезону мисливці купили боєприпаси."
+  },
+  {
+   "word": "batch",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbætʃ/",
+   "translation": "партія",
+   "translation_alt": "порція; група",
+   "example_en": "The factory recalled a whole batch of faulty phones.",
+   "example_uk": "Завод відкликав цілу партію бракованих телефонів."
+  },
+  {
+   "word": "charitable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈtʃerətəbəl/",
+   "translation": "благодійний",
+   "translation_alt": "милосердний; поблажливий",
+   "example_en": "They run a charitable organization that helps homeless families.",
+   "example_uk": "Вони керують благодійною організацією, яка допомагає родинам без житла."
+  },
+  {
+   "word": "continually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/kənˈtɪnjuəli/",
+   "translation": "постійно",
+   "translation_alt": "",
+   "example_en": "My neighbors continually argue about parking.",
+   "example_uk": "Мої сусіди постійно сперечаються через паркування."
+  },
+  {
+   "word": "deployment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈplɔɪmənt/",
+   "translation": "розгортання",
+   "translation_alt": "впровадження",
+   "example_en": "Parliament approved the deployment of troops near the border.",
+   "example_uk": "Парламент схвалив розгортання військ біля кордону."
+  },
+  {
+   "word": "enjoyable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪnˈdʒɔɪəbəl/",
+   "translation": "приємний",
+   "translation_alt": "",
+   "example_en": "Thank you for such an enjoyable evening!",
+   "example_uk": "Дякую за такий приємний вечір!"
+  },
+  {
+   "word": "feminine",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfemənən/",
+   "translation": "жіночний",
+   "translation_alt": "жіночий; жіночого роду",
+   "example_en": "She likes feminine dresses with lace and flowers.",
+   "example_uk": "Їй подобаються жіночні сукні з мереживом і квітами."
+  },
+  {
+   "word": "fury",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfjʊri/",
+   "translation": "лють",
+   "translation_alt": "фурія",
+   "example_en": "She slammed the door in fury.",
+   "example_uk": "Вона в люті грюкнула дверима."
+  },
+  {
+   "word": "glance",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɡlæns/",
+   "translation": "кидати погляд",
+   "translation_alt": "швидкий погляд",
+   "example_en": "The driver glanced in the mirror and changed lanes.",
+   "example_uk": "Водій кинув погляд у дзеркало й перешикувався в іншу смугу."
+  },
+  {
+   "word": "hay",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈheɪ/",
+   "translation": "сіно",
+   "translation_alt": "",
+   "example_en": "Farmers store hay to feed their horses in winter.",
+   "example_uk": "Фермери запасають сіно, щоб годувати коней узимку."
+  },
+  {
+   "word": "hometown",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhoʊmˌtaʊn/",
+   "translation": "рідне місто",
+   "translation_alt": "",
+   "example_en": "After college, I moved back to my hometown.",
+   "example_uk": "Після коледжу я повернувся в рідне місто."
+  },
+  {
+   "word": "liberation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌlɪbəˈreɪʃən/",
+   "translation": "визволення",
+   "translation_alt": "емансипація",
+   "example_en": "People danced in the streets after the city’s liberation.",
+   "example_uk": "Після визволення міста люди танцювали на вулицях."
+  },
+  {
+   "word": "lone",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈloʊn/",
+   "translation": "самотній",
+   "translation_alt": "єдиний",
+   "example_en": "A lone tree stood in the middle of the field.",
+   "example_uk": "Посеред поля стояло самотнє дерево."
+  },
+  {
+   "word": "massacre",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmæsəkɚ/",
+   "translation": "різанина",
+   "translation_alt": "розгром; масово вбивати",
+   "example_en": "Only three villagers survived the massacre.",
+   "example_uk": "Лише троє жителів села пережили різанину."
+  },
+  {
+   "word": "optional",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɑːpʃənəl/",
+   "translation": "необов’язковий",
+   "translation_alt": "",
+   "example_en": "Breakfast is optional and costs ten dollars extra.",
+   "example_uk": "Сніданок необов’язковий і коштує на десять доларів більше."
+  },
+  {
+   "word": "paste",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpeɪst/",
+   "translation": "вставляти",
+   "translation_alt": "приклеювати; паста; клейстер",
+   "example_en": "Copy the link and paste it into your email.",
+   "example_uk": "Скопіюйте посилання і вставте його в лист."
+  },
+  {
+   "word": "prosperity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/prɑːˈsperəti/",
+   "translation": "процвітання",
+   "translation_alt": "добробут",
+   "example_en": "Peace brought decades of prosperity to the region.",
+   "example_uk": "Мир приніс регіону десятиліття процвітання."
+  }
+ ]
+}

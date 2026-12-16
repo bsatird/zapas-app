@@ -28,7 +28,8 @@ export type Word = {
   level: Level;
   translation: string;
   translationAlt: string | null;
-  register: Register;
+  register: Register; // the style of `translation`
+  altRegister: Register; // the strongest style mark among `translationAlt` (stage 10b)
   exampleEn: string;
   exampleUk: string;
   freqRank: number;

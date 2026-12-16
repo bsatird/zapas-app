@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "proper",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈprɑːpɚ/",
+   "translation": "належний",
+   "translation_alt": "правильний; справжній; пристойний",
+   "example_en": "You need proper shoes for this hike.",
+   "example_uk": "Для цього походу потрібне належне взуття."
+  },
+  {
+   "word": "toward",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/ˈtɔːrd/",
+   "translation": "до",
+   "translation_alt": "у напрямку; щодо; близько",
+   "example_en": "The dog ran toward the door.",
+   "example_uk": "Пес побіг до дверей."
+  },
+  {
+   "word": "upper",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈʌpɚ/",
+   "translation": "верхній",
+   "translation_alt": "вищий",
+   "example_en": "She lives on the upper floor.",
+   "example_uk": "Вона живе на верхньому поверсі."
+  },
+  {
+   "word": "useful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈjuːsfəl/",
+   "translation": "корисний",
+   "translation_alt": "придатний",
+   "example_en": "This app is very useful for travelers.",
+   "example_uk": "Цей застосунок дуже корисний для мандрівників."
+  },
+  {
+   "word": "willing",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈwɪlɪŋ/",
+   "translation": "готовий",
+   "translation_alt": "охочий; згодний",
+   "example_en": "Are you willing to help us tomorrow?",
+   "example_uk": "Ти готовий допомогти нам завтра?"
+  },
+  {
+   "word": "proof",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpruːf/",
+   "translation": "доказ",
+   "translation_alt": "підтвердження; коректура",
+   "example_en": "Do you have any proof of this?",
+   "example_uk": "Чи маєш ти хоч якийсь доказ цього?"
+  },
+  {
+   "word": "flag",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈflæɡ/",
+   "translation": "прапор",
+   "translation_alt": "прапорець; позначати",
+   "example_en": "The flag on the school is blue and yellow.",
+   "example_uk": "Прапор на школі синьо-жовтий."
+  },
+  {
+   "word": "chemical",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkemɪkəl/",
+   "translation": "хімічний",
+   "translation_alt": "хімікат; хімічна речовина",
+   "example_en": "The factory produces chemical fertilizers.",
+   "example_uk": "Завод виробляє хімічні добрива."
+  },
+  {
+   "word": "advance",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ədˈvæns/",
+   "translation": "просуватися",
+   "translation_alt": "розвивати; аванс; прогрес",
+   "example_en": "The troops advanced through the forest at night.",
+   "example_uk": "Уночі війська просувалися лісом."
+  },
+  {
+   "word": "mode",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmoʊd/",
+   "translation": "режим",
+   "translation_alt": "спосіб; форма",
+   "example_en": "Switch your phone to silent mode, please.",
+   "example_uk": "Будь ласка, переведи телефон у беззвучний режим."
+  },
+  {
+   "word": "crack",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkræk/",
+   "translation": "тріщина",
+   "translation_alt": "тріск; тріскатися; розколювати",
+   "example_en": "There is a crack in the window.",
+   "example_uk": "На вікні є тріщина."
+  },
+  {
+   "word": "wheel",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwiːl/",
+   "translation": "колесо",
+   "translation_alt": "кермо",
+   "example_en": "My bike needs a new front wheel.",
+   "example_uk": "Моєму велосипеду потрібне нове переднє колесо."
+  },
+  {
+   "word": "ending",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈendɪŋ/",
+   "translation": "кінцівка",
+   "translation_alt": "закінчення; фінал",
+   "example_en": "I didn't like the ending of the movie.",
+   "example_uk": "Мені не сподобалася кінцівка фільму."
+  },
+  {
+   "word": "soft",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsɔːft/",
+   "translation": "м’який",
+   "translation_alt": "тихий; ніжний",
+   "example_en": "This pillow is very soft and warm.",
+   "example_uk": "Ця подушка дуже м’яка й тепла."
+  },
+  {
+   "word": "advanced",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ədˈvænst/",
+   "translation": "просунутий",
+   "translation_alt": "передовий; сучасний; поглиблений",
+   "example_en": "She takes an advanced English class.",
+   "example_uk": "Вона відвідує просунутий курс англійської."
+  },
+  {
+   "word": "anywhere",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈeniˌwer/",
+   "translation": "будь-де",
+   "translation_alt": "де-небудь; куди-небудь; ніде",
+   "example_en": "You can sit anywhere you like.",
+   "example_uk": "Можеш сідати будь-де."
+  },
+  {
+   "word": "steel",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstiːl/",
+   "translation": "сталь",
+   "translation_alt": "сталевий",
+   "example_en": "The bridge is made of steel.",
+   "example_uk": "Міст зроблений зі сталі."
+  },
+  {
+   "word": "terrible",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈterəbəl/",
+   "translation": "жахливий",
+   "translation_alt": "страшний",
+   "example_en": "The food at that hotel was terrible.",
+   "example_uk": "Їжа в тому готелі була жахлива."
+  },
+  {
+   "word": "tired",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈtaɪɚd/",
+   "translation": "втомлений",
+   "translation_alt": "",
+   "example_en": "I am too tired to cook tonight.",
+   "example_uk": "Я надто втомлений, щоб готувати сьогодні ввечері."
+  },
+  {
+   "word": "prize",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpraɪz/",
+   "translation": "приз",
+   "translation_alt": "нагорода; премія",
+   "example_en": "She won first prize in the competition.",
+   "example_uk": "Вона виграла перший приз на конкурсі."
+  },
+  {
+   "word": "organize",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈɔːrɡənaɪz/",
+   "translation": "організовувати",
+   "translation_alt": "упорядковувати",
+   "example_en": "We are organizing a party for Mom.",
+   "example_uk": "Ми організовуємо вечірку для мами."
+  },
+  {
+   "word": "label",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈleɪbəl/",
+   "translation": "етикетка",
+   "translation_alt": "ярлик; лейбл; позначати",
+   "example_en": "Always read the label before you buy food.",
+   "example_uk": "Завжди читай етикетку, перш ніж купувати їжу."
+  },
+  {
+   "word": "cap",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkæp/",
+   "translation": "кепка",
+   "translation_alt": "кришка; ковпачок; обмеження",
+   "example_en": "He always wears a red cap.",
+   "example_uk": "Він завжди носить червону кепку."
+  },
+  {
+   "word": "root",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈruːt/",
+   "translation": "корінь",
+   "translation_alt": "джерело; уболівати",
+   "example_en": "Pull the weed out by its root.",
+   "example_uk": "Вирви бур’ян із коренем."
+  },
+  {
+   "word": "circle",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsɝːkəl/",
+   "translation": "коло",
+   "translation_alt": "гурток; оточувати; обводити",
+   "example_en": "Draw a circle around the right answer.",
+   "example_uk": "Намалюй коло навколо правильної відповіді."
+  },
+  {
+   "word": "mount",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmaʊnt/",
+   "translation": "закріплювати",
+   "translation_alt": "наростати; сідати верхи",
+   "example_en": "We mounted the TV on the wall.",
+   "example_uk": "Ми закріпили телевізор на стіні."
+  },
+  {
+   "word": "possibility",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌpɑːsəˈbɪləti/",
+   "translation": "можливість",
+   "translation_alt": "імовірність",
+   "example_en": "Is there any possibility of changing the date?",
+   "example_uk": "Чи є можливість змінити дату?"
+  },
+  {
+   "word": "identity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/aɪˈdentəti/",
+   "translation": "особа",
+   "translation_alt": "ідентичність; тотожність; самобутність",
+   "example_en": "The police confirmed the identity of the victim.",
+   "example_uk": "Поліція встановила особу жертви."
+  },
+  {
+   "word": "rush",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈrʌʃ/",
+   "translation": "поспішати",
+   "translation_alt": "мчати; поспіх; квапити",
+   "example_en": "Don't rush, we have plenty of time.",
+   "example_uk": "Не поспішай, у нас багато часу."
+  },
+  {
+   "word": "expose",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪkˈspoʊz/",
+   "translation": "викривати",
+   "translation_alt": "піддавати; оголювати; виставляти",
+   "example_en": "The journalist exposed the corruption in the city.",
+   "example_uk": "Журналіст викрив корупцію в місті."
+  },
+  {
+   "word": "sugar",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈʃʊɡɚ/",
+   "translation": "цукор",
+   "translation_alt": "",
+   "example_en": "Do you take sugar in your coffee?",
+   "example_uk": "Ти п’єш каву з цукром?"
+  },
+  {
+   "word": "bone",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈboʊn/",
+   "translation": "кістка",
+   "translation_alt": "",
+   "example_en": "The dog is chewing on a bone.",
+   "example_uk": "Пес гризе кістку."
+  },
+  {
+   "word": "instance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɪnstəns/",
+   "translation": "випадок",
+   "translation_alt": "приклад; екземпляр",
+   "example_en": "In this instance, the rules don't apply.",
+   "example_uk": "У цьому випадку правила не діють."
+  },
+  {
+   "word": "squad",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskwɑːd/",
+   "translation": "загін",
+   "translation_alt": "команда; відділення; бригада",
+   "example_en": "A police squad arrived within minutes.",
+   "example_uk": "Поліцейський загін прибув за кілька хвилин."
+  },
+  {
+   "word": "equal",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈiːkwəl/",
+   "translation": "рівний",
+   "translation_alt": "однаковий; дорівнювати",
+   "example_en": "All people are equal before the law.",
+   "example_uk": "Усі люди рівні перед законом."
+  },
+  {
+   "word": "afraid",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/əˈfreɪd/",
+   "translation": "наляканий",
+   "translation_alt": "стривожений",
+   "example_en": "She looked afraid when the lights went out.",
+   "example_uk": "Коли згасло світло, вона виглядала наляканою."
+  },
+  {
+   "word": "dick",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdɪk/",
+   "translation": "член (вульг.)",
+   "translation_alt": "придурок (груб.)",
+   "example_en": "He told a stupid joke about his dick.",
+   "example_uk": "Він розповів дурний жарт про свій член."
+  },
+  {
+   "word": "environmental",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˌvaɪrənˈmentəl/",
+   "translation": "екологічний",
+   "translation_alt": "пов’язаний із довкіллям",
+   "example_en": "Plastic waste is a serious environmental problem.",
+   "example_uk": "Пластикові відходи — серйозна екологічна проблема."
+  },
+  {
+   "word": "intelligence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈtelɪdʒəns/",
+   "translation": "інтелект",
+   "translation_alt": "розум; розвідка; розвідувальні дані",
+   "example_en": "Dolphins are animals of high intelligence.",
+   "example_uk": "Дельфіни — тварини з високим інтелектом."
+  },
+  {
+   "word": "solve",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈsɑːlv/",
+   "translation": "розв’язувати",
+   "translation_alt": "вирішувати; розкривати",
+   "example_en": "Can you solve this math problem?",
+   "example_uk": "Ти можеш розв’язати цю задачу з математики?"
+  },
+  {
+   "word": "tooth",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtuːθ/",
+   "translation": "зуб",
+   "translation_alt": "зубець",
+   "example_en": "My tooth hurts when I eat ice cream.",
+   "example_uk": "У мене болить зуб, коли я їм морозиво."
+  },
+  {
+   "word": "wound",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwuːnd/",
+   "translation": "рана",
+   "translation_alt": "поранення; ранити",
+   "example_en": "The doctor cleaned the wound on his leg.",
+   "example_uk": "Лікар промив рану на його нозі."
+  },
+  {
+   "word": "ear",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɪr/",
+   "translation": "вухо",
+   "translation_alt": "слух; колос",
+   "example_en": "She whispered something in my ear.",
+   "example_uk": "Вона щось прошепотіла мені на вухо."
+  },
+  {
+   "word": "frame",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfreɪm/",
+   "translation": "рамка",
+   "translation_alt": "каркас; оправа; кадр",
+   "example_en": "I bought a nice frame for this photo.",
+   "example_uk": "Я купив гарну рамку для цього фото."
+  },
+  {
+   "word": "fake",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfeɪk/",
+   "translation": "фальшивий",
+   "translation_alt": "підробка; підробляти; удавати",
+   "example_en": "The police found fake money in his car.",
+   "example_uk": "Поліція знайшла в його машині фальшиві гроші."
+  },
+  {
+   "word": "plot",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈplɑːt/",
+   "translation": "сюжет",
+   "translation_alt": "змова; ділянка; планувати",
+   "example_en": "The plot of this book is very simple.",
+   "example_uk": "Сюжет цієї книжки дуже простий."
+  },
+  {
+   "word": "bright",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈbraɪt/",
+   "translation": "яскравий",
+   "translation_alt": "світлий; розумний; кмітливий",
+   "example_en": "The sun is very bright today.",
+   "example_uk": "Сьогодні сонце дуже яскраве."
+  },
+  {
+   "word": "gate",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡeɪt/",
+   "translation": "ворота",
+   "translation_alt": "хвіртка; вихід",
+   "example_en": "Please close the gate behind you.",
+   "example_uk": "Будь ласка, зачини за собою ворота."
+  },
+  {
+   "word": "improvement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪmˈpruːvmənt/",
+   "translation": "покращення",
+   "translation_alt": "удосконалення",
+   "example_en": "There has been a big improvement in your writing.",
+   "example_uk": "У твоєму письмі видно велике покращення."
+  },
+  {
+   "word": "topic",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtɑːpɪk/",
+   "translation": "тема",
+   "translation_alt": "предмет обговорення",
+   "example_en": "Choose a topic for your essay.",
+   "example_uk": "Обери тему для свого есе."
+  }
+ ]
+}

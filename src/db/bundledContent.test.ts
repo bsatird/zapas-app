@@ -16,6 +16,7 @@ test('the bundled database matches its manifest', async () => {
   expect(await content.list()).toHaveLength(manifest.word_count);
 });
 
+// ids.csv keys an entry by its word, and a homograph's second entry by `word#pos` (stage 10b).
 test('every bundled word has the id recorded in ids.csv', async () => {
   const csv = readFileSync(join(root, 'scripts/wordlist/curated/ids.csv'), 'utf-8');
   const ids = new Map(
@@ -25,7 +26,8 @@ test('every bundled word has the id recorded in ids.csv', async () => {
     }),
   );
   const words = await createContentRepo(open()).list();
-  expect(words.filter((w) => ids.get(w.word.toLowerCase()) !== w.id)).toEqual([]);
+  const idOf = (word: string, pos: string) => ids.get(`${word}#${pos}`) ?? ids.get(word);
+  expect(words.filter((w) => idOf(w.word.toLowerCase(), w.pos) !== w.id)).toEqual([]);
 });
 
 test('the style mark of a translation is a separate field, not part of the text', async () => {

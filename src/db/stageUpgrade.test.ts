@@ -1,5 +1,5 @@
-// Updates on a phone with progress: words.db at stage 10a (the 300-word pilot → 1000 words) and
-// stage 11a (the `register` column); user.db at stage 11c (schema 2, achievements). The device copy of words.db is a real file here, replaced
+// Updates on a phone with progress: words.db at stage 10a (the 300-word pilot → 1000 words),
+// stage 11a (the `register` column) and stage 10b (`alt_register`, homograph twins); user.db at stage 11c (schema 2, achievements). The device copy of words.db is a real file here, replaced
 // the way installContent does it.
 import { copyFileSync, existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -103,7 +103,7 @@ async function stage10aDatabase(words: Word[]): Promise<string> {
   const path = join(dir, 'stage10a.db');
   const db = openNodeDatabase(path);
   const old = words.map((w) => ({ ...w, translation: w.translation + MARKS[w.register] }));
-  await seedContent(db, old, STAGE_10A, { legacy: true });
+  await seedContent(db, old, STAGE_10A, { schema: 'stage10a' });
   await db.close();
   return path;
 }
@@ -139,6 +139,34 @@ test('stage 11a: the copy without `register` is replaced and progress stays on i
   const knownNow = await after.vocabulary.list({ status: 'known' });
   expect(knownNow.map((v) => [v.word.id, v.progress])).toEqual([[5, known]]);
   expect((await after.content.list()).map((w) => [w.id, w.word])).toEqual(words.map((w) => [w.id, w.word]));
+  await after.close();
+});
+
+// What stage 11a shipped (and the public release): `register`, but no `alt_register`.
+const STAGE_11A = '0.3.0-stage11a+35103ab0';
+
+test('stage 10b: the copy without `alt_register` is replaced and progress stays on its words', async () => {
+  const bundledDb = openNodeDatabase(bundled);
+  const words = await createContentRepo(bundledDb).list();
+  await bundledDb.close();
+  const path = join(dir, 'stage11a.db');
+  const old = openNodeDatabase(path);
+  await seedContent(old, words, STAGE_11A, { schema: 'stage11a' });
+  await old.close();
+
+  const record = words.find((w) => w.word === 'record')!;
+  const learning = progress(record.id, { correctCount: 4 });
+  const before = await launch(path, STAGE_11A);
+  await before.progress.save(learning);
+  await expect(before.content.list()).rejects.toThrow(/alt_register/);
+  await before.close();
+
+  const after = await launch(bundled, manifest.content_version);
+  const now = await after.vocabulary.list({ status: 'learning' });
+  expect(now.map((v) => [v.word.id, v.word.word, v.word.pos, v.progress])).toEqual([
+    [record.id, 'record', record.pos, learning],
+  ]);
+  expect((await after.content.list()).every((w) => w.altRegister !== undefined)).toBe(true);
   await after.close();
 });
 
@@ -203,5 +231,47 @@ test('stage 11c: progress made before achievements keeps its data and earns them
   await after.userData.wipe();
   await after.userData.replace(data);
   expect(await after.userData.read()).toEqual(data);
+  await after.close();
+});
+
+// Stage 10b, the whole step: the public release (1000 words, ids 1..1000) → the 5104 entries.
+// release_ids.snapshot.csv is that release's id → word/pos list (taken from its words.db).
+test('stage 10b: a device with the 1000-word release moves to 5104 entries; every old id keeps its word', async () => {
+  const snapshot = readFileSync(join(root, 'scripts/wordlist/curated/release_ids.snapshot.csv'), 'utf-8')
+    .trim()
+    .split(/\r?\n/)
+    .slice(1)
+    .map((line) => {
+      const [id, word, pos] = line.split(',');
+      return { id: Number(id), word, pos };
+    });
+  expect(snapshot).toHaveLength(1000);
+
+  const bundledDb = openNodeDatabase(bundled);
+  const words = await createContentRepo(bundledDb).list();
+  await bundledDb.close();
+  const byId = new Map(words.map((w) => [w.id, w]));
+  const releaseWords = snapshot.map((s) => ({ ...byId.get(s.id)!, word: s.word, pos: s.pos as Word['pos'] }));
+  const path = join(dir, 'release.db');
+  const old = openNodeDatabase(path);
+  await seedContent(old, releaseWords, STAGE_11A, { schema: 'stage11a' });
+  await old.close();
+
+  const learning = progress(1, { correctCount: 3 });
+  const known = progress(500, { status: 'known', knownAt: '2026-12-14T12:00:00.000Z' });
+  const last = progress(1000, { status: 'known', knownAt: '2026-12-14T12:00:00.000Z' });
+  const before = await launch(path, STAGE_11A);
+  for (const row of [learning, known, last]) await before.progress.save(row);
+  await before.close();
+
+  const after = await launch(bundled, manifest.content_version);
+  expect(manifest.word_count).toBe(5104);
+  expect(await after.vocabulary.counts()).toEqual({ new: 5104 - 3, learning: 1, known: 2 });
+  const now = new Map((await after.content.list()).map((w) => [w.id, w]));
+  for (const s of snapshot) expect([s.id, now.get(s.id)?.word, now.get(s.id)?.pos]).toEqual([s.id, s.word, s.pos]);
+  const rows = await after.vocabulary.list();
+  expect(rows.filter((v) => v.progress).map((v) => [v.word.id, v.progress])).toEqual(
+    expect.arrayContaining([[1, learning], [500, known], [1000, last]]),
+  );
   await after.close();
 });

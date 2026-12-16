@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "behold",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/bɪˈhoʊld/",
+   "translation": "споглядати",
+   "translation_alt": "узріти; бачити",
+   "example_en": "From the hill, they beheld a beautiful green valley.",
+   "example_uk": "З пагорба вони споглядали прекрасну зелену долину."
+  },
+  {
+   "word": "bypass",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbaɪˌpæs/",
+   "translation": "обминати",
+   "translation_alt": "об’їзна дорога; шунтування",
+   "example_en": "The new road bypasses the town center.",
+   "example_uk": "Нова дорога обминає центр міста."
+  },
+  {
+   "word": "cancellation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkænsəˈleɪʃən/",
+   "translation": "скасування",
+   "translation_alt": "анулювання",
+   "example_en": "We got an email about the flight cancellation.",
+   "example_uk": "Ми отримали лист про скасування рейсу."
+  },
+  {
+   "word": "cane",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkeɪn/",
+   "translation": "ціпок",
+   "translation_alt": "очерет; лозина",
+   "example_en": "My grandfather walks with a cane.",
+   "example_uk": "Мій дідусь ходить із ціпком."
+  },
+  {
+   "word": "cedar",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsiːdɚ/",
+   "translation": "кедр",
+   "translation_alt": "",
+   "example_en": "Tall cedars grow on the slopes of the mountain.",
+   "example_uk": "На схилах гори ростуть високі кедри."
+  },
+  {
+   "word": "cruelty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkruːəlti/",
+   "translation": "жорстокість",
+   "translation_alt": "",
+   "example_en": "Cruelty to animals is a crime in many countries.",
+   "example_uk": "У багатьох країнах жорстокість до тварин — злочин."
+  },
+  {
+   "word": "designation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌdezɪɡˈneɪʃən/",
+   "translation": "позначення",
+   "translation_alt": "призначення; статус; найменування",
+   "example_en": "Each room has a letter designation on the door.",
+   "example_uk": "Кожна кімната має на дверях буквене позначення."
+  },
+  {
+   "word": "dice",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdaɪs/",
+   "translation": "гральний кубик",
+   "translation_alt": "нарізати кубиками",
+   "example_en": "Roll the dice to start the game.",
+   "example_uk": "Кинь гральні кубики, щоб почати гру."
+  },
+  {
+   "word": "duchess",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʌtʃəs/",
+   "translation": "герцогиня",
+   "translation_alt": "",
+   "example_en": "The duchess opened the new hospital wing.",
+   "example_uk": "Герцогиня відкрила нове крило лікарні."
+  },
+  {
+   "word": "extinction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈstɪŋkʃən/",
+   "translation": "вимирання",
+   "translation_alt": "зникнення; згасання",
+   "example_en": "Many species face extinction because of climate change.",
+   "example_uk": "Через зміну клімату багатьом видам загрожує вимирання."
+  },
+  {
+   "word": "foil",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɔɪl/",
+   "translation": "фольга",
+   "translation_alt": "зривати; рапіра",
+   "example_en": "Wrap the fish in foil and bake it.",
+   "example_uk": "Загорни рибу у фольгу й запечи її."
+  },
+  {
+   "word": "heavenly",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhevənli/",
+   "translation": "небесний",
+   "translation_alt": "божественний; чудовий",
+   "example_en": "The church painting shows heavenly angels with golden wings.",
+   "example_uk": "На церковному розписі зображено небесних ангелів із золотими крилами."
+  },
+  {
+   "word": "horrific",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/hɔːˈrɪfɪk/",
+   "translation": "жахливий",
+   "translation_alt": "моторошний",
+   "example_en": "The accident on the highway was horrific.",
+   "example_uk": "Аварія на шосе була жахливою."
+  },
+  {
+   "word": "newsletter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnuːzˌletɚ/",
+   "translation": "розсилка",
+   "translation_alt": "інформаційний бюлетень; вісник",
+   "example_en": "I signed up for the school newsletter.",
+   "example_uk": "Я підписався на шкільну розсилку."
+  },
+  {
+   "word": "nineteenth",
+   "pos": "numeral",
+   "level": "A2",
+   "ipa": "/ˌnaɪnˈtiːnθ/",
+   "translation": "дев’ятнадцятий",
+   "translation_alt": "дев’ятнадцята частина",
+   "example_en": "The house was built in the nineteenth century.",
+   "example_uk": "Будинок збудували в дев’ятнадцятому столітті."
+  },
+  {
+   "word": "nitrogen",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnaɪtrədʒən/",
+   "translation": "азот",
+   "translation_alt": "",
+   "example_en": "The air is mostly made of nitrogen.",
+   "example_uk": "Повітря здебільшого складається з азоту."
+  },
+  {
+   "word": "payroll",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpeɪˌroʊl/",
+   "translation": "платіжна відомість",
+   "translation_alt": "фонд заробітної плати; штат працівників",
+   "example_en": "The accountant prepares the payroll every two weeks.",
+   "example_uk": "Бухгалтер складає платіжну відомість раз на два тижні."
+  },
+  {
+   "word": "pinch",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpɪntʃ/",
+   "translation": "щипати",
+   "translation_alt": "щипок; дрібка; тиснути",
+   "example_en": "My little brother kept pinching my arm.",
+   "example_uk": "Мій молодший брат весь час щипав мене за руку."
+  },
+  {
+   "word": "predictable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/prɪˈdɪktəbəl/",
+   "translation": "передбачуваний",
+   "translation_alt": "",
+   "example_en": "The ending of the movie was very predictable.",
+   "example_uk": "Кінцівка фільму була дуже передбачуваною."
+  },
+  {
+   "word": "reckon",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈrekən/",
+   "translation": "гадати (розм.)",
+   "translation_alt": "вважати; підраховувати",
+   "example_en": "I reckon it will rain later today.",
+   "example_uk": "Гадаю, сьогодні пізніше буде дощ."
+  },
+  {
+   "word": "resurrection",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌrezəˈrekʃən/",
+   "translation": "воскресіння",
+   "translation_alt": "відродження",
+   "example_en": "Christians celebrate the resurrection of Jesus at Easter.",
+   "example_uk": "На Великдень християни святкують воскресіння Ісуса."
+  },
+  {
+   "word": "slut",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈslʌt/",
+   "translation": "шльондра (образл.)",
+   "translation_alt": "",
+   "example_en": "Slut is an offensive word; never call anyone that.",
+   "example_uk": "«Шльондра» — образливе слово, ніколи нікого так не називай."
+  },
+  {
+   "word": "spatial",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈspeɪʃəl/",
+   "translation": "просторовий",
+   "translation_alt": "",
+   "example_en": "Pilots need good spatial skills to fly safely.",
+   "example_uk": "Пілотам потрібні добрі просторові навички, щоб безпечно літати."
+  },
+  {
+   "word": "statutory",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈstætʃəˌtɔːri/",
+   "translation": "передбачений законом",
+   "translation_alt": "законодавчий; статутний",
+   "example_en": "Workers have a statutory right to paid vacation.",
+   "example_uk": "Працівники мають передбачене законом право на оплачувану відпустку."
+  },
+  {
+   "word": "stellar",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈstelɚ/",
+   "translation": "зоряний",
+   "translation_alt": "чудовий; видатний",
+   "example_en": "Scientists study stellar explosions with powerful telescopes.",
+   "example_uk": "Науковці вивчають зоряні вибухи за допомогою потужних телескопів."
+  }
+ ]
+}

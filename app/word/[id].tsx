@@ -1,4 +1,5 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useMemo } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '../../src/components/AppText';
@@ -10,6 +11,7 @@ import { SpeakButton } from '../../src/components/words/SpeakButton';
 import { UndoToast } from '../../src/components/words/UndoToast';
 import { useWordsState } from '../../src/components/words/WordsProvider';
 import { uk } from '../../src/i18n/uk';
+import { canSpeakWord } from '../../src/learning/homographs';
 import { rounded, spacing } from '../../src/theme';
 import { themed } from '../../src/theme/useTheme';
 import { actionsFor } from '../../src/words/model';
@@ -21,6 +23,8 @@ export default function WordCard() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const wordId = Number(id);
   const word = useWordsState((s) => s.index.find((entry) => entry.word.id === wordId)?.word);
+  const index = useWordsState((s) => s.index);
+  const all = useMemo(() => index.map((entry) => entry.word), [index]);
   const status = useWordsState((s) => statusOf(s.rows, wordId));
   const sessionOpen = useWordsState((s) => s.sessionOpen);
   const act = useWordsState((s) => s.act);
@@ -39,7 +43,7 @@ export default function WordCard() {
                   {word.ipa}
                 </AppText>
               </View>
-              <SpeakButton text={word.word} label={uk.words.speak(word.word)} />
+              {canSpeakWord(word, all) && <SpeakButton text={word.word} label={uk.words.speak(word.word)} />}
             </View>
 
             <View style={styles.tags}>

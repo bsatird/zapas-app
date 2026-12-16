@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "flour",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈflaʊɚ/",
+   "translation": "борошно",
+   "translation_alt": "",
+   "example_en": "Add two cups of flour and mix well.",
+   "example_uk": "Додайте дві склянки борошна й добре перемішайте."
+  },
+  {
+   "word": "indirect",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪndəˈrekt/",
+   "translation": "непрямий",
+   "translation_alt": "обхідний; ухильний",
+   "example_en": "Climate change has many indirect effects on our health.",
+   "example_uk": "Зміна клімату має багато непрямих наслідків для нашого здоров’я."
+  },
+  {
+   "word": "institutional",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɪnstɪˈtuːʃənəl/",
+   "translation": "інституційний",
+   "translation_alt": "казенний",
+   "example_en": "The country needs deep institutional reforms to fight corruption.",
+   "example_uk": "Щоб боротися з корупцією, країні потрібні глибокі інституційні реформи."
+  },
+  {
+   "word": "interim",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈɪntɚɪm/",
+   "translation": "тимчасовий",
+   "translation_alt": "проміжний",
+   "example_en": "An interim government will run the country until the election.",
+   "example_uk": "До виборів країною керуватиме тимчасовий уряд."
+  },
+  {
+   "word": "jerk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒɝːk/",
+   "translation": "придурок (зневажл.)",
+   "translation_alt": "ривок; смикати",
+   "example_en": "Sorry, I acted like a jerk last night.",
+   "example_uk": "Вибач, учора ввечері я поводився як придурок."
+  },
+  {
+   "word": "kindly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈkaɪndli/",
+   "translation": "люб’язно",
+   "translation_alt": "лагідно; доброзичливий",
+   "example_en": "Our neighbor kindly offered us a ride to the airport.",
+   "example_uk": "Сусід люб’язно запропонував підвезти нас до аеропорту."
+  },
+  {
+   "word": "kindness",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkaɪndnəs/",
+   "translation": "доброта",
+   "translation_alt": "добрий учинок",
+   "example_en": "I will never forget your kindness to my parents.",
+   "example_uk": "Я ніколи не забуду вашої доброти до моїх батьків."
+  },
+  {
+   "word": "magnitude",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmæɡnɪtuːd/",
+   "translation": "масштаб",
+   "translation_alt": "магнітуда; величина",
+   "example_en": "At first, nobody understood the magnitude of the disaster.",
+   "example_uk": "Спершу ніхто не розумів масштабу катастрофи."
+  },
+  {
+   "word": "murderer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmɝːdɚɚ/",
+   "translation": "убивця",
+   "translation_alt": "",
+   "example_en": "The murderer was caught two days later.",
+   "example_uk": "Убивцю спіймали через два дні."
+  },
+  {
+   "word": "nude",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈnuːd/",
+   "translation": "оголений",
+   "translation_alt": "тілесного кольору; оголена натура",
+   "example_en": "The actor refused to appear nude in the film.",
+   "example_uk": "Актор відмовився зніматися у фільмі оголеним."
+  },
+  {
+   "word": "protester",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈproʊtestɚ/",
+   "translation": "протестувальник",
+   "translation_alt": "",
+   "example_en": "Thousands of protesters blocked the streets around the parliament.",
+   "example_uk": "Тисячі протестувальників перекрили вулиці навколо парламенту."
+  },
+  {
+   "word": "publicity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pʌbˈlɪsəti/",
+   "translation": "розголос",
+   "translation_alt": "реклама; публічність",
+   "example_en": "The trial got a lot of publicity last year.",
+   "example_uk": "Торік цей судовий процес набув великого розголосу."
+  },
+  {
+   "word": "recruitment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈkruːtmənt/",
+   "translation": "набір персоналу",
+   "translation_alt": "вербування",
+   "example_en": "The hospital is spending more on recruitment this year.",
+   "example_uk": "Цього року лікарня витрачає більше на набір персоналу."
+  },
+  {
+   "word": "spelling",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈspelɪŋ/",
+   "translation": "правопис",
+   "translation_alt": "написання",
+   "example_en": "Check your spelling before you send the email.",
+   "example_uk": "Перевір правопис, перш ніж надсилати лист."
+  },
+  {
+   "word": "survivor",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/sɚˈvaɪvɚ/",
+   "translation": "той, хто вижив",
+   "translation_alt": "",
+   "example_en": "Rescuers are still looking for survivors of the earthquake.",
+   "example_uk": "Рятувальники досі шукають тих, хто вижив після землетрусу."
+  },
+  {
+   "word": "token",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtoʊkən/",
+   "translation": "жетон",
+   "translation_alt": "знак; символічний; токен",
+   "example_en": "You need a token to start the washing machine.",
+   "example_uk": "Щоб запустити пральну машину, потрібен жетон."
+  },
+  {
+   "word": "gallon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡælən/",
+   "translation": "галон",
+   "translation_alt": "",
+   "example_en": "Our car uses a gallon of gas every thirty miles.",
+   "example_uk": "Наша машина витрачає галон бензину на кожні тридцять миль."
+  },
+  {
+   "word": "owl",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈaʊl/",
+   "translation": "сова",
+   "translation_alt": "",
+   "example_en": "An owl sat on a branch and watched us.",
+   "example_uk": "На гілці сиділа сова й дивилася на нас."
+  },
+  {
+   "word": "unite",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/juˈnaɪt/",
+   "translation": "об’єднувати",
+   "translation_alt": "об’єднуватися",
+   "example_en": "Music can unite people from very different cultures.",
+   "example_uk": "Музика може об’єднувати людей із дуже різних культур."
+  },
+  {
+   "word": "similarity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌsɪməˈlerəti/",
+   "translation": "схожість",
+   "translation_alt": "спільна риса",
+   "example_en": "Did you notice the similarity between these two songs?",
+   "example_uk": "Ти помітив схожість між цими двома піснями?"
+  },
+  {
+   "word": "diminish",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈmɪnɪʃ/",
+   "translation": "зменшуватися",
+   "translation_alt": "зменшувати; применшувати",
+   "example_en": "The pain should diminish over the next few days.",
+   "example_uk": "Найближчими днями біль має поступово зменшуватися."
+  },
+  {
+   "word": "tomb",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtuːm/",
+   "translation": "гробниця",
+   "translation_alt": "могила",
+   "example_en": "Archaeologists found gold jewelry inside the king's tomb.",
+   "example_uk": "У гробниці царя археологи знайшли золоті прикраси."
+  },
+  {
+   "word": "greet",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈɡriːt/",
+   "translation": "вітати",
+   "translation_alt": "вітатися; зустрічати",
+   "example_en": "The host greeted us warmly at the door.",
+   "example_uk": "Господар тепло привітав нас біля дверей."
+  },
+  {
+   "word": "contributor",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈtrɪbjətɚ/",
+   "translation": "чинник",
+   "translation_alt": "дописувач; жертводавець; учасник проєкту",
+   "example_en": "Smoking is a major contributor to heart disease.",
+   "example_uk": "Куріння — один із головних чинників серцевих хвороб."
+  },
+  {
+   "word": "referee",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌrefəˈriː/",
+   "translation": "суддя",
+   "translation_alt": "рецензент; судити матч",
+   "example_en": "The referee stopped the game because of heavy rain.",
+   "example_uk": "Суддя зупинив матч через сильний дощ."
+  }
+ ]
+}
