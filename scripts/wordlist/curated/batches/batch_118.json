@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "stubborn",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈstʌbɚn/",
+   "translation": "впертий",
+   "translation_alt": "наполегливий; стійкий",
+   "example_en": "My brother is too stubborn to admit he's wrong.",
+   "example_uk": "Мій брат надто впертий, щоб визнати, що помиляється."
+  },
+  {
+   "word": "tightly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈtaɪtli/",
+   "translation": "щільно",
+   "translation_alt": "міцно; туго",
+   "example_en": "Close the lid tightly after you use it.",
+   "example_uk": "Після використання щільно закрий кришку."
+  },
+  {
+   "word": "turf",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtɝːf/",
+   "translation": "дерен",
+   "translation_alt": "газон; територія (розм.)",
+   "example_en": "The workers laid fresh turf in the park.",
+   "example_uk": "Робітники поклали в парку свіжий дерен.",
+   "confidence": "low"
+  },
+  {
+   "word": "twitch",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtwɪtʃ/",
+   "translation": "смикатися",
+   "translation_alt": "сіпатися; посмикування",
+   "example_en": "His left eye began to twitch from stress.",
+   "example_uk": "Його ліве око почало смикатися від стресу."
+  },
+  {
+   "word": "unusually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ʌnˈjuːʒuəli/",
+   "translation": "незвично",
+   "translation_alt": "надзвичайно; дивно",
+   "example_en": "It was unusually warm for December.",
+   "example_uk": "Як на грудень, було незвично тепло."
+  },
+  {
+   "word": "unveil",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ʌnˈveɪl/",
+   "translation": "представляти",
+   "translation_alt": "відкривати; оприлюднювати",
+   "example_en": "The company unveiled its new plan to the public.",
+   "example_uk": "Компанія представила громадськості свій новий план."
+  },
+  {
+   "word": "username",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈjuːzɚneɪm/",
+   "translation": "ім’я користувача",
+   "translation_alt": "логін",
+   "example_en": "Enter your username and password to log in.",
+   "example_uk": "Щоб увійти, введіть ім’я користувача й пароль."
+  },
+  {
+   "word": "brow",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbraʊ/",
+   "translation": "брова",
+   "translation_alt": "чоло; вершина",
+   "example_en": "She raised one brow in surprise.",
+   "example_uk": "Вона здивовано підняла одну брову."
+  },
+  {
+   "word": "garner",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɡɑːrnɚ/",
+   "translation": "здобувати",
+   "translation_alt": "збирати; отримувати",
+   "example_en": "The film garnered praise from critics around the world.",
+   "example_uk": "Фільм здобув похвалу критиків у всьому світі."
+  },
+  {
+   "word": "divert",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈvɝːt/",
+   "translation": "перенаправляти",
+   "translation_alt": "відводити; відволікати",
+   "example_en": "Our flight was diverted to Denver because of fog.",
+   "example_uk": "Через туман наш рейс перенаправили до Денвера."
+  },
+  {
+   "word": "endeavor",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈdevɚ/",
+   "translation": "починання",
+   "translation_alt": "зусилля; намагатися",
+   "example_en": "Good luck in all your future endeavors.",
+   "example_uk": "Успіхів у всіх твоїх майбутніх починаннях."
+  },
+  {
+   "word": "psalm",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsɑːm/",
+   "translation": "псалом",
+   "translation_alt": "",
+   "example_en": "The choir sang a psalm at the service.",
+   "example_uk": "На богослужінні хор співав псалом."
+  },
+  {
+   "word": "reopen",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/riˈoʊpən/",
+   "translation": "знову відкривати",
+   "translation_alt": "відновлювати",
+   "example_en": "The museum will reopen after repairs in spring.",
+   "example_uk": "Навесні після ремонту музей знову відкриють."
+  },
+  {
+   "word": "paw",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɔː/",
+   "translation": "лапа",
+   "translation_alt": "лапати (розм.)",
+   "example_en": "The dog hurt its paw on the ice.",
+   "example_uk": "Собака поранив лапу на льоду."
+  },
+  {
+   "word": "reinforcement",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌriːɪnˈfɔːrsmənt/",
+   "translation": "підкріплення",
+   "translation_alt": "посилення; зміцнення",
+   "example_en": "The soldiers waited for reinforcements to arrive.",
+   "example_uk": "Солдати чекали, поки прибуде підкріплення."
+  },
+  {
+   "word": "penetrate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈpenətreɪt/",
+   "translation": "проникати",
+   "translation_alt": "пронизувати; пробивати",
+   "example_en": "Sunlight could not penetrate the thick forest.",
+   "example_uk": "Сонячне світло не могло проникнути крізь густий ліс."
+  },
+  {
+   "word": "rag",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈræɡ/",
+   "translation": "ганчірка",
+   "translation_alt": "лахміття",
+   "example_en": "She cleaned the table with an old rag.",
+   "example_uk": "Вона витерла стіл старою ганчіркою."
+  },
+  {
+   "word": "embark",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪmˈbɑːrk/",
+   "translation": "розпочинати",
+   "translation_alt": "сідати на борт",
+   "example_en": "She embarked on a new career in medicine.",
+   "example_uk": "Вона розпочала нову кар’єру в медицині."
+  },
+  {
+   "word": "oyster",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɔɪstɚ/",
+   "translation": "устриця",
+   "translation_alt": "",
+   "example_en": "We ate fresh oysters at a seaside restaurant.",
+   "example_uk": "Ми їли свіжі устриці в ресторані біля моря."
+  },
+  {
+   "word": "smoker",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsmoʊkɚ/",
+   "translation": "курець",
+   "translation_alt": "коптильня",
+   "example_en": "My father was a heavy smoker for years.",
+   "example_uk": "Мій батько багато років був затятим курцем."
+  },
+  {
+   "word": "compose",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kəmˈpoʊz/",
+   "translation": "складати",
+   "translation_alt": "писати музику; заспокоювати",
+   "example_en": "He composed a short email to his boss.",
+   "example_uk": "Він склав короткого листа своєму начальникові."
+  },
+  {
+   "word": "flop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈflɑːp/",
+   "translation": "провал (розм.)",
+   "translation_alt": "плюхатися; провалюватися",
+   "example_en": "The movie was a complete flop at the box office.",
+   "example_uk": "У прокаті фільм виявився повним провалом."
+  },
+  {
+   "word": "ark",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɑːrk/",
+   "translation": "ковчег",
+   "translation_alt": "",
+   "example_en": "Noah built an ark to save the animals.",
+   "example_uk": "Ной збудував ковчег, щоб урятувати тварин."
+  },
+  {
+   "word": "attach",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈtætʃ/",
+   "translation": "прикріплювати",
+   "translation_alt": "додавати; прив’язувати",
+   "example_en": "Please attach your photo to the application form.",
+   "example_uk": "Будь ласка, прикріпіть своє фото до заяви."
+  },
+  {
+   "word": "butcher",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʊtʃɚ/",
+   "translation": "м’ясник",
+   "translation_alt": "забивати",
+   "example_en": "I bought some fresh meat from the butcher.",
+   "example_uk": "Я купив свіжого м’яса в м’ясника."
+  }
+ ]
+}
