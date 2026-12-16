@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "deprive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈpraɪv/",
+   "translation": "позбавляти",
+   "translation_alt": "відбирати",
+   "example_en": "Lack of sleep can deprive you of energy.",
+   "example_uk": "Нестача сну може позбавити вас енергії."
+  },
+  {
+   "word": "eldest",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈeldɪst/",
+   "translation": "найстарший",
+   "translation_alt": "",
+   "example_en": "My eldest son is starting college next year.",
+   "example_uk": "Мій найстарший син наступного року вступає до коледжу."
+  },
+  {
+   "word": "entirety",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈtaɪrəti/",
+   "translation": "цілість",
+   "translation_alt": "повнота",
+   "example_en": "We watched the movie in its entirety.",
+   "example_uk": "Ми переглянули фільм у всій його цілості.",
+   "confidence": "low"
+  },
+  {
+   "word": "exodus",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈeksədəs/",
+   "translation": "масовий виїзд",
+   "translation_alt": "вихід; втеча",
+   "example_en": "The war caused an exodus of families from the region.",
+   "example_uk": "Війна спричинила масовий виїзд сімей з регіону."
+  },
+  {
+   "word": "fallout",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfɔːlaʊt/",
+   "translation": "наслідки",
+   "translation_alt": "радіоактивні опади",
+   "example_en": "The political fallout from the scandal lasted for months.",
+   "example_uk": "Політичні наслідки скандалу відчувалися місяцями."
+  },
+  {
+   "word": "fishery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɪʃɚi/",
+   "translation": "рибне господарство",
+   "translation_alt": "рибальство; рибний промисел",
+   "example_en": "The local fishery employs hundreds of people.",
+   "example_uk": "Місцеве рибне господарство дає роботу сотням людей."
+  },
+  {
+   "word": "flock",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈflɑːk/",
+   "translation": "зграя",
+   "translation_alt": "отара; стікатися",
+   "example_en": "A flock of birds flew over the lake.",
+   "example_uk": "Зграя птахів пролетіла над озером."
+  },
+  {
+   "word": "forestry",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfɔːrɪstri/",
+   "translation": "лісівництво",
+   "translation_alt": "лісове господарство",
+   "example_en": "He studied forestry at a university in Oregon.",
+   "example_uk": "Він вивчав лісівництво в університеті в Орегоні."
+  },
+  {
+   "word": "grim",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɡrɪm/",
+   "translation": "похмурий",
+   "translation_alt": "суворий; зловісний",
+   "example_en": "The doctor's face looked grim after the test.",
+   "example_uk": "Після аналізу обличчя лікаря було похмурим."
+  },
+  {
+   "word": "helpless",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhelpləs/",
+   "translation": "безпорадний",
+   "translation_alt": "беззахисний",
+   "example_en": "I felt helpless when my phone stopped working.",
+   "example_uk": "Я почувався безпорадним, коли мій телефон перестав працювати."
+  },
+  {
+   "word": "hemisphere",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhemɪsfɪr/",
+   "translation": "півкуля",
+   "translation_alt": "",
+   "example_en": "Australia is in the Southern Hemisphere.",
+   "example_uk": "Австралія розташована в Південній півкулі."
+  },
+  {
+   "word": "inconvenience",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌɪnkənˈviːnjəns/",
+   "translation": "незручність",
+   "translation_alt": "завдавати незручностей",
+   "example_en": "We apologize for any inconvenience this may cause.",
+   "example_uk": "Перепрошуємо за будь-які незручності, яких це може завдати."
+  },
+  {
+   "word": "invasive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈveɪsɪv/",
+   "translation": "інвазивний",
+   "translation_alt": "загарбницький; нав’язливий",
+   "example_en": "Invasive plants are spreading along the river.",
+   "example_uk": "Інвазивні рослини поширюються вздовж річки."
+  },
+  {
+   "word": "midway",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌmɪdˈweɪ/",
+   "translation": "на півдорозі",
+   "translation_alt": "посередині",
+   "example_en": "We stopped for lunch midway through the trip.",
+   "example_uk": "Ми зупинилися пообідати на півдорозі."
+  },
+  {
+   "word": "moist",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmɔɪst/",
+   "translation": "вологий",
+   "translation_alt": "",
+   "example_en": "Keep the soil moist but not wet.",
+   "example_uk": "Тримайте ґрунт вологим, але не мокрим."
+  },
+  {
+   "word": "mourning",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmɔːrnɪŋ/",
+   "translation": "жалоба",
+   "translation_alt": "скорбота",
+   "example_en": "The whole country was in mourning after the attack.",
+   "example_uk": "Після нападу вся країна була в жалобі."
+  },
+  {
+   "word": "mustard",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmʌstɚd/",
+   "translation": "гірчиця",
+   "translation_alt": "",
+   "example_en": "I like mustard on my hot dog.",
+   "example_uk": "Я люблю хот-дог із гірчицею."
+  },
+  {
+   "word": "negatively",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈneɡətɪvli/",
+   "translation": "негативно",
+   "translation_alt": "",
+   "example_en": "Stress can negatively affect your health.",
+   "example_uk": "Стрес може негативно впливати на здоров’я."
+  },
+  {
+   "word": "plaque",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈplæk/",
+   "translation": "табличка",
+   "translation_alt": "меморіальна дошка; зубний наліт; бляшка",
+   "example_en": "A plaque on the wall shows the year the school opened.",
+   "example_uk": "Табличка на стіні вказує рік відкриття школи."
+  },
+  {
+   "word": "purity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpjʊrəti/",
+   "translation": "чистота",
+   "translation_alt": "непорочність",
+   "example_en": "The company tests the purity of the water every day.",
+   "example_uk": "Компанія щодня перевіряє чистоту води."
+  },
+  {
+   "word": "scoop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskuːp/",
+   "translation": "кулька",
+   "translation_alt": "черпак; зачерпувати; сенсаційна новина",
+   "example_en": "I'd like two scoops of chocolate ice cream.",
+   "example_uk": "Мені, будь ласка, дві кульки шоколадного морозива."
+  },
+  {
+   "word": "scrub",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈskrʌb/",
+   "translation": "відтирати",
+   "translation_alt": "чагарник; скраб",
+   "example_en": "She scrubbed the floor until it was clean.",
+   "example_uk": "Вона відтирала підлогу, доки та не стала чистою."
+  },
+  {
+   "word": "shale",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈʃeɪl/",
+   "translation": "сланець",
+   "translation_alt": "",
+   "example_en": "The company drills into shale to get natural gas.",
+   "example_uk": "Компанія бурить сланець, щоб видобути природний газ."
+  },
+  {
+   "word": "shin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃɪn/",
+   "translation": "гомілка",
+   "translation_alt": "",
+   "example_en": "He kicked the ball and hit my shin.",
+   "example_uk": "Він бив по м’ячу й влучив мені в гомілку."
+  },
+  {
+   "word": "squadron",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈskwɑːdrən/",
+   "translation": "ескадрилья",
+   "translation_alt": "ескадра; ескадрон",
+   "example_en": "The squadron flew over the base at dawn.",
+   "example_uk": "Ескадрилья пролетіла над базою на світанку."
+  }
+ ]
+}
