@@ -12,9 +12,9 @@
    "level": "C1",
    "ipa": "/ˈprevələnt/",
    "translation": "поширений",
-   "translation_alt": "переважаючий",
-   "example_en": "This disease is more prevalent in hot countries.",
-   "example_uk": "Ця хвороба більш поширена в жарких країнах."
+   "translation_alt": "переважний",
+   "example_en": "Cheating has become prevalent in online exams.",
+   "example_uk": "Списування стало поширеним на онлайн-іспитах."
   },
   {
    "word": "prom",
@@ -23,8 +23,8 @@
    "ipa": "/ˈprɑːm/",
    "translation": "випускний бал",
    "translation_alt": "",
-   "example_en": "She bought a new dress for the prom.",
-   "example_uk": "Вона купила нову сукню на випускний бал."
+   "example_en": "They danced together at their senior prom.",
+   "example_uk": "Вони танцювали разом на своєму випускному балі."
   },
   {
    "word": "questionable",
@@ -42,9 +42,9 @@
    "level": "B1",
    "ipa": "/ˈkjuː/",
    "translation": "черга",
-   "translation_alt": "стояти в черзі",
-   "example_en": "We waited in a long queue for tickets.",
-   "example_uk": "Ми чекали на квитки в довгій черзі."
+   "translation_alt": "стояти в черзі (брит.)",
+   "example_en": "There are ten files in the print queue.",
+   "example_uk": "У черзі на друк десять файлів."
   },
   {
    "word": "seventy",
@@ -113,8 +113,8 @@
    "ipa": "/ʌnˈwɑːntɪd/",
    "translation": "небажаний",
    "translation_alt": "непотрібний",
-   "example_en": "Delete unwanted emails to free up space.",
-   "example_uk": "Видаляйте небажані листи, щоб звільнити місце."
+   "example_en": "Unwanted calls from banks annoy me every day.",
+   "example_uk": "Небажані дзвінки з банків щодня мене дратують."
   },
   {
    "word": "visibility",
@@ -143,8 +143,8 @@
    "ipa": "/ˈmæʃ/",
    "translation": "товкти",
    "translation_alt": "розминати; пюре",
-   "example_en": "Mash the potatoes with a little butter.",
-   "example_uk": "Товчіть картоплю з шматочком вершкового масла."
+   "example_en": "We mashed the boiled potatoes for dinner.",
+   "example_uk": "На вечерю ми потовкли варену картоплю."
   },
   {
    "word": "incur",
@@ -153,8 +153,8 @@
    "ipa": "/ɪnˈkɝː/",
    "translation": "зазнавати",
    "translation_alt": "накликати; нести",
-   "example_en": "The company incurred heavy losses last year.",
-   "example_uk": "Минулого року компанія зазнала великих збитків."
+   "example_en": "Airlines incurred huge losses during the pandemic.",
+   "example_uk": "Під час пандемії авіакомпанії зазнали величезних збитків."
   },
   {
    "word": "loot",
@@ -183,8 +183,8 @@
    "ipa": "/ˈseɪfˌɡɑːrd/",
    "translation": "захищати",
    "translation_alt": "охороняти; гарантія; запобіжний захід",
-   "example_en": "We must safeguard children from online dangers.",
-   "example_uk": "Ми маємо захищати дітей від небезпек в інтернеті."
+   "example_en": "The new law safeguards the rights of workers.",
+   "example_uk": "Новий закон захищає права працівників."
   },
   {
    "word": "wrestler",
@@ -204,7 +204,7 @@
    "translation": "ворог",
    "translation_alt": "супротивник",
    "example_en": "They were once friends but are now foes.",
-   "example_uk": "Колись вони були друзями, а тепер вороги."
+   "example_uk": "Колись вони були друзями, а тепер — вороги."
   },
   {
    "word": "heap",
@@ -213,8 +213,8 @@
    "ipa": "/ˈhiːp/",
    "translation": "купа",
    "translation_alt": "безліч; звалювати",
-   "example_en": "There was a heap of dirty clothes on the floor.",
-   "example_uk": "На підлозі лежала купа брудного одягу."
+   "example_en": "That old car is just a heap of rusty metal.",
+   "example_uk": "Ця стара машина — просто купа іржавого металу."
   },
   {
    "word": "swimmer",
@@ -223,8 +223,8 @@
    "ipa": "/ˈswɪmɚ/",
    "translation": "плавець",
    "translation_alt": "плавчиня",
-   "example_en": "My brother is a strong swimmer.",
-   "example_uk": "Мій брат — сильний плавець."
+   "example_en": "The swimmer crossed the lake in two hours.",
+   "example_uk": "Плавець переплив озеро за дві години."
   },
   {
    "word": "reviewer",
@@ -233,8 +233,8 @@
    "ipa": "/rɪˈvjuːɚ/",
    "translation": "рецензент",
    "translation_alt": "оглядач; критик",
-   "example_en": "The reviewer praised the new restaurant.",
-   "example_uk": "Рецензент похвалив новий ресторан."
+   "example_en": "The reviewer praised the author's new novel.",
+   "example_uk": "Рецензент похвалив новий роман автора."
   },
   {
    "word": "abundant",

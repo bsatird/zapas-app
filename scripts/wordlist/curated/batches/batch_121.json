@@ -13,8 +13,8 @@
    "ipa": "/ˈbaʊnti/",
    "translation": "винагорода",
    "translation_alt": "щедрість; достаток",
-   "example_en": "The police offered a bounty for his capture.",
-   "example_uk": "Поліція оголосила винагороду за його затримання."
+   "example_en": "The hunter collected a bounty for every wolf.",
+   "example_uk": "Мисливець отримував винагороду за кожного вовка."
   },
   {
    "word": "cereal",
@@ -22,9 +22,9 @@
    "level": "A2",
    "ipa": "/ˈsɪriəl/",
    "translation": "пластівці",
-   "translation_alt": "злак; зернова культура",
-   "example_en": "I eat cereal with milk every morning.",
-   "example_uk": "Щоранку я їм пластівці з молоком."
+   "translation_alt": "злак; каша",
+   "example_en": "This box of cereal is full of sugar.",
+   "example_uk": "У цій коробці пластівців повно цукру."
   },
   {
    "word": "challenger",
@@ -73,8 +73,8 @@
    "ipa": "/krəˈdenʃəl/",
    "translation": "посвідчення",
    "translation_alt": "кваліфікація; облікові дані",
-   "example_en": "You need a valid credential to enter the building.",
-   "example_uk": "Щоб увійти до будівлі, потрібне дійсне посвідчення."
+   "example_en": "The reporter showed her press credentials at the gate.",
+   "example_uk": "Журналістка показала на вході своє посвідчення преси."
   },
   {
    "word": "disappearance",
@@ -113,8 +113,8 @@
    "ipa": "/ɪkˈsepʃənəli/",
    "translation": "надзвичайно",
    "translation_alt": "як виняток",
-   "example_en": "The weather was exceptionally warm for December.",
-   "example_uk": "Як для грудня, погода була надзвичайно теплою."
+   "example_en": "She is an exceptionally talented young pianist.",
+   "example_uk": "Вона надзвичайно талановита молода піаністка."
   },
   {
    "word": "folder",
@@ -153,8 +153,8 @@
    "ipa": "/aɪˈrɑːnɪkli/",
    "translation": "за іронією долі",
    "translation_alt": "іронічно",
-   "example_en": "Ironically, the fire station burned down last night.",
-   "example_uk": "За іронією долі, минулої ночі згоріла пожежна частина."
+   "example_en": "Ironically, the safety inspector slipped and broke his leg.",
+   "example_uk": "За іронією долі, інспектор із безпеки посковзнувся й зламав ногу."
   },
   {
    "word": "jealousy",
@@ -202,7 +202,7 @@
    "level": "B2",
    "ipa": "/nuˈmoʊnjə/",
    "translation": "пневмонія",
-   "translation_alt": "запалення легень",
+   "translation_alt": "",
    "example_en": "My grandfather was in the hospital with pneumonia.",
    "example_uk": "Мій дідусь лежав у лікарні з пневмонією."
   },
@@ -213,8 +213,8 @@
    "ipa": "/ˈpoʊtənt/",
    "translation": "потужний",
    "translation_alt": "сильнодійний; впливовий",
-   "example_en": "This is a potent medicine, so be careful.",
-   "example_uk": "Це потужні ліки, тож будь обережний."
+   "example_en": "Fear is a potent weapon in politics.",
+   "example_uk": "Страх — потужна зброя в політиці."
   },
   {
    "word": "rainy",
@@ -243,8 +243,8 @@
    "ipa": "/ˈrʌst/",
    "translation": "іржа",
    "translation_alt": "іржавіти",
-   "example_en": "There was rust on the old bike.",
-   "example_uk": "На старому велосипеді була іржа."
+   "example_en": "Rust had eaten through the bottom of the bucket.",
+   "example_uk": "Іржа проїла дно відра."
   },
   {
    "word": "salty",
@@ -253,8 +253,8 @@
    "ipa": "/ˈsɔːlti/",
    "translation": "солоний",
    "translation_alt": "",
-   "example_en": "This soup is too salty for me.",
-   "example_uk": "Цей суп для мене занадто солоний."
+   "example_en": "The sea water tasted very salty.",
+   "example_uk": "Морська вода була дуже солона на смак."
   }
  ]
 }

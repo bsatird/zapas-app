@@ -43,8 +43,8 @@
    "ipa": "/ˈeɪti/",
    "translation": "вісімдесят",
    "translation_alt": "",
-   "example_en": "My grandmother is eighty years old.",
-   "example_uk": "Моїй бабусі вісімдесят років."
+   "example_en": "The old oak tree is about eighty feet tall.",
+   "example_uk": "Старий дуб заввишки близько вісімдесяти футів."
   },
   {
    "word": "eligibility",
@@ -64,8 +64,8 @@
    "ipa": "/ɪnˈdɔːrsmənt/",
    "translation": "схвалення",
    "translation_alt": "підтримка; рекламна угода",
-   "example_en": "The plan received the endorsement of the city council.",
-   "example_uk": "План отримав схвалення міської ради."
+   "example_en": "The new drug still needs the endorsement of health experts.",
+   "example_uk": "Новий препарат досі потребує схвалення медичних експертів."
   },
   {
    "word": "finite",
@@ -83,7 +83,7 @@
    "level": "C1",
    "ipa": "/ˈflæɡʃɪp/",
    "translation": "флагман",
-   "translation_alt": "флагманський корабель",
+   "translation_alt": "флагманський",
    "example_en": "This phone is the company's new flagship.",
    "example_uk": "Цей телефон — новий флагман компанії."
   },
@@ -94,8 +94,8 @@
    "ipa": "/fəˈrensɪk/",
    "translation": "криміналістичний",
    "translation_alt": "судово-медичний; судовий",
-   "example_en": "The forensic examination of the car found new evidence.",
-   "example_uk": "Криміналістична експертиза автомобіля виявила нові докази."
+   "example_en": "The forensic lab tested the knife for traces of blood.",
+   "example_uk": "Криміналістична лабораторія перевірила ніж на сліди крові."
   },
   {
    "word": "forthcoming",
@@ -114,8 +114,8 @@
    "ipa": "/ˈɡaʊn/",
    "translation": "сукня",
    "translation_alt": "мантія; халат",
-   "example_en": "She wore a long silk gown to the party.",
-   "example_uk": "На вечірку вона вдягла довгу шовкову сукню."
+   "example_en": "The bride's gown was covered in tiny pearls.",
+   "example_uk": "Сукня нареченої була розшита дрібними перлинами."
   },
   {
    "word": "greedy",
@@ -224,8 +224,8 @@
    "ipa": "/ˈreləvəns/",
    "translation": "доречність",
    "translation_alt": "актуальність; значущість",
-   "example_en": "I don't understand the relevance of this question.",
-   "example_uk": "Не розумію доречності цього запитання."
+   "example_en": "I question the relevance of these examples to our topic.",
+   "example_uk": "Я сумніваюся в доречності цих прикладів для нашої теми."
   },
   {
    "word": "remotely",
@@ -234,8 +234,8 @@
    "ipa": "/rɪˈmoʊtli/",
    "translation": "дистанційно",
    "translation_alt": "віддалено; хоч трохи",
-   "example_en": "Many people now work remotely from home.",
-   "example_uk": "Тепер багато людей працюють дистанційно з дому."
+   "example_en": "The doctor can now check patients remotely.",
+   "example_uk": "Тепер лікар може оглядати пацієнтів дистанційно."
   },
   {
    "word": "rigid",
@@ -253,7 +253,7 @@
    "level": "B2",
    "ipa": "/ˈspeɪsˌkræft/",
    "translation": "космічний корабель",
-   "translation_alt": "космічний апарат",
+   "translation_alt": "",
    "example_en": "The spacecraft landed safely on the surface of the moon.",
    "example_uk": "Космічний корабель успішно сів на поверхню Місяця."
   }

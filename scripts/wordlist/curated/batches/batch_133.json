@@ -32,7 +32,7 @@
    "level": "C1",
    "ipa": "/ˈmænəˌfest/",
    "translation": "проявляти",
-   "translation_alt": "виявляти; очевидний",
+   "translation_alt": "очевидний; вантажна декларація",
    "example_en": "The disease can manifest itself in many different ways.",
    "example_uk": "Хвороба може проявляти себе по-різному."
   },
@@ -42,7 +42,7 @@
    "level": "C1",
    "ipa": "/ˈmjuːtʃuəli/",
    "translation": "взаємно",
-   "translation_alt": "обопільно",
+   "translation_alt": "",
    "example_en": "We finally reached a mutually beneficial agreement.",
    "example_uk": "Нарешті ми досягли взаємно вигідної угоди."
   },
@@ -53,8 +53,8 @@
    "ipa": "/oʊˈbiːs/",
    "translation": "огрядний",
    "translation_alt": "гладкий",
-   "example_en": "The doctor said that he was obese.",
-   "example_uk": "Лікар сказав, що він огрядний."
+   "example_en": "The vet put our obese cat on a diet.",
+   "example_uk": "Ветеринар посадив нашого огрядного кота на дієту."
   },
   {
    "word": "outreach",
@@ -84,8 +84,8 @@
    "ipa": "/ˈpriːtʃɚ/",
    "translation": "проповідник",
    "translation_alt": "пастор",
-   "example_en": "The preacher spoke about forgiveness on Sunday.",
-   "example_uk": "У неділю проповідник говорив про прощення."
+   "example_en": "The young preacher drew huge crowds to his church.",
+   "example_uk": "Молодий проповідник збирав у своїй церкві величезні натовпи."
   },
   {
    "word": "procurement",
@@ -94,8 +94,8 @@
    "ipa": "/proʊˈkjʊrmənt/",
    "translation": "закупівля",
    "translation_alt": "постачання; придбання",
-   "example_en": "The company changed its procurement process last year.",
-   "example_uk": "Минулого року компанія змінила процес закупівлі."
+   "example_en": "Corruption in public procurement costs the state billions.",
+   "example_uk": "Корупція в державних закупівлях коштує державі мільярди."
   },
   {
    "word": "pulp",
@@ -115,7 +115,7 @@
    "translation": "викуп",
    "translation_alt": "викупляти",
    "example_en": "The kidnappers demanded a ransom of one million dollars.",
-   "example_uk": "Викрадачі вимагали викуп в один мільйон доларів."
+   "example_uk": "Викрадачі вимагали мільйон доларів викупу."
   },
   {
    "word": "reel",
@@ -195,7 +195,7 @@
    "translation": "гладко",
    "translation_alt": "плавно; без проблем",
    "example_en": "The meeting went smoothly and ended early.",
-   "example_uk": "Зустріч пройшла гладко й закінчилася рано."
+   "example_uk": "Зустріч минула гладко й закінчилася раніше."
   },
   {
    "word": "suppression",
@@ -233,7 +233,7 @@
    "level": "C1",
    "ipa": "/juˈnænəməs/",
    "translation": "одностайний",
-   "translation_alt": "одноголосний",
+   "translation_alt": "",
    "example_en": "The committee made a unanimous decision on Friday.",
    "example_uk": "У п’ятницю комітет ухвалив одностайне рішення."
   },

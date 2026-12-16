@@ -33,8 +33,8 @@
    "ipa": "/ˈeroʊˌspeɪs/",
    "translation": "аерокосмічна галузь",
    "translation_alt": "",
-   "example_en": "My uncle has worked in aerospace for twenty years.",
-   "example_uk": "Мій дядько двадцять років працює в аерокосмічній галузі."
+   "example_en": "The city's economy depends on aerospace and tourism.",
+   "example_uk": "Економіка міста залежить від аерокосмічної галузі й туризму."
   },
   {
    "word": "arcade",
@@ -93,8 +93,8 @@
    "ipa": "/ˈkʌvənənt/",
    "translation": "угода",
    "translation_alt": "завіт; зобов’язання",
-   "example_en": "The two nations signed a covenant of peace.",
-   "example_uk": "Дві країни підписали мирну угоду."
+   "example_en": "Both sides broke the covenant within a year.",
+   "example_uk": "Обидві сторони порушили угоду вже за рік."
   },
   {
    "word": "devotion",
@@ -112,7 +112,7 @@
    "level": "C1",
    "ipa": "/dɪsˈɡreɪs/",
    "translation": "ганьба",
-   "translation_alt": "неласка; ганьбити",
+   "translation_alt": "немилість; ганьбити",
    "example_en": "The way they treated the workers is a disgrace.",
    "example_uk": "Те, як вони поводилися з працівниками, — це ганьба."
   },
@@ -122,7 +122,7 @@
    "level": "C1",
    "ipa": "/eθˈnɪsəti/",
    "translation": "етнічна належність",
-   "translation_alt": "етнічність",
+   "translation_alt": "",
    "example_en": "The survey asks about age, gender, and ethnicity.",
    "example_uk": "В анкеті питають про вік, стать і етнічну належність."
   },
@@ -132,9 +132,9 @@
    "level": "C1",
    "ipa": "/ɪˈventʃuəl/",
    "translation": "остаточний",
-   "translation_alt": "кінцевий",
-   "example_en": "Nobody predicted the eventual result of the election.",
-   "example_uk": "Ніхто не передбачав остаточного результату виборів."
+   "translation_alt": "",
+   "example_en": "The eventual cost of the bridge was twice the estimate.",
+   "example_uk": "Остаточна вартість мосту вдвічі перевищила кошторис."
   },
   {
    "word": "excel",
@@ -153,8 +153,8 @@
    "ipa": "/ˈfɝːstli/",
    "translation": "по-перше",
    "translation_alt": "",
-   "example_en": "Firstly, I want to thank everyone for coming.",
-   "example_uk": "По-перше, я хочу подякувати всім, що прийшли."
+   "example_en": "Firstly, check that the device is turned off.",
+   "example_uk": "По-перше, переконайтеся, що пристрій вимкнено."
   },
   {
    "word": "greed",
@@ -233,8 +233,8 @@
    "ipa": "/ˈsædəl/",
    "translation": "сідло",
    "translation_alt": "сідлати; обтяжувати",
-   "example_en": "He put a new saddle on the horse.",
-   "example_uk": "Він поклав на коня нове сідло."
+   "example_en": "She climbed into the saddle and took the reins.",
+   "example_uk": "Вона сіла в сідло й узяла поводи."
   },
   {
    "word": "shrine",
@@ -254,7 +254,7 @@
    "translation": "самотній",
    "translation_alt": "поодинокий; відлюдний",
    "example_en": "He lived a solitary life in the mountains.",
-   "example_uk": "Він жив самотнім життям у горах."
+   "example_uk": "Він вів самотнє життя в горах."
   }
  ]
 }

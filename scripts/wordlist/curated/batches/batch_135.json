@@ -93,8 +93,8 @@
    "ipa": "/ˈmʌskjəlɚ/",
    "translation": "м’язистий",
    "translation_alt": "м’язовий",
-   "example_en": "He has strong, muscular arms from swimming.",
-   "example_uk": "Завдяки плаванню в нього сильні м’язисті руки."
+   "example_en": "Farm work made him lean and muscular.",
+   "example_uk": "Від роботи на фермі він став худорлявим і м’язистим."
   },
   {
    "word": "noisy",
@@ -102,7 +102,7 @@
    "level": "A2",
    "ipa": "/ˈnɔɪzi/",
    "translation": "галасливий",
-   "translation_alt": "шумний",
+   "translation_alt": "",
    "example_en": "Our neighbors are very noisy at night.",
    "example_uk": "Уночі наші сусіди дуже галасливі."
   },
@@ -123,8 +123,8 @@
    "ipa": "/pɪˈkjuːljɚ/",
    "translation": "дивний",
    "translation_alt": "своєрідний; особливий; властивий",
-   "example_en": "There was a peculiar smell in the kitchen.",
-   "example_uk": "На кухні стояв дивний запах."
+   "example_en": "She has a peculiar way of laughing.",
+   "example_uk": "У неї дивна манера сміятися."
   },
   {
    "word": "proprietary",
@@ -165,7 +165,7 @@
    "translation": "висип",
    "translation_alt": "необдуманий; поспішний",
    "example_en": "The baby has a red rash on her face.",
-   "example_uk": "У малої на обличчі червоний висип."
+   "example_uk": "У немовляти на обличчі червоний висип."
   },
   {
    "word": "ripe",
@@ -184,7 +184,7 @@
    "ipa": "/ˈrɪvɚˌsaɪd/",
    "translation": "берег річки",
    "translation_alt": "набережна; прибережний",
-   "example_en": "We had a picnic on the riverside.",
+   "example_en": "We had a picnic by the riverside.",
    "example_uk": "Ми влаштували пікнік на березі річки."
   },
   {
@@ -254,8 +254,8 @@
    "ipa": "/səˈseptəbəl/",
    "translation": "схильний",
    "translation_alt": "сприйнятливий; вразливий",
-   "example_en": "Older people are more susceptible to the flu.",
-   "example_uk": "Літні люди схильніші до грипу."
+   "example_en": "This type of wood is susceptible to rot.",
+   "example_uk": "Ця деревина схильна до гниття."
   }
  ]
 }

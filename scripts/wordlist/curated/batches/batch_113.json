@@ -63,8 +63,8 @@
    "ipa": "/ˈstɑːkɪŋ/",
    "translation": "панчоха",
    "translation_alt": "",
-   "example_en": "She wore black stockings to the party.",
-   "example_uk": "Вона вдягла на вечірку чорні панчохи."
+   "example_en": "She got a run in her new stockings.",
+   "example_uk": "На її нових панчохах побігла стрілка."
   },
   {
    "word": "alignment",
@@ -92,7 +92,7 @@
    "level": "C1",
    "ipa": "/ˈblɪs/",
    "translation": "блаженство",
-   "translation_alt": "безмежне щастя",
+   "translation_alt": "",
    "example_en": "A quiet morning with coffee is pure bliss.",
    "example_uk": "Тихий ранок із кавою — справжнє блаженство."
   },
@@ -154,8 +154,8 @@
    "ipa": "/ˈfeɪnt/",
    "translation": "слабкий",
    "translation_alt": "ледь помітний; непритомніти",
-   "example_en": "I heard a faint sound from the kitchen.",
-   "example_uk": "Я почув слабкий звук із кухні."
+   "example_en": "The signal here is too faint for a phone call.",
+   "example_uk": "Сигнал тут надто слабкий для дзвінка."
   },
   {
    "word": "fertility",
@@ -184,8 +184,8 @@
    "ipa": "/ˈɡriːnˌhaʊs/",
    "translation": "теплиця",
    "translation_alt": "парниковий",
-   "example_en": "My grandmother grows tomatoes in a greenhouse.",
-   "example_uk": "Моя бабуся вирощує помідори в теплиці."
+   "example_en": "The greenhouse stays warm even when it snows outside.",
+   "example_uk": "У теплиці тепло навіть тоді, коли надворі йде сніг."
   },
   {
    "word": "invalid",
@@ -203,7 +203,7 @@
    "level": "C1",
    "ipa": "/ˈdʒɔɪntli/",
    "translation": "спільно",
-   "translation_alt": "разом",
+   "translation_alt": "",
    "example_en": "The house is jointly owned by two brothers.",
    "example_uk": "Будинок належить двом братам спільно."
   },

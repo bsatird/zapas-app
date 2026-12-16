@@ -12,9 +12,9 @@
    "level": "B2",
    "ipa": "/ˈdaʊnwɚd/",
    "translation": "низхідний",
-   "translation_alt": "униз; донизу",
+   "translation_alt": "униз",
    "example_en": "Prices continued their downward trend this year.",
-   "example_uk": "Цього року ціни продовжили свою низхідну тенденцію."
+   "example_uk": "Цього року ціни зберегли низхідну тенденцію."
   },
   {
    "word": "friction",
@@ -22,7 +22,7 @@
    "level": "B2",
    "ipa": "/ˈfrɪkʃən/",
    "translation": "тертя",
-   "translation_alt": "суперечки; розбіжності",
+   "translation_alt": "розбіжності",
    "example_en": "Friction between the tires and the road slows the car.",
    "example_uk": "Тертя між шинами й дорогою сповільнює автомобіль."
   },
@@ -82,7 +82,7 @@
    "level": "B2",
    "ipa": "/ˌɪndəˈrektli/",
    "translation": "опосередковано",
-   "translation_alt": "непрямо",
+   "translation_alt": "",
    "example_en": "The new law will indirectly affect many families.",
    "example_uk": "Новий закон опосередковано вплине на багато родин."
   },
@@ -143,7 +143,7 @@
    "level": "A2",
    "ipa": "/ˈmʌɡ/",
    "translation": "кухоль",
-   "translation_alt": "горнятко; грабувати; пика (розм.)",
+   "translation_alt": "грабувати; пика (розм.)",
    "example_en": "I drink coffee from a big mug every morning.",
    "example_uk": "Щоранку я п’ю каву з великого кухля."
   },
@@ -154,8 +154,8 @@
    "ipa": "/ˈnaɪnti/",
    "translation": "дев’яносто",
    "translation_alt": "",
-   "example_en": "My grandmother is ninety years old.",
-   "example_uk": "Моїй бабусі дев’яносто років."
+   "example_en": "The temperature rose to ninety degrees by noon.",
+   "example_uk": "До полудня температура піднялася до дев’яноста градусів."
   },
   {
    "word": "outdoors",
@@ -163,9 +163,9 @@
    "level": "A2",
    "ipa": "/ˌaʊtˈdɔːrz/",
    "translation": "надворі",
-   "translation_alt": "на свіжому повітрі; на вулицю; природа",
-   "example_en": "The children love playing outdoors in summer.",
-   "example_uk": "Улітку діти люблять гратися надворі."
+   "translation_alt": "природа",
+   "example_en": "We ate outdoors because the weather was so nice.",
+   "example_uk": "Ми їли надворі, бо погода була дуже гарна."
   },
   {
    "word": "penetration",
@@ -184,8 +184,8 @@
    "ipa": "/ˈprefɚəbli/",
    "translation": "бажано",
    "translation_alt": "краще",
-   "example_en": "Call me tomorrow, preferably in the morning.",
-   "example_uk": "Подзвони мені завтра, бажано вранці."
+   "example_en": "Wear comfortable shoes, preferably sneakers.",
+   "example_uk": "Взуйте зручне взуття, бажано кросівки."
   },
   {
    "word": "prophecy",
@@ -203,7 +203,7 @@
    "level": "B1",
    "ipa": "/ˈpraʊdli/",
    "translation": "гордо",
-   "translation_alt": "з гордістю",
+   "translation_alt": "",
    "example_en": "She proudly showed us her new painting.",
    "example_uk": "Вона гордо показала нам свою нову картину."
   },
@@ -224,8 +224,8 @@
    "ipa": "/rɪˈkɝː/",
    "translation": "повторюватися",
    "translation_alt": "повертатися",
-   "example_en": "If the pain recurs, see a doctor.",
-   "example_uk": "Якщо біль повторюватиметься, зверніться до лікаря."
+   "example_en": "The same dream recurred for many nights.",
+   "example_uk": "Той самий сон повторювався багато ночей."
   },
   {
    "word": "relaxation",

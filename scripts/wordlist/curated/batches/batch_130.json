@@ -13,8 +13,8 @@
    "ipa": "/ˈsɔːŋˌraɪtɚ/",
    "translation": "автор пісень",
    "translation_alt": "пісняр",
-   "example_en": "My brother wants to become a songwriter.",
-   "example_uk": "Мій брат хоче стати автором пісень."
+   "example_en": "He became famous as a singer and songwriter.",
+   "example_uk": "Він прославився як співак і автор пісень."
   },
   {
    "word": "stylish",
@@ -43,8 +43,8 @@
    "ipa": "/ˈtraʊzɚz/",
    "translation": "штани",
    "translation_alt": "",
-   "example_en": "He bought a new pair of trousers for the interview.",
-   "example_uk": "Він купив нові штани для співбесіди."
+   "example_en": "He spilled coffee on his gray trousers.",
+   "example_uk": "Він розлив каву на свої сірі штани."
   },
   {
    "word": "unwilling",
@@ -52,7 +52,7 @@
    "level": "B2",
    "ipa": "/ʌnˈwɪlɪŋ/",
    "translation": "неохочий",
-   "translation_alt": "незгодний",
+   "translation_alt": "",
    "example_en": "Teachers often struggle with unwilling students.",
    "example_uk": "Учителям часто важко з неохочими учнями."
   },
@@ -92,9 +92,9 @@
    "level": "B2",
    "ipa": "/wɪˈtʃevɚ/",
    "translation": "будь-який",
-   "translation_alt": "який би не; хоч який",
-   "example_en": "Take whichever seat you like.",
-   "example_uk": "Сідай на будь-яке місце, яке тобі подобається."
+   "translation_alt": "який би не",
+   "example_en": "Choose whichever color you prefer.",
+   "example_uk": "Вибери будь-який колір, який тобі більше подобається."
   },
   {
    "word": "wrath",
@@ -163,8 +163,8 @@
    "ipa": "/ˈʃred/",
    "translation": "подрібнювати",
    "translation_alt": "рвати на шматки; клапоть",
-   "example_en": "Shred the cabbage and add it to the salad.",
-   "example_uk": "Подрібніть капусту й додайте її в салат."
+   "example_en": "She shredded all the old documents before moving.",
+   "example_uk": "Перед переїздом вона подрібнила всі старі документи."
   },
   {
    "word": "validate",
@@ -193,8 +193,8 @@
    "ipa": "/əˈliːdʒəns/",
    "translation": "вірність",
    "translation_alt": "відданість; підданство",
-   "example_en": "The soldiers swore allegiance to the new king.",
-   "example_uk": "Солдати присягнули на вірність новому королеві."
+   "example_en": "Every morning at school we pledged allegiance to the flag.",
+   "example_uk": "Щоранку в школі ми присягали на вірність прапору."
   },
   {
    "word": "apt",
@@ -233,8 +233,8 @@
    "ipa": "/ˈtʃɔːk/",
    "translation": "крейда",
    "translation_alt": "",
-   "example_en": "The teacher wrote the date on the board with chalk.",
-   "example_uk": "Учителька написала дату на дошці крейдою."
+   "example_en": "The kids drew pictures on the sidewalk with chalk.",
+   "example_uk": "Діти малювали крейдою на тротуарі."
   },
   {
    "word": "coaster",

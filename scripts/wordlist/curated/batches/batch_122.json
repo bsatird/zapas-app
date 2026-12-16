@@ -22,7 +22,7 @@
    "level": "B2",
    "ipa": "/ˈsɪŋɡjəlɚ/",
    "translation": "однина",
-   "translation_alt": "винятковий; надзвичайний",
+   "translation_alt": "винятковий",
    "example_en": "Write the noun in the singular.",
    "example_uk": "Напишіть іменник в однині."
   },
@@ -32,7 +32,7 @@
    "level": "B2",
    "ipa": "/ˈstɔːriˌlaɪn/",
    "translation": "сюжет",
-   "translation_alt": "сюжетна лінія",
+   "translation_alt": "",
    "example_en": "The movie has a simple but exciting storyline.",
    "example_uk": "У фільму простий, але захопливий сюжет."
   },
@@ -63,8 +63,8 @@
    "ipa": "/ˈswiːtˌhɑːrt/",
    "translation": "коханий",
    "translation_alt": "кохана; сонечко",
-   "example_en": "They were high school sweethearts and married young.",
-   "example_uk": "Вони були коханими ще зі школи й рано одружилися."
+   "example_en": "She married her high school sweetheart.",
+   "example_uk": "Вона вийшла заміж за свого шкільного коханого."
   },
   {
    "word": "thereof",
@@ -143,8 +143,8 @@
    "ipa": "/ˈveɪn/",
    "translation": "марний",
    "translation_alt": "марнославний; пихатий",
-   "example_en": "They made a vain attempt to save the boat.",
-   "example_uk": "Вони зробили марну спробу врятувати човен."
+   "example_en": "Their efforts to find the dog were in vain.",
+   "example_uk": "Їхні зусилля знайти собаку були марними."
   },
   {
    "word": "vanity",
@@ -173,8 +173,8 @@
    "ipa": "/ˌwɝːθˈwaɪl/",
    "translation": "вартий зусиль",
    "translation_alt": "корисний; доцільний",
-   "example_en": "Learning a second language is always worthwhile.",
-   "example_uk": "Вивчення другої мови завжди варте зусиль."
+   "example_en": "The long drive was worthwhile because the view was amazing.",
+   "example_uk": "Довга поїздка була варта зусиль, бо краєвид був неймовірний."
   },
   {
    "word": "pickle",
@@ -212,7 +212,7 @@
    "level": "C1",
    "ipa": "/ɪnˈhæbɪt/",
    "translation": "населяти",
-   "translation_alt": "мешкати; жити",
+   "translation_alt": "мешкати",
    "example_en": "Many rare birds inhabit these islands.",
    "example_uk": "Ці острови населяє багато рідкісних птахів."
   },
@@ -232,7 +232,7 @@
    "level": "B2",
    "ipa": "/ˈhuːp/",
    "translation": "обруч",
-   "translation_alt": "кільце; кошик",
+   "translation_alt": "кільце",
    "example_en": "The girl spun a hoop around her waist.",
    "example_uk": "Дівчинка крутила обруч на талії."
   },

@@ -13,8 +13,8 @@
    "ipa": "/ˈvendʒəns/",
    "translation": "помста",
    "translation_alt": "відплата",
-   "example_en": "The hero wanted vengeance for his father's death.",
-   "example_uk": "Герой прагнув помсти за смерть батька."
+   "example_en": "His thirst for vengeance destroyed his life.",
+   "example_uk": "Жага помсти зруйнувала йому життя."
   },
   {
    "word": "visually",
@@ -53,8 +53,8 @@
    "ipa": "/ˈkoʊˌwɝːkɚ/",
    "translation": "колега",
    "translation_alt": "співробітник",
-   "example_en": "I had lunch with a coworker today.",
-   "example_uk": "Сьогодні я обідав з колегою."
+   "example_en": "My coworker covered my shift when I was sick.",
+   "example_uk": "Колега підмінив мене на зміні, коли я хворів."
   },
   {
    "word": "advent",
@@ -62,7 +62,7 @@
    "level": "C1",
    "ipa": "/ˈædvent/",
    "translation": "поява",
-   "translation_alt": "прихід",
+   "translation_alt": "",
    "example_en": "The advent of the internet changed how we work.",
    "example_uk": "Поява інтернету змінила те, як ми працюємо."
   },
@@ -94,8 +94,8 @@
    "ipa": "/əˈstɑːnɪʃɪŋ/",
    "translation": "приголомшливий",
    "translation_alt": "дивовижний",
-   "example_en": "The view from the top was astonishing.",
-   "example_uk": "Краєвид згори був приголомшливий."
+   "example_en": "She made astonishing progress in just one year.",
+   "example_uk": "Лише за рік вона досягла приголомшливого прогресу."
   },
   {
    "word": "bakery",
@@ -104,8 +104,8 @@
    "ipa": "/ˈbeɪkəri/",
    "translation": "пекарня",
    "translation_alt": "",
-   "example_en": "I buy fresh bread at the bakery every morning.",
-   "example_uk": "Щоранку я купую свіжий хліб у пекарні."
+   "example_en": "The bakery on our street closes at noon.",
+   "example_uk": "Пекарня на нашій вулиці зачиняється опівдні."
   },
   {
    "word": "barracks",
@@ -203,7 +203,7 @@
    "level": "B2",
    "ipa": "/ˈɡlædli/",
    "translation": "охоче",
-   "translation_alt": "радо",
+   "translation_alt": "",
    "example_en": "I will gladly help you with your homework.",
    "example_uk": "Я охоче допоможу тобі з домашнім завданням."
   },
@@ -224,8 +224,8 @@
    "ipa": "/ˈɡrædʒuəl/",
    "translation": "поступовий",
    "translation_alt": "",
-   "example_en": "Recovery after the surgery was slow and gradual.",
-   "example_uk": "Одужання після операції було повільним і поступовим."
+   "example_en": "There has been a gradual rise in temperatures.",
+   "example_uk": "Відбувається поступове підвищення температури."
   },
   {
    "word": "harness",

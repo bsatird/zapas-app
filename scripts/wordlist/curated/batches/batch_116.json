@@ -23,8 +23,8 @@
    "ipa": "/ˌproʊəˈbɪʃən/",
    "translation": "заборона",
    "translation_alt": "сухий закон",
-   "example_en": "There is a strict prohibition on smoking here.",
-   "example_uk": "Тут діє сувора заборона на куріння."
+   "example_en": "The prohibition of alcohol in America lasted thirteen years.",
+   "example_uk": "Заборона алкоголю в Америці тривала тринадцять років."
   },
   {
    "word": "registry",
@@ -84,7 +84,7 @@
    "translation": "таємний",
    "translation_alt": "під прикриттям; негласний",
    "example_en": "An undercover police officer joined the gang.",
-   "example_uk": "Таємний поліцейський проник у банду."
+   "example_uk": "Таємний агент поліції проник у банду."
   },
   {
    "word": "vegetation",
@@ -132,7 +132,7 @@
    "level": "B2",
    "ipa": "/ˈdɑːrt/",
    "translation": "дротик",
-   "translation_alt": "кидатися; метнутися",
+   "translation_alt": "кидатися; виточка",
    "example_en": "He threw the dart at the board.",
    "example_uk": "Він кинув дротик у мішень."
   },
@@ -152,7 +152,7 @@
    "level": "B2",
    "ipa": "/ˈeɪp/",
    "translation": "мавпа",
-   "translation_alt": "мавпувати; наслідувати",
+   "translation_alt": "мавпувати",
    "example_en": "Gorillas and chimpanzees are large apes.",
    "example_uk": "Горили й шимпанзе — великі людиноподібні мавпи."
   },
@@ -163,8 +163,8 @@
    "ipa": "/ˈbræɡ/",
    "translation": "хвалитися",
    "translation_alt": "",
-   "example_en": "He likes to brag about his new car.",
-   "example_uk": "Він любить хвалитися своєю новою машиною."
+   "example_en": "Stop bragging about your grades; nobody cares.",
+   "example_uk": "Годі хвалитися своїми оцінками, це нікого не цікавить."
   },
   {
    "word": "glacier",
@@ -193,8 +193,8 @@
    "ipa": "/ˈeksɝːpt/",
    "translation": "уривок",
    "translation_alt": "витяг",
-   "example_en": "We read an excerpt from her new novel.",
-   "example_uk": "Ми прочитали уривок з її нового роману."
+   "example_en": "The newspaper printed an excerpt from his diary.",
+   "example_uk": "Газета надрукувала уривок з його щоденника."
   },
   {
    "word": "diaper",
@@ -203,8 +203,8 @@
    "ipa": "/ˈdaɪpɚ/",
    "translation": "підгузок",
    "translation_alt": "",
-   "example_en": "The baby needs a clean diaper.",
-   "example_uk": "Малюкові потрібен чистий підгузок."
+   "example_en": "We go through a pack of diapers every week.",
+   "example_uk": "Ми щотижня витрачаємо пачку підгузків."
   },
   {
    "word": "hardship",
@@ -214,7 +214,7 @@
    "translation": "скрута",
    "translation_alt": "нестаток; випробування",
    "example_en": "The family faced great hardship during the war.",
-   "example_uk": "Під час війни родина зазнала великої скрути."
+   "example_uk": "Під час війни родина опинилася у великій скруті."
   },
   {
    "word": "clap",
@@ -253,8 +253,8 @@
    "ipa": "/əˈmjuːzɪŋ/",
    "translation": "кумедний",
    "translation_alt": "дотепний",
-   "example_en": "He told us an amusing story about his dog.",
-   "example_uk": "Він розповів нам кумедну історію про свого собаку."
+   "example_en": "The kids found the clown's tricks very amusing.",
+   "example_uk": "Фокуси клоуна здалися дітям дуже кумедними."
   }
  ]
 }

@@ -23,8 +23,8 @@
    "ipa": "/ˈvɑːlətəl/",
    "translation": "нестабільний",
    "translation_alt": "мінливий; леткий; вибухонебезпечний",
-   "example_en": "Oil prices have been very volatile this year.",
-   "example_uk": "Цього року ціни на нафту дуже нестабільні."
+   "example_en": "Cryptocurrency is a very volatile investment.",
+   "example_uk": "Криптовалюта — дуже нестабільна інвестиція."
   },
   {
    "word": "voluntarily",
@@ -53,8 +53,8 @@
    "ipa": "/ˈfɪŋɡɚˌprɪnt/",
    "translation": "відбиток пальця",
    "translation_alt": "",
-   "example_en": "Police found his fingerprint on the glass.",
-   "example_uk": "Поліція знайшла на склянці його відбиток пальця."
+   "example_en": "Every person has a unique fingerprint.",
+   "example_uk": "Кожна людина має унікальний відбиток пальця."
   },
   {
    "word": "relic",
@@ -82,7 +82,7 @@
    "level": "C1",
    "ipa": "/ˌbenəˈfɪʃiˌeri/",
    "translation": "бенефіціар",
-   "translation_alt": "вигодонабувач; спадкоємець",
+   "translation_alt": "спадкоємець",
    "example_en": "Small businesses were the main beneficiaries of the new law.",
    "example_uk": "Головними бенефіціарами нового закону стали малі підприємства."
   },
@@ -113,8 +113,8 @@
    "ipa": "/dɪˈspɝːs/",
    "translation": "розганяти",
    "translation_alt": "розсіювати; розходитися; поширювати",
-   "example_en": "Police used tear gas to disperse the crowd.",
-   "example_uk": "Поліція застосувала сльозогінний газ, щоб розігнати натовп."
+   "example_en": "Riot police dispersed the protesters within an hour.",
+   "example_uk": "Поліція за годину розігнала протестувальників."
   },
   {
    "word": "enrich",
@@ -163,8 +163,8 @@
    "ipa": "/ˈæmpəl/",
    "translation": "достатній",
    "translation_alt": "рясний; просторий; пишний",
-   "example_en": "You will have ample opportunity to ask questions.",
-   "example_uk": "У вас буде достатня можливість поставити запитання."
+   "example_en": "There is ample evidence that he was there.",
+   "example_uk": "Є достатні докази того, що він там був."
   },
   {
    "word": "apex",
@@ -212,7 +212,7 @@
    "level": "C1",
    "ipa": "/kənˌsɑːləˈdeɪʃən/",
    "translation": "консолідація",
-   "translation_alt": "зміцнення; об’єднання; злиття",
+   "translation_alt": "зміцнення; об’єднання",
    "example_en": "The consolidation of the two banks took a year.",
    "example_uk": "Консолідація двох банків тривала рік."
   },
