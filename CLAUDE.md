@@ -79,7 +79,7 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/04-word-db.md](docs/04-word-db.md) — пайплайн, схеми БД ([13-word-sources](docs/13-word-sources.md) — джерела й ліцензії).
 - [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md); 116+ — [05-decisions-10b](docs/05-decisions-10b.md)).
 - [docs/07-design-polish.md](docs/07-design-polish.md) — токени вигляду й правила руху.
-- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. **Етап 10b у роботі (гілка `stage-10b-words`), стан — [docs/14-stage-10b.md](docs/14-stage-10b.md).**
+- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. Етап 10b завершено, стан і журнал — [docs/14](docs/14-stage-10b.md) і [docs/15](docs/15-stage-10b-log.md); наступний етап — за підтвердженням власника.
 - [docs/08-open-questions.md](docs/08-open-questions.md) — відкриті питання, ризики, після MVP.
 - [docs/09-performance.md](docs/09-performance.md) — заміри швидкодії, бюджети, ручна перевірка.
 - [docs/10-accessibility.md](docs/10-accessibility.md) — контраст обох тем, VoiceOver, шрифт, рух.
