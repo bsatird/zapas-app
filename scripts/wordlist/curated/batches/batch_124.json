@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "sorrow",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɑːroʊ/",
+   "translation": "скорбота",
+   "translation_alt": "смуток; горе",
+   "example_en": "She felt deep sorrow after her father died.",
+   "example_uk": "Після смерті батька вона відчувала глибоку скорботу."
+  },
+  {
+   "word": "termination",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌtɝːmɪˈneɪʃən/",
+   "translation": "припинення",
+   "translation_alt": "розірвання; звільнення",
+   "example_en": "The contract allows termination with thirty days' notice.",
+   "example_uk": "Договір передбачає припинення з попередженням за тридцять днів."
+  },
+  {
+   "word": "undertake",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌʌndɚˈteɪk/",
+   "translation": "здійснювати",
+   "translation_alt": "братися за; зобов’язуватися",
+   "example_en": "Our company undertakes projects in many countries.",
+   "example_uk": "Наша компанія здійснює проєкти в багатьох країнах."
+  },
+  {
+   "word": "unpaid",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈpeɪd/",
+   "translation": "неоплачений",
+   "translation_alt": "безоплатний",
+   "example_en": "She has three unpaid bills on her desk.",
+   "example_uk": "У неї на столі три неоплачені рахунки."
+  },
+  {
+   "word": "unsuccessful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌnsəkˈsesfəl/",
+   "translation": "невдалий",
+   "translation_alt": "безуспішний",
+   "example_en": "Their first attempt to climb the mountain was unsuccessful.",
+   "example_uk": "Їхня перша спроба піднятися на гору була невдалою."
+  },
+  {
+   "word": "warranty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɔːrənti/",
+   "translation": "гарантія",
+   "translation_alt": "",
+   "example_en": "The new laptop comes with a two-year warranty.",
+   "example_uk": "Новий ноутбук має дворічну гарантію."
+  },
+  {
+   "word": "speculate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈspekjəleɪt/",
+   "translation": "робити припущення",
+   "translation_alt": "розмірковувати; спекулювати",
+   "example_en": "Reporters speculated about the reasons for his resignation.",
+   "example_uk": "Журналісти робили припущення щодо причин його відставки."
+  },
+  {
+   "word": "coincide",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌkoʊɪnˈsaɪd/",
+   "translation": "збігатися",
+   "translation_alt": "",
+   "example_en": "My birthday coincides with the first day of spring.",
+   "example_uk": "Мій день народження збігається з першим днем весни."
+  },
+  {
+   "word": "scramble",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈskræmbəl/",
+   "translation": "дертися",
+   "translation_alt": "кидатися; перемішувати",
+   "example_en": "The kids scrambled up the rocks to the top.",
+   "example_uk": "Діти дерлися скелями аж нагору."
+  },
+  {
+   "word": "footprint",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfʊtprɪnt/",
+   "translation": "слід",
+   "translation_alt": "відбиток",
+   "example_en": "We saw fresh footprints in the snow.",
+   "example_uk": "Ми побачили свіжі сліди на снігу."
+  },
+  {
+   "word": "learner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlɝːnɚ/",
+   "translation": "учень",
+   "translation_alt": "",
+   "example_en": "This book is written for adult learners of English.",
+   "example_uk": "Ця книжка — для дорослих учнів, що вивчають англійську."
+  },
+  {
+   "word": "newcomer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnuːkʌmɚ/",
+   "translation": "новачок",
+   "translation_alt": "новоприбулий",
+   "example_en": "The newcomers quickly made friends in the village.",
+   "example_uk": "Новачки швидко знайшли друзів у селі."
+  },
+  {
+   "word": "airway",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈerweɪ/",
+   "translation": "дихальний шлях",
+   "translation_alt": "повітряна траса",
+   "example_en": "The doctor checked that the patient's airway was clear.",
+   "example_uk": "Лікар перевірив, чи вільні в пацієнта дихальні шляхи."
+  },
+  {
+   "word": "aisle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaɪl/",
+   "translation": "прохід",
+   "translation_alt": "",
+   "example_en": "Can I have a seat next to the aisle?",
+   "example_uk": "Можна мені місце біля проходу?"
+  },
+  {
+   "word": "almighty",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɔːlˈmaɪti/",
+   "translation": "всемогутній",
+   "translation_alt": "страшенний (розм.)",
+   "example_en": "They prayed to almighty God for help.",
+   "example_uk": "Вони молилися всемогутньому Богові про допомогу."
+  },
+  {
+   "word": "apparel",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈperəl/",
+   "translation": "одяг",
+   "translation_alt": "вбрання",
+   "example_en": "The store sells sports apparel and shoes.",
+   "example_uk": "Магазин продає спортивний одяг і взуття."
+  },
+  {
+   "word": "arbitration",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɑːrbɪˈtreɪʃən/",
+   "translation": "арбітраж",
+   "translation_alt": "третейський розгляд",
+   "example_en": "The dispute was finally settled through arbitration.",
+   "example_uk": "Суперечку зрештою врегулювали через арбітраж."
+  },
+  {
+   "word": "bilateral",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/baɪˈlætərəl/",
+   "translation": "двосторонній",
+   "translation_alt": "",
+   "example_en": "The two countries signed a bilateral trade agreement.",
+   "example_uk": "Дві країни підписали двосторонню торговельну угоду."
+  },
+  {
+   "word": "bleed",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbliːd/",
+   "translation": "кровоточити",
+   "translation_alt": "стікати кров’ю",
+   "example_en": "His nose started to bleed during the game.",
+   "example_uk": "Під час гри в нього почав кровоточити ніс."
+  },
+  {
+   "word": "caption",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkæpʃən/",
+   "translation": "підпис",
+   "translation_alt": "субтитр",
+   "example_en": "Read the caption under each photo carefully.",
+   "example_uk": "Уважно прочитайте підпис під кожним фото."
+  },
+  {
+   "word": "classy",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈklæsi/",
+   "translation": "шикарний (розм.)",
+   "translation_alt": "елегантний; стильний",
+   "example_en": "They had dinner at a classy restaurant downtown.",
+   "example_uk": "Вони вечеряли в шикарному ресторані в центрі міста."
+  },
+  {
+   "word": "compel",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəmˈpel/",
+   "translation": "змушувати",
+   "translation_alt": "",
+   "example_en": "The law compels companies to publish their results.",
+   "example_uk": "Закон змушує компанії оприлюднювати свої результати."
+  },
+  {
+   "word": "downstairs",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌdaʊnˈsterz/",
+   "translation": "внизу",
+   "translation_alt": "униз; нижній",
+   "example_en": "The kitchen is downstairs, next to the living room.",
+   "example_uk": "Кухня внизу, поруч із вітальнею."
+  },
+  {
+   "word": "feasible",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈfiːzəbəl/",
+   "translation": "здійсненний",
+   "translation_alt": "можливий",
+   "example_en": "The plan is expensive but technically feasible.",
+   "example_uk": "План дорогий, але технічно здійсненний."
+  },
+  {
+   "word": "hallway",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɔːlweɪ/",
+   "translation": "коридор",
+   "translation_alt": "передпокій",
+   "example_en": "Leave your wet shoes in the hallway.",
+   "example_uk": "Залиш мокре взуття в коридорі."
+  }
+ ]
+}

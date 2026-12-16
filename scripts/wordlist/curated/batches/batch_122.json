@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "scrutiny",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈskruːtəni/",
+   "translation": "ретельна перевірка",
+   "translation_alt": "пильна увага",
+   "example_en": "The new law came under close public scrutiny.",
+   "example_uk": "Новий закон зазнав ретельної перевірки з боку громадськості."
+  },
+  {
+   "word": "singular",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɪŋɡjəlɚ/",
+   "translation": "однина",
+   "translation_alt": "винятковий; надзвичайний",
+   "example_en": "Write the noun in the singular.",
+   "example_uk": "Напишіть іменник в однині."
+  },
+  {
+   "word": "storyline",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstɔːriˌlaɪn/",
+   "translation": "сюжет",
+   "translation_alt": "сюжетна лінія",
+   "example_en": "The movie has a simple but exciting storyline.",
+   "example_uk": "У фільму простий, але захопливий сюжет."
+  },
+  {
+   "word": "stray",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈstreɪ/",
+   "translation": "бездомний",
+   "translation_alt": "випадковий; блукати",
+   "example_en": "A stray dog followed us all the way home.",
+   "example_uk": "Бездомний пес ішов за нами аж до дому."
+  },
+  {
+   "word": "supper",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsʌpɚ/",
+   "translation": "вечеря",
+   "translation_alt": "",
+   "example_en": "We had soup and bread for supper.",
+   "example_uk": "На вечерю в нас був суп із хлібом."
+  },
+  {
+   "word": "sweetheart",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈswiːtˌhɑːrt/",
+   "translation": "коханий",
+   "translation_alt": "кохана; сонечко",
+   "example_en": "They were high school sweethearts and married young.",
+   "example_uk": "Вони були коханими ще зі школи й рано одружилися."
+  },
+  {
+   "word": "thereof",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ðerˈʌv/",
+   "translation": "цього",
+   "translation_alt": "того",
+   "example_en": "The lack thereof is a serious problem.",
+   "example_uk": "Відсутність цього — серйозна проблема."
+  },
+  {
+   "word": "thirsty",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈθɝːsti/",
+   "translation": "спраглий",
+   "translation_alt": "",
+   "example_en": "The thirsty children drank all the water.",
+   "example_uk": "Спраглі діти випили всю воду."
+  },
+  {
+   "word": "torch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtɔːrtʃ/",
+   "translation": "факел",
+   "translation_alt": "ліхтарик (брит.)",
+   "example_en": "The runner carried the Olympic torch through the city.",
+   "example_uk": "Бігун проніс олімпійський факел містом."
+  },
+  {
+   "word": "unchanged",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈtʃeɪndʒd/",
+   "translation": "незмінний",
+   "translation_alt": "",
+   "example_en": "The price has remained unchanged for three years.",
+   "example_uk": "Ціна лишається незмінною вже три роки."
+  },
+  {
+   "word": "understandable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌndɚˈstændəbəl/",
+   "translation": "зрозумілий",
+   "translation_alt": "виправданий",
+   "example_en": "Her anger is understandable after what happened.",
+   "example_uk": "Її гнів зрозумілий після того, що сталося."
+  },
+  {
+   "word": "upright",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈʌpˌraɪt/",
+   "translation": "вертикальний",
+   "translation_alt": "чесний; прямо",
+   "example_en": "Please keep your seat in the upright position.",
+   "example_uk": "Будь ласка, тримайте спинку крісла у вертикальному положенні."
+  },
+  {
+   "word": "uprising",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʌpˌraɪzɪŋ/",
+   "translation": "повстання",
+   "translation_alt": "",
+   "example_en": "The uprising was crushed by the army.",
+   "example_uk": "Армія придушила повстання."
+  },
+  {
+   "word": "vain",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈveɪn/",
+   "translation": "марний",
+   "translation_alt": "марнославний; пихатий",
+   "example_en": "They made a vain attempt to save the boat.",
+   "example_uk": "Вони зробили марну спробу врятувати човен."
+  },
+  {
+   "word": "vanity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvænəti/",
+   "translation": "марнославство",
+   "translation_alt": "суєтність; туалетний столик",
+   "example_en": "His vanity made him check every mirror he passed.",
+   "example_uk": "Через марнославство він заглядав у кожне дзеркало на шляху."
+  },
+  {
+   "word": "violin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌvaɪəˈlɪn/",
+   "translation": "скрипка",
+   "translation_alt": "",
+   "example_en": "My sister plays the violin every evening.",
+   "example_uk": "Моя сестра щовечора грає на скрипці."
+  },
+  {
+   "word": "worthwhile",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌwɝːθˈwaɪl/",
+   "translation": "вартий зусиль",
+   "translation_alt": "корисний; доцільний",
+   "example_en": "Learning a second language is always worthwhile.",
+   "example_uk": "Вивчення другої мови завжди варте зусиль."
+  },
+  {
+   "word": "pickle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɪkəl/",
+   "translation": "маринований огірок",
+   "translation_alt": "соління; халепа (розм.)",
+   "example_en": "She put a pickle on her burger.",
+   "example_uk": "Вона поклала маринований огірок на бургер."
+  },
+  {
+   "word": "thinker",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈθɪŋkɚ/",
+   "translation": "мислитель",
+   "translation_alt": "",
+   "example_en": "He was one of the greatest thinkers of his time.",
+   "example_uk": "Він був одним із найвидатніших мислителів свого часу."
+  },
+  {
+   "word": "humiliate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/hjuˈmɪlieɪt/",
+   "translation": "принижувати",
+   "translation_alt": "",
+   "example_en": "The coach humiliated him in front of the team.",
+   "example_uk": "Тренер принижував його перед усією командою."
+  },
+  {
+   "word": "inhabit",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈhæbɪt/",
+   "translation": "населяти",
+   "translation_alt": "мешкати; жити",
+   "example_en": "Many rare birds inhabit these islands.",
+   "example_uk": "Ці острови населяє багато рідкісних птахів."
+  },
+  {
+   "word": "preside",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/prɪˈzaɪd/",
+   "translation": "головувати",
+   "translation_alt": "керувати",
+   "example_en": "The judge presided over the trial.",
+   "example_uk": "Суддя головував на судовому процесі."
+  },
+  {
+   "word": "hoop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhuːp/",
+   "translation": "обруч",
+   "translation_alt": "кільце; кошик",
+   "example_en": "The girl spun a hoop around her waist.",
+   "example_uk": "Дівчинка крутила обруч на талії."
+  },
+  {
+   "word": "martyr",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmɑːrtɚ/",
+   "translation": "мученик",
+   "translation_alt": "мучениця",
+   "example_en": "He died a martyr for his faith.",
+   "example_uk": "Він помер мучеником за свою віру."
+  },
+  {
+   "word": "cling",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈklɪŋ/",
+   "translation": "чіплятися",
+   "translation_alt": "триматися; прилипати",
+   "example_en": "The child clung to her mother's hand.",
+   "example_uk": "Дитина чіплялася за мамину руку."
+  }
+ ]
+}
