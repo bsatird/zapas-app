@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "inaugural",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪˈnɔːɡjərəl/",
+   "translation": "інавгураційний",
+   "translation_alt": "перший; вступний",
+   "example_en": "The president gave his inaugural speech on Monday.",
+   "example_uk": "У понеділок президент виголосив свою інавгураційну промову."
+  },
+  {
+   "word": "insulation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪnsəˈleɪʃən/",
+   "translation": "ізоляція",
+   "translation_alt": "утеплення; утеплювач",
+   "example_en": "Good insulation keeps the house warm in winter.",
+   "example_uk": "Добра ізоляція зберігає тепло в будинку взимку."
+  },
+  {
+   "word": "lag",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈlæɡ/",
+   "translation": "відставати",
+   "translation_alt": "затримка; запізнення",
+   "example_en": "Our town still lags behind in internet speed.",
+   "example_uk": "Наше місто досі відстає за швидкістю інтернету."
+  },
+  {
+   "word": "lure",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈlʊr/",
+   "translation": "заманювати",
+   "translation_alt": "приманка; принада",
+   "example_en": "The low prices lured many shoppers into the store.",
+   "example_uk": "Низькі ціни заманили до крамниці багато покупців."
+  },
+  {
+   "word": "malicious",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/məˈlɪʃəs/",
+   "translation": "зловмисний",
+   "translation_alt": "злісний; шкідливий",
+   "example_en": "Hackers sent a malicious email to the company's staff.",
+   "example_uk": "Хакери надіслали працівникам компанії зловмисний лист."
+  },
+  {
+   "word": "mattress",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmætrəs/",
+   "translation": "матрац",
+   "translation_alt": "",
+   "example_en": "I need to buy a new mattress for my bed.",
+   "example_uk": "Мені треба купити новий матрац для ліжка."
+  },
+  {
+   "word": "mist",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɪst/",
+   "translation": "серпанок",
+   "translation_alt": "легкий туман; імла",
+   "example_en": "A light mist covered the lake in the morning.",
+   "example_uk": "Уранці озеро вкривав легкий серпанок."
+  },
+  {
+   "word": "mole",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmoʊl/",
+   "translation": "кріт",
+   "translation_alt": "родимка; шпигун",
+   "example_en": "A mole dug a lot of holes in our garden.",
+   "example_uk": "Кріт нарив купу нір у нашому саду."
+  },
+  {
+   "word": "muscular",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmʌskjəlɚ/",
+   "translation": "м’язистий",
+   "translation_alt": "м’язовий",
+   "example_en": "He has strong, muscular arms from swimming.",
+   "example_uk": "Завдяки плаванню в нього сильні м’язисті руки."
+  },
+  {
+   "word": "noisy",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈnɔɪzi/",
+   "translation": "галасливий",
+   "translation_alt": "шумний",
+   "example_en": "Our neighbors are very noisy at night.",
+   "example_uk": "Уночі наші сусіди дуже галасливі."
+  },
+  {
+   "word": "orgasm",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɔːrɡæzəm/",
+   "translation": "оргазм",
+   "translation_alt": "",
+   "example_en": "The book explains the science of the human orgasm.",
+   "example_uk": "Книжка з наукового погляду пояснює, що таке оргазм."
+  },
+  {
+   "word": "peculiar",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/pɪˈkjuːljɚ/",
+   "translation": "дивний",
+   "translation_alt": "своєрідний; особливий; властивий",
+   "example_en": "There was a peculiar smell in the kitchen.",
+   "example_uk": "На кухні стояв дивний запах."
+  },
+  {
+   "word": "proprietary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/prəˈpraɪəˌteri/",
+   "translation": "фірмовий",
+   "translation_alt": "власницький; пропрієтарний",
+   "example_en": "The company keeps its proprietary recipe a secret.",
+   "example_uk": "Компанія тримає свій фірмовий рецепт у таємниці."
+  },
+  {
+   "word": "prostate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈprɑːsteɪt/",
+   "translation": "простата",
+   "translation_alt": "передміхурова залоза",
+   "example_en": "My father had a test for prostate cancer.",
+   "example_uk": "Мій батько пройшов обстеження на рак простати."
+  },
+  {
+   "word": "rant",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈrænt/",
+   "translation": "розпинатися",
+   "translation_alt": "тирада; гнівна промова",
+   "example_en": "He ranted about the traffic for an hour.",
+   "example_uk": "Він цілу годину розпинався про затори.",
+   "confidence": "low"
+  },
+  {
+   "word": "rash",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈræʃ/",
+   "translation": "висип",
+   "translation_alt": "необдуманий; поспішний",
+   "example_en": "The baby has a red rash on her face.",
+   "example_uk": "У малої на обличчі червоний висип."
+  },
+  {
+   "word": "ripe",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈraɪp/",
+   "translation": "стиглий",
+   "translation_alt": "зрілий",
+   "example_en": "These bananas are not ripe yet.",
+   "example_uk": "Ці банани ще не стиглі."
+  },
+  {
+   "word": "riverside",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrɪvɚˌsaɪd/",
+   "translation": "берег річки",
+   "translation_alt": "набережна; прибережний",
+   "example_en": "We had a picnic on the riverside.",
+   "example_uk": "Ми влаштували пікнік на березі річки."
+  },
+  {
+   "word": "sane",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈseɪn/",
+   "translation": "розсудливий",
+   "translation_alt": "психічно здоровий; розумний",
+   "example_en": "No sane person would drive in this storm.",
+   "example_uk": "Жодна розсудлива людина не поїхала б у таку бурю."
+  },
+  {
+   "word": "savior",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈseɪvjɚ/",
+   "translation": "рятівник",
+   "translation_alt": "спаситель",
+   "example_en": "The new coach was the savior of the team.",
+   "example_uk": "Новий тренер став рятівником команди."
+  },
+  {
+   "word": "scenic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsiːnɪk/",
+   "translation": "мальовничий",
+   "translation_alt": "",
+   "example_en": "We took the scenic route along the coast.",
+   "example_uk": "Ми поїхали мальовничою дорогою вздовж узбережжя."
+  },
+  {
+   "word": "snail",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsneɪl/",
+   "translation": "равлик",
+   "translation_alt": "",
+   "example_en": "A snail moved slowly across the wet path.",
+   "example_uk": "Равлик повільно повз мокрою стежкою."
+  },
+  {
+   "word": "statistically",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/stəˈtɪstɪkli/",
+   "translation": "статистично",
+   "translation_alt": "",
+   "example_en": "Statistically, flying is safer than driving a car.",
+   "example_uk": "Статистично літати безпечніше, ніж їздити автомобілем."
+  },
+  {
+   "word": "strangely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈstreɪndʒli/",
+   "translation": "дивно",
+   "translation_alt": "незвично; як не дивно",
+   "example_en": "Strangely, nobody heard the alarm last night.",
+   "example_uk": "Дивно, але вчора вночі ніхто не чув сигналізації."
+  },
+  {
+   "word": "susceptible",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/səˈseptəbəl/",
+   "translation": "схильний",
+   "translation_alt": "сприйнятливий; вразливий",
+   "example_en": "Older people are more susceptible to the flu.",
+   "example_uk": "Літні люди схильніші до грипу."
+  }
+ ]
+}

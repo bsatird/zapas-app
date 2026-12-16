@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "vengeance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvendʒəns/",
+   "translation": "помста",
+   "translation_alt": "відплата",
+   "example_en": "The hero wanted vengeance for his father's death.",
+   "example_uk": "Герой прагнув помсти за смерть батька."
+  },
+  {
+   "word": "visually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈvɪʒuəli/",
+   "translation": "візуально",
+   "translation_alt": "на вигляд",
+   "example_en": "The new website is visually simple and clean.",
+   "example_uk": "Новий сайт візуально простий і охайний."
+  },
+  {
+   "word": "stride",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈstraɪd/",
+   "translation": "широкий крок",
+   "translation_alt": "прогрес; крокувати",
+   "example_en": "He crossed the room in three long strides.",
+   "example_uk": "Він перетнув кімнату трьома широкими кроками."
+  },
+  {
+   "word": "eater",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈiːtɚ/",
+   "translation": "їдець",
+   "translation_alt": "",
+   "example_en": "My son is a very picky eater.",
+   "example_uk": "Мій син дуже перебірливий їдець."
+  },
+  {
+   "word": "coworker",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkoʊˌwɝːkɚ/",
+   "translation": "колега",
+   "translation_alt": "співробітник",
+   "example_en": "I had lunch with a coworker today.",
+   "example_uk": "Сьогодні я обідав з колегою."
+  },
+  {
+   "word": "advent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈædvent/",
+   "translation": "поява",
+   "translation_alt": "прихід",
+   "example_en": "The advent of the internet changed how we work.",
+   "example_uk": "Поява інтернету змінила те, як ми працюємо."
+  },
+  {
+   "word": "airborne",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈerbɔːrn/",
+   "translation": "повітрянодесантний",
+   "translation_alt": "що передається повітрям; у польоті",
+   "example_en": "His father served in an airborne division during the war.",
+   "example_uk": "Під час війни його батько служив у повітрянодесантній дивізії.",
+   "confidence": "low"
+  },
+  {
+   "word": "alas",
+   "pos": "interjection",
+   "level": "C1",
+   "ipa": "/əˈlæs/",
+   "translation": "на жаль",
+   "translation_alt": "леле",
+   "example_en": "We hoped for good weather, but alas, it rained.",
+   "example_uk": "Ми сподівалися на гарну погоду, але, на жаль, пішов дощ."
+  },
+  {
+   "word": "astonishing",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈstɑːnɪʃɪŋ/",
+   "translation": "приголомшливий",
+   "translation_alt": "дивовижний",
+   "example_en": "The view from the top was astonishing.",
+   "example_uk": "Краєвид згори був приголомшливий."
+  },
+  {
+   "word": "bakery",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbeɪkəri/",
+   "translation": "пекарня",
+   "translation_alt": "",
+   "example_en": "I buy fresh bread at the bakery every morning.",
+   "example_uk": "Щоранку я купую свіжий хліб у пекарні."
+  },
+  {
+   "word": "barracks",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbærəks/",
+   "translation": "казарма",
+   "translation_alt": "",
+   "example_en": "The soldiers returned to their barracks after training.",
+   "example_uk": "Після навчань солдати повернулися до казарми."
+  },
+  {
+   "word": "commercially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/kəˈmɝːʃəli/",
+   "translation": "комерційно",
+   "translation_alt": "",
+   "example_en": "The product was never commercially successful.",
+   "example_uk": "Продукт так і не став комерційно успішним."
+  },
+  {
+   "word": "dent",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdent/",
+   "translation": "вм’ятина",
+   "translation_alt": "залишати вм’ятину; підривати",
+   "example_en": "There is a small dent in my car door.",
+   "example_uk": "На дверцятах моєї машини невелика вм’ятина."
+  },
+  {
+   "word": "disappoint",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˌdɪsəˈpɔɪnt/",
+   "translation": "розчаровувати",
+   "translation_alt": "",
+   "example_en": "I didn't want to disappoint my parents.",
+   "example_uk": "Я не хотів розчаровувати батьків."
+  },
+  {
+   "word": "dove",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʌv/",
+   "translation": "голуб",
+   "translation_alt": "голубка; прихильник миру",
+   "example_en": "A white dove is a symbol of peace.",
+   "example_uk": "Білий голуб — символ миру."
+  },
+  {
+   "word": "dusty",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdʌsti/",
+   "translation": "запилений",
+   "translation_alt": "курний",
+   "example_en": "We found some dusty old books in the attic.",
+   "example_uk": "На горищі ми знайшли кілька старих запилених книжок."
+  },
+  {
+   "word": "enlightenment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈlaɪtənmənt/",
+   "translation": "просвітлення",
+   "translation_alt": "просвіта; просвітництво",
+   "example_en": "Buddhists meditate in order to reach enlightenment.",
+   "example_uk": "Буддисти медитують, щоб досягти просвітлення."
+  },
+  {
+   "word": "focal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈfoʊkəl/",
+   "translation": "центральний",
+   "translation_alt": "фокусний",
+   "example_en": "The fireplace is the focal point of the room.",
+   "example_uk": "Камін — центральний елемент кімнати."
+  },
+  {
+   "word": "garrison",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡærɪsən/",
+   "translation": "гарнізон",
+   "translation_alt": "",
+   "example_en": "A small garrison defended the old fort.",
+   "example_uk": "Невеликий гарнізон обороняв стару фортецю."
+  },
+  {
+   "word": "gladly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈɡlædli/",
+   "translation": "охоче",
+   "translation_alt": "радо",
+   "example_en": "I will gladly help you with your homework.",
+   "example_uk": "Я охоче допоможу тобі з домашнім завданням."
+  },
+  {
+   "word": "goodwill",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɡʊdˈwɪl/",
+   "translation": "добра воля",
+   "translation_alt": "прихильність; ділова репутація",
+   "example_en": "The gift was a gesture of goodwill.",
+   "example_uk": "Подарунок був жестом доброї волі."
+  },
+  {
+   "word": "gradual",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɡrædʒuəl/",
+   "translation": "поступовий",
+   "translation_alt": "",
+   "example_en": "Recovery after the surgery was slow and gradual.",
+   "example_uk": "Одужання після операції було повільним і поступовим."
+  },
+  {
+   "word": "harness",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈhɑːrnəs/",
+   "translation": "використовувати",
+   "translation_alt": "запрягати; упряж; страхувальна обв’язка",
+   "example_en": "We must harness the power of the sun.",
+   "example_uk": "Ми маємо використовувати енергію сонця."
+  },
+  {
+   "word": "heartbeat",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhɑːrtbiːt/",
+   "translation": "серцебиття",
+   "translation_alt": "мить",
+   "example_en": "The doctor listened to the baby's heartbeat.",
+   "example_uk": "Лікар послухав серцебиття дитини."
+  },
+  {
+   "word": "imminent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈɪmɪnənt/",
+   "translation": "неминучий",
+   "translation_alt": "близький",
+   "example_en": "The soldiers knew that an attack was imminent.",
+   "example_uk": "Солдати знали, що напад неминучий."
+  }
+ ]
+}

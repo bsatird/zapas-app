@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "ignition",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪɡˈnɪʃən/",
+   "translation": "запалювання",
+   "translation_alt": "займання",
+   "example_en": "He turned the key in the ignition.",
+   "example_uk": "Він повернув ключ у замку запалювання."
+  },
+  {
+   "word": "impair",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪmˈper/",
+   "translation": "погіршувати",
+   "translation_alt": "послаблювати; ушкоджувати",
+   "example_en": "Alcohol can impair your ability to drive.",
+   "example_uk": "Алкоголь погіршує здатність керувати автомобілем."
+  },
+  {
+   "word": "manifest",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈmænəˌfest/",
+   "translation": "проявляти",
+   "translation_alt": "виявляти; очевидний",
+   "example_en": "The disease can manifest itself in many different ways.",
+   "example_uk": "Хвороба може проявляти себе по-різному."
+  },
+  {
+   "word": "mutually",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈmjuːtʃuəli/",
+   "translation": "взаємно",
+   "translation_alt": "обопільно",
+   "example_en": "We finally reached a mutually beneficial agreement.",
+   "example_uk": "Нарешті ми досягли взаємно вигідної угоди."
+  },
+  {
+   "word": "obese",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/oʊˈbiːs/",
+   "translation": "огрядний",
+   "translation_alt": "гладкий",
+   "example_en": "The doctor said that he was obese.",
+   "example_uk": "Лікар сказав, що він огрядний."
+  },
+  {
+   "word": "outreach",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈaʊtˌriːtʃ/",
+   "translation": "просвітницька робота",
+   "translation_alt": "робота з громадою; залучення",
+   "example_en": "The museum expanded its outreach to local schools.",
+   "example_uk": "Музей розширив просвітницьку роботу в місцевих школах.",
+   "confidence": "low"
+  },
+  {
+   "word": "pike",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpaɪk/",
+   "translation": "щука",
+   "translation_alt": "піка; платне шосе",
+   "example_en": "He caught a large pike in the lake.",
+   "example_uk": "Він спіймав велику щуку в озері."
+  },
+  {
+   "word": "preacher",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpriːtʃɚ/",
+   "translation": "проповідник",
+   "translation_alt": "пастор",
+   "example_en": "The preacher spoke about forgiveness on Sunday.",
+   "example_uk": "У неділю проповідник говорив про прощення."
+  },
+  {
+   "word": "procurement",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/proʊˈkjʊrmənt/",
+   "translation": "закупівля",
+   "translation_alt": "постачання; придбання",
+   "example_en": "The company changed its procurement process last year.",
+   "example_uk": "Минулого року компанія змінила процес закупівлі."
+  },
+  {
+   "word": "pulp",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpʌlp/",
+   "translation": "м’якоть",
+   "translation_alt": "деревна маса; пульпа; бульварна література",
+   "example_en": "I like orange juice with a lot of pulp.",
+   "example_uk": "Я люблю апельсиновий сік із великою кількістю м’якоті."
+  },
+  {
+   "word": "ransom",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrænsəm/",
+   "translation": "викуп",
+   "translation_alt": "викупляти",
+   "example_en": "The kidnappers demanded a ransom of one million dollars.",
+   "example_uk": "Викрадачі вимагали викуп в один мільйон доларів."
+  },
+  {
+   "word": "reel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːl/",
+   "translation": "котушка",
+   "translation_alt": "бобіна; хитатися",
+   "example_en": "He put a new line on his fishing reel.",
+   "example_uk": "Він намотав нову волосінь на рибальську котушку."
+  },
+  {
+   "word": "restart",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˌriːˈstɑːrt/",
+   "translation": "перезапускати",
+   "translation_alt": "відновлювати; перезапуск",
+   "example_en": "You need to restart the computer after every update.",
+   "example_uk": "Після кожного оновлення комп’ютер треба перезапускати."
+  },
+  {
+   "word": "rigorous",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈrɪɡərəs/",
+   "translation": "ретельний",
+   "translation_alt": "суворий; точний",
+   "example_en": "All new medicines go through rigorous testing.",
+   "example_uk": "Усі нові ліки проходять ретельну перевірку."
+  },
+  {
+   "word": "scarf",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈskɑːrf/",
+   "translation": "шарф",
+   "translation_alt": "хустка",
+   "example_en": "She wore a warm scarf in the winter.",
+   "example_uk": "Узимку вона носила теплий шарф."
+  },
+  {
+   "word": "scenery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsiːnəri/",
+   "translation": "краєвид",
+   "translation_alt": "пейзаж; декорації",
+   "example_en": "The scenery in the mountains was beautiful.",
+   "example_uk": "Краєвид у горах був чудовий."
+  },
+  {
+   "word": "sensory",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈsensəri/",
+   "translation": "сенсорний",
+   "translation_alt": "чуттєвий",
+   "example_en": "Babies learn through sensory experiences like touch and taste.",
+   "example_uk": "Немовлята пізнають світ через сенсорний досвід: дотик і смак."
+  },
+  {
+   "word": "sleepy",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈsliːpi/",
+   "translation": "сонний",
+   "translation_alt": "тихий",
+   "example_en": "I always feel sleepy after a big lunch.",
+   "example_uk": "Після ситного обіду я завжди сонний."
+  },
+  {
+   "word": "smoothly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈsmuːðli/",
+   "translation": "гладко",
+   "translation_alt": "плавно; без проблем",
+   "example_en": "The meeting went smoothly and ended early.",
+   "example_uk": "Зустріч пройшла гладко й закінчилася рано."
+  },
+  {
+   "word": "suppression",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səˈpreʃən/",
+   "translation": "придушення",
+   "translation_alt": "пригнічення; приховування",
+   "example_en": "The government ordered the suppression of the protests.",
+   "example_uk": "Уряд віддав наказ про придушення протестів."
+  },
+  {
+   "word": "suspend",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/səˈspend/",
+   "translation": "призупиняти",
+   "translation_alt": "відсторонювати; підвішувати",
+   "example_en": "The airline often suspends flights because of storms.",
+   "example_uk": "Через шторми авіакомпанія часто призупиняє рейси."
+  },
+  {
+   "word": "turnout",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtɝːnˌaʊt/",
+   "translation": "явка",
+   "translation_alt": "кількість учасників",
+   "example_en": "Voter turnout was very low this year.",
+   "example_uk": "Цього року явка виборців була дуже низькою."
+  },
+  {
+   "word": "unanimous",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/juˈnænəməs/",
+   "translation": "одностайний",
+   "translation_alt": "одноголосний",
+   "example_en": "The committee made a unanimous decision on Friday.",
+   "example_uk": "У п’ятницю комітет ухвалив одностайне рішення."
+  },
+  {
+   "word": "unpredictable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌnprɪˈdɪktəbəl/",
+   "translation": "непередбачуваний",
+   "translation_alt": "",
+   "example_en": "The weather here is very unpredictable in spring.",
+   "example_uk": "Навесні погода тут дуже непередбачувана."
+  },
+  {
+   "word": "validation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌvæləˈdeɪʃən/",
+   "translation": "перевірка",
+   "translation_alt": "підтвердження; визнання",
+   "example_en": "The form needs validation before you can send it.",
+   "example_uk": "Перед надсиланням форма потребує перевірки."
+  }
+ ]
+}
