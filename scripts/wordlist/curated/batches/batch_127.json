@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "downward",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdaʊnwɚd/",
+   "translation": "низхідний",
+   "translation_alt": "униз; донизу",
+   "example_en": "Prices continued their downward trend this year.",
+   "example_uk": "Цього року ціни продовжили свою низхідну тенденцію."
+  },
+  {
+   "word": "friction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfrɪkʃən/",
+   "translation": "тертя",
+   "translation_alt": "суперечки; розбіжності",
+   "example_en": "Friction between the tires and the road slows the car.",
+   "example_uk": "Тертя між шинами й дорогою сповільнює автомобіль."
+  },
+  {
+   "word": "greatness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡreɪtnəs/",
+   "translation": "велич",
+   "translation_alt": "видатність",
+   "example_en": "She always believed in her son's greatness.",
+   "example_uk": "Вона завжди вірила у велич свого сина."
+  },
+  {
+   "word": "hazardous",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈhæzɚdəs/",
+   "translation": "небезпечний",
+   "translation_alt": "шкідливий; ризикований",
+   "example_en": "Hazardous waste must be stored in special containers.",
+   "example_uk": "Небезпечні відходи треба зберігати в спеціальних контейнерах."
+  },
+  {
+   "word": "hooker",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhʊkɚ/",
+   "translation": "повія (розм.)",
+   "translation_alt": "",
+   "example_en": "He met a hooker on a dark street.",
+   "example_uk": "Він зустрів повію на темній вулиці."
+  },
+  {
+   "word": "hopeless",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈhoʊpləs/",
+   "translation": "безнадійний",
+   "translation_alt": "марний",
+   "example_en": "The situation seemed hopeless, but we didn't give up.",
+   "example_uk": "Ситуація здавалася безнадійною, але ми не здавалися."
+  },
+  {
+   "word": "hourly",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈaʊɚli/",
+   "translation": "щогодинний",
+   "translation_alt": "погодинний; щогодини",
+   "example_en": "There is an hourly bus to the airport.",
+   "example_uk": "До аеропорту ходить щогодинний автобус."
+  },
+  {
+   "word": "indirectly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌɪndəˈrektli/",
+   "translation": "опосередковано",
+   "translation_alt": "непрямо",
+   "example_en": "The new law will indirectly affect many families.",
+   "example_uk": "Новий закон опосередковано вплине на багато родин."
+  },
+  {
+   "word": "induction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈdʌkʃən/",
+   "translation": "індукція",
+   "translation_alt": "прийняття до організації; вступний інструктаж",
+   "example_en": "Electromagnetic induction is used in many kitchen stoves.",
+   "example_uk": "Електромагнітну індукцію використовують у багатьох кухонних плитах.",
+   "confidence": "low"
+  },
+  {
+   "word": "infrared",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌɪnfrəˈred/",
+   "translation": "інфрачервоний",
+   "translation_alt": "",
+   "example_en": "The camera uses infrared light to see at night.",
+   "example_uk": "Камера використовує інфрачервоне світло, щоб бачити вночі."
+  },
+  {
+   "word": "litter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlɪtɚ/",
+   "translation": "сміття",
+   "translation_alt": "приплід; наповнювач для котячого туалету; смітити",
+   "example_en": "Please don't leave litter in the park.",
+   "example_uk": "Будь ласка, не залишайте сміття в парку."
+  },
+  {
+   "word": "lump",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlʌmp/",
+   "translation": "грудка",
+   "translation_alt": "шишка; пухлина; шматок",
+   "example_en": "Stir the sauce well so there are no lumps.",
+   "example_uk": "Добре помішуйте соус, щоб не було грудок."
+  },
+  {
+   "word": "masculine",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmæskjələn/",
+   "translation": "чоловічий",
+   "translation_alt": "мужній; чоловічого роду",
+   "example_en": "He has a deep, masculine voice.",
+   "example_uk": "У нього низький чоловічий голос."
+  },
+  {
+   "word": "mug",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmʌɡ/",
+   "translation": "кухоль",
+   "translation_alt": "горнятко; грабувати; пика (розм.)",
+   "example_en": "I drink coffee from a big mug every morning.",
+   "example_uk": "Щоранку я п’ю каву з великого кухля."
+  },
+  {
+   "word": "ninety",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈnaɪnti/",
+   "translation": "дев’яносто",
+   "translation_alt": "",
+   "example_en": "My grandmother is ninety years old.",
+   "example_uk": "Моїй бабусі дев’яносто років."
+  },
+  {
+   "word": "outdoors",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌaʊtˈdɔːrz/",
+   "translation": "надворі",
+   "translation_alt": "на свіжому повітрі; на вулицю; природа",
+   "example_en": "The children love playing outdoors in summer.",
+   "example_uk": "Улітку діти люблять гратися надворі."
+  },
+  {
+   "word": "penetration",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌpenəˈtreɪʃən/",
+   "translation": "проникнення",
+   "translation_alt": "охоплення ринку",
+   "example_en": "The coating protects wood against water penetration.",
+   "example_uk": "Покриття захищає деревину від проникнення води."
+  },
+  {
+   "word": "preferably",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈprefɚəbli/",
+   "translation": "бажано",
+   "translation_alt": "краще",
+   "example_en": "Call me tomorrow, preferably in the morning.",
+   "example_uk": "Подзвони мені завтра, бажано вранці."
+  },
+  {
+   "word": "prophecy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈprɑːfəsi/",
+   "translation": "пророцтво",
+   "translation_alt": "передбачення",
+   "example_en": "The old prophecy finally came true.",
+   "example_uk": "Давнє пророцтво нарешті збулося."
+  },
+  {
+   "word": "proudly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈpraʊdli/",
+   "translation": "гордо",
+   "translation_alt": "з гордістю",
+   "example_en": "She proudly showed us her new painting.",
+   "example_uk": "Вона гордо показала нам свою нову картину."
+  },
+  {
+   "word": "recorder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈkɔːrdɚ/",
+   "translation": "диктофон",
+   "translation_alt": "блокфлейта; реєстратор",
+   "example_en": "The journalist put a small recorder on the table.",
+   "example_uk": "Журналіст поклав на стіл маленький диктофон."
+  },
+  {
+   "word": "recur",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈkɝː/",
+   "translation": "повторюватися",
+   "translation_alt": "повертатися",
+   "example_en": "If the pain recurs, see a doctor.",
+   "example_uk": "Якщо біль повторюватиметься, зверніться до лікаря."
+  },
+  {
+   "word": "relaxation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌriːlækˈseɪʃən/",
+   "translation": "розслаблення",
+   "translation_alt": "відпочинок; послаблення",
+   "example_en": "Yoga is great for relaxation after a long day.",
+   "example_uk": "Йога чудово підходить для розслаблення після довгого дня."
+  },
+  {
+   "word": "respectful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/rɪˈspektfəl/",
+   "translation": "шанобливий",
+   "translation_alt": "чемний",
+   "example_en": "Please be respectful to older people.",
+   "example_uk": "Будь ласка, будьте шанобливими до старших людей."
+  },
+  {
+   "word": "routinely",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ruːˈtiːnli/",
+   "translation": "регулярно",
+   "translation_alt": "звично; як правило",
+   "example_en": "Doctors routinely check blood pressure during visits.",
+   "example_uk": "Лікарі регулярно перевіряють тиск під час прийомів."
+  }
+ ]
+}
