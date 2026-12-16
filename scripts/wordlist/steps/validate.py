@@ -31,7 +31,11 @@ IPA_RE = re.compile(rf"^/[{IPA_CHARS}]+/$")
 LATIN_RE = re.compile(r"[A-Za-z]")
 CYRILLIC_RE = re.compile(r"[А-Яа-яЄєІіЇїҐґ]")
 RUSSIAN_ONLY_RE = re.compile(r"[ЫыЭэЁёЪъ]")
-SENTENCE_END_RE = re.compile(r"[.!?]$")
+# American style puts the period inside the closing quotes: He called it a "win."
+SENTENCE_END_RE = re.compile(r"[.!?][”\"’»]?$")
+# Roman numerals are right in Ukrainian («у XIV столітті»). Two letters or more: a single Latin I, X
+# or C may be a typo for the Cyrillic letter that looks the same.
+ROMAN_RE = re.compile(r"(?<!\w)[IVX]{2,}(?!\w)")
 OPENING_QUOTES = "“‘«„\"'"
 EN_TOKEN_RE = re.compile(r"[a-z]+")
 EXAMPLE_WORDS = (5, 12)
@@ -203,7 +207,7 @@ def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
         v = e[k]
         if not v:
             continue
-        if LATIN_RE.search(v):
+        if LATIN_RE.search(ROMAN_RE.sub("", v) if k == "example_uk" else v):
             errs.append(f"{k}: Latin letters in '{v}'")
         if RUSSIAN_ONLY_RE.search(v):
             errs.append(f"{k}: Russian letters in '{v}'")

@@ -225,3 +225,16 @@ def test_a_sentence_may_start_with_a_quoted_word():
     for field, value in (("example_en", "“decide” is a common verb in English."),
                          ("example_uk", "«вирішувати» — це поширене дієслово.")):
         assert any("not a full sentence" in e for e in errors_for(**{**quoted, field: value}))
+
+
+def test_a_sentence_may_end_with_a_quoted_word():
+    for en in ('We decided to call him "Bear."', "We decided to call him “Bear.”"):
+        assert errors_for(example_en=en) == []
+    assert any("not a full sentence" in e for e in errors_for(example_en='We decided to call him "Bear"'))
+
+
+def test_roman_numerals_are_allowed_in_the_ukrainian_example():
+    assert errors_for(example_uk="У XIV столітті вони вирішили лишитися вдома.") == []
+    for uk in ("У XIVст. вони вирішили лишитися.", "I ми вирішили лишитися.", "Ми вирішили лишитися в IKEA."):
+        assert any("Latin letters" in e for e in errors_for(example_uk=uk))
+    assert any("Latin letters" in e for e in errors_for(translation="вирішувати XIV"))
