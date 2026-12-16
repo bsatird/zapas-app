@@ -70,8 +70,23 @@ def british_lexis(text: str) -> list[str]:
     return [w for w in lexis if f" {w} " in padded or f" {w}s " in padded]
 
 
+# Vowel length (PROMPT v4): ɑ ɔ ɝ are always long (ɑː ɔː ɝː; ɔ only in ɔɪ without ː);
+# i and u are long in a stressed syllable (ˈsiːnɪk, jiːst); short i/u only unstressed (ˈhæpi).
+SHORT_ALWAYS_LONG_RE = re.compile(r"ɑ(?!ː)|ɔ(?![ːɪ])|ɝ(?!ː)")
+STRESSED_SHORT_IU_RE = re.compile(r"[ˈˌ][^aeiouæɑɔəɜɪʊʌɚɝˈˌ]*[iu](?!ː)")
+VOWEL_RE = re.compile(r"[aeiouæɑɔəɜɪʊʌɚɝ]")
+
+
+def length_errors(ipa: str) -> list[str]:
+    body = ipa.strip("/")
+    if "ˈ" not in body:  # one syllable: it is the stressed one
+        body = "ˈ" + body
+    wrong = SHORT_ALWAYS_LONG_RE.findall(body) + [m[-1] for m in STRESSED_SHORT_IU_RE.findall(body)]
+    return [f"ipa: vowel length, {' '.join(sorted(set(wrong)))} without ː in '{ipa}'"] if wrong else []
+
+
 def ga_ipa_errors(ipa: str) -> list[str]:
-    errs = []
+    errs = length_errors(ipa)
     if not IPA_GA_RE.match(ipa):
         errs.append(f"ipa: invalid GA '{ipa}'")
     found = [m for m in RP_MARKERS if RP_MARKER_RE[m].search(ipa)]

@@ -257,17 +257,42 @@ def validate(entries: list[dict], sample_words: list[str], forms_fn: FormsFn) ->
     return errors, missing
 
 
+VSI_RE = re.compile(r"(?<![а-яіїєґ’'])вс(?:і|іх|ім|іма|е|ього|ьому)(?![а-яіїєґ’'])", re.IGNORECASE)
+
+
 def infinitive(translation: str) -> bool:
     """A verb is translated by an infinitive, maybe in a phrase: «бити ногою», «завдавати болю»."""
     words = UK_WORD_RE.findall(STYLE_TAG_RE.sub("", translation).lower())
     return any(w.endswith(VERB_ENDINGS) for w in words)
 
 
+# Words before an occurrence that show the other part of speech (PROMPT v4: the example shows the
+# entry's part of speech). A heuristic for warnings only: "I record", "can record" (verb) under a
+# noun entry; "a record", "the record" (noun) under a verb entry.
+VERB_CUES = {"i", "you", "we", "they", "he", "she", "will", "would", "can", "could", "should", "must",
+             "might", "may", "shall", "don't", "doesn't", "didn't", "won't", "can't", "cannot", "please"}
+NOUN_CUES = {"a", "an", "the", "this", "that", "these", "those", "my", "your", "his", "her", "its",
+             "our", "their", "every", "each", "no"}
+
+
+def pos_mismatch(e: dict, forms_fn: FormsFn) -> str | None:
+    """'verb' or 'noun' if every occurrence of the word in example_en looks like that part of speech."""
+    if e["pos"] not in ("noun", "verb") or " " in e["word"]:
+        return None
+    tokens = EN_TOKEN_RE.findall(e["example_en"].lower())
+    forms = forms_fn(e["word"])
+    before = [tokens[i - 1] if i else "" for i, tok in enumerate(tokens) if tok in forms]
+    cues, other = (VERB_CUES, "verb") if e["pos"] == "noun" else (NOUN_CUES, "noun")
+    return other if before and all(b in cues for b in before) else None
+
+
 def warnings(entries: list[dict], provisional: dict[str, str],
-             pron: dict[str, list[list[str]]] | None = None) -> dict[str, list[str]]:
+             pron: dict[str, list[list[str]]] | None = None,
+             forms_fn: FormsFn | None = None) -> dict[str, list[str]]:
     """{key: [reason]} for entries a human should look at; they do not fail the build.
     `pron`: CMUdict, to check the IPA of US entries (see steps/cmudict.py)."""
     found: dict[str, list[str]] = {}
+    forms_fn = forms_fn or (lambda word: {word})
 
     def warn(word: str, msg: str) -> None:
         found.setdefault(word, []).append(msg)
@@ -294,6 +319,10 @@ def warnings(entries: list[dict], provisional: dict[str, str],
             warn(w, f"example_en not {EXAMPLE_WORDS[0]}-{EXAMPLE_WORDS[1]} words")
         if e.get("confidence") == "low":
             warn(w, "low confidence")
+        if e.get("norm") == "US" and (other := pos_mismatch(e, forms_fn)):
+            warn(w, f"example_en seems to use the word as a {other}, pos is {e['pos']}")
+        if VSI_RE.search(" ".join(e[k] for k in UK_FIELDS)):
+            warn(w, "«всі/все» → «усі/усе» (PROMPT v4)")
         by_translation.setdefault(e["translation"], []).append(w)
         by_example.setdefault(e["example_en"].lower(), []).append(w)
     for groups, what in ((by_translation, "translation"), (by_example, "example_en")):
@@ -328,7 +357,7 @@ def run() -> int:
     errors, missing = validate(entries, [r["word"] for r in sample], lemminflect_forms)
     if errors:
         raise ValueError("validation failed:\n  " + "\n  ".join(errors))
-    flagged = warnings(entries, {r["word"]: r["level"] for r in sample}, cmudict.load())
+    flagged = warnings(entries, {r["word"]: r["level"] for r in sample}, cmudict.load(), lemminflect_forms)
     if flagged:
         print(f"[validate] {len(flagged)} words with warnings (review_batch.py lists them)")
     if missing:

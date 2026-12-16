@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from steps import cmudict  # noqa: E402
 from steps.common import OUT, SAMPLE_CSV, entry_key, read_csv, write_csv  # noqa: E402
-from steps.validate import load_all, warnings  # noqa: E402
+from steps.validate import lemminflect_forms, load_all, warnings  # noqa: E402
 
 REVIEW_SHARE = 0.2
 FIELDS = ["batch", "key", "word", "level", "provisional", "pos", "ipa", "translation", "translation_alt", "register", "alt_register",
@@ -46,7 +46,7 @@ def main(numbers: list[str]) -> int:
         return 1
     provisional = {r["word"]: r["level"] for r in read_csv(SAMPLE_CSV)}
     # Duplicates are looked for across all batches, the rest only within the reviewed ones.
-    flagged = warnings(everything, provisional, cmudict.load())
+    flagged = warnings(everything, provisional, cmudict.load(), lemminflect_forms)
     rows = pick(entries, flagged, seed=min(int(n) for n in numbers))
     out = [{k: ({**r, "provisional": provisional.get(entry_key(r), "")}).get(k, "") for k in FIELDS}
            for r in rows]

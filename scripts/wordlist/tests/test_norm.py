@@ -139,3 +139,36 @@ def test_homograph_candidates_differ_in_stress_vowel_consonants_or_secondary_str
     kept = [{"freq_rank": "1", "word": "use", "level": "A1"}, {"freq_rank": "2", "word": "ice", "level": "A1"}]
     rows = fh.candidates(kept, {"use": [["Y", "UW1", "S"], ["Y", "UW1", "Z"]], "ice": PRON["ice"]})
     assert [(r["word"], r["variants"]) for r in rows] == [("use", "/ˈjuːs/ /ˈjuːz/")]
+
+
+@pytest.mark.parametrize("ipa,short", [
+    ("/ˈsinɪk/", "i"), ("/jist/", "i"), ("/ˈmjuzɪk/", "u"), ("/kɑr/", "ɑ"), ("/ˈbɝd/", "ɝ"),
+    ("/ˈsiːnɪk/", None), ("/jiːst/", None), ("/ˈhæpi/", None), ("/ˈevribɑːdi/", None),
+    ("/bɔɪ/", None), ("/ˌedʒuˈkeɪʃən/", None), ("/əˈsoʊsiət/", None), ("/ˈwɔːtɚ/", None),
+])
+def test_vowel_length_norm(ipa, short):
+    found = norm.length_errors(ipa)
+    assert (short is None and found == []) or (found and f"{short} without ː" in found[0]), found
+
+
+def test_vowel_length_is_an_error_in_us_entries():
+    found = check_entry(us(word="scenic", ipa="/ˈsinɪk/", example_en="We took the scenic road home."),
+                        lambda w: {w})
+    assert any("vowel length, i without ː" in e for e in found), found
+
+
+def test_part_of_speech_in_example_is_a_warning():
+    forms = lambda w: {w, w + "s", w + "ed"}  # noqa: E731
+    noun_as_verb = us(word="record", pos="noun", ipa="/ˈrekɚd/", example_en="We will record a song today.")
+    verb_as_noun = us(word="record", pos="verb", ipa="/rɪˈkɔːrd/", example_en="She broke the record last year.")
+    fine = us(word="record", pos="verb", ipa="/rɪˈkɔːrd/", example_en="We recorded a song for Mom.")
+    found = warnings([noun_as_verb, verb_as_noun, fine], {}, forms_fn=forms)
+    assert "example_en seems to use the word as a verb, pos is noun" in found["record"]
+    assert "example_en seems to use the word as a noun, pos is verb" in found["record"]
+    assert len([m for m in found["record"] if "seems to use" in m]) == 2
+
+
+def test_vsi_is_a_warning():
+    entry = us(example_uk="Усі люблять зелений колір, а всі мої друзі — синій.")
+    assert "«всі/все» → «усі/усе» (PROMPT v4)" in warnings([entry], {})["color"]
+    assert "color" not in warnings([us(example_uk="Усі люблять цей колір.")], {})

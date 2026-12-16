@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from steps import cmudict, ids as ids_mod  # noqa: E402
 from steps.common import OUT, SAMPLE_CSV, entry_key, read_csv, write_csv  # noqa: E402
-from steps.validate import load_all, warnings  # noqa: E402
+from steps.validate import lemminflect_forms, load_all, warnings  # noqa: E402
 
 FULL_CSV = OUT / "words_full.csv"
 FIELDS = ["id", "key", "word", "level", "pos", "ipa", "translation", "translation_alt", "register", "alt_register",
@@ -26,7 +26,7 @@ def full_rows(entries: list[dict], ids: dict[str, int], provisional: dict[str, s
     missing = sorted(entry_key(e) for e in entries if entry_key(e) not in ids)
     if missing:
         raise ValueError(f"words without an id: {' '.join(missing)}")
-    flagged = warnings(entries, provisional, cmudict.load())
+    flagged = warnings(entries, provisional, cmudict.load(), lemminflect_forms)
     rows = [
         {**{k: e.get(k, "") for k in FIELDS}, "key": entry_key(e), "word": e.get("display", e["word"]),
          "id": ids[entry_key(e)],
