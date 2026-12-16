@@ -1,7 +1,15 @@
-# Перегляд скринінгу, етап 10b (2026-12-16) — ПРОЄКТ, на затвердження
+# Перегляд скринінгу, етап 10b (2026-12-16)
 
-Ще не застосовано: `screen/*.json`, `homographs.csv` і `overrides.csv` змінюються лише після
-затвердження. Правило рівнів — `PROMPT.md`; рівні — наша власна оцінка.
+**Застосовано 2026-12-16** з правками користувача: п. 1 звужено до 213 змін (нижче); п. 5 —
+queer і cripple вилучено (`profanity`), п. 6 — без змін; п. 8 — 4 збіги й 9 розбіжностей за
+оцінкою 2; межа 5000 → 5062 (`TARGET_TOTAL`), щоб прості слова хвоста лишились.
+
+**Звуження п. 1:** рівень знижується лише для конкретних слів (річ, тіло, місце, природа,
+їжа), повсякденних розмовних і прозоро похідних від слова нижчого рівня. Лишились на місці:
+B2 — aid highly otherwise flow honor survey engineering sample sin poverty currency fame
+privacy insult scholarship rumor unemployment; C1 — intent burden scope enhance bias resemble
+emphasis trait mandatory inevitable tempt expertise adequate sophisticated flaw harassment
+inequality mindset reluctant prejudice literal. Таблиця нижче — первісний проєкт (251). Правило рівнів — `PROMPT.md`; рівні — наша власна оцінка.
 
 ## 1. Рівні решти 4000 (251 зміна, лише слова без id)
 

@@ -45,7 +45,9 @@ DEFER_REASONS = ("closed_class", "later")
 STAGE_DEFERS = ("closed_class", "later")
 SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_lemma", "nonword")
 
-TARGET_TOTAL = 5000
+# 10b: 5062, not 5000: the 67 words returned by the 10b rescreen (false friends, coarse words)
+# would otherwise push simple tail words (snail, bakery, noisy) out (user decision, 2026-12-16).
+TARGET_TOTAL = 5062
 PILOT_SIZE = 300
 # Words in the app after the current stage (10a: first 1000; 10b raises it in tranches).
 STAGE_SIZE = 1000

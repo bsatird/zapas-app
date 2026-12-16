@@ -16,7 +16,7 @@ Speer, CC BY-SA 4.0; OpenSubtitles; SUBTLEX; LemmInflect зі SPECIALIST NLP Too
 3. **filter** — прибрати стоп-список `curated/too_basic.txt` і слова з прапорцями
    **скринінгу** `curated/screen/NN.json` (LLM, за рангом, частинами по 500): `too_basic`,
    `cognate` (manager, business…), `proper`, `abbrev`, `profanity`, `not_lemma`, `nonword`.
-   Решта отримує попередній рівень; лишаються перші 5000. Вилучені — `out/excluded.csv`.
+   Решта отримує попередній рівень; лишаються перші 5062 (10b: 5000 + 62 повернених на рескринінгу, щоб не витіснити прості слова хвоста). Вилучені — `out/excluded.csv`.
    **sample** — етап (10a: 1000): слова з id закріплені (пілот 300 — ще й знімком
    `pilot_ids.snapshot.csv`); решта — найчастіші слова за рангом, без квот за рівнями
    (`STAGE_BY_LEVEL`; з квотами в 1000 не потрапляли house, family, water); відкладені
