@@ -28,6 +28,16 @@ export const spring = (name: SpringName): WithSpringConfig => ({
   reduceMotion: reduceMotionMode(),
 });
 
+const kept = new Map<string, WithSpringConfig>();
+
+/** The same object until "Reduce Motion" changes, for a prop that rebuilds things when it is new. */
+export const stableSpring = (name: SpringName): WithSpringConfig => {
+  const key = `${name} ${reduceMotionMode()}`;
+  const config = kept.get(key) ?? spring(name);
+  kept.set(key, config);
+  return config;
+};
+
 export const timing = (duration: number): WithTimingConfig => ({ duration, reduceMotion: reduceMotionMode() });
 
 const sp = (name: SpringName) => motion.spring[name];
