@@ -369,3 +369,57 @@ junction,level,B2
 conjunction,level,B2
 bra,level,A2
 tenth,level,A1
+jumper,translation,сарафан
+jumper,translation_alt,светр (брит.); стрибун
+jumper,level,B1
+jumper,example_en,She wore a blue jumper over a white blouse.
+jumper,example_uk,Вона вдягла синій сарафан поверх білої блузки.
+arguably,translation,чи не
+arguably,translation_alt,"можна стверджувати, що; мабуть"
+arguably,example_uk,Він чи не найвидатніший спортсмен свого покоління.
+paperwork,translation,робота з документами
+paperwork,translation_alt,документи; паперова тяганина (розм.)
+paperwork,example_uk,"Лікарі скаржаться, що робота з документами забирає в них пів дня."
+kindergarten,translation,підготовчий клас
+kindergarten,translation_alt,дитячий садок
+kindergarten,example_en,Kids usually start kindergarten a year before first grade.
+kindergarten,example_uk,Діти зазвичай ідуть у підготовчий клас за рік до першого класу.
+fond,translation,прихильний
+fond,translation_alt,ніжний; теплий
+fond,example_uk,Мій дідусь дуже прихильний до міцної чорної кави.
+header,translation,заголовок
+header,translation_alt,верхній колонтитул; удар головою
+header,example_en,Each column in the table needs a short header.
+header,example_uk,Кожен стовпець таблиці потребує короткого заголовка.
+optional,level,B1
+paste,level,B1
+erase,level,B1
+foolish,level,B1
+gossip,level,B1
+porch,level,B1
+splash,level,B1
+tub,level,B1
+warmth,level,B1
+harmless,level,B1
+rebuild,level,B1
+incomplete,level,B1
+imaginary,level,B1
+rainfall,level,B1
+planner,level,B1
+choir,level,B1
+orphan,level,B1
+attacker,level,B1
+batch,level,B2
+immense,level,B2
+decay,level,B2
+fatigue,level,B2
+inferior,level,B2
+vacant,level,B2
+burial,level,B2
+desirable,level,B2
+despair,level,B2
+prejudice,level,B2
+descend,level,B2
+precaution,level,B2
+verb,level,A2
+grandparent,level,A2
