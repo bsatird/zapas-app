@@ -260,6 +260,19 @@ def validate(entries: list[dict], sample_words: list[str], forms_fn: FormsFn) ->
 VSI_RE = re.compile(r"(?<![а-яіїєґ’'])вс(?:і|іх|ім|іма|е|ього|ьому)(?![а-яіїєґ’'])", re.IGNORECASE)
 
 
+UK_VOWELS = "аеєиіїоуюя"
+
+
+def vsi_after_consonant(text: str) -> bool:
+    """«всі/все…» where euphony wants «у»: at the start, after a consonant or a punctuation mark.
+    After a word that ends in a vowel «в» is right: «на всі», «де все» (PROMPT v4)."""
+    for m in VSI_RE.finditer(text):
+        before = text[:m.start()]
+        if not (before.endswith(" ") and before.rstrip()[-1:].lower() in UK_VOWELS):
+            return True
+    return False
+
+
 def infinitive(translation: str) -> bool:
     """A verb is translated by an infinitive, maybe in a phrase: «бити ногою», «завдавати болю»."""
     words = UK_WORD_RE.findall(STYLE_TAG_RE.sub("", translation).lower())
@@ -321,7 +334,7 @@ def warnings(entries: list[dict], provisional: dict[str, str],
             warn(w, "low confidence")
         if e.get("norm") == "US" and (other := pos_mismatch(e, forms_fn)):
             warn(w, f"example_en seems to use the word as a {other}, pos is {e['pos']}")
-        if VSI_RE.search(" ".join(e[k] for k in UK_FIELDS)):
+        if any(vsi_after_consonant(e[k]) for k in UK_FIELDS):
             warn(w, "«всі/все» → «усі/усе» (PROMPT v4)")
         by_translation.setdefault(e["translation"], []).append(w)
         by_example.setdefault(e["example_en"].lower(), []).append(w)

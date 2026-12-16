@@ -85,8 +85,18 @@ def length_errors(ipa: str) -> list[str]:
     return [f"ipa: vowel length, {' '.join(sorted(set(wrong)))} without ː in '{ipa}'"] if wrong else []
 
 
+def stress_errors(ipa: str) -> list[str]:
+    """Exactly one ˈ in every word of the entry, one-syllable words too (PROMPT v4, 2026-12-16)."""
+    errs = []
+    for word in ipa.strip("/").split():
+        n = word.count("ˈ")
+        if n != 1:
+            errs.append(f"ipa: {'no ˈ' if n == 0 else 'more than one ˈ'} in '{word}' of '{ipa}'")
+    return errs
+
+
 def ga_ipa_errors(ipa: str) -> list[str]:
-    errs = length_errors(ipa)
+    errs = length_errors(ipa) + stress_errors(ipa)
     if not IPA_GA_RE.match(ipa):
         errs.append(f"ipa: invalid GA '{ipa}'")
     found = [m for m in RP_MARKERS if RP_MARKER_RE[m].search(ipa)]

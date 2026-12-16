@@ -168,7 +168,23 @@ def test_part_of_speech_in_example_is_a_warning():
     assert len([m for m in found["record"] if "seems to use" in m]) == 2
 
 
-def test_vsi_is_a_warning():
-    entry = us(example_uk="Усі люблять зелений колір, а всі мої друзі — синій.")
-    assert "«всі/все» → «усі/усе» (PROMPT v4)" in warnings([entry], {})["color"]
-    assert "color" not in warnings([us(example_uk="Усі люблять цей колір.")], {})
+@pytest.mark.parametrize("text,flagged", [
+    ("Всі люблять зелений колір.", True),            # start of the sentence
+    ("Мій брат всі гроші витратив.", True),           # after a consonant
+    ("Колір, всі кажуть, гарний.", True),            # after a punctuation mark
+    ("Він відповів на всі запитання.", False),        # after a vowel: euphony wants «в»
+    ("Де все це взяти?", False),
+    ("Усі люблять цей колір.", False),
+])
+def test_vsi_is_a_warning_unless_after_a_vowel(text, flagged):
+    found = warnings([us(example_uk=text)], {}).get("color", [])
+    assert ("«всі/все» → «усі/усе» (PROMPT v4)" in found) == flagged
+
+
+@pytest.mark.parametrize("ipa,msg", [
+    ("/ˈkɑːr/", None), ("/ˌɪntrəˈduːs/", None), ("/ˈwɔːtɚ ˈbɑːtəl/", None),
+    ("/kɑːr/", "no ˈ"), ("/ˈwɔːtɚ bɑːtəl/", "no ˈ in 'bɑːtəl'"), ("/ˈɪnˈtuː/", "more than one ˈ"),
+])
+def test_one_primary_stress_per_word(ipa, msg):
+    found = norm.stress_errors(ipa)
+    assert (msg is None and found == []) or (found and msg in found[0]), found
