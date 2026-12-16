@@ -57,7 +57,10 @@ words a day.
 
 ## Status and plans
 
-- The database has **1000 words** today; 5000 are planned.
+- The database has **5104 entries**: 5062 main words and 42 homograph twins (a second entry for
+  a spelling that is said differently by part of speech: record noun / record verb).
+  Stage 10b grew it from 1000 words; see [docs/14-stage-10b.md](docs/14-stage-10b.md) and
+  [docs/15-stage-10b-log.md](docs/15-stage-10b-log.md).
 - Tested **only on iPhone, in Expo Go**.
 
 ## How the data was made
@@ -134,7 +137,7 @@ app/               screens (expo-router)
 src/               logic, database, view models, components, theme, texts (i18n/uk.ts)
 assets/            word database and sounds
 scripts/wordlist/  Python pipeline that builds the word database
-scripts/perf/      performance measurements on a 5000-word test database
+scripts/perf/      performance measurements on the 5104-entry database
 docs/              specification and decisions (in Ukrainian)
 ```
 
@@ -147,7 +150,7 @@ npm test            # Jest
 npx tsc --noEmit    # type check
 npm run lint
 npx expo-doctor     # dependencies and configuration
-npm run bench       # performance on 5000 words
+npm run bench       # performance on 5104 entries
 scripts\wordlist\.venv\Scripts\python -m pytest scripts/wordlist/tests
 ```
 
@@ -160,10 +163,12 @@ scripts\wordlist\.venv\Scripts\python -m pytest scripts/wordlist/tests
 - **Your progress lives inside Expo Go.** Deleting Expo Go deletes it. Export a backup from
   the «Профіль» tab now and then.
 - **Android is untested,** and the icons are iOS symbols.
-- **British and American English are mixed:** headwords are mostly American spelling, IPA is
-  British, examples use both.
-- **One entry per word.** Words pronounced differently by meaning (record, present, lead)
-  show one pronunciation.
+- **American English only:** spelling, IPA (General American) and examples follow US usage;
+  British forms appear only as marked alternatives.
+- **Homographs are spoken with one pronunciation.** Words said differently by part of speech
+  (record, present, lead) have two entries, but the phone's voice says both the same way, so the
+  listening exercise is switched off for them (the speaker button on a word card still says
+  one pronunciation).
 - **Reminders carry the Expo Go name and icon,** and another project opened in Expo Go can
   cancel them.
 
@@ -176,6 +181,9 @@ scripts\wordlist\.venv\Scripts\python -m pytest scripts/wordlist/tests
   (data CC BY-SA 4.0, code Apache 2.0), which includes data from OpenSubtitles, SUBTLEX
   (Brysbaert, New et al.; SUBTLEX is freely available data), Google Books Ngrams and other
   sources. The full list is in [LICENSE-DATA.md](LICENSE-DATA.md).
+- **Pronunciation check** in the pipeline: [CMUdict](https://github.com/cmusphinx/cmudict),
+  © 1993–2015 Carnegie Mellon University (BSD-style licence). Used only to find homographs and
+  to check IPA; it is not part of the app or the repository. See [LICENSE-DATA.md](LICENSE-DATA.md).
 - **Lemmatisation** in the pipeline: LemmInflect (MIT), with data from the SPECIALIST NLP
   Tools, 2019 release, National Library of Medicine.
 - **Fonts:** Manrope and Literata, SIL Open Font License 1.1.

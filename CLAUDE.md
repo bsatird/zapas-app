@@ -77,7 +77,7 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/02-screens.md](docs/02-screens.md) — екрани та сценарії.
 - [docs/03-learning.md](docs/03-learning.md) — статуси, етапи, інтервальне повторення, тест.
 - [docs/04-word-db.md](docs/04-word-db.md) — пайплайн, схеми БД ([13-word-sources](docs/13-word-sources.md) — джерела й ліцензії).
-- [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md)).
+- [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md); 116+ — [05-decisions-10b](docs/05-decisions-10b.md)).
 - [docs/07-design-polish.md](docs/07-design-polish.md) — токени вигляду й правила руху.
 - [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. **Етап 10b у роботі (гілка `stage-10b-words`), стан — [docs/14-stage-10b.md](docs/14-stage-10b.md).**
 - [docs/08-open-questions.md](docs/08-open-questions.md) — відкриті питання, ризики, після MVP.

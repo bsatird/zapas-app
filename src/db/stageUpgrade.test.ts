@@ -233,3 +233,45 @@ test('stage 11c: progress made before achievements keeps its data and earns them
   expect(await after.userData.read()).toEqual(data);
   await after.close();
 });
+
+// Stage 10b, the whole step: the public release (1000 words, ids 1..1000) → the 5104 entries.
+// release_ids.snapshot.csv is that release's id → word/pos list (taken from its words.db).
+test('stage 10b: a device with the 1000-word release moves to 5104 entries; every old id keeps its word', async () => {
+  const snapshot = readFileSync(join(root, 'scripts/wordlist/curated/release_ids.snapshot.csv'), 'utf-8')
+    .trim()
+    .split(/\r?\n/)
+    .slice(1)
+    .map((line) => {
+      const [id, word, pos] = line.split(',');
+      return { id: Number(id), word, pos };
+    });
+  expect(snapshot).toHaveLength(1000);
+
+  const bundledDb = openNodeDatabase(bundled);
+  const words = await createContentRepo(bundledDb).list();
+  await bundledDb.close();
+  const byId = new Map(words.map((w) => [w.id, w]));
+  const releaseWords = snapshot.map((s) => ({ ...byId.get(s.id)!, word: s.word, pos: s.pos as Word['pos'] }));
+  const path = join(dir, 'release.db');
+  const old = openNodeDatabase(path);
+  await seedContent(old, releaseWords, STAGE_11A, { schema: 'stage11a' });
+  await old.close();
+
+  const learning = progress(1, { correctCount: 3 });
+  const known = progress(500, { status: 'known', knownAt: '2026-12-14T12:00:00.000Z' });
+  const last = progress(1000, { status: 'known', knownAt: '2026-12-14T12:00:00.000Z' });
+  const before = await launch(path, STAGE_11A);
+  for (const row of [learning, known, last]) await before.progress.save(row);
+  await before.close();
+
+  const after = await launch(bundled, manifest.content_version);
+  expect(manifest.word_count).toBe(5104);
+  expect(await after.vocabulary.counts()).toEqual({ new: 5104 - 3, learning: 1, known: 2 });
+  const now = new Map((await after.content.list()).map((w) => [w.id, w]));
+  for (const s of snapshot) expect([s.id, now.get(s.id)?.word, now.get(s.id)?.pos]).toEqual([s.id, s.word, s.pos]);
+  const rows = await after.vocabulary.list();
+  expect(rows.filter((v) => v.progress).map((v) => [v.word.id, v.progress])).toEqual(
+    expect.arrayContaining([[1, learning], [500, known], [1000, last]]),
+  );
+  await after.close();
+});

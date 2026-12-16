@@ -152,9 +152,10 @@ afterAll(async () => {
 
 const none: Filters = { query: '', levels: [], pos: [] };
 
-test('the bench base has 5000 words', () => {
-  expect(words).toHaveLength(BENCH_SIZE);
-  expect(countByStatus(index, rowMap)).toEqual({ new: 2900, learning: 600, known: 1500 });
+// Since 10b the real base (5104 entries) is already larger than BENCH_SIZE: nothing is synthesized.
+test('the bench base has at least 5000 words', () => {
+  expect(words.length).toBeGreaterThanOrEqual(BENCH_SIZE);
+  expect(countByStatus(index, rowMap)).toEqual({ new: words.length - 2100, learning: 600, known: 1500 });
 });
 
 describe('data', () => {

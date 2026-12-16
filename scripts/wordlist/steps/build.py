@@ -14,7 +14,7 @@ from .common import (
 )
 from .validate import load_all
 
-CONTENT_VERSION = "0.4.0-stage10b"
+CONTENT_VERSION = "0.5.0-stage10b"
 ATTRIBUTION = (
     "Word frequencies: wordfreq by Robyn Speer (CC BY-SA 4.0), including data from "
     "SUBTLEX (Brysbaert, New et al.; SUBTLEX is freely available data), OpenSubtitles, "
