@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "duke",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈduːk/",
+   "translation": "герцог",
+   "translation_alt": "",
+   "example_en": "The old duke left the castle to his daughter.",
+   "example_uk": "Старий герцог заповів замок своїй доньці."
+  },
+  {
+   "word": "enforcement",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈfɔːrsmənt/",
+   "translation": "забезпечення дотримання",
+   "translation_alt": "примусове виконання",
+   "example_en": "Strict enforcement of speed limits has saved many lives.",
+   "example_uk": "Суворе забезпечення дотримання обмежень швидкості врятувало багато життів."
+  },
+  {
+   "word": "exam",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ɪɡˈzæm/",
+   "translation": "іспит",
+   "translation_alt": "медичний огляд",
+   "example_en": "I have a math exam on Friday.",
+   "example_uk": "У п’ятницю в мене іспит з математики."
+  },
+  {
+   "word": "gray",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈɡreɪ/",
+   "translation": "сірий",
+   "translation_alt": "сивий; похмурий",
+   "example_en": "She is wearing a gray coat today.",
+   "example_uk": "Сьогодні на ній сіре пальто."
+  },
+  {
+   "word": "hungry",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈhʌŋɡri/",
+   "translation": "голодний",
+   "translation_alt": "",
+   "example_en": "Are you hungry, or did you already eat?",
+   "example_uk": "Ти голодний чи вже поїв?"
+  },
+  {
+   "word": "innocent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɪnəsənt/",
+   "translation": "невинний",
+   "translation_alt": "наївний",
+   "example_en": "The jury decided that the man was innocent.",
+   "example_uk": "Присяжні вирішили, що чоловік невинний."
+  },
+  {
+   "word": "respectively",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/rɪˈspektɪvli/",
+   "translation": "відповідно",
+   "translation_alt": "",
+   "example_en": "Anna and Tom are ten and twelve, respectively.",
+   "example_uk": "Анні й Томові відповідно десять і дванадцять років."
+  },
+  {
+   "word": "silent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsaɪlənt/",
+   "translation": "мовчазний",
+   "translation_alt": "безшумний; тихий; німий",
+   "example_en": "Why were you so silent at dinner last night?",
+   "example_uk": "Чому ти був такий мовчазний учора за вечерею?"
+  },
+  {
+   "word": "successfully",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/səkˈsesfəli/",
+   "translation": "успішно",
+   "translation_alt": "",
+   "example_en": "Our team successfully finished the project in May.",
+   "example_uk": "Наша команда успішно завершила проєкт у травні."
+  },
+  {
+   "word": "unusual",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ʌnˈjuːʒuəl/",
+   "translation": "незвичайний",
+   "translation_alt": "нетиповий",
+   "example_en": "What an unusual name for a cat!",
+   "example_uk": "Яке незвичайне ім’я для кота!"
+  },
+  {
+   "word": "exhibition",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌeksəˈbɪʃən/",
+   "translation": "виставка",
+   "translation_alt": "прояв",
+   "example_en": "The museum is opening an exhibition of old maps.",
+   "example_uk": "Музей відкриває виставку старовинних карт."
+  },
+  {
+   "word": "landscape",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlændˌskeɪp/",
+   "translation": "краєвид",
+   "translation_alt": "ландшафт; пейзаж",
+   "example_en": "We stopped the car to admire the mountain landscape.",
+   "example_uk": "Ми зупинили машину, щоб помилуватися гірським краєвидом."
+  },
+  {
+   "word": "qualify",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkwɑːləˌfaɪ/",
+   "translation": "відповідати вимогам",
+   "translation_alt": "здобувати кваліфікацію; проходити відбір; уточнювати",
+   "example_en": "Students with low incomes qualify for this program.",
+   "example_uk": "Студенти з низькими доходами відповідають вимогам цієї програми."
+  },
+  {
+   "word": "gentleman",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʒentəlmən/",
+   "translation": "джентльмен",
+   "translation_alt": "пан",
+   "example_en": "He held the door for me like a true gentleman.",
+   "example_uk": "Він притримав мені двері, як справжній джентльмен."
+  },
+  {
+   "word": "stare",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈster/",
+   "translation": "пильно дивитися",
+   "translation_alt": "витріщатися; пильний погляд",
+   "example_en": "The little boy stared at my tattoo in silence.",
+   "example_uk": "Хлопчик мовчки й пильно дивився на моє татуювання."
+  },
+  {
+   "word": "urge",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɝːdʒ/",
+   "translation": "закликати",
+   "translation_alt": "наполегливо радити; сильне бажання; підганяти",
+   "example_en": "Doctors urge people to get vaccinated before winter.",
+   "example_uk": "Лікарі закликають людей вакцинуватися до зими."
+  },
+  {
+   "word": "grave",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡreɪv/",
+   "translation": "могила",
+   "translation_alt": "серйозний; тяжкий",
+   "example_en": "Every spring they plant flowers on their grandfather's grave.",
+   "example_uk": "Щовесни вони садять квіти на могилі дідуся."
+  },
+  {
+   "word": "ward",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɔːrd/",
+   "translation": "палата",
+   "translation_alt": "підопічний; виборчий округ",
+   "example_en": "The nurse took him back to the children's ward.",
+   "example_uk": "Медсестра відвела його назад до дитячої палати."
+  },
+  {
+   "word": "refugee",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌrefjuˈdʒiː/",
+   "translation": "біженець",
+   "translation_alt": "біженка",
+   "example_en": "Thousands of refugees crossed the border that week.",
+   "example_uk": "Того тижня кордон перетнули тисячі біженців."
+  },
+  {
+   "word": "sue",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsuː/",
+   "translation": "подавати до суду",
+   "translation_alt": "",
+   "example_en": "She is going to sue the company for unpaid wages.",
+   "example_uk": "Вона збирається подавати до суду на компанію за невиплачену зарплату."
+  },
+  {
+   "word": "ratio",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪʃiˌoʊ/",
+   "translation": "співвідношення",
+   "translation_alt": "коефіцієнт",
+   "example_en": "Mix rice and water in a ratio of one to two.",
+   "example_uk": "Змішайте рис і воду у співвідношенні один до двох."
+  },
+  {
+   "word": "broadcast",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbrɔːdˌkæst/",
+   "translation": "транслювати",
+   "translation_alt": "трансляція; передача; поширювати",
+   "example_en": "Local radio will broadcast the concert live tonight.",
+   "example_uk": "Місцеве радіо сьогодні ввечері транслюватиме концерт наживо."
+  },
+  {
+   "word": "tissue",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtɪʃu/",
+   "translation": "паперова серветка",
+   "translation_alt": "біологічна тканина",
+   "example_en": "Here, take a tissue and wipe your nose.",
+   "example_uk": "Ось, візьми паперову серветку й витри носа.",
+   "confidence": "low"
+  },
+  {
+   "word": "crop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkrɑːp/",
+   "translation": "урожай",
+   "translation_alt": "сільськогосподарська культура; обрізати",
+   "example_en": "Heavy rain destroyed almost the entire wheat crop.",
+   "example_uk": "Сильні дощі знищили майже весь урожай пшениці."
+  },
+  {
+   "word": "pace",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpeɪs/",
+   "translation": "темп",
+   "translation_alt": "крок; ходити туди-сюди",
+   "example_en": "You can study online at your own pace.",
+   "example_uk": "Ви можете навчатися онлайн у власному темпі."
+  },
+  {
+   "word": "currency",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɝːənsi/",
+   "translation": "валюта",
+   "translation_alt": "поширеність",
+   "example_en": "Can I exchange foreign currency at the airport?",
+   "example_uk": "Чи можна обміняти іноземну валюту в аеропорту?"
+  },
+  {
+   "word": "impression",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪmˈpreʃən/",
+   "translation": "враження",
+   "translation_alt": "відбиток; пародія",
+   "example_en": "His calm voice made a good impression on us.",
+   "example_uk": "Його спокійний голос справив на нас гарне враження."
+  },
+  {
+   "word": "liquid",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɪkwɪd/",
+   "translation": "рідина",
+   "translation_alt": "рідкий; ліквідний",
+   "example_en": "Pour the hot liquid slowly into a glass jar.",
+   "example_uk": "Повільно перелийте гарячу рідину в скляну банку."
+  },
+  {
+   "word": "pan",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpæn/",
+   "translation": "сковорода",
+   "translation_alt": "каструля; деко",
+   "example_en": "Heat some oil in a pan and add the onions.",
+   "example_uk": "Розігрійте на сковороді трохи олії й додайте цибулю."
+  },
+  {
+   "word": "awareness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈwernəs/",
+   "translation": "обізнаність",
+   "translation_alt": "усвідомлення",
+   "example_en": "The campaign raised public awareness of heart disease.",
+   "example_uk": "Кампанія підвищила обізнаність людей про хвороби серця."
+  },
+  {
+   "word": "badly",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈbædli/",
+   "translation": "погано",
+   "translation_alt": "дуже; серйозно",
+   "example_en": "I slept badly because of the noise outside.",
+   "example_uk": "Я погано спав через шум надворі."
+  },
+  {
+   "word": "concrete",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːnkriːt/",
+   "translation": "бетон",
+   "translation_alt": "бетонний; конкретний",
+   "example_en": "The garage floor is made of concrete.",
+   "example_uk": "Підлога в гаражі зроблена з бетону.",
+   "confidence": "low"
+  },
+  {
+   "word": "deeply",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈdiːpli/",
+   "translation": "глибоко",
+   "translation_alt": "надзвичайно",
+   "example_en": "Close your eyes and breathe deeply for a minute.",
+   "example_uk": "Заплющте очі й хвилину глибоко подихайте."
+  },
+  {
+   "word": "exposure",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈspoʊʒɚ/",
+   "translation": "вплив",
+   "translation_alt": "викриття; розголос; витримка",
+   "example_en": "Long exposure to loud noise can damage your hearing.",
+   "example_uk": "Тривалий вплив гучного шуму може пошкодити слух.",
+   "confidence": "low"
+  },
+  {
+   "word": "fiction",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɪkʃən/",
+   "translation": "художня література",
+   "translation_alt": "вигадка",
+   "example_en": "My sister reads fiction, but I prefer history books.",
+   "example_uk": "Моя сестра читає художню літературу, а я люблю книжки з історії."
+  },
+  {
+   "word": "happiness",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhæpinəs/",
+   "translation": "щастя",
+   "translation_alt": "",
+   "example_en": "Money does not always bring happiness.",
+   "example_uk": "Гроші не завжди приносять щастя."
+  },
+  {
+   "word": "horrible",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈhɔːrəbəl/",
+   "translation": "жахливий",
+   "translation_alt": "огидний",
+   "example_en": "There was a horrible smell in the kitchen.",
+   "example_uk": "На кухні стояв жахливий запах."
+  },
+  {
+   "word": "pleased",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈpliːzd/",
+   "translation": "задоволений",
+   "translation_alt": "",
+   "example_en": "My parents were pleased with my grades this year.",
+   "example_uk": "Цього року батьки були задоволені моїми оцінками."
+  },
+  {
+   "word": "bench",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbentʃ/",
+   "translation": "лавка",
+   "translation_alt": "верстак; лава запасних",
+   "example_en": "An old man was feeding birds from a park bench.",
+   "example_uk": "Літній чоловік годував птахів, сидячи на лавці в парку."
+  },
+  {
+   "word": "relax",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/rɪˈlæks/",
+   "translation": "розслаблятися",
+   "translation_alt": "відпочивати; послаблювати",
+   "example_en": "A warm bath helps me relax after work.",
+   "example_uk": "Тепла ванна допомагає мені розслаблятися після роботи."
+  },
+  {
+   "word": "shield",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃiːld/",
+   "translation": "щит",
+   "translation_alt": "захищати; захист",
+   "example_en": "The soldier raised his shield to stop the arrows.",
+   "example_uk": "Воїн підняв щит, щоб зупинити стріли."
+  },
+  {
+   "word": "jacket",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdʒækɪt/",
+   "translation": "куртка",
+   "translation_alt": "піджак; обкладинка",
+   "example_en": "Take your jacket, it's cold outside.",
+   "example_uk": "Візьми куртку, надворі холодно."
+  },
+  {
+   "word": "shore",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃɔːr/",
+   "translation": "берег",
+   "translation_alt": "",
+   "example_en": "After an hour of swimming, we finally reached the shore.",
+   "example_uk": "Після години плавання ми нарешті дісталися берега."
+  },
+  {
+   "word": "narrow",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈneroʊ/",
+   "translation": "вузький",
+   "translation_alt": "звужувати; обмежений",
+   "example_en": "The street is too narrow for a bus.",
+   "example_uk": "Ця вулиця надто вузька для автобуса."
+  },
+  {
+   "word": "alert",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈlɝːt/",
+   "translation": "сповіщення",
+   "translation_alt": "тривога; пильний; попереджати",
+   "example_en": "My phone sends an alert when the battery is low.",
+   "example_uk": "Мій телефон надсилає сповіщення, коли батарея розряджена.",
+   "confidence": "low"
+  },
+  {
+   "word": "compound",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːmpaʊnd/",
+   "translation": "сполука",
+   "translation_alt": "складне слово; огороджена територія; складний",
+   "example_en": "Water is a compound of hydrogen and oxygen.",
+   "example_uk": "Вода — це сполука водню й кисню."
+  },
+  {
+   "key": "compound#verb",
+   "word": "compound",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kəmˈpaʊnd/",
+   "translation": "погіршувати",
+   "translation_alt": "ускладнювати; змішувати",
+   "example_en": "Don't compound the problem by lying about it.",
+   "example_uk": "Не погіршуй ситуацію брехнею.",
+   "confidence": "low"
+  },
+  {
+   "word": "embrace",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪmˈbreɪs/",
+   "translation": "обіймати",
+   "translation_alt": "охоче приймати; охоплювати; обійми",
+   "example_en": "The two brothers embraced tightly at the train station.",
+   "example_uk": "Двоє братів міцно обіймали один одного на вокзалі."
+  },
+  {
+   "word": "boring",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈbɔːrɪŋ/",
+   "translation": "нудний",
+   "translation_alt": "",
+   "example_en": "The movie was so boring that I fell asleep.",
+   "example_uk": "Фільм був такий нудний, що я заснув."
+  },
+  {
+   "word": "confident",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkɑːnfədənt/",
+   "translation": "впевнений",
+   "translation_alt": "",
+   "example_en": "She feels confident when she speaks in public.",
+   "example_uk": "Вона почувається впевненою, коли виступає на публіці."
+  }
+ ]
+}

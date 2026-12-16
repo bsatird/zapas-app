@@ -1,0 +1,513 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "exhibit",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪɡˈzɪbɪt/",
+   "translation": "експонат",
+   "translation_alt": "виставка; речовий доказ; виставляти",
+   "example_en": "Please do not touch the exhibits in this room.",
+   "example_uk": "Будь ласка, не торкайтеся експонатів у цій залі."
+  },
+  {
+   "word": "pot",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpɑːt/",
+   "translation": "каструля",
+   "translation_alt": "горщик; марихуана (розм.)",
+   "example_en": "There is some hot soup left in the pot.",
+   "example_uk": "У каструлі лишилося трохи гарячого супу."
+  },
+  {
+   "word": "column",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːləm/",
+   "translation": "стовпець",
+   "translation_alt": "колона; газетна рубрика",
+   "example_en": "Write the total price in the last column.",
+   "example_uk": "Запишіть загальну ціну в останньому стовпці."
+  },
+  {
+   "word": "marry",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈmeri/",
+   "translation": "одружуватися",
+   "translation_alt": "виходити заміж; вінчати",
+   "example_en": "He married his college girlfriend last summer.",
+   "example_uk": "Торік улітку він одружився з дівчиною, з якою зустрічався в коледжі."
+  },
+  {
+   "word": "clock",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈklɑːk/",
+   "translation": "годинник",
+   "translation_alt": "засікати час",
+   "example_en": "The clock on the kitchen wall is ten minutes slow.",
+   "example_uk": "Годинник на стіні в кухні відстає на десять хвилин."
+  },
+  {
+   "word": "creature",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkriːtʃɚ/",
+   "translation": "істота",
+   "translation_alt": "",
+   "example_en": "Strange creatures live at the bottom of the ocean.",
+   "example_uk": "На дні океану живуть дивні істоти."
+  },
+  {
+   "word": "poem",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpoʊəm/",
+   "translation": "вірш",
+   "translation_alt": "поема",
+   "example_en": "She wrote a short poem for her grandmother's birthday.",
+   "example_uk": "Вона написала короткий вірш на день народження бабусі."
+  },
+  {
+   "word": "salary",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsæləri/",
+   "translation": "зарплата",
+   "translation_alt": "",
+   "example_en": "The job is interesting, but the salary is low.",
+   "example_uk": "Робота цікава, але зарплата низька."
+  },
+  {
+   "word": "resolve",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈzɑːlv/",
+   "translation": "розв’язувати",
+   "translation_alt": "твердо вирішувати; рішучість",
+   "example_en": "The two companies resolved their conflict without going to court.",
+   "example_uk": "Дві компанії розв’язали свій конфлікт без суду."
+  },
+  {
+   "word": "blast",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈblæst/",
+   "translation": "вибух",
+   "translation_alt": "порив вітру; підривати; чудова забава (розм.)",
+   "example_en": "The blast broke every window on our street.",
+   "example_uk": "Від вибуху на нашій вулиці повилітали всі шибки."
+  },
+  {
+   "word": "arrival",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈraɪvəl/",
+   "translation": "прибуття",
+   "translation_alt": "поява; новоприбулий",
+   "example_en": "We apologize for the late arrival of the train.",
+   "example_uk": "Перепрошуємо за запізніле прибуття потяга."
+  },
+  {
+   "word": "possession",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pəˈzeʃən/",
+   "translation": "володіння",
+   "translation_alt": "майно; одержимість",
+   "example_en": "He was arrested for illegal possession of a gun.",
+   "example_uk": "Його заарештували за незаконне володіння зброєю."
+  },
+  {
+   "word": "impress",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪmˈpres/",
+   "translation": "вражати",
+   "translation_alt": "",
+   "example_en": "Her calm answers impressed everyone at the interview.",
+   "example_uk": "Її спокійні відповіді вразили всіх на співбесіді."
+  },
+  {
+   "word": "uncle",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈʌŋkəl/",
+   "translation": "дядько",
+   "translation_alt": "",
+   "example_en": "My uncle taught me how to ride a bike.",
+   "example_uk": "Мій дядько навчив мене їздити на велосипеді."
+  },
+  {
+   "word": "exit",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈeɡzɪt/",
+   "translation": "вихід",
+   "translation_alt": "виходити; з’їзд з автостради",
+   "example_en": "Where is the nearest exit from this building?",
+   "example_uk": "Де найближчий вихід із цієї будівлі?"
+  },
+  {
+   "word": "illness",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪlnəs/",
+   "translation": "хвороба",
+   "translation_alt": "",
+   "example_en": "After a long illness, he finally returned to work.",
+   "example_uk": "Після тривалої хвороби він нарешті повернувся на роботу."
+  },
+  {
+   "word": "translate",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/trænzˈleɪt/",
+   "translation": "перекладати",
+   "translation_alt": "втілювати",
+   "example_en": "Can you translate this letter into English for me?",
+   "example_uk": "Можеш перекласти мені цього листа англійською?"
+  },
+  {
+   "word": "distribute",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈstrɪbjuːt/",
+   "translation": "розподіляти",
+   "translation_alt": "роздавати; поширювати",
+   "example_en": "Volunteers distributed the food equally among all the families.",
+   "example_uk": "Волонтери порівну розподілили продукти між усіма родинами."
+  },
+  {
+   "word": "shout",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈʃaʊt/",
+   "translation": "кричати",
+   "translation_alt": "крик",
+   "example_en": "You don't have to shout, I can hear you.",
+   "example_uk": "Не треба кричати, я тебе чую."
+  },
+  {
+   "word": "bishop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɪʃəp/",
+   "translation": "єпископ",
+   "translation_alt": "шаховий слон",
+   "example_en": "The bishop led the Easter service in the cathedral.",
+   "example_uk": "Єпископ провів великодню службу в соборі."
+  },
+  {
+   "word": "knight",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnaɪt/",
+   "translation": "лицар",
+   "translation_alt": "шаховий кінь; посвячувати в лицарі",
+   "example_en": "The knight put on his armor before the battle.",
+   "example_uk": "Перед битвою лицар одягнув обладунок."
+  },
+  {
+   "word": "neighbor",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈneɪbɚ/",
+   "translation": "сусід",
+   "translation_alt": "сусідка; ближній",
+   "example_en": "Our neighbor feeds the cat when we are away.",
+   "example_uk": "Наш сусід годує кота, коли нас немає вдома."
+  },
+  {
+   "word": "disaster",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈzæstɚ/",
+   "translation": "катастрофа",
+   "translation_alt": "стихійне лихо; цілковитий провал",
+   "example_en": "The flood was the worst disaster in the town's history.",
+   "example_uk": "Ця повінь стала найстрашнішою катастрофою в історії міста."
+  },
+  {
+   "word": "alien",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈeɪliən/",
+   "translation": "інопланетянин",
+   "translation_alt": "іноземець; чужий",
+   "example_en": "In the movie, friendly aliens land on a farm.",
+   "example_uk": "У фільмі дружні інопланетяни сідають на фермі."
+  },
+  {
+   "word": "consistent",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kənˈsɪstənt/",
+   "translation": "послідовний",
+   "translation_alt": "стабільний; узгоджений",
+   "example_en": "Parents should be consistent when they set rules for children.",
+   "example_uk": "Батьки мають бути послідовними, коли встановлюють правила для дітей."
+  },
+  {
+   "word": "meanwhile",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈmiːnˌwaɪl/",
+   "translation": "тим часом",
+   "translation_alt": "",
+   "example_en": "I'll make the salad. Meanwhile, you can set the table.",
+   "example_uk": "Я зроблю салат, а ти тим часом накрий на стіл."
+  },
+  {
+   "word": "naturally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈnætʃərəli/",
+   "translation": "природно",
+   "translation_alt": "звісно; від природи",
+   "example_en": "Relax and try to speak slowly and naturally.",
+   "example_uk": "Розслабся і спробуй говорити повільно й природно."
+  },
+  {
+   "word": "necessarily",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌnesəˈserəli/",
+   "translation": "обов’язково",
+   "translation_alt": "неминуче",
+   "example_en": "Expensive restaurants are not necessarily better than cheap ones.",
+   "example_uk": "Дорогі ресторани не обов’язково кращі за дешеві."
+  },
+  {
+   "word": "primarily",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/praɪˈmerəli/",
+   "translation": "переважно",
+   "translation_alt": "насамперед",
+   "example_en": "The course is primarily for students with no experience.",
+   "example_uk": "Цей курс переважно для студентів без досвіду."
+  },
+  {
+   "word": "regardless",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/rɪˈɡɑːrdləs/",
+   "translation": "попри все",
+   "translation_alt": "незалежно",
+   "example_en": "The doctors warned him, but he kept smoking regardless.",
+   "example_uk": "Лікарі його попереджали, але він попри все курив далі.",
+   "confidence": "low"
+  },
+  {
+   "word": "sharp",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈʃɑːrp/",
+   "translation": "гострий",
+   "translation_alt": "різкий; кмітливий; рівно",
+   "example_en": "Be careful with that knife, it's very sharp.",
+   "example_uk": "Обережно з тим ножем, він дуже гострий."
+  },
+  {
+   "word": "soccer",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsɑːkɚ/",
+   "translation": "футбол",
+   "translation_alt": "",
+   "example_en": "The kids play soccer in the park after school.",
+   "example_uk": "Після школи діти грають у парку у футбол."
+  },
+  {
+   "word": "temporary",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈtempəˌreri/",
+   "translation": "тимчасовий",
+   "translation_alt": "",
+   "example_en": "She found a temporary job at a hotel for the summer.",
+   "example_uk": "На літо вона знайшла тимчасову роботу в готелі."
+  },
+  {
+   "word": "amendment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈmendmənt/",
+   "translation": "поправка",
+   "translation_alt": "",
+   "example_en": "Parliament voted for an amendment to the tax law.",
+   "example_uk": "Парламент проголосував за поправку до податкового закону."
+  },
+  {
+   "word": "avenue",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈævəˌnuː/",
+   "translation": "проспект",
+   "translation_alt": "алея; можливий шлях",
+   "example_en": "Their office is on a wide avenue near the station.",
+   "example_uk": "Їхній офіс розташований на широкому проспекті біля вокзалу."
+  },
+  {
+   "word": "soil",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɔɪl/",
+   "translation": "ґрунт",
+   "translation_alt": "земля; забруднювати",
+   "example_en": "Tomatoes grow well in warm, rich soil.",
+   "example_uk": "Помідори добре ростуть у теплому родючому ґрунті."
+  },
+  {
+   "word": "carrier",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkeriɚ/",
+   "translation": "перевізник",
+   "translation_alt": "носій; авіаносець; оператор зв’язку",
+   "example_en": "The carrier lost two of our packages last month.",
+   "example_uk": "Минулого місяця перевізник загубив дві наші посилки."
+  },
+  {
+   "word": "pin",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɪn/",
+   "translation": "шпилька",
+   "translation_alt": "значок; приколювати; кегля",
+   "example_en": "Watch out, there is still a pin in your new shirt.",
+   "example_uk": "Обережно, у твоїй новій сорочці ще лишилася шпилька."
+  },
+  {
+   "word": "freak",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfriːk/",
+   "translation": "дивак (зневажл.)",
+   "translation_alt": "фанат (розм.); панікувати (розм.); потвора (образл.)",
+   "example_en": "He felt like a freak because nobody shared his interests.",
+   "example_uk": "Він почувався диваком, бо ніхто не поділяв його захоплень.",
+   "confidence": "low"
+  },
+  {
+   "word": "wrap",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈræp/",
+   "translation": "загортати",
+   "translation_alt": "обмотувати; обгортка",
+   "example_en": "We wrapped the presents in blue paper last night.",
+   "example_uk": "Учора ввечері ми загорнули подарунки в синій папір."
+  },
+  {
+   "word": "mood",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmuːd/",
+   "translation": "настрій",
+   "translation_alt": "атмосфера; спосіб дієслова",
+   "example_en": "Dad is in a good mood because his team won.",
+   "example_uk": "Тато в гарному настрої, бо його команда виграла."
+  },
+  {
+   "word": "deck",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdek/",
+   "translation": "палуба",
+   "translation_alt": "колода карт; дерев’яна тераса",
+   "example_en": "The passengers stood on the deck and watched the sunset.",
+   "example_uk": "Пасажири стояли на палубі й милувалися заходом сонця."
+  },
+  {
+   "word": "translation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/trænzˈleɪʃən/",
+   "translation": "переклад",
+   "translation_alt": "",
+   "example_en": "I've only read this novel in translation.",
+   "example_uk": "Я читав цей роман лише в перекладі."
+  },
+  {
+   "word": "civilian",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/səˈvɪljən/",
+   "translation": "цивільна особа",
+   "translation_alt": "цивільний",
+   "example_en": "Soldiers helped hundreds of civilians leave the city.",
+   "example_uk": "Солдати допомогли сотням цивільних осіб виїхати з міста."
+  },
+  {
+   "word": "trace",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtreɪs/",
+   "translation": "слід",
+   "translation_alt": "незначна кількість; простежувати; обводити контур",
+   "example_en": "The thief disappeared without leaving a trace.",
+   "example_uk": "Злодій зник, не лишивши жодного сліду."
+  },
+  {
+   "word": "bullshit",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbʊlˌʃɪt/",
+   "translation": "хрінь (груб.)",
+   "translation_alt": "нахабна брехня; пудрити мозок (розм.)",
+   "example_en": "Don't listen to him, that story is complete bullshit.",
+   "example_uk": "Не слухай його, ця історія — повна хрінь."
+  },
+  {
+   "word": "chamber",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtʃeɪmbɚ/",
+   "translation": "палата",
+   "translation_alt": "камера; зала; патронник",
+   "example_en": "The upper chamber of parliament rejected the new law.",
+   "example_uk": "Верхня палата парламенту відхилила новий закон.",
+   "confidence": "low"
+  },
+  {
+   "word": "clothing",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkloʊðɪŋ/",
+   "translation": "одяг",
+   "translation_alt": "",
+   "example_en": "Bring warm clothing, because nights in the mountains are cold.",
+   "example_uk": "Візьміть теплий одяг, бо ночі в горах холодні."
+  },
+  {
+   "word": "complicated",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkɑːmpləˌkeɪtɪd/",
+   "translation": "складний",
+   "translation_alt": "заплутаний",
+   "example_en": "The instructions were too complicated, so I called my brother.",
+   "example_uk": "Інструкція була надто складна, тож я подзвонив братові."
+  },
+  {
+   "word": "confused",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/kənˈfjuːzd/",
+   "translation": "розгублений",
+   "translation_alt": "нечіткий; заплутаний",
+   "example_en": "A confused tourist asked us how to get downtown.",
+   "example_uk": "Розгублений турист запитав нас, як дістатися центру міста."
+  }
+ ]
+}

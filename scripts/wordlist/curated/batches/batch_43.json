@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "cabinet",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkæbənət/",
+   "translation": "шафка",
+   "translation_alt": "кабінет міністрів",
+   "example_en": "The plates are in the cabinet above the sink.",
+   "example_uk": "Тарілки стоять у шафці над раковиною."
+  },
+  {
+   "word": "reverse",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/rɪˈvɝːs/",
+   "translation": "зворотний",
+   "translation_alt": "скасовувати; їхати заднім ходом; протилежність",
+   "example_en": "The judges announced the winners in reverse order.",
+   "example_uk": "Судді оголосили переможців у зворотному порядку."
+  },
+  {
+   "word": "habit",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhæbɪt/",
+   "translation": "звичка",
+   "translation_alt": "",
+   "example_en": "Biting your nails is a bad habit.",
+   "example_uk": "Гризти нігті — погана звичка."
+  },
+  {
+   "word": "bound",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈbaʊnd/",
+   "translation": "зобов’язаний",
+   "translation_alt": "неминучий; зв’язаний; стрибок",
+   "example_en": "Doctors are legally bound to protect their patients' privacy.",
+   "example_uk": "Лікарі за законом зобов’язані берегти таємницю пацієнтів.",
+   "confidence": "low"
+  },
+  {
+   "word": "discovery",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈskʌvəri/",
+   "translation": "відкриття",
+   "translation_alt": "виявлення; знахідка",
+   "example_en": "The discovery of penicillin saved millions of lives.",
+   "example_uk": "Відкриття пеніциліну врятувало мільйони життів."
+  },
+  {
+   "word": "mystery",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmɪstəri/",
+   "translation": "загадка",
+   "translation_alt": "таємниця; детектив",
+   "example_en": "How the cat got onto the roof remains a mystery.",
+   "example_uk": "Як кіт потрапив на дах, досі лишається загадкою."
+  },
+  {
+   "word": "sum",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsʌm/",
+   "translation": "сума",
+   "translation_alt": "підсумовувати",
+   "example_en": "They paid a huge sum for that old painting.",
+   "example_uk": "За ту стару картину вони заплатили величезну суму."
+  },
+  {
+   "word": "bat",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbæt/",
+   "translation": "кажан",
+   "translation_alt": "бита",
+   "example_en": "A bat flew out of the dark cave.",
+   "example_uk": "Із темної печери вилетів кажан."
+  },
+  {
+   "word": "dispute",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈspjuːt/",
+   "translation": "суперечка",
+   "translation_alt": "оскаржувати; заперечувати",
+   "example_en": "The neighbors have a long-running dispute over the fence.",
+   "example_uk": "Сусіди мають давню суперечку через паркан."
+  },
+  {
+   "word": "rip",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈrɪp/",
+   "translation": "розривати",
+   "translation_alt": "зривати; розрив",
+   "example_en": "She ripped the letter into tiny pieces.",
+   "example_uk": "Вона розірвала лист на дрібні шматочки."
+  },
+  {
+   "word": "contemporary",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kənˈtempəˌreri/",
+   "translation": "сучасний",
+   "translation_alt": "тогочасний; сучасник",
+   "example_en": "My sister prefers contemporary art to the old masters.",
+   "example_uk": "Моїй сестрі сучасне мистецтво подобається більше, ніж старі майстри."
+  },
+  {
+   "word": "advocate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈædvəˌkeɪt/",
+   "translation": "виступати за",
+   "translation_alt": "відстоювати",
+   "example_en": "The group advocates free school meals for all children.",
+   "example_uk": "Ця організація виступає за безкоштовні шкільні обіди для всіх дітей."
+  },
+  {
+   "key": "advocate#noun",
+   "word": "advocate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈædvəkət/",
+   "translation": "прихильник",
+   "translation_alt": "захисник; адвокат",
+   "example_en": "He was an early advocate of prison reform.",
+   "example_uk": "Він був одним із перших прихильників тюремної реформи."
+  },
+  {
+   "word": "coat",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkoʊt/",
+   "translation": "пальто",
+   "translation_alt": "шерсть; шар; покривати",
+   "example_en": "Put on your coat, it's cold outside.",
+   "example_uk": "Одягни пальто, надворі холодно."
+  },
+  {
+   "word": "explanation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌekspləˈneɪʃən/",
+   "translation": "пояснення",
+   "translation_alt": "",
+   "example_en": "Is there a simple explanation for this error?",
+   "example_uk": "Чи є цій помилці просте пояснення?"
+  },
+  {
+   "word": "establishment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈstæblɪʃmənt/",
+   "translation": "заснування",
+   "translation_alt": "заклад; істеблішмент",
+   "example_en": "The town has grown quickly since the establishment of the university.",
+   "example_uk": "Після заснування університету місто швидко розрослося."
+  },
+  {
+   "word": "temple",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtempəl/",
+   "translation": "храм",
+   "translation_alt": "скроня",
+   "example_en": "Visitors must take off their shoes before entering the temple.",
+   "example_uk": "Перед входом до храму відвідувачі мають роззутися."
+  },
+  {
+   "word": "fool",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfuːl/",
+   "translation": "дурень (зневажл.)",
+   "translation_alt": "обдурювати; блазень",
+   "example_en": "Only a fool would believe a story like that.",
+   "example_uk": "Тільки дурень повірив би в таку історію."
+  },
+  {
+   "word": "external",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪkˈstɝːnəl/",
+   "translation": "зовнішній",
+   "translation_alt": "",
+   "example_en": "The external walls of the house need new paint.",
+   "example_uk": "Зовнішні стіни будинку треба перефарбувати."
+  },
+  {
+   "word": "immediate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈmiːdiət/",
+   "translation": "негайний",
+   "translation_alt": "безпосередній; найближчий",
+   "example_en": "The injured driver needed immediate medical help.",
+   "example_uk": "Поранений водій потребував негайної медичної допомоги."
+  },
+  {
+   "word": "nail",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈneɪl/",
+   "translation": "цвях",
+   "translation_alt": "ніготь; прибивати",
+   "example_en": "He hung the picture on a rusty nail.",
+   "example_uk": "Він повісив картину на іржавий цвях."
+  },
+  {
+   "word": "craft",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkræft/",
+   "translation": "ремесло",
+   "translation_alt": "майстерність; судно; майструвати",
+   "example_en": "My grandfather learned the craft of making violins in Italy.",
+   "example_uk": "Ремесла виготовлення скрипок мій дідусь навчився в Італії."
+  },
+  {
+   "word": "commitment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəˈmɪtmənt/",
+   "translation": "зобов’язання",
+   "translation_alt": "відданість",
+   "example_en": "The government broke its commitment to lower taxes.",
+   "example_uk": "Уряд порушив своє зобов’язання знизити податки."
+  },
+  {
+   "word": "shell",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃel/",
+   "translation": "мушля",
+   "translation_alt": "шкаралупа; панцир; снаряд",
+   "example_en": "We collected pretty shells on the beach.",
+   "example_uk": "На пляжі ми збирали гарні мушлі."
+  },
+  {
+   "word": "construct",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈstrʌkt/",
+   "translation": "будувати",
+   "translation_alt": "конструювати; складати",
+   "example_en": "The city is constructing a new bridge over the river.",
+   "example_uk": "Місто будує новий міст через річку."
+  },
+  {
+   "word": "settle",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsetəl/",
+   "translation": "залагоджувати",
+   "translation_alt": "оселятися; осідати",
+   "example_en": "They settled the matter without going to court.",
+   "example_uk": "Вони залагодили справу без суду."
+  },
+  {
+   "word": "lion",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈlaɪən/",
+   "translation": "лев",
+   "translation_alt": "",
+   "example_en": "The lion is sleeping under a big tree.",
+   "example_uk": "Лев спить під великим деревом."
+  },
+  {
+   "word": "stranger",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈstreɪndʒɚ/",
+   "translation": "незнайомець",
+   "translation_alt": "незнайомка; чужинець",
+   "example_en": "A stranger helped me carry my suitcase upstairs.",
+   "example_uk": "Якийсь незнайомець допоміг мені занести валізу нагору."
+  },
+  {
+   "word": "researcher",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈriːˌsɝːtʃɚ/",
+   "translation": "дослідник",
+   "translation_alt": "дослідниця; науковець",
+   "example_en": "Researchers are testing a new vaccine against malaria.",
+   "example_uk": "Дослідники випробовують нову вакцину проти малярії."
+  },
+  {
+   "word": "thick",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈθɪk/",
+   "translation": "товстий",
+   "translation_alt": "густий",
+   "example_en": "I need thick socks for the winter.",
+   "example_uk": "На зиму мені потрібні товсті шкарпетки."
+  },
+  {
+   "word": "percentage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/pɚˈsentɪdʒ/",
+   "translation": "відсоток",
+   "translation_alt": "частка",
+   "example_en": "What percentage of students pass this exam?",
+   "example_uk": "Який відсоток студентів складає цей іспит?"
+  },
+  {
+   "word": "stable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsteɪbəl/",
+   "translation": "стабільний",
+   "translation_alt": "стійкий; стайня",
+   "example_en": "After years of temporary work, she wants a stable job.",
+   "example_uk": "Після років тимчасових підробітків вона хоче стабільної роботи."
+  },
+  {
+   "word": "mouse",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmaʊs/",
+   "translation": "миша",
+   "translation_alt": "",
+   "example_en": "There is a mouse in our kitchen!",
+   "example_uk": "У нас на кухні миша!"
+  },
+  {
+   "word": "transition",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/trænˈzɪʃən/",
+   "translation": "перехід",
+   "translation_alt": "переходити",
+   "example_en": "The transition from school to work can be difficult.",
+   "example_uk": "Перехід від навчання до роботи буває складним."
+  },
+  {
+   "word": "knife",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈnaɪf/",
+   "translation": "ніж",
+   "translation_alt": "",
+   "example_en": "Be careful, this knife is very sharp.",
+   "example_uk": "Обережно, цей ніж дуже гострий."
+  },
+  {
+   "word": "wolf",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwʊlf/",
+   "translation": "вовк",
+   "translation_alt": "",
+   "example_en": "At night we heard a wolf in the forest.",
+   "example_uk": "Уночі ми чули в лісі вовка."
+  },
+  {
+   "word": "childhood",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʃaɪldˌhʊd/",
+   "translation": "дитинство",
+   "translation_alt": "",
+   "example_en": "I spent most of my childhood in a small village.",
+   "example_uk": "Більшу частину дитинства я провів у маленькому селі."
+  },
+  {
+   "word": "developer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈveləpɚ/",
+   "translation": "розробник",
+   "translation_alt": "розробниця; забудовник",
+   "example_en": "The developers fixed the bug in the latest update.",
+   "example_uk": "В останньому оновленні розробники виправили цю помилку."
+  },
+  {
+   "word": "exact",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪɡˈzækt/",
+   "translation": "точний",
+   "translation_alt": "",
+   "example_en": "Do you remember the exact time of the accident?",
+   "example_uk": "Ви пам’ятаєте точний час аварії?"
+  },
+  {
+   "word": "valuable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈvæljəbəl/",
+   "translation": "цінний",
+   "translation_alt": "",
+   "example_en": "Thank you, that was very valuable advice.",
+   "example_uk": "Дякую, це була дуже цінна порада."
+  },
+  {
+   "word": "wealth",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwelθ/",
+   "translation": "багатство",
+   "translation_alt": "велика кількість",
+   "example_en": "His wealth did not make him happy.",
+   "example_uk": "Багатство не зробило його щасливим."
+  },
+  {
+   "word": "rob",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈrɑːb/",
+   "translation": "грабувати",
+   "translation_alt": "позбавляти",
+   "example_en": "Two men in masks robbed the bank yesterday.",
+   "example_uk": "Учора двоє чоловіків у масках пограбували банк."
+  },
+  {
+   "word": "discount",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdɪskaʊnt/",
+   "translation": "знижка",
+   "translation_alt": "",
+   "example_en": "Students get a ten percent discount at this museum.",
+   "example_uk": "У цьому музеї студенти мають знижку десять відсотків."
+  },
+  {
+   "key": "discount#verb",
+   "word": "discount",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪsˈkaʊnt/",
+   "translation": "нехтувати",
+   "translation_alt": "відкидати; знижувати ціну",
+   "example_en": "We should not discount the risk of another flood.",
+   "example_uk": "Нам не слід нехтувати ризиком нової повені.",
+   "confidence": "low"
+  },
+  {
+   "word": "kit",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɪt/",
+   "translation": "набір",
+   "translation_alt": "спорядження",
+   "example_en": "I packed a small sewing kit for the trip.",
+   "example_uk": "У дорогу я взяла маленький набір для шиття."
+  },
+  {
+   "word": "lover",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlʌvɚ/",
+   "translation": "коханець",
+   "translation_alt": "коханка; любитель",
+   "example_en": "She left her husband for a younger lover.",
+   "example_uk": "Вона пішла від чоловіка до молодшого коханця."
+  },
+  {
+   "word": "crush",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈkrʌʃ/",
+   "translation": "розчавлювати",
+   "translation_alt": "придушувати; закоханість",
+   "example_en": "Crush the garlic before you add it to the pan.",
+   "example_uk": "Розчавіть часник, перш ніж класти його на сковорідку."
+  },
+  {
+   "word": "sacrifice",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsækrəˌfaɪs/",
+   "translation": "жертва",
+   "translation_alt": "жертвувати; жертвоприношення",
+   "example_en": "Her parents made many sacrifices to pay for her education.",
+   "example_uk": "Батьки пішли на багато жертв, щоб оплатити її навчання."
+  },
+  {
+   "word": "hop",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈhɑːp/",
+   "translation": "стрибати",
+   "translation_alt": "стрибок; хміль",
+   "example_en": "A little bird was hopping across the grass.",
+   "example_uk": "Маленька пташка стрибала по траві."
+  },
+  {
+   "word": "hunter",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhʌntɚ/",
+   "translation": "мисливець",
+   "translation_alt": "мисливиця",
+   "example_en": "The hunter followed the deer's tracks through the snow.",
+   "example_uk": "Мисливець ішов по снігу слідами оленя."
+  }
+ ]
+}

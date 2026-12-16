@@ -1,0 +1,513 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "tale",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈteɪl/",
+   "translation": "казка",
+   "translation_alt": "оповідь; вигадка",
+   "example_en": "Grandpa told us a tale about a clever fox.",
+   "example_uk": "Дідусь розповів нам казку про хитру лисицю."
+  },
+  {
+   "word": "predict",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/prɪˈdɪkt/",
+   "translation": "передбачати",
+   "translation_alt": "прогнозувати",
+   "example_en": "Nobody can predict the result of this election.",
+   "example_uk": "Ніхто не може передбачити результат цих виборів."
+  },
+  {
+   "word": "pen",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpen/",
+   "translation": "ручка",
+   "translation_alt": "загін для худоби",
+   "example_en": "Can I borrow your pen for a minute?",
+   "example_uk": "Можна позичити твою ручку на хвилинку?"
+  },
+  {
+   "word": "regret",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈɡret/",
+   "translation": "шкодувати",
+   "translation_alt": "жаль; каяття",
+   "example_en": "I regret selling my old guitar.",
+   "example_uk": "Я шкодую, що продав свою стару гітару."
+  },
+  {
+   "word": "angle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈæŋɡəl/",
+   "translation": "кут",
+   "translation_alt": "ракурс; точка зору",
+   "example_en": "The two walls meet at a right angle.",
+   "example_uk": "Ці дві стіни сходяться під прямим кутом."
+  },
+  {
+   "word": "belt",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbelt/",
+   "translation": "ремінь",
+   "translation_alt": "пояс; смуга",
+   "example_en": "These pants are too big, so I need a belt.",
+   "example_uk": "Ці штани завеликі, тож мені потрібен ремінь."
+  },
+  {
+   "word": "jet",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʒet/",
+   "translation": "реактивний літак",
+   "translation_alt": "струмінь",
+   "example_en": "A military jet flew low over the village.",
+   "example_uk": "Над селом низько пролетів військовий реактивний літак."
+  },
+  {
+   "word": "recommendation",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌrekəmənˈdeɪʃən/",
+   "translation": "рекомендація",
+   "translation_alt": "порада",
+   "example_en": "We chose this hotel on a friend's recommendation.",
+   "example_uk": "Ми вибрали цей готель за рекомендацією подруги."
+  },
+  {
+   "word": "promotion",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/prəˈmoʊʃən/",
+   "translation": "підвищення",
+   "translation_alt": "просування; рекламна акція",
+   "example_en": "Maria got a promotion after only six months.",
+   "example_uk": "Уже за пів року Марія отримала підвищення."
+  },
+  {
+   "word": "exception",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪkˈsepʃən/",
+   "translation": "виняток",
+   "translation_alt": "",
+   "example_en": "Everyone must wear a helmet, with no exceptions.",
+   "example_uk": "Шолом мають носити всі, без жодних винятків."
+  },
+  {
+   "word": "tube",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtuːb/",
+   "translation": "трубка",
+   "translation_alt": "тюбик",
+   "example_en": "The nurse put a thin tube into his arm.",
+   "example_uk": "Медсестра ввела йому в руку тонку трубку."
+  },
+  {
+   "word": "approval",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈpruːvəl/",
+   "translation": "схвалення",
+   "translation_alt": "дозвіл",
+   "example_en": "The plan still needs approval from the city council.",
+   "example_uk": "План ще потребує схвалення міської ради."
+  },
+  {
+   "word": "bread",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbred/",
+   "translation": "хліб",
+   "translation_alt": "",
+   "example_en": "Please buy some fresh bread on your way home.",
+   "example_uk": "Купи, будь ласка, свіжого хліба дорогою додому."
+  },
+  {
+   "word": "fairly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈferli/",
+   "translation": "досить",
+   "translation_alt": "справедливо",
+   "example_en": "The exam was fairly easy, so we finished early.",
+   "example_uk": "Іспит був досить легкий, тож ми закінчили раніше."
+  },
+  {
+   "word": "inner",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɪnɚ/",
+   "translation": "внутрішній",
+   "translation_alt": "потаємний",
+   "example_en": "He keeps his passport in the inner pocket of his jacket.",
+   "example_uk": "Паспорт він тримає у внутрішній кишені піджака."
+  },
+  {
+   "word": "monthly",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈmʌnθli/",
+   "translation": "щомісячний",
+   "translation_alt": "щомісяця",
+   "example_en": "Our monthly meeting is on the first Tuesday.",
+   "example_uk": "Наша щомісячна зустріч відбувається першого вівторка."
+  },
+  {
+   "word": "outstanding",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌaʊtˈstændɪŋ/",
+   "translation": "видатний",
+   "translation_alt": "неоплачений; невирішений",
+   "example_en": "The doctor received an award for her outstanding research.",
+   "example_uk": "Лікарка отримала нагороду за свої видатні дослідження."
+  },
+  {
+   "word": "permission",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/pɚˈmɪʃən/",
+   "translation": "дозвіл",
+   "translation_alt": "",
+   "example_en": "You need permission to take photos in this museum.",
+   "example_uk": "Щоб фотографувати в цьому музеї, потрібен дозвіл."
+  },
+  {
+   "word": "porn",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɔːrn/",
+   "translation": "порно (розм.)",
+   "translation_alt": "",
+   "example_en": "The school network blocks porn and violent videos.",
+   "example_uk": "Шкільна мережа блокує порно та відео з насильством."
+  },
+  {
+   "word": "rid",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈrɪd/",
+   "translation": "позбуватися",
+   "translation_alt": "позбавляти",
+   "example_en": "We finally got rid of that ugly old sofa.",
+   "example_uk": "Ми нарешті позбулися того старого потворного дивана.",
+   "confidence": "low"
+  },
+  {
+   "word": "priest",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpriːst/",
+   "translation": "священник",
+   "translation_alt": "жрець",
+   "example_en": "The priest visited the sick man every Sunday.",
+   "example_uk": "Священник щонеділі відвідував хворого."
+  },
+  {
+   "word": "buddy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌdi/",
+   "translation": "приятель (розм.)",
+   "translation_alt": "напарник",
+   "example_en": "I went fishing with an old army buddy.",
+   "example_uk": "Я їздив на риболовлю з давнім армійським приятелем."
+  },
+  {
+   "word": "desert",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdezɚt/",
+   "translation": "пустеля",
+   "translation_alt": "",
+   "example_en": "It gets very cold in the desert at night.",
+   "example_uk": "Уночі в пустелі стає дуже холодно."
+  },
+  {
+   "key": "desert#verb",
+   "word": "desert",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈzɝːt/",
+   "translation": "покидати",
+   "translation_alt": "дезертирувати",
+   "example_en": "He deserted his wife and two small children.",
+   "example_uk": "Він покинув дружину й двох малих дітей."
+  },
+  {
+   "word": "celebrity",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/səˈlebrəti/",
+   "translation": "знаменитість",
+   "translation_alt": "слава",
+   "example_en": "After the show, the young cook became a local celebrity.",
+   "example_uk": "Після того шоу молодий кухар став місцевою знаменитістю."
+  },
+  {
+   "word": "maker",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmeɪkɚ/",
+   "translation": "виробник",
+   "translation_alt": "творець",
+   "example_en": "The furniture maker uses only local wood.",
+   "example_uk": "Цей виробник меблів використовує лише місцеву деревину."
+  },
+  {
+   "word": "owe",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈoʊ/",
+   "translation": "бути винним",
+   "translation_alt": "завдячувати",
+   "example_en": "If you pay for dinner, I will owe you forty dollars.",
+   "example_uk": "Якщо ти заплатиш за вечерю, я буду винен тобі сорок доларів."
+  },
+  {
+   "word": "accompany",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈkʌmpəni/",
+   "translation": "супроводжувати",
+   "translation_alt": "акомпанувати",
+   "example_en": "An adult must accompany children at the pool.",
+   "example_uk": "У басейні дітей має супроводжувати дорослий."
+  },
+  {
+   "word": "boundary",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbaʊndəri/",
+   "translation": "межа",
+   "translation_alt": "кордон",
+   "example_en": "The river marks the boundary between the two farms.",
+   "example_uk": "Річка позначає межу між двома фермами."
+  },
+  {
+   "word": "passion",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpæʃən/",
+   "translation": "пристрасть",
+   "translation_alt": "захоплення",
+   "example_en": "Our history teacher speaks about her subject with passion.",
+   "example_uk": "Наша вчителька історії говорить про свій предмет із пристрастю."
+  },
+  {
+   "word": "actress",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈæktrəs/",
+   "translation": "акторка",
+   "translation_alt": "",
+   "example_en": "The actress forgot her words in the middle of the play.",
+   "example_uk": "Посеред вистави акторка забула слова."
+  },
+  {
+   "word": "silence",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsaɪləns/",
+   "translation": "тиша",
+   "translation_alt": "мовчання",
+   "example_en": "A loud scream broke the silence of the night.",
+   "example_uk": "Нічну тишу порушив гучний крик."
+  },
+  {
+   "word": "bull",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʊl/",
+   "translation": "бик",
+   "translation_alt": "маячня (розм.)",
+   "example_en": "Stay away from that fence, the bull is dangerous!",
+   "example_uk": "Не підходь до того паркану, бик небезпечний!"
+  },
+  {
+   "word": "ally",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈælaɪ/",
+   "translation": "союзник",
+   "translation_alt": "спільник",
+   "example_en": "During the war, the two countries were close allies.",
+   "example_uk": "Під час війни ці дві країни були близькими союзниками."
+  },
+  {
+   "word": "superior",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/səˈpɪriɚ/",
+   "translation": "кращий",
+   "translation_alt": "вищий; зверхній; начальник",
+   "example_en": "The new engine is clearly superior to the old one.",
+   "example_uk": "Новий двигун, безперечно, кращий за старий."
+  },
+  {
+   "word": "bang",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbæŋ/",
+   "translation": "грюкіт",
+   "translation_alt": "грюкати; трахати (вульг.)",
+   "example_en": "The door closed behind him with a bang.",
+   "example_uk": "Двері зачинилися за ним із грюкотом."
+  },
+  {
+   "word": "participant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pɑːrˈtɪsəpənt/",
+   "translation": "учасник",
+   "translation_alt": "учасниця",
+   "example_en": "Each participant will receive a certificate and a small gift.",
+   "example_uk": "Кожен учасник отримає сертифікат і невеликий подарунок."
+  },
+  {
+   "word": "breast",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbrest/",
+   "translation": "груди",
+   "translation_alt": "молочна залоза; грудка",
+   "example_en": "The mother held her sleeping baby to her breast.",
+   "example_uk": "Мати притискала до грудей сонне немовля."
+  },
+  {
+   "word": "castle",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkæsəl/",
+   "translation": "замок",
+   "translation_alt": "тура",
+   "example_en": "Tourists can climb the highest tower of the castle.",
+   "example_uk": "Туристи можуть піднятися на найвищу вежу замку."
+  },
+  {
+   "word": "execute",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈeksəˌkjuːt/",
+   "translation": "страчувати",
+   "translation_alt": "виконувати",
+   "example_en": "The king ordered his men to execute the traitor.",
+   "example_uk": "Король наказав своїм людям стратити зрадника.",
+   "confidence": "low"
+  },
+  {
+   "word": "warn",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈwɔːrn/",
+   "translation": "попереджати",
+   "translation_alt": "застерігати",
+   "example_en": "Why did nobody warn me about the storm?",
+   "example_uk": "Чому ніхто не попередив мене про бурю?"
+  },
+  {
+   "word": "barely",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈberli/",
+   "translation": "ледве",
+   "translation_alt": "",
+   "example_en": "I could barely hear you over the music.",
+   "example_uk": "Через музику я ледве тебе чув."
+  },
+  {
+   "word": "coal",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkoʊl/",
+   "translation": "вугілля",
+   "translation_alt": "жарина",
+   "example_en": "My grandparents used to heat their house with coal.",
+   "example_uk": "Колись мої дідусь і бабуся опалювали дім вугіллям."
+  },
+  {
+   "word": "extensive",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪkˈstensɪv/",
+   "translation": "масштабний",
+   "translation_alt": "широкий; ґрунтовний",
+   "example_en": "The flood caused extensive damage along the coast.",
+   "example_uk": "Повінь спричинила масштабні руйнування вздовж узбережжя."
+  },
+  {
+   "word": "initially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪˈnɪʃəli/",
+   "translation": "спочатку",
+   "translation_alt": "",
+   "example_en": "We initially planned to stay for only a week.",
+   "example_uk": "Спочатку ми планували залишитися лише на тиждень."
+  },
+  {
+   "word": "jury",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒʊri/",
+   "translation": "присяжні",
+   "translation_alt": "журі",
+   "example_en": "The jury found the driver not guilty.",
+   "example_uk": "Присяжні визнали водія невинуватим."
+  },
+  {
+   "word": "rough",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrʌf/",
+   "translation": "шорсткий",
+   "translation_alt": "грубий; приблизний; важкий",
+   "example_en": "His hands were rough from years of farm work.",
+   "example_uk": "Від багаторічної праці на фермі його руки стали шорсткими."
+  },
+  {
+   "word": "vast",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈvæst/",
+   "translation": "величезний",
+   "translation_alt": "безкраїй",
+   "example_en": "A vast forest covers the northern part of the country.",
+   "example_uk": "Північну частину країни вкриває величезний ліс."
+  },
+  {
+   "word": "replacement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/rɪˈpleɪsmənt/",
+   "translation": "заміна",
+   "translation_alt": "замінник",
+   "example_en": "It will be hard to find a replacement for our coach.",
+   "example_uk": "Знайти заміну нашому тренерові буде важко."
+  },
+  {
+   "word": "insist",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈsɪst/",
+   "translation": "наполягати",
+   "translation_alt": "стверджувати",
+   "example_en": "My aunt always insists on paying for lunch.",
+   "example_uk": "Моя тітка завжди наполягає на тому, щоб заплатити за обід."
+  }
+ ]
+}

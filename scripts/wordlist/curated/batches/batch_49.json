@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "flip",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈflɪp/",
+   "translation": "перевертати",
+   "translation_alt": "гортати; підкидати монету; сальто",
+   "example_en": "Flip the pancakes when the edges turn brown.",
+   "example_uk": "Перевертайте млинці, коли краї підрум’яняться."
+  },
+  {
+   "word": "beg",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbeɡ/",
+   "translation": "благати",
+   "translation_alt": "жебракувати",
+   "example_en": "The kids begged us to buy a puppy.",
+   "example_uk": "Діти благали нас купити цуценя."
+  },
+  {
+   "word": "fame",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfeɪm/",
+   "translation": "слава",
+   "translation_alt": "",
+   "example_en": "Fame did not make the young actor happy.",
+   "example_uk": "Слава не зробила молодого актора щасливим."
+  },
+  {
+   "word": "chill",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtʃɪl/",
+   "translation": "розслаблятися (розм.)",
+   "translation_alt": "охолоджувати; прохолода; озноб",
+   "example_en": "We just chilled at home all weekend.",
+   "example_uk": "Усі вихідні ми просто розслаблялися вдома."
+  },
+  {
+   "word": "colonel",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɝːnəl/",
+   "translation": "полковник",
+   "translation_alt": "",
+   "example_en": "The colonel ordered his soldiers to wait until dark.",
+   "example_uk": "Полковник наказав солдатам чекати до темряви."
+  },
+  {
+   "word": "dive",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈdaɪv/",
+   "translation": "пірнати",
+   "translation_alt": "стрибок у воду; різко падати",
+   "example_en": "My brother loves to dive into the cold lake.",
+   "example_uk": "Мій брат любить пірнати в холодне озеро."
+  },
+  {
+   "word": "dust",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʌst/",
+   "translation": "пил",
+   "translation_alt": "витирати пил",
+   "example_en": "There was a thick layer of dust on the piano.",
+   "example_uk": "На піаніно лежав товстий шар пилу."
+  },
+  {
+   "word": "lately",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈleɪtli/",
+   "translation": "останнім часом",
+   "translation_alt": "",
+   "example_en": "Have you been sleeping well lately?",
+   "example_uk": "Ти добре спиш останнім часом?"
+  },
+  {
+   "word": "remote",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/rɪˈmoʊt/",
+   "translation": "віддалений",
+   "translation_alt": "дистанційний; пульт",
+   "example_en": "They teach children in a remote mountain village.",
+   "example_uk": "Вони навчають дітей у віддаленому гірському селі."
+  },
+  {
+   "word": "whereas",
+   "pos": "conjunction",
+   "level": "B2",
+   "ipa": "/werˈæz/",
+   "translation": "тоді як",
+   "translation_alt": "",
+   "example_en": "I love big cities, whereas my wife prefers the country.",
+   "example_uk": "Я люблю великі міста, тоді як моїй дружині більше подобається село."
+  },
+  {
+   "word": "juice",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdʒuːs/",
+   "translation": "сік",
+   "translation_alt": "",
+   "example_en": "Would you like a glass of orange juice?",
+   "example_uk": "Хочеш склянку апельсинового соку?"
+  },
+  {
+   "word": "treaty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtriːti/",
+   "translation": "договір",
+   "translation_alt": "",
+   "example_en": "Both countries signed the peace treaty in 1995.",
+   "example_uk": "Обидві країни підписали мирний договір 1995 року."
+  },
+  {
+   "word": "margin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɑːrdʒən/",
+   "translation": "відрив",
+   "translation_alt": "поле сторінки; маржа; запас",
+   "example_en": "Our team won by a very small margin.",
+   "example_uk": "Наша команда перемогла з дуже малим відривом."
+  },
+  {
+   "word": "substance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsʌbstəns/",
+   "translation": "речовина",
+   "translation_alt": "суть",
+   "example_en": "Wear gloves, because this substance can burn your skin.",
+   "example_uk": "Одягни рукавички, бо ця речовина може обпекти шкіру."
+  },
+  {
+   "word": "yield",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈjiːld/",
+   "translation": "поступатися",
+   "translation_alt": "давати врожай; урожайність; прибутковість",
+   "example_en": "The government refused to yield to the protesters' demands.",
+   "example_uk": "Уряд відмовився поступатися вимогам протестувальників.",
+   "confidence": "low"
+  },
+  {
+   "word": "funeral",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfjuːnərəl/",
+   "translation": "похорон",
+   "translation_alt": "",
+   "example_en": "Hundreds of people came to the old teacher's funeral.",
+   "example_uk": "На похорон старого вчителя прийшли сотні людей."
+  },
+  {
+   "word": "forgive",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/fɚˈɡɪv/",
+   "translation": "пробачати",
+   "translation_alt": "списувати борг",
+   "example_en": "She finds it hard to forgive people who lie.",
+   "example_uk": "Їй важко пробачати людям, які брешуть."
+  },
+  {
+   "word": "announcement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈnaʊnsmənt/",
+   "translation": "оголошення",
+   "translation_alt": "заява",
+   "example_en": "We heard an announcement that our flight was delayed.",
+   "example_uk": "Ми почули оголошення, що наш рейс затримується."
+  },
+  {
+   "word": "attribute",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈætrɪˌbjuːt/",
+   "translation": "риса",
+   "translation_alt": "атрибут",
+   "example_en": "Patience is an essential attribute of a good nurse.",
+   "example_uk": "Терпіння — обов’язкова риса доброї медсестри."
+  },
+  {
+   "key": "attribute#verb",
+   "word": "attribute",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈtrɪbjuːt/",
+   "translation": "приписувати",
+   "translation_alt": "пояснювати чимось",
+   "example_en": "Experts attribute this painting to an unknown Dutch artist.",
+   "example_uk": "Експерти приписують цю картину невідомому голландському художникові."
+  },
+  {
+   "word": "derive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈraɪv/",
+   "translation": "походити",
+   "translation_alt": "отримувати; виводити формулу",
+   "example_en": "Many English words derive from Latin.",
+   "example_uk": "Багато англійських слів походять з латини."
+  },
+  {
+   "word": "dismiss",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪsˈmɪs/",
+   "translation": "відкидати",
+   "translation_alt": "звільняти з роботи; відпускати",
+   "example_en": "Don't dismiss her idea before you hear the details.",
+   "example_uk": "Не відкидай її ідею, поки не почуєш подробиць."
+  },
+  {
+   "word": "bow",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbaʊ/",
+   "translation": "кланятися",
+   "translation_alt": "уклін; ніс корабля",
+   "example_en": "The actors bowed while the audience clapped.",
+   "example_uk": "Актори кланялися, а глядачі аплодували."
+  },
+  {
+   "key": "bow#noun",
+   "word": "bow",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈboʊ/",
+   "translation": "лук",
+   "translation_alt": "бант; смичок",
+   "example_en": "He hunts deer with a bow and arrows.",
+   "example_uk": "Він полює на оленів із луком і стрілами."
+  },
+  {
+   "word": "tackle",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtækəl/",
+   "translation": "братися за",
+   "translation_alt": "відбирати м’яч; снасті",
+   "example_en": "It's easier to tackle difficult tasks in the morning.",
+   "example_uk": "Легше братися за складні завдання зранку."
+  },
+  {
+   "word": "potato",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/pəˈteɪtoʊ/",
+   "translation": "картопля",
+   "translation_alt": "",
+   "example_en": "I need two pounds of potatoes for the soup.",
+   "example_uk": "Мені потрібен кілограм картоплі для супу."
+  },
+  {
+   "word": "buyer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbaɪɚ/",
+   "translation": "покупець",
+   "translation_alt": "",
+   "example_en": "We finally found a buyer for our old car.",
+   "example_uk": "Ми нарешті знайшли покупця на нашу стару машину."
+  },
+  {
+   "word": "publisher",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpʌblɪʃɚ/",
+   "translation": "видавець",
+   "translation_alt": "видавництво",
+   "example_en": "Three publishers rejected her first novel.",
+   "example_uk": "Троє видавців відхилили її перший роман."
+  },
+  {
+   "word": "assess",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈses/",
+   "translation": "оцінювати",
+   "translation_alt": "",
+   "example_en": "The test assesses how well students understand the text.",
+   "example_uk": "Тест оцінює, наскільки добре учні розуміють текст."
+  },
+  {
+   "word": "butter",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbʌtɚ/",
+   "translation": "масло",
+   "translation_alt": "намащувати маслом",
+   "example_en": "He put butter and cheese on his bread.",
+   "example_uk": "Він поклав на хліб масло й сир."
+  },
+  {
+   "word": "congratulations",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+   "translation": "вітання",
+   "translation_alt": "вітаю",
+   "example_en": "Please accept our congratulations on your wedding.",
+   "example_uk": "Прийміть наші вітання з весіллям.",
+   "confidence": "low"
+  },
+  {
+   "word": "crap",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkræp/",
+   "translation": "лайно (груб.)",
+   "translation_alt": "дурниці (груб.); мотлох (розм.)",
+   "example_en": "I paid twenty dollars for this crap!",
+   "example_uk": "Я заплатив за це лайно двадцять доларів!"
+  },
+  {
+   "word": "dean",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdiːn/",
+   "translation": "декан",
+   "translation_alt": "настоятель собору",
+   "example_en": "The dean invited all new students to a meeting.",
+   "example_uk": "Декан запросив усіх нових студентів на зустріч."
+  },
+  {
+   "word": "decent",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdiːsənt/",
+   "translation": "пристойний",
+   "translation_alt": "порядний",
+   "example_en": "It's hard to find a decent apartment at this price.",
+   "example_uk": "За таку ціну важко знайти пристойну квартиру."
+  },
+  {
+   "word": "downtown",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌdaʊnˈtaʊn/",
+   "translation": "центр міста",
+   "translation_alt": "у центрі міста; центральний",
+   "example_en": "The downtown is full of small cafés and shops.",
+   "example_uk": "Центр міста повний маленьких кав’ярень і крамниць."
+  },
+  {
+   "word": "forth",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈfɔːrθ/",
+   "translation": "вперед",
+   "translation_alt": "назовні",
+   "example_en": "She rocked the baby back and forth in her arms.",
+   "example_uk": "Вона гойдала немовля на руках вперед і назад.",
+   "confidence": "low"
+  },
+  {
+   "word": "insane",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈseɪn/",
+   "translation": "божевільний",
+   "translation_alt": "неймовірний (розм.)",
+   "example_en": "You would have to be insane to swim in this storm.",
+   "example_uk": "Треба бути божевільним, щоб плавати в таку бурю."
+  },
+  {
+   "word": "nowhere",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈnoʊˌwer/",
+   "translation": "ніде",
+   "translation_alt": "нікуди",
+   "example_en": "My keys were nowhere to be found.",
+   "example_uk": "Моїх ключів ніде не було."
+  },
+  {
+   "word": "ownership",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈoʊnɚˌʃɪp/",
+   "translation": "право власності",
+   "translation_alt": "володіння",
+   "example_en": "The brothers are fighting over ownership of the farm.",
+   "example_uk": "Брати сперечаються за право власності на ферму."
+  },
+  {
+   "word": "sake",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈseɪk/",
+   "translation": "благо",
+   "translation_alt": "заради",
+   "example_en": "They stayed together for the sake of their children.",
+   "example_uk": "Вони лишилися разом заради блага дітей.",
+   "confidence": "low"
+  },
+  {
+   "word": "smooth",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsmuːð/",
+   "translation": "гладкий",
+   "translation_alt": "плавний; розгладжувати",
+   "example_en": "The stones on the beach were smooth and round.",
+   "example_uk": "Камені на пляжі були гладкі й круглі."
+  },
+  {
+   "word": "spiritual",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈspɪrɪtʃuəl/",
+   "translation": "духовний",
+   "translation_alt": "",
+   "example_en": "For many people, yoga is a spiritual practice.",
+   "example_uk": "Для багатьох людей йога — це духовна практика."
+  },
+  {
+   "word": "sudden",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsʌdən/",
+   "translation": "раптовий",
+   "translation_alt": "",
+   "example_en": "A sudden noise woke the whole family.",
+   "example_uk": "Раптовий шум розбудив усю родину."
+  },
+  {
+   "word": "lease",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈliːs/",
+   "translation": "договір оренди",
+   "translation_alt": "орендувати; здавати в оренду",
+   "example_en": "Our lease ends in June, so we're looking for another place.",
+   "example_uk": "Наш договір оренди закінчується в червні, тож ми шукаємо інше житло."
+  },
+  {
+   "word": "communicate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kəˈmjuːnəˌkeɪt/",
+   "translation": "спілкуватися",
+   "translation_alt": "передавати; повідомляти",
+   "example_en": "Deaf people often communicate in sign language.",
+   "example_uk": "Глухі люди часто спілкуються жестовою мовою."
+  },
+  {
+   "word": "brave",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈbreɪv/",
+   "translation": "хоробрий",
+   "translation_alt": "",
+   "example_en": "The brave girl saved her brother from the fire.",
+   "example_uk": "Хоробра дівчинка врятувала брата з пожежі."
+  },
+  {
+   "word": "govern",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɡʌvɚn/",
+   "translation": "правити",
+   "translation_alt": "регулювати; визначати",
+   "example_en": "The same party governed the country for twenty years.",
+   "example_uk": "Та сама партія правила країною двадцять років."
+  },
+  {
+   "word": "cookie",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkʊki/",
+   "translation": "печиво",
+   "translation_alt": "файл кукі",
+   "example_en": "Grandma always gives us cookies and warm milk.",
+   "example_uk": "Бабуся завжди дає нам печиво й тепле молоко."
+  },
+  {
+   "word": "stamp",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈstæmp/",
+   "translation": "марка",
+   "translation_alt": "штамп; тупати",
+   "example_en": "You forgot to put a stamp on the envelope.",
+   "example_uk": "Ти забув наклеїти марку на конверт."
+  },
+  {
+   "word": "bake",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈbeɪk/",
+   "translation": "пекти",
+   "translation_alt": "запікати",
+   "example_en": "Dad bakes fresh bread every Sunday.",
+   "example_uk": "Тато щонеділі пече свіжий хліб."
+  }
+ ]
+}
