@@ -247,3 +247,37 @@ supply,example_uk,Буря порушила постачання води в м�
 kind,example_uk,Який вид музики ти любиш?
 horse,example_uk,Моя сестра любить їздити на конях.
 rich,example_uk,"Він став багатим, продаючи старі машини."
+ward,translation,відділення
+ward,translation_alt,палата; підопічний; округ
+ward,example_uk,Медсестра відвела його назад до дитячого відділення.
+execute,translation,виконувати
+execute,translation_alt,страчувати; здійснювати
+execute,example_en,The team executed the plan perfectly.
+execute,example_uk,Команда бездоганно виконала план.
+attribute,translation,властивість
+attribute,translation_alt,атрибут; ознака
+attribute,example_en,Flexibility is a key attribute of this material.
+attribute,example_uk,Гнучкість — ключова властивість цього матеріалу.
+venture,translation,підприємство
+venture,translation_alt,ризикована справа; наважуватися
+venture,example_uk,Їхнє перше спільне підприємство провалилося менш ніж за рік.
+fool,register,none
+freak,register,colloq
+discount#verb,translation_alt,відкидати; не брати до уваги
+sacrifice,example_uk,Заради її навчання батьки принесли чимало жертв.
+sue,example_uk,Вона збирається подати до суду на компанію за невиплачену зарплату.
+valuable,example_en,This old watch is very valuable.
+valuable,example_uk,Цей старий годинник дуже цінний.
+juice,example_en,I drink apple juice every morning.
+juice,example_uk,Щоранку я п’ю яблучний сік.
+legacy,example_en,His greatest legacy is the school he founded.
+legacy,example_uk,"Його найбільша спадщина — школа, яку він заснував."
+concrete,example_en,The workers poured concrete into the hole.
+concrete,example_uk,Робітники залили бетон у яму.
+bullshit,translation_alt,нахабна брехня; замилювати очі (розм.)
+sum,level,B1
+ash,level,B1
+creator,level,B1
+viewer,level,B1
+survival,level,B1
+lifetime,level,B1

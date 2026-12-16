@@ -23,8 +23,8 @@
    "ipa": "/ˈdʒɪm/",
    "translation": "спортзал",
    "translation_alt": "урок фізкультури",
-   "example_en": "I go to the gym three times a week.",
-   "example_uk": "Я ходжу в спортзал тричі на тиждень."
+   "example_en": "The new gym near our office opens at six.",
+   "example_uk": "Новий спортзал біля нашого офісу відчиняється о шостій."
   },
   {
    "word": "helpful",
@@ -144,8 +144,7 @@
    "translation": "внесок",
    "translation_alt": "введення даних; вхід; вводити",
    "example_en": "We value the input of every team member.",
-   "example_uk": "Ми цінуємо внесок кожного учасника команди.",
-   "confidence": "low"
+   "example_uk": "Ми цінуємо внесок кожного учасника команди."
   },
   {
    "word": "lyric",
@@ -194,8 +193,8 @@
    "ipa": "/ruːˈtiːn/",
    "translation": "розпорядок",
    "translation_alt": "рутина; плановий; буденний",
-   "example_en": "A short walk is part of my daily routine.",
-   "example_uk": "Коротка прогулянка — частина мого щоденного розпорядку."
+   "example_en": "The baby's arrival completely changed our morning routine.",
+   "example_uk": "З появою малюка наш ранковий розпорядок цілком змінився."
   },
   {
    "word": "pour",
@@ -214,8 +213,8 @@
    "ipa": "/ˈswiːp/",
    "translation": "підмітати",
    "translation_alt": "змітати; проноситися",
-   "example_en": "My grandfather sweeps the yard every morning.",
-   "example_uk": "Мій дідусь щоранку підмітає подвір’я."
+   "example_en": "Could you sweep the kitchen floor while I wash the dishes?",
+   "example_uk": "Підметеш підлогу на кухні, поки я мию посуд?"
   },
   {
    "word": "donate",
@@ -235,8 +234,7 @@
    "translation": "комунальна послуга",
    "translation_alt": "корисність; утиліта",
    "example_en": "Are utilities included in the rent?",
-   "example_uk": "Чи входять комунальні послуги у вартість оренди?",
-   "confidence": "low"
+   "example_uk": "Чи входять комунальні послуги у вартість оренди?"
   },
   {
    "word": "afterwards",
@@ -256,8 +254,7 @@
    "translation": "від імені",
    "translation_alt": "в інтересах; заради",
    "example_en": "I am writing on behalf of all the parents.",
-   "example_uk": "Я пишу від імені всіх батьків.",
-   "confidence": "low"
+   "example_uk": "Я пишу від імені всіх батьків."
   },
   {
    "word": "disappointed",
@@ -286,8 +283,8 @@
    "ipa": "/ɪˈlektrɪkəl/",
    "translation": "електричний",
    "translation_alt": "електротехнічний",
-   "example_en": "Turn off all electrical devices before you leave.",
-   "example_uk": "Перед виходом вимкни всі електричні прилади."
+   "example_en": "An electrical fault caused the fire in the basement.",
+   "example_uk": "Пожежу в підвалі спричинила електрична несправність."
   },
   {
    "word": "essentially",

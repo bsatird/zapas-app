@@ -43,8 +43,8 @@
    "ipa": "/dɪˈstrʌkʃən/",
    "translation": "руйнування",
    "translation_alt": "знищення",
-   "example_en": "The storm caused terrible destruction along the coast.",
-   "example_uk": "Буря спричинила жахливі руйнування на узбережжі."
+   "example_en": "The war brought death and destruction to the whole region.",
+   "example_uk": "Війна принесла смерть і руйнування всьому регіону."
   },
   {
    "word": "fate",
@@ -53,8 +53,8 @@
    "ipa": "/ˈfeɪt/",
    "translation": "доля",
    "translation_alt": "",
-   "example_en": "Nobody knows the fate of the missing crew.",
-   "example_uk": "Ніхто не знає, яка доля спіткала зниклий екіпаж."
+   "example_en": "Their fate depends on one man's decision.",
+   "example_uk": "Їхня доля залежить від рішення однієї людини."
   },
   {
    "word": "glory",
@@ -114,8 +114,7 @@
    "translation": "філія",
    "translation_alt": "дочірня компанія; партнер",
    "example_en": "The TV network has local affiliates in almost every state.",
-   "example_uk": "Телемережа має місцеві філії майже в кожному штаті.",
-   "confidence": "low"
+   "example_uk": "Телемережа має місцеві філії майже в кожному штаті."
   },
   {
    "word": "costume",
@@ -255,8 +254,7 @@
    "translation": "суб’єкт",
    "translation_alt": "сутність; організація; утворення",
    "example_en": "Each branch is a separate entity with its own budget.",
-   "example_uk": "Кожна філія — окремий суб’єкт із власним бюджетом.",
-   "confidence": "low"
+   "example_uk": "Кожна філія — окремий суб’єкт із власним бюджетом."
   },
   {
    "word": "shed",
@@ -315,8 +313,8 @@
    "ipa": "/ˈbʌt/",
    "translation": "зад (розм.)",
    "translation_alt": "недопалок; приклад рушниці; буцати",
-   "example_en": "He slipped on the ice and landed on his butt.",
-   "example_uk": "Він послизнувся на льоду й гепнувся на зад."
+   "example_en": "My butt hurts after three hours on this hard chair.",
+   "example_uk": "Після трьох годин на цьому твердому стільці в мене болить зад."
   },
   {
    "word": "slight",
@@ -325,8 +323,8 @@
    "ipa": "/ˈslaɪt/",
    "translation": "незначний",
    "translation_alt": "тендітний; зневага",
-   "example_en": "There is a slight difference between the two colors.",
-   "example_uk": "Між цими двома кольорами є незначна різниця."
+   "example_en": "We expect a slight delay because of the snow.",
+   "example_uk": "Через сніг очікуємо незначної затримки."
   },
   {
    "word": "viewer",
@@ -436,8 +434,7 @@
    "translation": "слід",
    "translation_alt": "бути повинним",
    "example_en": "You ought to call your mother more often.",
-   "example_uk": "Тобі слід частіше телефонувати мамі.",
-   "confidence": "low"
+   "example_uk": "Тобі слід частіше телефонувати мамі."
   },
   {
    "word": "removal",

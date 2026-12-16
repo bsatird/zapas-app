@@ -93,8 +93,8 @@
    "ipa": "/rɪˈzɑːlv/",
    "translation": "розв’язувати",
    "translation_alt": "твердо вирішувати; рішучість",
-   "example_en": "The two companies resolved their conflict without going to court.",
-   "example_uk": "Дві компанії розв’язали свій конфлікт без суду."
+   "example_en": "It took us months to resolve the argument with our landlord.",
+   "example_uk": "Щоб розв’язати суперечку з власником квартири, нам знадобилися місяці."
   },
   {
    "word": "blast",
@@ -143,8 +143,8 @@
    "ipa": "/ˈʌŋkəl/",
    "translation": "дядько",
    "translation_alt": "",
-   "example_en": "My uncle taught me how to ride a bike.",
-   "example_uk": "Мій дядько навчив мене їздити на велосипеді."
+   "example_en": "We stay with my aunt and uncle every summer.",
+   "example_uk": "Щоліта ми гостюємо в тітки й дядька."
   },
   {
    "word": "exit",
@@ -304,8 +304,7 @@
    "translation": "попри все",
    "translation_alt": "незалежно",
    "example_en": "The doctors warned him, but he kept smoking regardless.",
-   "example_uk": "Лікарі його попереджали, але він попри все курив далі.",
-   "confidence": "low"
+   "example_uk": "Лікарі його попереджали, але він попри все курив далі."
   },
   {
    "word": "sharp",
@@ -314,8 +313,8 @@
    "ipa": "/ˈʃɑːrp/",
    "translation": "гострий",
    "translation_alt": "різкий; кмітливий; рівно",
-   "example_en": "Be careful with that knife, it's very sharp.",
-   "example_uk": "Обережно з тим ножем, він дуже гострий."
+   "example_en": "The dog has small but sharp teeth.",
+   "example_uk": "У собаки маленькі, але гострі зуби."
   },
   {
    "word": "soccer",
@@ -395,8 +394,7 @@
    "translation": "дивак (зневажл.)",
    "translation_alt": "фанат (розм.); панікувати (розм.); потвора (образл.)",
    "example_en": "He felt like a freak because nobody shared his interests.",
-   "example_uk": "Він почувався диваком, бо ніхто не поділяв його захоплень.",
-   "confidence": "low"
+   "example_uk": "Він почувався диваком, бо ніхто не поділяв його захоплень."
   },
   {
    "word": "wrap",
@@ -476,8 +474,7 @@
    "translation": "палата",
    "translation_alt": "камера; зала; патронник",
    "example_en": "The upper chamber of parliament rejected the new law.",
-   "example_uk": "Верхня палата парламенту відхилила новий закон.",
-   "confidence": "low"
+   "example_uk": "Верхня палата парламенту відхилила новий закон."
   },
   {
    "word": "clothing",

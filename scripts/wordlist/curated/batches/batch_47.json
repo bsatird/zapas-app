@@ -24,7 +24,7 @@
    "translation": "забезпечення дотримання",
    "translation_alt": "примусове виконання",
    "example_en": "Strict enforcement of speed limits has saved many lives.",
-   "example_uk": "Суворе забезпечення дотримання обмежень швидкості врятувало багато життів."
+   "example_uk": "Завдяки суворому забезпеченню дотримання швидкісних обмежень урятовано багато життів."
   },
   {
    "word": "exam",
@@ -33,8 +33,8 @@
    "ipa": "/ɪɡˈzæm/",
    "translation": "іспит",
    "translation_alt": "медичний огляд",
-   "example_en": "I have a math exam on Friday.",
-   "example_uk": "У п’ятницю в мене іспит з математики."
+   "example_en": "She stayed up all night studying for the exam.",
+   "example_uk": "Вона всю ніч не спала — готувалася до іспиту."
   },
   {
    "word": "gray",
@@ -234,8 +234,7 @@
    "translation": "паперова серветка",
    "translation_alt": "біологічна тканина",
    "example_en": "Here, take a tissue and wipe your nose.",
-   "example_uk": "Ось, візьми паперову серветку й витри носа.",
-   "confidence": "low"
+   "example_uk": "Ось, візьми паперову серветку й витри носа."
   },
   {
    "word": "crop",
@@ -325,8 +324,7 @@
    "translation": "бетон",
    "translation_alt": "бетонний; конкретний",
    "example_en": "The garage floor is made of concrete.",
-   "example_uk": "Підлога в гаражі зроблена з бетону.",
-   "confidence": "low"
+   "example_uk": "Підлога в гаражі зроблена з бетону."
   },
   {
    "word": "deeply",
@@ -346,8 +344,7 @@
    "translation": "вплив",
    "translation_alt": "викриття; розголос; витримка",
    "example_en": "Long exposure to loud noise can damage your hearing.",
-   "example_uk": "Тривалий вплив гучного шуму може пошкодити слух.",
-   "confidence": "low"
+   "example_uk": "Тривалий вплив гучного шуму може пошкодити слух."
   },
   {
    "word": "fiction",
@@ -426,8 +423,8 @@
    "ipa": "/ˈdʒækɪt/",
    "translation": "куртка",
    "translation_alt": "піджак; обкладинка",
-   "example_en": "Take your jacket, it's cold outside.",
-   "example_uk": "Візьми куртку, надворі холодно."
+   "example_en": "This jacket has a hood and four pockets.",
+   "example_uk": "Ця куртка має капюшон і чотири кишені."
   },
   {
    "word": "shore",
@@ -457,8 +454,7 @@
    "translation": "сповіщення",
    "translation_alt": "тривога; пильний; попереджати",
    "example_en": "My phone sends an alert when the battery is low.",
-   "example_uk": "Мій телефон надсилає сповіщення, коли батарея розряджена.",
-   "confidence": "low"
+   "example_uk": "Мій телефон надсилає сповіщення, коли батарея розряджена."
   },
   {
    "word": "compound",
@@ -479,8 +475,7 @@
    "translation": "погіршувати",
    "translation_alt": "ускладнювати; змішувати",
    "example_en": "Don't compound the problem by lying about it.",
-   "example_uk": "Не погіршуй ситуацію брехнею.",
-   "confidence": "low"
+   "example_uk": "Не погіршуй ситуацію брехнею."
   },
   {
    "word": "embrace",
