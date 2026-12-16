@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "overlook",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌoʊvɚˈlʊk/",
+   "translation": "не помічати",
+   "translation_alt": "заплющувати очі на; виходити вікнами на",
+   "example_en": "The editor overlooked two mistakes in the headline.",
+   "example_uk": "Редактор не помітив двох помилок у заголовку."
+  },
+  {
+   "word": "transmit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/trænzˈmɪt/",
+   "translation": "передавати",
+   "translation_alt": "транслювати",
+   "example_en": "Ticks can transmit dangerous diseases to humans and dogs.",
+   "example_uk": "Кліщі можуть передавати небезпечні хвороби людям і собакам."
+  },
+  {
+   "word": "sock",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsɑːk/",
+   "translation": "шкарпетка",
+   "translation_alt": "",
+   "example_en": "I can't find my other blue sock.",
+   "example_uk": "Не можу знайти другу синю шкарпетку."
+  },
+  {
+   "word": "skull",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈskʌl/",
+   "translation": "череп",
+   "translation_alt": "",
+   "example_en": "Scientists found a human skull in the cave.",
+   "example_uk": "Науковці знайшли в печері людський череп."
+  },
+  {
+   "word": "graph",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡræf/",
+   "translation": "графік",
+   "translation_alt": "діаграма",
+   "example_en": "The teacher drew a graph of the temperature on the board.",
+   "example_uk": "Учителька накреслила на дошці графік температури."
+  },
+  {
+   "word": "warehouse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwerˌhaʊs/",
+   "translation": "склад",
+   "translation_alt": "",
+   "example_en": "Your order has already left our warehouse.",
+   "example_uk": "Ваше замовлення вже відправили з нашого складу."
+  },
+  {
+   "word": "puppy",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpʌpi/",
+   "translation": "цуценя",
+   "translation_alt": "",
+   "example_en": "Our new puppy chewed my favorite shoes.",
+   "example_uk": "Наше нове цуценя погризло мої улюблені туфлі."
+  },
+  {
+   "word": "distinction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈstɪŋkʃən/",
+   "translation": "відмінність",
+   "translation_alt": "розмежування; відзнака",
+   "example_en": "Do you understand the distinction between theft and robbery?",
+   "example_uk": "Ти розумієш відмінність між крадіжкою і грабежем?"
+  },
+  {
+   "word": "invention",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪnˈvenʃən/",
+   "translation": "винахід",
+   "translation_alt": "вигадка",
+   "example_en": "The wheel was humanity's most useful invention.",
+   "example_uk": "Колесо було найкориснішим винаходом людства."
+  },
+  {
+   "word": "subscription",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/səbˈskrɪpʃən/",
+   "translation": "підписка",
+   "translation_alt": "передплата; абонемент",
+   "example_en": "She canceled her music subscription to save money.",
+   "example_uk": "Вона скасувала підписку на музику, щоб заощадити."
+  },
+  {
+   "word": "administer",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ədˈmɪnəstɚ/",
+   "translation": "керувати",
+   "translation_alt": "вводити ліки; проводити іспит",
+   "example_en": "A small team administers the scholarship fund.",
+   "example_uk": "Стипендіальним фондом керує невелика команда."
+  },
+  {
+   "word": "spur",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈspɝː/",
+   "translation": "спонукати",
+   "translation_alt": "шпора; стимул",
+   "example_en": "Lower taxes spurred many families to open small shops.",
+   "example_uk": "Нижчі податки спонукали багато родин відкрити крамнички."
+  },
+  {
+   "word": "addict",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈædɪkt/",
+   "translation": "наркоман",
+   "translation_alt": "залежна людина; фанат",
+   "example_en": "His brother was an addict but has been clean since March.",
+   "example_uk": "Його брат був наркоманом, але не вживає з березня."
+  },
+  {
+   "word": "needle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈniːdəl/",
+   "translation": "голка",
+   "translation_alt": "стрілка приладу; хвоїнка",
+   "example_en": "Grandma needs a thicker needle to sew these jeans.",
+   "example_uk": "Бабусі потрібна товща голка, щоб зашити ці джинси."
+  },
+  {
+   "word": "historian",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/hɪˈstɔːriən/",
+   "translation": "історик",
+   "translation_alt": "",
+   "example_en": "A local historian found the king's letters in an attic.",
+   "example_uk": "Місцевий історик знайшов листи короля на горищі."
+  },
+  {
+   "word": "array",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈreɪ/",
+   "translation": "широкий вибір",
+   "translation_alt": "масив; набір",
+   "example_en": "Street vendors were selling an array of spices and nuts.",
+   "example_uk": "Вуличні торговці пропонували широкий вибір спецій і горіхів."
+  },
+  {
+   "word": "lemon",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈlemən/",
+   "translation": "лимон",
+   "translation_alt": "лимонний",
+   "example_en": "I drink tea with lemon and honey.",
+   "example_uk": "Я п’ю чай із лимоном і медом."
+  },
+  {
+   "word": "olive",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɑːlɪv/",
+   "translation": "оливка",
+   "translation_alt": "оливкове дерево; оливковий",
+   "example_en": "Put some black olives on the pizza.",
+   "example_uk": "Поклади на піцу трохи чорних оливок."
+  },
+  {
+   "word": "whisper",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈwɪspɚ/",
+   "translation": "шепотіти",
+   "translation_alt": "шепіт",
+   "example_en": "Why are you whispering if nobody is home?",
+   "example_uk": "Чому ти шепочеш, якщо вдома нікого немає?"
+  },
+  {
+   "word": "basket",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbæskət/",
+   "translation": "кошик",
+   "translation_alt": "",
+   "example_en": "We filled the basket with mushrooms in an hour.",
+   "example_uk": "Ми за годину наповнили кошик грибами."
+  },
+  {
+   "word": "hub",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhʌb/",
+   "translation": "центр",
+   "translation_alt": "транспортний вузол; маточина колеса",
+   "example_en": "Within a decade, the city became a technology hub.",
+   "example_uk": "За десять років місто стало технологічним центром."
+  },
+  {
+   "word": "passport",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpæsˌpɔːrt/",
+   "translation": "паспорт",
+   "translation_alt": "",
+   "example_en": "Show your passport to the officer at the border.",
+   "example_uk": "Покажіть паспорт прикордонникові на кордоні."
+  },
+  {
+   "word": "acceptance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əkˈseptəns/",
+   "translation": "прийняття",
+   "translation_alt": "визнання; згода",
+   "example_en": "Acceptance of the new rules was slow.",
+   "example_uk": "Прийняття нових правил ішло повільно."
+  },
+  {
+   "word": "annually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈænjuəli/",
+   "translation": "щороку",
+   "translation_alt": "",
+   "example_en": "The festival is held annually in late August.",
+   "example_uk": "Фестиваль проводять щороку наприкінці серпня."
+  },
+  {
+   "word": "aunt",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈænt/",
+   "translation": "тітка",
+   "translation_alt": "",
+   "example_en": "My aunt taught me how to bake bread.",
+   "example_uk": "Тітка навчила мене пекти хліб."
+  },
+  {
+   "word": "determination",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˌtɝːməˈneɪʃən/",
+   "translation": "рішучість",
+   "translation_alt": "визначення",
+   "example_en": "Her determination to walk again impressed the doctors.",
+   "example_uk": "Її рішучість знову почати ходити вразила лікарів."
+  },
+  {
+   "word": "indigenous",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈdɪdʒənəs/",
+   "translation": "корінний",
+   "translation_alt": "місцевий",
+   "example_en": "Indigenous peoples have protected this forest for centuries.",
+   "example_uk": "Корінні народи століттями оберігали цей ліс."
+  },
+  {
+   "word": "infinite",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɪnfənət/",
+   "translation": "нескінченний",
+   "translation_alt": "безмежний",
+   "example_en": "Some physicists believe that the universe is infinite.",
+   "example_uk": "Деякі фізики вважають, що Всесвіт нескінченний."
+  },
+  {
+   "word": "legislature",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈledʒəˌsleɪtʃɚ/",
+   "translation": "законодавчий орган",
+   "translation_alt": "",
+   "example_en": "The state legislature rejected the governor's budget.",
+   "example_uk": "Законодавчий орган штату відхилив бюджет губернатора."
+  },
+  {
+   "word": "moreover",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/mɔːrˈoʊvɚ/",
+   "translation": "крім того",
+   "translation_alt": "ба більше",
+   "example_en": "The hotel was dirty; moreover, the staff were rude.",
+   "example_uk": "У готелі було брудно; крім того, персонал поводився грубо."
+  },
+  {
+   "word": "paradise",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈperəˌdaɪs/",
+   "translation": "рай",
+   "translation_alt": "",
+   "example_en": "For surfers, these quiet beaches are paradise.",
+   "example_uk": "Для серферів ці тихі пляжі — справжній рай."
+  },
+  {
+   "word": "preliminary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/prɪˈlɪməˌneri/",
+   "translation": "попередній",
+   "translation_alt": "підготовчий; відбірковий",
+   "example_en": "Preliminary results suggest that the vaccine works.",
+   "example_uk": "Попередні результати свідчать, що вакцина діє."
+  },
+  {
+   "word": "shy",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈʃaɪ/",
+   "translation": "сором’язливий",
+   "translation_alt": "полохливий",
+   "example_en": "He was too shy to ask her to dance.",
+   "example_uk": "Він був надто сором’язливий, щоб запросити її на танець."
+  },
+  {
+   "word": "sometime",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsʌmˌtaɪm/",
+   "translation": "якось",
+   "translation_alt": "коли-небудь",
+   "example_en": "Let's get together sometime next week.",
+   "example_uk": "Давай якось зустрінемося наступного тижня."
+  },
+  {
+   "word": "strictly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈstrɪktli/",
+   "translation": "суворо",
+   "translation_alt": "винятково; точно",
+   "example_en": "Phones are strictly forbidden during the exam.",
+   "example_uk": "Під час іспиту телефони суворо заборонені."
+  },
+  {
+   "word": "sunshine",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsʌnˌʃaɪn/",
+   "translation": "сонячне світло",
+   "translation_alt": "сонечко",
+   "example_en": "After a week of rain, everyone enjoyed the sunshine.",
+   "example_uk": "Після тижня дощів усі тішилися сонячним світлом."
+  },
+  {
+   "word": "tier",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtɪr/",
+   "translation": "рівень",
+   "translation_alt": "ярус",
+   "example_en": "Customers on the top tier get free delivery.",
+   "example_uk": "Клієнти найвищого рівня отримують безкоштовну доставку."
+  },
+  {
+   "word": "helmet",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhelmət/",
+   "translation": "шолом",
+   "translation_alt": "каска",
+   "example_en": "Always wear a helmet when you ride a bike.",
+   "example_uk": "Завжди вдягай шолом, коли їдеш на велосипеді."
+  },
+  {
+   "word": "advisor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ədˈvaɪzɚ/",
+   "translation": "радник",
+   "translation_alt": "консультант; науковий керівник",
+   "example_en": "The president ignored his military advisors.",
+   "example_uk": "Президент не послухав своїх військових радників."
+  },
+  {
+   "word": "squeeze",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈskwiːz/",
+   "translation": "стискати",
+   "translation_alt": "вичавлювати; протискатися",
+   "example_en": "The nurse asked me to squeeze her finger.",
+   "example_uk": "Медсестра попросила мене стиснути їй палець."
+  },
+  {
+   "word": "skate",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈskeɪt/",
+   "translation": "кататися на ковзанах",
+   "translation_alt": "ковзан; кататися на скейті",
+   "example_en": "In winter, the children skate on the frozen lake.",
+   "example_uk": "Узимку діти катаються на ковзанах на замерзлому озері."
+  },
+  {
+   "word": "investigator",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈvestəˌɡeɪtɚ/",
+   "translation": "слідчий",
+   "translation_alt": "дослідник; детектив",
+   "example_en": "Investigators discovered fresh blood in the garage.",
+   "example_uk": "Слідчі виявили в гаражі свіжу кров."
+  },
+  {
+   "word": "depart",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈpɑːrt/",
+   "translation": "відправлятися",
+   "translation_alt": "вирушати; відхилятися",
+   "example_en": "The last train to Boston departs at midnight.",
+   "example_uk": "Останній потяг до Бостона відправляється опівночі."
+  },
+  {
+   "word": "bride",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbraɪd/",
+   "translation": "наречена",
+   "translation_alt": "",
+   "example_en": "The bride threw her flowers to her unmarried friends.",
+   "example_uk": "Наречена кинула свій букет незаміжнім подругам."
+  },
+  {
+   "word": "realm",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrelm/",
+   "translation": "сфера",
+   "translation_alt": "королівство",
+   "example_en": "In the realm of medicine, small errors cost lives.",
+   "example_uk": "У сфері медицини дрібні помилки коштують людям життя."
+  },
+  {
+   "word": "taxpayer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtæksˌpeɪɚ/",
+   "translation": "платник податків",
+   "translation_alt": "",
+   "example_en": "Taxpayers will have to pay for the new stadium.",
+   "example_uk": "За новий стадіон доведеться заплатити платникам податків."
+  },
+  {
+   "word": "widow",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɪdoʊ/",
+   "translation": "вдова",
+   "translation_alt": "",
+   "example_en": "The soldier's widow raised three sons alone.",
+   "example_uk": "Вдова солдата сама виростила трьох синів."
+  },
+  {
+   "word": "discharge",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪsˈtʃɑːrdʒ/",
+   "translation": "виписувати з лікарні",
+   "translation_alt": "звільняти зі служби; скидати відходи; розряджати",
+   "example_en": "They discharged him from the hospital two days after surgery.",
+   "example_uk": "Його виписали з лікарні через два дні після операції."
+  },
+  {
+   "word": "sentiment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsentəmənt/",
+   "translation": "настрій",
+   "translation_alt": "почуття; думка; сентиментальність",
+   "example_en": "Public sentiment turned against the war within months.",
+   "example_uk": "За кілька місяців у суспільстві запанував антивоєнний настрій."
+  },
+  {
+   "word": "hawk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhɔːk/",
+   "translation": "яструб",
+   "translation_alt": "прихильник війни",
+   "example_en": "A hawk circled above the field, looking for mice.",
+   "example_uk": "Над полем кружляв яструб, видивляючись мишей."
+  }
+ ]
+}

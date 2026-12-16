@@ -53,8 +53,9 @@ TARGET_TOTAL = 5062
 PILOT_SIZE = 300
 # Main words in the app after the current stage (10a: first 1000; 10b raises it in tranches of
 # ~500 entries, twins on top: tranche 1 = 492 main words (towards is a `variant`), ranks 30-1761; tranche 2 = 495, ranks 1764-2580;
-# tranche 3 = 493, ranks 2581-3467; tranche 4 = 496, ranks 3468-4420).
-STAGE_SIZE = 2976
+# tranche 3 = 493, ranks 2581-3467; tranche 4 = 496, ranks 3468-4420;
+# tranche 5 = 499, ranks 4421-5388).
+STAGE_SIZE = 3475
 # 10a: new words are the most frequent free ones, whatever their level (user decision: with level
 # quotas the 1000 lacked basic words like house, family, water). True: per-level quotas.
 STAGE_BY_LEVEL = False

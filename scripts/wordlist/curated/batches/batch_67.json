@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "rookie",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrʊki/",
+   "translation": "новачок",
+   "translation_alt": "новобранець",
+   "example_en": "The rookie scored twice in his first game.",
+   "example_uk": "Новачок забив двічі у своїй першій грі."
+  },
+  {
+   "word": "separation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌsepəˈreɪʃən/",
+   "translation": "розлука",
+   "translation_alt": "відокремлення; поділ; роздільне проживання",
+   "example_en": "After a long separation, the sisters hugged and cried.",
+   "example_uk": "Після довгої розлуки сестри обнялися й заплакали."
+  },
+  {
+   "word": "theft",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈθeft/",
+   "translation": "крадіжка",
+   "translation_alt": "",
+   "example_en": "She reported the theft of her bike to the police.",
+   "example_uk": "Вона повідомила поліцію про крадіжку свого велосипеда."
+  },
+  {
+   "word": "tumor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtuːmɚ/",
+   "translation": "пухлина",
+   "translation_alt": "",
+   "example_en": "Doctors removed a small tumor from his lung.",
+   "example_uk": "Лікарі видалили йому невелику пухлину з легені."
+  },
+  {
+   "word": "butterfly",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʌtɚˌflaɪ/",
+   "translation": "метелик",
+   "translation_alt": "батерфляй",
+   "example_en": "A yellow butterfly landed on my hand.",
+   "example_uk": "Мені на руку сів жовтий метелик."
+  },
+  {
+   "word": "pal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpæl/",
+   "translation": "друзяка (розм.)",
+   "translation_alt": "приятель",
+   "example_en": "My pal Jake lent me his guitar for the weekend.",
+   "example_uk": "Мій друзяка Джейк позичив мені на вихідні свою гітару."
+  },
+  {
+   "word": "builder",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɪldɚ/",
+   "translation": "будівельник",
+   "translation_alt": "забудовник",
+   "example_en": "The builders finished our kitchen in two weeks.",
+   "example_uk": "Будівельники закінчили нашу кухню за два тижні."
+  },
+  {
+   "word": "turtle",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtɝːtəl/",
+   "translation": "черепаха",
+   "translation_alt": "",
+   "example_en": "Sea turtles lay their eggs on this beach.",
+   "example_uk": "Морські черепахи відкладають яйця на цьому пляжі."
+  },
+  {
+   "word": "liar",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlaɪɚ/",
+   "translation": "брехун",
+   "translation_alt": "брехуха",
+   "example_en": "Don't believe him, he's a liar.",
+   "example_uk": "Не вір йому, він брехун."
+  },
+  {
+   "word": "forge",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈfɔːrdʒ/",
+   "translation": "підробляти",
+   "translation_alt": "кувати; налагоджувати; кузня",
+   "example_en": "He forged his boss's signature on the contract.",
+   "example_uk": "Він підробив підпис начальника на договорі."
+  },
+  {
+   "word": "remedy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈremədi/",
+   "translation": "засіб",
+   "translation_alt": "ліки; спосіб виправити; виправляти",
+   "example_en": "Honey is an old remedy for a sore throat.",
+   "example_uk": "Мед — давній засіб від болю в горлі."
+  },
+  {
+   "word": "arch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːrtʃ/",
+   "translation": "арка",
+   "translation_alt": "склепіння; вигинати дугою",
+   "example_en": "Roses were growing over the arch at the gate.",
+   "example_uk": "Арку біля воріт обплели троянди."
+  },
+  {
+   "word": "mock",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmɑːk/",
+   "translation": "глузувати",
+   "translation_alt": "передражнювати; несправжній; пробний",
+   "example_en": "Other kids mocked him because of his accent.",
+   "example_uk": "Інші діти глузували з нього через акцент."
+  },
+  {
+   "word": "subscriber",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/səbˈskraɪbɚ/",
+   "translation": "підписник",
+   "translation_alt": "передплатник; абонент",
+   "example_en": "Subscribers get the magazine two days before it hits stores.",
+   "example_uk": "Підписники отримують журнал за два дні до появи в магазинах."
+  },
+  {
+   "word": "decorate",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈdekəˌreɪt/",
+   "translation": "прикрашати",
+   "translation_alt": "оздоблювати; нагороджувати",
+   "example_en": "We decorate the Christmas tree together every year.",
+   "example_uk": "Щороку ми разом прикрашаємо ялинку."
+  },
+  {
+   "word": "accuse",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈkjuːz/",
+   "translation": "звинувачувати",
+   "translation_alt": "",
+   "example_en": "They accused the cashier of stealing money.",
+   "example_uk": "Касира звинуватили в крадіжці грошей."
+  },
+  {
+   "word": "cannon",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkænən/",
+   "translation": "гармата",
+   "translation_alt": "",
+   "example_en": "Soldiers fired the cannon from the castle wall.",
+   "example_uk": "Солдати вистрілили з гармати на фортечному мурі."
+  },
+  {
+   "word": "expire",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪkˈspaɪɚ/",
+   "translation": "втрачати чинність",
+   "translation_alt": "спливати; видихати",
+   "example_en": "My passport expires in March, so I need a new one.",
+   "example_uk": "У березні мій паспорт втрачає чинність, тож потрібен новий."
+  },
+  {
+   "word": "fossil",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɑːsəl/",
+   "translation": "скам’янілість",
+   "translation_alt": "викопний",
+   "example_en": "Students found a fish fossil near the river.",
+   "example_uk": "Студенти знайшли біля річки скам’янілість риби."
+  },
+  {
+   "word": "disclose",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪsˈkloʊz/",
+   "translation": "розголошувати",
+   "translation_alt": "розкривати; оприлюднювати",
+   "example_en": "The lawyer refused to disclose her client's name.",
+   "example_uk": "Адвокатка відмовилася розголошувати ім’я свого клієнта."
+  },
+  {
+   "word": "receipt",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/rɪˈsiːt/",
+   "translation": "чек",
+   "translation_alt": "квитанція; отримання",
+   "example_en": "Keep the receipt in case the shoes don't fit.",
+   "example_uk": "Збережи чек на випадок, якщо взуття не підійде."
+  },
+  {
+   "word": "adjacent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/əˈdʒeɪsənt/",
+   "translation": "суміжний",
+   "translation_alt": "прилеглий; сусідній",
+   "example_en": "Smoke from the fire filled the adjacent rooms.",
+   "example_uk": "Дим від пожежі заповнив суміжні кімнати."
+  },
+  {
+   "word": "appreciation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˌpriːʃiˈeɪʃən/",
+   "translation": "вдячність",
+   "translation_alt": "розуміння; подорожчання",
+   "example_en": "He sent the nurses flowers to show his appreciation.",
+   "example_uk": "На знак вдячності він надіслав медсестрам квіти."
+  },
+  {
+   "word": "athletic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/æθˈletɪk/",
+   "translation": "спортивний",
+   "translation_alt": "атлетичний; легкоатлетичний",
+   "example_en": "Her athletic brother runs ten miles every day.",
+   "example_uk": "Її спортивний брат щодня пробігає десять миль."
+  },
+  {
+   "word": "cruel",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkruːəl/",
+   "translation": "жорстокий",
+   "translation_alt": "",
+   "example_en": "The cruel king locked his brother in a tower.",
+   "example_uk": "Жорстокий король замкнув свого брата у вежі."
+  },
+  {
+   "word": "electoral",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪˈlektərəl/",
+   "translation": "виборчий",
+   "translation_alt": "",
+   "example_en": "Parliament voted to change the electoral system.",
+   "example_uk": "Парламент проголосував за зміну виборчої системи."
+  },
+  {
+   "word": "eleven",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ɪˈlevən/",
+   "translation": "одинадцять",
+   "translation_alt": "",
+   "example_en": "There are eleven players on a soccer team.",
+   "example_uk": "У футбольній команді одинадцять гравців."
+  },
+  {
+   "word": "excessive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪkˈsesɪv/",
+   "translation": "надмірний",
+   "translation_alt": "",
+   "example_en": "Excessive use of salt can harm your heart.",
+   "example_uk": "Надмірне вживання солі може зашкодити серцю."
+  },
+  {
+   "word": "ham",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhæm/",
+   "translation": "шинка",
+   "translation_alt": "",
+   "example_en": "I had a ham and cheese sandwich for lunch.",
+   "example_uk": "На обід я з’їв бутерброд із шинкою та сиром."
+  },
+  {
+   "word": "jewelry",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒuːəlri/",
+   "translation": "прикраси",
+   "translation_alt": "коштовності; біжутерія",
+   "example_en": "She never wears jewelry at work.",
+   "example_uk": "На роботі вона ніколи не носить прикрас."
+  },
+  {
+   "word": "occasional",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈkeɪʒənəl/",
+   "translation": "нечастий",
+   "translation_alt": "поодинокий; принагідний",
+   "example_en": "I work from home, with occasional trips to the office.",
+   "example_uk": "Я працюю вдома, з нечастими поїздками до офісу."
+  },
+  {
+   "word": "unfortunate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈfɔːrtʃənət/",
+   "translation": "прикрий",
+   "translation_alt": "нещасливий; невдалий; бідолаха",
+   "example_en": "Because of an unfortunate mistake, we missed our flight.",
+   "example_uk": "Через прикру помилку ми запізнилися на літак."
+  },
+  {
+   "word": "jaw",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʒɔː/",
+   "translation": "щелепа",
+   "translation_alt": "паща",
+   "example_en": "The boxer broke his jaw in the third round.",
+   "example_uk": "У третьому раунді боксер зламав щелепу."
+  },
+  {
+   "word": "towel",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtaʊəl/",
+   "translation": "рушник",
+   "translation_alt": "",
+   "example_en": "Can you bring me a clean towel?",
+   "example_uk": "Можеш принести мені чистий рушник?"
+  },
+  {
+   "word": "calculation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkælkjəˈleɪʃən/",
+   "translation": "обчислення",
+   "translation_alt": "розрахунок",
+   "example_en": "The engineer checked her calculations three times.",
+   "example_uk": "Інженерка тричі перевірила свої обчислення."
+  },
+  {
+   "word": "uncertainty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ʌnˈsɝːtənti/",
+   "translation": "невизначеність",
+   "translation_alt": "непевність; сумнів",
+   "example_en": "Many families live with uncertainty during a war.",
+   "example_uk": "Під час війни багато родин живе в невизначеності."
+  },
+  {
+   "word": "swap",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈswɑːp/",
+   "translation": "мінятися",
+   "translation_alt": "замінювати; обмін",
+   "example_en": "Let's swap seats so you can see better.",
+   "example_uk": "Поміняймося місцями, щоб тобі було краще видно."
+  },
+  {
+   "word": "merge",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmɝːdʒ/",
+   "translation": "об’єднуватися",
+   "translation_alt": "зливатися; об’єднувати",
+   "example_en": "The two parties merged before the election.",
+   "example_uk": "Перед виборами обидві партії об’єдналися."
+  },
+  {
+   "word": "elevate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈeləˌveɪt/",
+   "translation": "підвищувати",
+   "translation_alt": "піднімати; підносити",
+   "example_en": "Stress can elevate your blood pressure.",
+   "example_uk": "Стрес може підвищувати артеріальний тиск."
+  },
+  {
+   "word": "applicant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæplɪkənt/",
+   "translation": "кандидат",
+   "translation_alt": "заявник; абітурієнт",
+   "example_en": "We interviewed six applicants for the job.",
+   "example_uk": "Ми провели співбесіди із шістьма кандидатами на цю посаду."
+  },
+  {
+   "word": "accelerate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ækˈseləˌreɪt/",
+   "translation": "прискорюватися",
+   "translation_alt": "прискорювати; розганятися",
+   "example_en": "The train accelerated after it left the city.",
+   "example_uk": "Виїхавши з міста, поїзд прискорився."
+  },
+  {
+   "word": "axis",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈæksɪs/",
+   "translation": "вісь",
+   "translation_alt": "",
+   "example_en": "The Earth turns on its axis every 24 hours.",
+   "example_uk": "Земля обертається навколо своєї осі за 24 години."
+  },
+  {
+   "word": "berry",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈberi/",
+   "translation": "ягода",
+   "translation_alt": "",
+   "example_en": "Don't eat those berries, they may be poisonous.",
+   "example_uk": "Не їж тих ягід, вони можуть бути отруйні."
+  },
+  {
+   "word": "rub",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈrʌb/",
+   "translation": "терти",
+   "translation_alt": "втирати; натирати",
+   "example_en": "Stop rubbing your eyes, they're already red.",
+   "example_uk": "Перестань терти очі, вони вже червоні."
+  },
+  {
+   "word": "gem",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒem/",
+   "translation": "коштовний камінь",
+   "translation_alt": "перлина; скарб",
+   "example_en": "The queen's crown was covered with rare gems.",
+   "example_uk": "Корону королеви вкривали рідкісні коштовні камені."
+  },
+  {
+   "word": "firearm",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfaɪɚˌɑːrm/",
+   "translation": "вогнепальна зброя",
+   "translation_alt": "",
+   "example_en": "You need a license to carry a firearm here.",
+   "example_uk": "Щоб носити тут вогнепальну зброю, потрібен дозвіл."
+  },
+  {
+   "word": "tit",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtɪt/",
+   "translation": "цицька (вульг.)",
+   "translation_alt": "синиця",
+   "example_en": "Don't say “tits” in front of your grandmother.",
+   "example_uk": "Не кажи «цицьки» при бабусі."
+  },
+  {
+   "word": "tendency",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtendənsi/",
+   "translation": "схильність",
+   "translation_alt": "тенденція",
+   "example_en": "He has a tendency to talk too fast.",
+   "example_uk": "Він має схильність говорити надто швидко."
+  },
+  {
+   "word": "shareholder",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈʃerˌhoʊldɚ/",
+   "translation": "акціонер",
+   "translation_alt": "",
+   "example_en": "Angry shareholders demanded a new company director.",
+   "example_uk": "Розлючені акціонери зажадали нового директора компанії."
+  },
+  {
+   "word": "spoil",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈspɔɪl/",
+   "translation": "псувати",
+   "translation_alt": "псуватися; балувати",
+   "example_en": "Don't spoil the movie by telling me the ending.",
+   "example_uk": "Не псуй мені фільм, не розповідай кінцівку."
+  }
+ ]
+}

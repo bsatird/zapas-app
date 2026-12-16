@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "bankruptcy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbæŋkrʌptsi/",
+   "translation": "банкрутство",
+   "translation_alt": "",
+   "example_en": "The factory was close to bankruptcy after the crisis.",
+   "example_uk": "Після кризи завод був близький до банкрутства."
+  },
+  {
+   "word": "cognitive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈkɑːɡnətɪv/",
+   "translation": "когнітивний",
+   "translation_alt": "пізнавальний",
+   "example_en": "Regular sleep improves memory and other cognitive skills.",
+   "example_uk": "Регулярний сон покращує пам’ять та інші когнітивні здібності."
+  },
+  {
+   "word": "dental",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdentəl/",
+   "translation": "стоматологічний",
+   "translation_alt": "зубний",
+   "example_en": "Dental treatment can be expensive without insurance.",
+   "example_uk": "Без страховки стоматологічне лікування може дорого коштувати."
+  },
+  {
+   "word": "editorial",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌedɪˈtɔːriəl/",
+   "translation": "редакційний",
+   "translation_alt": "редакторський; редакційна стаття",
+   "example_en": "The magazine's editorial team meets every Monday morning.",
+   "example_uk": "Редакційна команда журналу збирається щопонеділка вранці."
+  },
+  {
+   "word": "eternal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈtɝːnəl/",
+   "translation": "вічний",
+   "translation_alt": "",
+   "example_en": "The ancient Egyptians believed in eternal life.",
+   "example_uk": "Давні єгиптяни вірили у вічне життя."
+  },
+  {
+   "word": "generic",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dʒəˈnerɪk/",
+   "translation": "загальний",
+   "translation_alt": "шаблонний; непатентований; родовий",
+   "example_en": "He gave a generic answer that could suit any question.",
+   "example_uk": "Він дав загальну відповідь, яка підійшла б до будь-якого запитання."
+  },
+  {
+   "word": "handful",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhændfʊl/",
+   "translation": "жменя",
+   "translation_alt": "невелика кількість",
+   "example_en": "He threw a handful of rice into the soup.",
+   "example_uk": "Він кинув у суп жменю рису."
+  },
+  {
+   "word": "happily",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈhæpɪli/",
+   "translation": "щасливо",
+   "translation_alt": "радісно; залюбки; на щастя",
+   "example_en": "They lived happily together for forty years.",
+   "example_uk": "Вони щасливо прожили разом сорок років."
+  },
+  {
+   "word": "humble",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhʌmbəl/",
+   "translation": "скромний",
+   "translation_alt": "смиренний; убогий",
+   "example_en": "Despite his fame, he remained a humble man.",
+   "example_uk": "Попри славу, він лишився скромною людиною."
+  },
+  {
+   "word": "locally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈloʊkəli/",
+   "translation": "на місці",
+   "translation_alt": "у своїй місцевості; локально",
+   "example_en": "The cheese is produced locally and sold at the market.",
+   "example_uk": "Сир виробляють на місці й продають на ринку.",
+   "confidence": "low"
+  },
+  {
+   "word": "mild",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmaɪld/",
+   "translation": "м’який",
+   "translation_alt": "помірний; легкий; негострий",
+   "example_en": "Winters here are mild, with very little snow.",
+   "example_uk": "Зими тут м’які, снігу випадає дуже мало."
+  },
+  {
+   "word": "noon",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnuːn/",
+   "translation": "полудень",
+   "translation_alt": "",
+   "example_en": "It was almost noon when we finally woke up.",
+   "example_uk": "Був майже полудень, коли ми нарешті прокинулися."
+  },
+  {
+   "word": "nowadays",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈnaʊəˌdeɪz/",
+   "translation": "нині",
+   "translation_alt": "",
+   "example_en": "Nowadays, many people work from home.",
+   "example_uk": "Нині багато людей працює з дому."
+  },
+  {
+   "word": "openly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈoʊpənli/",
+   "translation": "відкрито",
+   "translation_alt": "відверто; привселюдно",
+   "example_en": "They openly discuss money problems with their children.",
+   "example_uk": "Вони відкрито обговорюють із дітьми грошові проблеми."
+  },
+  {
+   "word": "overview",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈoʊvɚˌvjuː/",
+   "translation": "огляд",
+   "translation_alt": "загальне уявлення",
+   "example_en": "The first chapter gives a brief overview of the war.",
+   "example_uk": "У першому розділі подано стислий огляд війни."
+  },
+  {
+   "word": "pathetic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/pəˈθetɪk/",
+   "translation": "жалюгідний",
+   "translation_alt": "жалісний",
+   "example_en": "He made a pathetic excuse and left the meeting.",
+   "example_uk": "Він вигадав жалюгідну відмовку й пішов із наради."
+  },
+  {
+   "word": "selfish",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈselfɪʃ/",
+   "translation": "егоїстичний",
+   "translation_alt": "",
+   "example_en": "Her selfish brother never shares anything with anyone.",
+   "example_uk": "Її егоїстичний брат ніколи нічим ні з ким не ділиться."
+  },
+  {
+   "word": "silk",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɪlk/",
+   "translation": "шовк",
+   "translation_alt": "шовковий",
+   "example_en": "Her grandmother sewed the wedding dress from white silk.",
+   "example_uk": "Весільну сукню їй пошила бабуся з білого шовку."
+  },
+  {
+   "word": "notification",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌnoʊtəfəˈkeɪʃən/",
+   "translation": "сповіщення",
+   "translation_alt": "",
+   "example_en": "I get a notification when my package arrives.",
+   "example_uk": "Коли прибуває моя посилка, мені надходить сповіщення."
+  },
+  {
+   "word": "skirt",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈskɝːt/",
+   "translation": "спідниця",
+   "translation_alt": "",
+   "example_en": "My sister bought a long skirt for the summer.",
+   "example_uk": "Сестра купила на літо довгу спідницю."
+  },
+  {
+   "word": "obstacle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːbstəkəl/",
+   "translation": "перешкода",
+   "translation_alt": "",
+   "example_en": "Lack of money was the main obstacle to her studies.",
+   "example_uk": "Головною перешкодою для її навчання був брак грошей."
+  },
+  {
+   "word": "scroll",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈskroʊl/",
+   "translation": "прокручувати",
+   "translation_alt": "гортати; сувій",
+   "example_en": "I scrolled through the comments for a whole hour.",
+   "example_uk": "Я цілу годину прокручував коментарі."
+  },
+  {
+   "word": "bloom",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbluːm/",
+   "translation": "цвісти",
+   "translation_alt": "розквітати; цвіт; розквіт",
+   "example_en": "Cherry trees bloom in our garden every April.",
+   "example_uk": "Щоквітня в нашому саду цвітуть вишні."
+  },
+  {
+   "word": "fare",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfer/",
+   "translation": "плата за проїзд",
+   "translation_alt": "",
+   "example_en": "Bus fares will go up again in January.",
+   "example_uk": "У січні плата за проїзд в автобусах знову зросте."
+  },
+  {
+   "word": "revelation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌrevəˈleɪʃən/",
+   "translation": "одкровення",
+   "translation_alt": "викриття; відкриття",
+   "example_en": "Living alone for a month was a revelation to me.",
+   "example_uk": "Місяць самостійного життя став для мене одкровенням."
+  },
+  {
+   "word": "invade",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈveɪd/",
+   "translation": "вторгатися",
+   "translation_alt": "загарбувати",
+   "example_en": "The army invaded the neighboring country at dawn.",
+   "example_uk": "На світанку армія вторглася в сусідню країну."
+  },
+  {
+   "word": "clash",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈklæʃ/",
+   "translation": "сутичка",
+   "translation_alt": "суперечність; конфліктувати; не пасувати",
+   "example_en": "Police arrested ten people after clashes near the stadium.",
+   "example_uk": "Після сутичок біля стадіону поліція затримала десятьох людей."
+  },
+  {
+   "word": "adapt",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈdæpt/",
+   "translation": "пристосовуватися",
+   "translation_alt": "адаптувати; переробляти",
+   "example_en": "Some wild animals quickly adapt to life in big cities.",
+   "example_uk": "Деякі дикі тварини швидко пристосовуються до життя у великих містах."
+  },
+  {
+   "word": "wrist",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈrɪst/",
+   "translation": "зап’ястя",
+   "translation_alt": "",
+   "example_en": "She wears a thin gold bracelet on her left wrist.",
+   "example_uk": "На лівому зап’ясті вона носить тонкий золотий браслет."
+  },
+  {
+   "word": "assert",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈsɝːt/",
+   "translation": "стверджувати",
+   "translation_alt": "відстоювати",
+   "example_en": "The lawyer asserted that his client was innocent.",
+   "example_uk": "Адвокат стверджував, що його клієнт невинний."
+  },
+  {
+   "word": "prescription",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/prɪˈskrɪpʃən/",
+   "translation": "рецепт",
+   "translation_alt": "призначення лікаря",
+   "example_en": "The doctor wrote me a prescription for antibiotics.",
+   "example_uk": "Лікар виписав мені рецепт на антибіотики."
+  },
+  {
+   "word": "wizard",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɪzɚd/",
+   "translation": "чарівник",
+   "translation_alt": "знавець",
+   "example_en": "The wizard waved his hand, and the door opened.",
+   "example_uk": "Чарівник махнув рукою, і двері відчинилися."
+  },
+  {
+   "word": "ancestor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈænˌsestɚ/",
+   "translation": "предок",
+   "translation_alt": "",
+   "example_en": "Our ancestors hunted with bows and stone spears.",
+   "example_uk": "Наші предки полювали з луками й кам’яними списами."
+  },
+  {
+   "word": "distress",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈstres/",
+   "translation": "страждання",
+   "translation_alt": "скрута; лихо; засмучувати",
+   "example_en": "The false news caused the family great distress.",
+   "example_uk": "Неправдива новина завдала родині великих страждань."
+  },
+  {
+   "word": "supervisor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsuːpɚˌvaɪzɚ/",
+   "translation": "керівник",
+   "translation_alt": "наглядач",
+   "example_en": "Ask your supervisor before you take a day off.",
+   "example_uk": "Перш ніж узяти вихідний, запитайте свого керівника."
+  },
+  {
+   "word": "haul",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhɔːl/",
+   "translation": "тягти",
+   "translation_alt": "перевозити; улов; здобич",
+   "example_en": "Two horses hauled logs out of the forest all day.",
+   "example_uk": "Двоє коней цілий день тягли колоди з лісу."
+  },
+  {
+   "word": "commodity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kəˈmɑːdəti/",
+   "translation": "товар",
+   "translation_alt": "сировина",
+   "example_en": "Oil is still the country's most valuable commodity.",
+   "example_uk": "Нафта досі є найціннішим товаром країни."
+  },
+  {
+   "word": "booth",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbuːθ/",
+   "translation": "кабінка",
+   "translation_alt": "будка; кіоск; стенд",
+   "example_en": "Each voter must enter the booth alone.",
+   "example_uk": "Кожен виборець має заходити в кабінку сам."
+  },
+  {
+   "word": "breakdown",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbreɪkˌdaʊn/",
+   "translation": "поломка",
+   "translation_alt": "нервовий зрив; провал; розбивка",
+   "example_en": "A breakdown on the highway made us three hours late.",
+   "example_uk": "Через поломку на трасі ми запізнилися на три години."
+  },
+  {
+   "word": "citizenship",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɪtɪzənˌʃɪp/",
+   "translation": "громадянство",
+   "translation_alt": "",
+   "example_en": "She got Canadian citizenship after five years.",
+   "example_uk": "Через п’ять років вона отримала канадське громадянство."
+  },
+  {
+   "word": "facial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfeɪʃəl/",
+   "translation": "лицьовий",
+   "translation_alt": "косметична процедура для обличчя",
+   "example_en": "Even a small smile uses several facial muscles.",
+   "example_uk": "Навіть легка усмішка задіює кілька лицьових м’язів."
+  },
+  {
+   "word": "faithful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfeɪθfəl/",
+   "translation": "вірний",
+   "translation_alt": "точний; віруючий",
+   "example_en": "He stayed faithful to his wife during the long war.",
+   "example_uk": "Протягом довгої війни він лишався вірним дружині."
+  },
+  {
+   "word": "genuinely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈdʒenjuɪnli/",
+   "translation": "щиро",
+   "translation_alt": "справді",
+   "example_en": "She was genuinely surprised by our gift.",
+   "example_uk": "Вона була щиро здивована нашим подарунком."
+  },
+  {
+   "word": "hunger",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhʌŋɡɚ/",
+   "translation": "голод",
+   "translation_alt": "жага",
+   "example_en": "The stray cat was weak from hunger.",
+   "example_uk": "Бездомна кішка ослабла від голоду."
+  },
+  {
+   "word": "laughter",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlæftɚ/",
+   "translation": "сміх",
+   "translation_alt": "",
+   "example_en": "We heard loud laughter from the next room.",
+   "example_uk": "Із сусідньої кімнати до нас долинув гучний сміх."
+  },
+  {
+   "word": "mighty",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmaɪti/",
+   "translation": "могутній",
+   "translation_alt": "страшенно (розм.)",
+   "example_en": "The mighty river destroyed two bridges in one night.",
+   "example_uk": "Могутня річка за одну ніч зруйнувала два мости."
+  },
+  {
+   "word": "monetary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈmɑːnəˌteri/",
+   "translation": "грошовий",
+   "translation_alt": "монетарний; валютний",
+   "example_en": "The court ordered monetary compensation for the injured workers.",
+   "example_uk": "Суд призначив травмованим працівникам грошову компенсацію."
+  },
+  {
+   "word": "nutrition",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/nuˈtrɪʃən/",
+   "translation": "харчування",
+   "translation_alt": "",
+   "example_en": "Good nutrition helps athletes recover faster after training.",
+   "example_uk": "Правильне харчування допомагає спортсменам швидше відновлюватися після тренувань."
+  },
+  {
+   "word": "ore",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɔːr/",
+   "translation": "руда",
+   "translation_alt": "",
+   "example_en": "Trains carry iron ore from the mine to the port.",
+   "example_uk": "Потяги возять залізну руду з шахти до порту."
+  },
+  {
+   "word": "poorly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈpʊrli/",
+   "translation": "погано",
+   "translation_alt": "бідно",
+   "example_en": "Our team played poorly in the first half.",
+   "example_uk": "У першому таймі наша команда грала погано."
+  }
+ ]
+}

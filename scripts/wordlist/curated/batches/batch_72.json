@@ -1,0 +1,512 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "fracture",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfræktʃɚ/",
+   "translation": "перелом",
+   "translation_alt": "тріщина; ламати",
+   "example_en": "The X-ray showed a small fracture in her wrist.",
+   "example_uk": "Рентген показав невеликий перелом зап’ястка."
+  },
+  {
+   "word": "landlord",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlændˌlɔːrd/",
+   "translation": "орендодавець",
+   "translation_alt": "власник житла; землевласник",
+   "example_en": "Our landlord raised the rent again last month.",
+   "example_uk": "Минулого місяця орендодавець знову підняв нам плату за квартиру."
+  },
+  {
+   "word": "inherit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈherɪt/",
+   "translation": "успадковувати",
+   "translation_alt": "",
+   "example_en": "He inherited a farm from an uncle he never met.",
+   "example_uk": "Він успадкував ферму від дядька, якого ніколи не бачив."
+  },
+  {
+   "word": "hail",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈheɪl/",
+   "translation": "град",
+   "translation_alt": "вітати; гукати",
+   "example_en": "Last night's hail destroyed most of the strawberries.",
+   "example_uk": "Учора вночі град знищив більшість полуниць."
+  },
+  {
+   "word": "frog",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfrɑːɡ/",
+   "translation": "жаба",
+   "translation_alt": "",
+   "example_en": "A green frog jumped into the pond.",
+   "example_uk": "Зелена жаба стрибнула у ставок."
+  },
+  {
+   "word": "pierce",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈpɪrs/",
+   "translation": "проколювати",
+   "translation_alt": "пронизувати; пробивати",
+   "example_en": "A rusty nail pierced the front tire of my bike.",
+   "example_uk": "Іржавий цвях проколов переднє колесо мого велосипеда."
+  },
+  {
+   "word": "curl",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɝːl/",
+   "translation": "локон",
+   "translation_alt": "завиток; завивати; скручувати",
+   "example_en": "One wet curl kept falling across her forehead.",
+   "example_uk": "Один мокрий локон увесь час спадав їй на чоло."
+  },
+  {
+   "word": "collision",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəˈlɪʒən/",
+   "translation": "зіткнення",
+   "translation_alt": "",
+   "example_en": "Two drivers were injured in a collision on the highway.",
+   "example_uk": "Унаслідок зіткнення на трасі постраждали двоє водіїв."
+  },
+  {
+   "word": "pencil",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpensəl/",
+   "translation": "олівець",
+   "translation_alt": "",
+   "example_en": "The artist drew the portrait with a simple pencil.",
+   "example_uk": "Художник намалював портрет простим олівцем."
+  },
+  {
+   "word": "jar",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒɑːr/",
+   "translation": "банка",
+   "translation_alt": "",
+   "example_en": "I can't open this jar of pickles.",
+   "example_uk": "Я не можу відкрити цю банку з огірками."
+  },
+  {
+   "word": "shave",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈʃeɪv/",
+   "translation": "голитися",
+   "translation_alt": "голити; гоління",
+   "example_en": "He cut his chin while shaving.",
+   "example_uk": "Він порізав підборіддя, коли голився."
+  },
+  {
+   "word": "soak",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsoʊk/",
+   "translation": "замочувати",
+   "translation_alt": "промочувати; просочувати; відмокати",
+   "example_en": "Grandma always soaks the beans overnight before cooking them.",
+   "example_uk": "Бабуся завжди замочує квасолю на ніч, перш ніж варити."
+  },
+  {
+   "word": "disadvantage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+   "translation": "недолік",
+   "translation_alt": "невигідне становище",
+   "example_en": "The phone has one serious disadvantage: a weak battery.",
+   "example_uk": "У телефона один серйозний недолік — слабка батарея."
+  },
+  {
+   "word": "sigh",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsaɪ/",
+   "translation": "зітхати",
+   "translation_alt": "зітхання",
+   "example_en": "She sighed and started the whole report again.",
+   "example_uk": "Вона зітхнула й почала весь звіт спочатку."
+  },
+  {
+   "word": "preview",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpriːˌvjuː/",
+   "translation": "попередній перегляд",
+   "translation_alt": "анонс; переглядати заздалегідь",
+   "example_en": "The app shows a preview of each photo before printing.",
+   "example_uk": "Перед друком застосунок показує попередній перегляд кожного фото."
+  },
+  {
+   "word": "dye",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈdaɪ/",
+   "translation": "фарбувати",
+   "translation_alt": "барвник; фарба",
+   "example_en": "Why did you dye your hair blue?",
+   "example_uk": "Навіщо ти пофарбувала волосся в синій колір?"
+  },
+  {
+   "word": "peanut",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpiːˌnʌt/",
+   "translation": "арахіс",
+   "translation_alt": "",
+   "example_en": "Tom can't eat peanuts because he has an allergy.",
+   "example_uk": "Томові не можна їсти арахіс, бо в нього алергія."
+  },
+  {
+   "word": "grove",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɡroʊv/",
+   "translation": "гай",
+   "translation_alt": "",
+   "example_en": "We had a picnic in an old olive grove.",
+   "example_uk": "Ми влаштували пікнік у старому оливковому гаю."
+  },
+  {
+   "word": "fraction",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfrækʃən/",
+   "translation": "частка",
+   "translation_alt": "дріб",
+   "example_en": "Only a small fraction of the money reached the victims.",
+   "example_uk": "До постраждалих дійшла лише мала частка грошей."
+  },
+  {
+   "word": "wit",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈwɪt/",
+   "translation": "дотепність",
+   "translation_alt": "кмітливість; дотепник",
+   "example_en": "Readers love her novels for their wit and warmth.",
+   "example_uk": "Читачі люблять її романи за дотепність і теплоту."
+  },
+  {
+   "word": "retrieve",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈtriːv/",
+   "translation": "діставати",
+   "translation_alt": "повертати собі; відновлювати",
+   "example_en": "Divers retrieved the black box from the ocean floor.",
+   "example_uk": "Водолази дістали чорну скриньку з дна океану."
+  },
+  {
+   "word": "accomplish",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈkɑːmplɪʃ/",
+   "translation": "досягати",
+   "translation_alt": "виконувати; здійснювати",
+   "example_en": "What do you hope to accomplish by the end of the year?",
+   "example_uk": "Чого ви сподіваєтеся досягти до кінця року?"
+  },
+  {
+   "word": "adequate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈædɪkwət/",
+   "translation": "достатній",
+   "translation_alt": "належний; задовільний",
+   "example_en": "Tomatoes won't grow well without adequate light.",
+   "example_uk": "Без достатнього освітлення помідори погано ростимуть."
+  },
+  {
+   "word": "bout",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbaʊt/",
+   "translation": "напад",
+   "translation_alt": "поєдинок",
+   "example_en": "A sudden bout of coughing interrupted his speech.",
+   "example_uk": "Раптовий напад кашлю перервав його промову."
+  },
+  {
+   "word": "brass",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbræs/",
+   "translation": "латунь",
+   "translation_alt": "мідні духові інструменти; латунний",
+   "example_en": "You can clean brass with lemon juice and salt.",
+   "example_uk": "Латунь можна чистити лимонним соком із сіллю."
+  },
+  {
+   "word": "comeback",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkʌmˌbæk/",
+   "translation": "повернення",
+   "translation_alt": "дотепна відповідь",
+   "example_en": "Fans celebrated the singer's comeback after ten years of silence.",
+   "example_uk": "Шанувальники раділи поверненню співачки після десяти років мовчання."
+  },
+  {
+   "word": "foul",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfaʊl/",
+   "translation": "огидний",
+   "translation_alt": "непристойний; фол; порушення правил",
+   "example_en": "A foul smell came from the garbage truck.",
+   "example_uk": "Від сміттєвоза йшов огидний запах."
+  },
+  {
+   "word": "frankly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈfræŋkli/",
+   "translation": "відверто",
+   "translation_alt": "чесно кажучи",
+   "example_en": "The doctor spoke frankly about the risks of the treatment.",
+   "example_uk": "Лікарка відверто розповіла про ризики лікування."
+  },
+  {
+   "word": "hatred",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈheɪtrɪd/",
+   "translation": "ненависть",
+   "translation_alt": "",
+   "example_en": "Years of war had filled both sides with hatred.",
+   "example_uk": "Роки війни сповнили обидві сторони ненавистю."
+  },
+  {
+   "word": "ignorant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɪɡnərənt/",
+   "translation": "необізнаний",
+   "translation_alt": "неосвічений; невихований",
+   "example_en": "I was completely ignorant of the local customs.",
+   "example_uk": "Я був зовсім необізнаний із місцевими звичаями."
+  },
+  {
+   "word": "majesty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmædʒəsti/",
+   "translation": "величність",
+   "translation_alt": "велич",
+   "example_en": "Her Majesty will receive the guests at noon.",
+   "example_uk": "Її Величність прийме гостей опівдні."
+  },
+  {
+   "word": "median",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmiːdiən/",
+   "translation": "медіана",
+   "translation_alt": "серединний; розділювальна смуга",
+   "example_en": "A few huge salaries hardly change the median.",
+   "example_uk": "Кілька величезних зарплат майже не змінюють медіану."
+  },
+  {
+   "word": "medieval",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌmiːdiˈiːvəl/",
+   "translation": "середньовічний",
+   "translation_alt": "",
+   "example_en": "Tourists love walking along the city's medieval walls.",
+   "example_uk": "Туристи люблять гуляти вздовж середньовічних мурів міста."
+  },
+  {
+   "word": "mobility",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/moʊˈbɪləti/",
+   "translation": "рухливість",
+   "translation_alt": "мобільність",
+   "example_en": "These exercises improve mobility in your hips and knees.",
+   "example_uk": "Ці вправи покращують рухливість стегон і колін."
+  },
+  {
+   "word": "oven",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʌvən/",
+   "translation": "духовка",
+   "translation_alt": "піч",
+   "example_en": "Take the pie out of the oven in ten minutes.",
+   "example_uk": "Вийми пиріг із духовки за десять хвилин."
+  },
+  {
+   "word": "penis",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpiːnɪs/",
+   "translation": "пеніс",
+   "translation_alt": "",
+   "example_en": "In men, urine leaves the body through the penis.",
+   "example_uk": "У чоловіків сеча виходить з організму через пеніс."
+  },
+  {
+   "word": "slim",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈslɪm/",
+   "translation": "стрункий",
+   "translation_alt": "тонкий; мізерний",
+   "example_en": "My grandfather is still slim at eighty.",
+   "example_uk": "У вісімдесят років мій дідусь досі стрункий."
+  },
+  {
+   "word": "someday",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈsʌmˌdeɪ/",
+   "translation": "колись",
+   "translation_alt": "",
+   "example_en": "Someday I want to see the northern lights.",
+   "example_uk": "Колись я хочу побачити північне сяйво."
+  },
+  {
+   "word": "sophisticated",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/səˈfɪstɪˌkeɪtɪd/",
+   "translation": "складний",
+   "translation_alt": "витончений; досвідчений",
+   "example_en": "Hackers used sophisticated software to attack the bank's network.",
+   "example_uk": "Хакери атакували мережу банку за допомогою складного програмного забезпечення."
+  },
+  {
+   "word": "stance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈstæns/",
+   "translation": "позиція",
+   "translation_alt": "постава; стійка",
+   "example_en": "The mayor has softened his stance on parking fees.",
+   "example_uk": "Мер пом’якшив свою позицію щодо плати за паркування."
+  },
+  {
+   "word": "subway",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsʌbˌweɪ/",
+   "translation": "метро",
+   "translation_alt": "",
+   "example_en": "At rush hour, the subway is faster than a taxi.",
+   "example_uk": "У годину пік метро швидше за таксі."
+  },
+  {
+   "word": "supportive",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/səˈpɔːrtɪv/",
+   "translation": "готовий підтримати",
+   "translation_alt": "чуйний",
+   "example_en": "My parents were always supportive, even when I failed.",
+   "example_uk": "Батьки завжди були готові підтримати мене, навіть коли я зазнавав невдачі.",
+   "confidence": "low"
+  },
+  {
+   "word": "surgical",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsɝːdʒɪkəl/",
+   "translation": "хірургічний",
+   "translation_alt": "",
+   "example_en": "The surgical team worked for nine hours without a break.",
+   "example_uk": "Хірургічна бригада працювала дев’ять годин без перерви."
+  },
+  {
+   "word": "warfare",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈwɔːrˌfer/",
+   "translation": "ведення війни",
+   "translation_alt": "бойові дії",
+   "example_en": "Cheap drones have changed modern warfare forever.",
+   "example_uk": "Дешеві дрони назавжди змінили сучасне ведення війни."
+  },
+  {
+   "word": "offender",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈfendɚ/",
+   "translation": "правопорушник",
+   "translation_alt": "кривдник",
+   "example_en": "Some young offenders do community service instead of going to prison.",
+   "example_uk": "Деякі молоді правопорушники виконують громадські роботи замість ув’язнення."
+  },
+  {
+   "word": "vet",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈvet/",
+   "translation": "ветеринар",
+   "translation_alt": "ветеран (розм.); ретельно перевіряти",
+   "example_en": "We took our cat to the vet because she stopped eating.",
+   "example_uk": "Ми повезли кішку до ветеринара, бо вона перестала їсти."
+  },
+  {
+   "word": "interrupt",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˌɪntəˈrʌpt/",
+   "translation": "перебивати",
+   "translation_alt": "переривати",
+   "example_en": "Please don't interrupt me while I'm talking.",
+   "example_uk": "Будь ласка, не перебивай мене, коли я говорю."
+  },
+  {
+   "word": "dinosaur",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdaɪnəˌsɔːr/",
+   "translation": "динозавр",
+   "translation_alt": "",
+   "example_en": "My son knows the names of twenty dinosaurs.",
+   "example_uk": "Мій син знає назви двадцяти динозаврів."
+  },
+  {
+   "word": "enroll",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈroʊl/",
+   "translation": "записуватися",
+   "translation_alt": "зараховувати; вступати",
+   "example_en": "Over two hundred people enrolled in the evening course.",
+   "example_uk": "На вечірній курс записалося понад двісті людей."
+  },
+  {
+   "word": "prop",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈprɑːp/",
+   "translation": "реквізит",
+   "translation_alt": "підпірка; підпирати",
+   "example_en": "Don't worry, the sword is just a stage prop.",
+   "example_uk": "Не хвилюйся, цей меч — лише сценічний реквізит.",
+   "confidence": "low"
+  }
+ ]
+}

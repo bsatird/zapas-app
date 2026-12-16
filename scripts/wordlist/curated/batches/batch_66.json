@@ -1,0 +1,513 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "northwest",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌnɔːrθˈwest/",
+   "translation": "північний захід",
+   "translation_alt": "північно-західний",
+   "example_en": "The storm is moving toward the northwest.",
+   "example_uk": "Буря рухається на північний захід."
+  },
+  {
+   "word": "provision",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/prəˈvɪʒən/",
+   "translation": "надання",
+   "translation_alt": "положення (договору); запас",
+   "example_en": "The city is responsible for the provision of medical care.",
+   "example_uk": "Місто відповідає за надання медичної допомоги."
+  },
+  {
+   "word": "stair",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈster/",
+   "translation": "сходинка",
+   "translation_alt": "сходи",
+   "example_en": "The third stair always creaks at night.",
+   "example_uk": "Третя сходинка завжди скрипить уночі."
+  },
+  {
+   "word": "teenage",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈtiːnˌeɪdʒ/",
+   "translation": "підлітковий",
+   "translation_alt": "",
+   "example_en": "Teenage fashion changes every few months.",
+   "example_uk": "Підліткова мода змінюється кожні кілька місяців."
+  },
+  {
+   "word": "thunder",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈθʌndɚ/",
+   "translation": "грім",
+   "translation_alt": "гриміти",
+   "example_en": "The dog hides under the bed when it hears thunder.",
+   "example_uk": "Почувши грім, собака ховається під ліжко."
+  },
+  {
+   "word": "zoo",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈzuː/",
+   "translation": "зоопарк",
+   "translation_alt": "",
+   "example_en": "The children saw a baby elephant at the zoo.",
+   "example_uk": "Діти бачили в зоопарку слоненя."
+  },
+  {
+   "word": "onion",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈʌnjən/",
+   "translation": "цибуля",
+   "translation_alt": "",
+   "example_en": "Chop the onion and fry it in butter.",
+   "example_uk": "Поріж цибулю й підсмаж її на маслі."
+  },
+  {
+   "word": "kidney",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɪdni/",
+   "translation": "нирка",
+   "translation_alt": "",
+   "example_en": "Her brother gave her one of his kidneys.",
+   "example_uk": "Брат віддав їй одну зі своїх нирок."
+  },
+  {
+   "word": "embarrass",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪmˈberəs/",
+   "translation": "бентежити",
+   "translation_alt": "ставити в незручне становище",
+   "example_en": "Dad's jokes always embarrass me in front of my friends.",
+   "example_uk": "Татові жарти завжди бентежать мене перед друзями."
+  },
+  {
+   "word": "bomber",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɑːmɚ/",
+   "translation": "бомбардувальник",
+   "translation_alt": "терорист-підривник",
+   "example_en": "Enemy bombers flew over the city at dawn.",
+   "example_uk": "На світанку над містом пролетіли ворожі бомбардувальники."
+  },
+  {
+   "word": "monk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmʌŋk/",
+   "translation": "монах",
+   "translation_alt": "",
+   "example_en": "The monks grow their own vegetables behind the monastery.",
+   "example_uk": "Монахи самі вирощують овочі за монастирем."
+  },
+  {
+   "word": "steer",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈstɪr/",
+   "translation": "керувати",
+   "translation_alt": "спрямовувати; віл",
+   "example_en": "It's hard to steer a boat in strong wind.",
+   "example_uk": "Важко керувати човном за сильного вітру."
+  },
+  {
+   "word": "glow",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɡloʊ/",
+   "translation": "світитися",
+   "translation_alt": "сяйво; пашіти",
+   "example_en": "The cat's eyes glowed in the dark.",
+   "example_uk": "Котячі очі світилися в темряві."
+  },
+  {
+   "word": "curse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɝːs/",
+   "translation": "прокляття",
+   "translation_alt": "лайка; проклинати; лаятися",
+   "example_en": "The villagers believe the castle is under a curse.",
+   "example_uk": "Селяни вірять, що на замку лежить прокляття."
+  },
+  {
+   "word": "workout",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɝːkˌaʊt/",
+   "translation": "тренування",
+   "translation_alt": "",
+   "example_en": "I always drink a lot of water after a workout.",
+   "example_uk": "Після тренування я завжди п’ю багато води."
+  },
+  {
+   "word": "nominee",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌnɑːməˈniː/",
+   "translation": "номінант",
+   "translation_alt": "кандидат",
+   "example_en": "Each nominee gets two tickets to the ceremony.",
+   "example_uk": "Кожен номінант отримує два квитки на церемонію."
+  },
+  {
+   "word": "pipeline",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpaɪpˌlaɪn/",
+   "translation": "трубопровід",
+   "translation_alt": "конвеєр обробки даних",
+   "example_en": "The new pipeline carries gas across three countries.",
+   "example_uk": "Новий трубопровід транспортує газ через три країни."
+  },
+  {
+   "word": "unlock",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ʌnˈlɑːk/",
+   "translation": "відмикати",
+   "translation_alt": "розблоковувати",
+   "example_en": "I unlocked the door and turned on the light.",
+   "example_uk": "Я відімкнув двері й увімкнув світло."
+  },
+  {
+   "word": "badge",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbædʒ/",
+   "translation": "бейдж",
+   "translation_alt": "значок; жетон",
+   "example_en": "Visitors must wear a badge inside the building.",
+   "example_uk": "Відвідувачі мають носити в будівлі бейдж."
+  },
+  {
+   "word": "beard",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɪrd/",
+   "translation": "борода",
+   "translation_alt": "",
+   "example_en": "My grandfather shaved off his beard last summer.",
+   "example_uk": "Минулого літа дідусь зголив бороду."
+  },
+  {
+   "word": "scrap",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈskræp/",
+   "translation": "клаптик",
+   "translation_alt": "брухт; скасовувати",
+   "example_en": "She wrote her number on a scrap of paper.",
+   "example_uk": "Вона записала свій номер на клаптику паперу."
+  },
+  {
+   "word": "node",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈnoʊd/",
+   "translation": "вузол",
+   "translation_alt": "",
+   "example_en": "Each node in the network stores a copy of the data.",
+   "example_uk": "Кожен вузол мережі зберігає копію даних."
+  },
+  {
+   "word": "tenant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtenənt/",
+   "translation": "орендар",
+   "translation_alt": "квартирант",
+   "example_en": "The new tenant always pays the rent on time.",
+   "example_uk": "Новий орендар завжди вчасно платить за житло."
+  },
+  {
+   "word": "savage",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsævɪdʒ/",
+   "translation": "жорстокий",
+   "translation_alt": "дикий; дикун (образл.)",
+   "example_en": "The general was known for his savage treatment of prisoners.",
+   "example_uk": "Генерал був відомий жорстоким поводженням із полоненими."
+  },
+  {
+   "word": "streak",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstriːk/",
+   "translation": "смуга",
+   "translation_alt": "серія перемог чи поразок; пасмо",
+   "example_en": "The brush left a streak of red paint on the wall.",
+   "example_uk": "Пензель залишив на стіні смугу червоної фарби."
+  },
+  {
+   "word": "gig",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡɪɡ/",
+   "translation": "виступ (розм.)",
+   "translation_alt": "підробіток (розм.)",
+   "example_en": "Our band has a gig at a small club on Friday.",
+   "example_uk": "У п’ятницю в нашого гурту виступ у маленькому клубі."
+  },
+  {
+   "word": "testify",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈtestəˌfaɪ/",
+   "translation": "свідчити",
+   "translation_alt": "",
+   "example_en": "Two neighbors testified against him in court.",
+   "example_uk": "Двоє сусідів свідчили проти нього в суді."
+  },
+  {
+   "word": "fork",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfɔːrk/",
+   "translation": "виделка",
+   "translation_alt": "вила; розвилка",
+   "example_en": "You don't need a fork to eat pizza.",
+   "example_uk": "Щоб їсти піцу, виделка не потрібна."
+  },
+  {
+   "word": "sleeve",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsliːv/",
+   "translation": "рукав",
+   "translation_alt": "конверт для платівки",
+   "example_en": "He rolled up his sleeves and started washing dishes.",
+   "example_uk": "Він закотив рукави й узявся мити посуд."
+  },
+  {
+   "word": "accordance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈkɔːrdəns/",
+   "translation": "відповідність",
+   "translation_alt": "",
+   "example_en": "The bridge was built in full accordance with safety standards.",
+   "example_uk": "Міст збудували в повній відповідності до норм безпеки.",
+   "confidence": "low"
+  },
+  {
+   "word": "applicable",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈæplɪkəbəl/",
+   "translation": "застосовний",
+   "translation_alt": "відповідний",
+   "example_en": "The discount is not applicable to online orders.",
+   "example_uk": "Знижка не застосовна до онлайн-замовлень."
+  },
+  {
+   "word": "availability",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˌveɪləˈbɪləti/",
+   "translation": "наявність",
+   "translation_alt": "доступність",
+   "example_en": "Call the hotel to check the availability of rooms.",
+   "example_uk": "Зателефонуйте в готель, щоб перевірити наявність номерів."
+  },
+  {
+   "word": "consciousness",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɑːnʃəsnəs/",
+   "translation": "свідомість",
+   "translation_alt": "усвідомлення",
+   "example_en": "He hit his head and lost consciousness.",
+   "example_uk": "Він ударився головою і втратив свідомість."
+  },
+  {
+   "word": "courtesy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɝːtəsi/",
+   "translation": "ввічливість",
+   "translation_alt": "люб’язність",
+   "example_en": "He didn't even have the courtesy to apologize.",
+   "example_uk": "Йому навіть забракло ввічливості вибачитися."
+  },
+  {
+   "word": "embassy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈembəsi/",
+   "translation": "посольство",
+   "translation_alt": "",
+   "example_en": "I lost my passport and went to the embassy.",
+   "example_uk": "Я загубила паспорт і пішла до посольства."
+  },
+  {
+   "word": "fascinating",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfæsəˌneɪtɪŋ/",
+   "translation": "захопливий",
+   "translation_alt": "",
+   "example_en": "I read a fascinating article about deep-sea fish.",
+   "example_uk": "Я прочитала захопливу статтю про глибоководних риб."
+  },
+  {
+   "word": "flexible",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfleksəbəl/",
+   "translation": "гнучкий",
+   "translation_alt": "",
+   "example_en": "My job has flexible hours, so mornings are free.",
+   "example_uk": "У мене на роботі гнучкий графік, тож ранки вільні."
+  },
+  {
+   "word": "goodness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡʊdnəs/",
+   "translation": "доброта",
+   "translation_alt": "боже мій",
+   "example_en": "After everything, she still believes in human goodness.",
+   "example_uk": "Попри все, вона досі вірить у людську доброту."
+  },
+  {
+   "word": "guilt",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡɪlt/",
+   "translation": "вина",
+   "translation_alt": "почуття провини",
+   "example_en": "The jury had no doubt about his guilt.",
+   "example_uk": "Присяжні не сумнівалися в його вині."
+  },
+  {
+   "word": "homework",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈhoʊmˌwɝːk/",
+   "translation": "домашнє завдання",
+   "translation_alt": "",
+   "example_en": "My homework took two hours last night.",
+   "example_uk": "Домашнє завдання забрало в мене вчора ввечері дві години."
+  },
+  {
+   "word": "iconic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/aɪˈkɑːnɪk/",
+   "translation": "культовий",
+   "translation_alt": "",
+   "example_en": "Tourists love taking photos of London's iconic red buses.",
+   "example_uk": "Туристи люблять фотографувати культові червоні автобуси Лондона."
+  },
+  {
+   "word": "keen",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkiːn/",
+   "translation": "завзятий",
+   "translation_alt": "охочий; гострий; проникливий",
+   "example_en": "My uncle is a keen gardener and grows amazing roses.",
+   "example_uk": "Мій дядько — завзятий садівник і вирощує дивовижні троянди.",
+   "confidence": "low"
+  },
+  {
+   "word": "lesser",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈlesɚ/",
+   "translation": "менший",
+   "translation_alt": "менш значний",
+   "example_en": "Noise also affects birds, but to a lesser extent.",
+   "example_uk": "Шум впливає і на птахів, але меншою мірою."
+  },
+  {
+   "word": "mandatory",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈmændəˌtɔːri/",
+   "translation": "обов’язковий",
+   "translation_alt": "",
+   "example_en": "Helmets are mandatory for everyone on the construction site.",
+   "example_uk": "На будівництві каски обов’язкові для всіх."
+  },
+  {
+   "word": "mere",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈmɪr/",
+   "translation": "простий",
+   "translation_alt": "сам лише",
+   "example_en": "Their meeting was more than a mere coincidence.",
+   "example_uk": "Їхня зустріч була не простим збігом.",
+   "confidence": "low"
+  },
+  {
+   "word": "mud",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmʌd/",
+   "translation": "багнюка",
+   "translation_alt": "",
+   "example_en": "Take off your boots, they're covered in mud.",
+   "example_uk": "Зніми чоботи, вони всі в багнюці."
+  },
+  {
+   "word": "precise",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/prɪˈsaɪs/",
+   "translation": "точний",
+   "translation_alt": "",
+   "example_en": "Give the driver precise directions to the hotel.",
+   "example_uk": "Дай водієві точні вказівки, як доїхати до готелю."
+  },
+  {
+   "word": "prospect",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈprɑːspekt/",
+   "translation": "перспектива",
+   "translation_alt": "потенційний клієнт",
+   "example_en": "The prospect of moving abroad scares me a little.",
+   "example_uk": "Перспектива переїзду за кордон мене трохи лякає."
+  },
+  {
+   "word": "protective",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/prəˈtektɪv/",
+   "translation": "захисний",
+   "translation_alt": "схильний оберігати",
+   "example_en": "Wear protective glasses when you cut metal.",
+   "example_uk": "Надівайте захисні окуляри, коли ріжете метал."
+  },
+  {
+   "word": "reportedly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/rɪˈpɔːrtɪdli/",
+   "translation": "як повідомляють",
+   "translation_alt": "нібито",
+   "example_en": "The actor reportedly earned two million dollars for the role.",
+   "example_uk": "Актор, як повідомляють, заробив за цю роль два мільйони доларів."
+  }
+ ]
+}
