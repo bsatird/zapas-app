@@ -158,3 +158,10 @@ majority,level,B1
 honor,level,B1
 survey,level,B1
 surround,level,B1
+lot,translation,багато
+lot,example_uk,На концерті було багато людей.
+thus,example_en,"The road was closed; thus, we had to turn back."
+thus,example_uk,"Дорогу перекрили, тож нам довелося повернути назад."
+interested,example_en,I am very interested in this job.
+interested,example_uk,Я дуже зацікавлений у цій роботі.
+aware,example_uk,Ти обізнаний із ризиками цього плану?
