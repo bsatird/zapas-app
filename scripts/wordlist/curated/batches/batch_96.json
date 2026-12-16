@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "presenter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/prɪˈzentɚ/",
+   "translation": "доповідач",
+   "translation_alt": "ведучий",
+   "example_en": "The first presenter talked about clean energy for twenty minutes.",
+   "example_uk": "Перший доповідач двадцять хвилин розповідав про чисту енергію."
+  },
+  {
+   "word": "cater",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkeɪtɚ/",
+   "translation": "обслуговувати",
+   "translation_alt": "догоджати; орієнтуватися на",
+   "example_en": "A small Italian restaurant catered our wedding.",
+   "example_uk": "Наше весілля обслуговував невеликий італійський ресторан."
+  },
+  {
+   "word": "dwelling",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdwelɪŋ/",
+   "translation": "житло",
+   "translation_alt": "",
+   "example_en": "Archaeologists found the remains of a prehistoric dwelling near the river.",
+   "example_uk": "Археологи знайшли біля річки залишки доісторичного житла."
+  },
+  {
+   "word": "slay",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsleɪ/",
+   "translation": "убивати",
+   "translation_alt": "вражати (розм.)",
+   "example_en": "In the legend, a young knight slays the dragon.",
+   "example_uk": "У легенді молодий лицар убиває дракона."
+  },
+  {
+   "word": "discourage",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪsˈkɝːɪdʒ/",
+   "translation": "знеохочувати",
+   "translation_alt": "відраджувати; стримувати",
+   "example_en": "Don't let one bad grade discourage you.",
+   "example_uk": "Нехай одна погана оцінка тебе не знеохочує."
+  },
+  {
+   "word": "pedestrian",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pəˈdestriən/",
+   "translation": "пішохід",
+   "translation_alt": "пішохідний; банальний",
+   "example_en": "The driver stopped to let a pedestrian cross the street.",
+   "example_uk": "Водій зупинився, щоб пішохід перейшов вулицю."
+  },
+  {
+   "word": "browse",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbraʊz/",
+   "translation": "переглядати",
+   "translation_alt": "роздивлятися товари",
+   "example_en": "He browsed several travel websites before choosing a hotel.",
+   "example_uk": "Він переглядав кілька сайтів про подорожі, перш ніж вибрати готель."
+  },
+  {
+   "word": "distract",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈstrækt/",
+   "translation": "відволікати",
+   "translation_alt": "",
+   "example_en": "Loud music distracts me when I'm studying.",
+   "example_uk": "Гучна музика відволікає мене, коли я вчуся."
+  },
+  {
+   "word": "genus",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdʒiːnəs/",
+   "translation": "рід",
+   "translation_alt": "",
+   "example_en": "Wolves and dogs belong to the same genus.",
+   "example_uk": "Вовки й собаки належать до одного роду."
+  },
+  {
+   "word": "spectator",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspekteɪtɚ/",
+   "translation": "глядач",
+   "translation_alt": "",
+   "example_en": "Thousands of spectators cheered when the home team scored.",
+   "example_uk": "Тисячі глядачів раділи, коли господарі поля забили гол."
+  },
+  {
+   "word": "militant",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈmɪlətənt/",
+   "translation": "войовничий",
+   "translation_alt": "бойовик",
+   "example_en": "A militant group claimed responsibility for the attack.",
+   "example_uk": "Відповідальність за напад узяло на себе войовниче угруповання."
+  },
+  {
+   "word": "simplify",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsɪmpləˌfaɪ/",
+   "translation": "спрощувати",
+   "translation_alt": "",
+   "example_en": "The new app simplifies the process of paying taxes.",
+   "example_uk": "Новий застосунок спрощує сплату податків."
+  },
+  {
+   "word": "alumnus",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈlʌmnəs/",
+   "translation": "випускник",
+   "translation_alt": "",
+   "example_en": "A wealthy alumnus donated money for the university library.",
+   "example_uk": "Заможний випускник пожертвував гроші на університетську бібліотеку."
+  },
+  {
+   "word": "awhile",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/əˈwaɪl/",
+   "translation": "якийсь час",
+   "translation_alt": "",
+   "example_en": "Let's sit in the shade and rest awhile.",
+   "example_uk": "Посидьмо в затінку й відпочиньмо якийсь час."
+  },
+  {
+   "word": "cellular",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈseljəlɚ/",
+   "translation": "клітинний",
+   "translation_alt": "стільниковий",
+   "example_en": "Scientists study how aging works at the cellular level.",
+   "example_uk": "Науковці вивчають, як відбувається старіння на клітинному рівні."
+  },
+  {
+   "word": "cod",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːd/",
+   "translation": "тріска",
+   "translation_alt": "",
+   "example_en": "We had baked cod with potatoes for dinner.",
+   "example_uk": "На вечерю в нас була запечена тріска з картоплею."
+  },
+  {
+   "word": "farewell",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌferˈwel/",
+   "translation": "прощання",
+   "translation_alt": "прощальний; прощавай",
+   "example_en": "Their farewell at the airport was long and emotional.",
+   "example_uk": "Їхнє прощання в аеропорту було довгим і зворушливим."
+  },
+  {
+   "word": "fond",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfɑːnd/",
+   "translation": "небайдужий",
+   "translation_alt": "ніжний; теплий",
+   "example_en": "My grandfather is fond of strong black coffee.",
+   "example_uk": "Мій дідусь небайдужий до міцної чорної кави."
+  },
+  {
+   "word": "foolish",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfuːlɪʃ/",
+   "translation": "нерозумний",
+   "translation_alt": "безглуздий",
+   "example_en": "It was foolish to swim so far from shore.",
+   "example_uk": "Запливати так далеко від берега було нерозумним вчинком."
+  },
+  {
+   "word": "imprisonment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪmˈprɪzənmənt/",
+   "translation": "ув’язнення",
+   "translation_alt": "",
+   "example_en": "The judge sentenced him to ten years of imprisonment.",
+   "example_uk": "Суддя засудив його до десяти років ув’язнення."
+  },
+  {
+   "word": "liable",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈlaɪəbəl/",
+   "translation": "відповідальний",
+   "translation_alt": "схильний",
+   "example_en": "The moving company is liable for any broken furniture.",
+   "example_uk": "Компанія-перевізник відповідальна за будь-які поламані меблі."
+  },
+  {
+   "word": "midst",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmɪdst/",
+   "translation": "розпал",
+   "translation_alt": "середина; гуща",
+   "example_en": "They lost their home in the midst of the war.",
+   "example_uk": "Вони втратили дім у розпал війни."
+  },
+  {
+   "word": "misery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɪzəri/",
+   "translation": "страждання",
+   "translation_alt": "злидні",
+   "example_en": "The long drought brought misery to thousands of farmers.",
+   "example_uk": "Тривала посуха принесла страждання тисячам фермерів."
+  },
+  {
+   "word": "moss",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɔːs/",
+   "translation": "мох",
+   "translation_alt": "",
+   "example_en": "Soft green moss covered the stones by the stream.",
+   "example_uk": "Каміння біля струмка вкривав м’який зелений мох."
+  },
+  {
+   "word": "nursery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnɝːsəri/",
+   "translation": "дитяча кімната",
+   "translation_alt": "ясла; розсадник",
+   "example_en": "They painted the nursery yellow before the baby was born.",
+   "example_uk": "Перед народженням малюка вони пофарбували дитячу кімнату в жовтий колір."
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "recreational",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌrekriˈeɪʃənəl/",
+   "translation": "рекреаційний",
+   "translation_alt": "аматорський; розважальний",
+   "example_en": "The lake is a popular recreational area for local families.",
+   "example_uk": "Озеро — популярна рекреаційна зона для місцевих родин."
+  },
+  {
+   "word": "refuge",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrefjuːdʒ/",
+   "translation": "притулок",
+   "translation_alt": "заповідник; розрада",
+   "example_en": "Hundreds of people took refuge in a church during the storm.",
+   "example_uk": "Під час бурі сотні людей знайшли притулок у церкві."
+  },
+  {
+   "word": "renewable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/rɪˈnuːəbəl/",
+   "translation": "відновлюваний",
+   "translation_alt": "який можна продовжити",
+   "example_en": "Wind and solar power are renewable sources of energy.",
+   "example_uk": "Вітер і сонце — відновлювані джерела енергії."
+  },
+  {
+   "word": "suburban",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/səˈbɝːbən/",
+   "translation": "приміський",
+   "translation_alt": "",
+   "example_en": "They moved from downtown to a quiet suburban neighborhood.",
+   "example_uk": "Вони переїхали із центру в тихий приміський район."
+  },
+  {
+   "word": "terribly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈterəbli/",
+   "translation": "страшенно",
+   "translation_alt": "жахливо",
+   "example_en": "I'm terribly sorry, I forgot about our meeting.",
+   "example_uk": "Мені страшенно прикро, я забув про нашу зустріч."
+  },
+  {
+   "word": "wool",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwʊl/",
+   "translation": "вовна",
+   "translation_alt": "вовняна пряжа",
+   "example_en": "Grandma knitted me warm socks from sheep's wool.",
+   "example_uk": "Бабуся сплела мені теплі шкарпетки з овечої вовни."
+  },
+  {
+   "word": "bulb",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌlb/",
+   "translation": "лампочка",
+   "translation_alt": "цибулина",
+   "example_en": "The bulb in the bathroom burned out last night.",
+   "example_uk": "Учора ввечері у ванній перегоріла лампочка."
+  },
+  {
+   "word": "shrink",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈʃrɪŋk/",
+   "translation": "зменшуватися",
+   "translation_alt": "сідати після прання; відсахуватися; психотерапевт (розм.)",
+   "example_en": "The town's population has shrunk by half since 1990.",
+   "example_uk": "Від 1990 року населення міста зменшилося вдвічі."
+  },
+  {
+   "word": "locality",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/loʊˈkæləti/",
+   "translation": "місцевість",
+   "translation_alt": "населений пункт",
+   "example_en": "This rare flower grows in only one mountain locality.",
+   "example_uk": "Ця рідкісна квітка росте лише в одній гірській місцевості.",
+   "confidence": "low"
+  },
+  {
+   "word": "supervise",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈsuːpɚˌvaɪz/",
+   "translation": "наглядати",
+   "translation_alt": "керувати",
+   "example_en": "Two teachers supervised the children at the swimming pool.",
+   "example_uk": "Двоє вчителів наглядали за дітьми в басейні."
+  },
+  {
+   "word": "bind",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈbaɪnd/",
+   "translation": "зв’язувати",
+   "translation_alt": "зобов’язувати; оправляти книгу; скрутне становище (розм.)",
+   "example_en": "The robbers bound his hands with rope.",
+   "example_uk": "Грабіжники зв’язали йому руки мотузкою."
+  },
+  {
+   "word": "verb",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈvɝːb/",
+   "translation": "дієслово",
+   "translation_alt": "",
+   "example_en": "Find the verb in this sentence.",
+   "example_uk": "Знайдіть дієслово в цьому реченні."
+  },
+  {
+   "word": "enlist",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈlɪst/",
+   "translation": "вступати на військову службу",
+   "translation_alt": "залучати; заручатися підтримкою",
+   "example_en": "He enlisted in the army right after high school.",
+   "example_uk": "Він вступив на військову службу одразу після школи."
+  },
+  {
+   "word": "eyebrow",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈaɪˌbraʊ/",
+   "translation": "брова",
+   "translation_alt": "",
+   "example_en": "He has a small scar above his left eyebrow.",
+   "example_uk": "У нього маленький шрам над лівою бровою."
+  },
+  {
+   "word": "meadow",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmedoʊ/",
+   "translation": "лука",
+   "translation_alt": "",
+   "example_en": "Cows were grazing in the meadow by the river.",
+   "example_uk": "На луці біля річки паслися корови."
+  },
+  {
+   "word": "accountable",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/əˈkaʊntəbəl/",
+   "translation": "підзвітний",
+   "translation_alt": "відповідальний",
+   "example_en": "In a democracy, the government is accountable to the people.",
+   "example_uk": "За демократії уряд підзвітний народові."
+  },
+  {
+   "word": "advocacy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈædvəkəsi/",
+   "translation": "обстоювання",
+   "translation_alt": "адвокація; адвокатська діяльність",
+   "example_en": "She is known for her advocacy of prisoners' rights.",
+   "example_uk": "Вона відома обстоюванням прав в’язнів."
+  },
+  {
+   "word": "aftermath",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈæftɚˌmæθ/",
+   "translation": "наслідки",
+   "translation_alt": "період після лиха",
+   "example_en": "Volunteers helped families cope with the aftermath of the flood.",
+   "example_uk": "Волонтери допомагали родинам долати наслідки повені."
+  },
+  {
+   "word": "arguably",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈɑːrɡjuəbli/",
+   "translation": "мабуть",
+   "translation_alt": "можна стверджувати, що",
+   "example_en": "This is arguably the best novel she has ever written.",
+   "example_uk": "Це, мабуть, найкращий роман, який вона написала.",
+   "confidence": "low"
+  },
+  {
+   "word": "blunt",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈblʌnt/",
+   "translation": "тупий",
+   "translation_alt": "прямолінійний; притупляти",
+   "example_en": "You can't cut tomatoes with such a blunt knife.",
+   "example_uk": "Таким тупим ножем помідорів не наріжеш."
+  },
+  {
+   "word": "burial",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈberiəl/",
+   "translation": "поховання",
+   "translation_alt": "",
+   "example_en": "After the burial, the relatives gathered at his house.",
+   "example_uk": "Після поховання родичі зібралися в його домі."
+  },
+  {
+   "word": "clarity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈklerəti/",
+   "translation": "ясність",
+   "translation_alt": "чіткість; прозорість",
+   "example_en": "Students love him for the clarity of his explanations.",
+   "example_uk": "Студенти люблять його за ясність пояснень."
+  },
+  {
+   "word": "discretion",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈskreʃən/",
+   "translation": "розсуд",
+   "translation_alt": "тактовність; обачність",
+   "example_en": "Tips are left at the discretion of the customer.",
+   "example_uk": "Чайові залишають на розсуд клієнта."
+  },
+  {
+   "word": "ditch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdɪtʃ/",
+   "translation": "канава",
+   "translation_alt": "рів; кидати (розм.)",
+   "example_en": "The car slid off the icy road into a ditch.",
+   "example_uk": "Машина з’їхала зі слизької дороги в канаву."
+  },
+  {
+   "word": "dome",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdoʊm/",
+   "translation": "купол",
+   "translation_alt": "",
+   "example_en": "From the hill we saw the golden dome of the cathedral.",
+   "example_uk": "З пагорба ми побачили золотий купол собору."
+  }
+ ]
+}

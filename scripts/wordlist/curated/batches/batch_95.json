@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "drought",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdraʊt/",
+   "translation": "посуха",
+   "translation_alt": "",
+   "example_en": "The farmers lost their corn during the long drought.",
+   "example_uk": "Під час тривалої посухи фермери втратили кукурудзу."
+  },
+  {
+   "word": "elevation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌeləˈveɪʃən/",
+   "translation": "висота над рівнем моря",
+   "translation_alt": "підвищення; пагорб",
+   "example_en": "The village lies at an elevation of 2,000 meters.",
+   "example_uk": "Село розташоване на висоті 2000 метрів над рівнем моря."
+  },
+  {
+   "word": "esteem",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪˈstiːm/",
+   "translation": "повага",
+   "translation_alt": "поважати",
+   "example_en": "Her colleagues hold her in high esteem.",
+   "example_uk": "Колеги ставляться до неї з великою повагою."
+  },
+  {
+   "word": "fog",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɑːɡ/",
+   "translation": "туман",
+   "translation_alt": "",
+   "example_en": "Our flight was delayed because of thick fog.",
+   "example_uk": "Наш рейс затримали через густий туман."
+  },
+  {
+   "word": "individually",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˌɪndəˈvɪdʒuəli/",
+   "translation": "окремо",
+   "translation_alt": "індивідуально",
+   "example_en": "The teacher spoke to each student individually.",
+   "example_uk": "Учителька поговорила з кожним учнем окремо."
+  },
+  {
+   "word": "inevitably",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ɪnˈevɪtəbli/",
+   "translation": "неминуче",
+   "translation_alt": "",
+   "example_en": "Higher fuel costs inevitably lead to higher food prices.",
+   "example_uk": "Дорожче пальне неминуче призводить до зростання цін на продукти."
+  },
+  {
+   "word": "literacy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈlɪtərəsi/",
+   "translation": "грамотність",
+   "translation_alt": "",
+   "example_en": "The new program improved literacy among adults in rural areas.",
+   "example_uk": "Нова програма підвищила грамотність дорослих у сільській місцевості."
+  },
+  {
+   "word": "moisture",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɔɪstʃɚ/",
+   "translation": "волога",
+   "translation_alt": "",
+   "example_en": "These plants take moisture directly from the air.",
+   "example_uk": "Ці рослини беруть вологу просто з повітря."
+  },
+  {
+   "word": "mortality",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/mɔːrˈtæləti/",
+   "translation": "смертність",
+   "translation_alt": "смертна природа",
+   "example_en": "Vaccines have greatly reduced child mortality.",
+   "example_uk": "Вакцини значно знизили дитячу смертність."
+  },
+  {
+   "word": "obsession",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əbˈseʃən/",
+   "translation": "одержимість",
+   "translation_alt": "нав’язлива ідея",
+   "example_en": "His obsession with money destroyed their marriage.",
+   "example_uk": "Його одержимість грошима зруйнувала їхній шлюб."
+  },
+  {
+   "word": "pea",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpiː/",
+   "translation": "горошина",
+   "translation_alt": "горох",
+   "example_en": "The baby dropped a pea on the floor.",
+   "example_uk": "Малюк упустив горошину на підлогу."
+  },
+  {
+   "word": "persistent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/pɚˈsɪstənt/",
+   "translation": "наполегливий",
+   "translation_alt": "стійкий; тривалий",
+   "example_en": "A persistent reporter kept calling until the mayor answered.",
+   "example_uk": "Наполегливий репортер телефонував, доки мер не відповів."
+  },
+  {
+   "word": "petroleum",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/pəˈtroʊliəm/",
+   "translation": "нафта",
+   "translation_alt": "",
+   "example_en": "Plastic and gasoline are both produced from petroleum.",
+   "example_uk": "І пластик, і бензин виробляють із нафти."
+  },
+  {
+   "word": "progression",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/prəˈɡreʃən/",
+   "translation": "розвиток",
+   "translation_alt": "просування; прогресія",
+   "example_en": "This drug slows the progression of the disease.",
+   "example_uk": "Цей препарат сповільнює розвиток хвороби."
+  },
+  {
+   "word": "rebuild",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌriːˈbɪld/",
+   "translation": "відбудовувати",
+   "translation_alt": "перебудовувати",
+   "example_en": "They rebuilt the bridge two years after the war.",
+   "example_uk": "Вони відбудували міст через два роки після війни."
+  },
+  {
+   "word": "rejection",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈdʒekʃən/",
+   "translation": "відмова",
+   "translation_alt": "відхилення; неприйняття; відторгнення",
+   "example_en": "After ten rejections, a publisher finally accepted his novel.",
+   "example_uk": "Після десяти відмов видавництво нарешті прийняло його роман."
+  },
+  {
+   "word": "shepherd",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃepɚd/",
+   "translation": "пастух",
+   "translation_alt": "вівчар; пастир",
+   "example_en": "A shepherd was leading his sheep down the hill.",
+   "example_uk": "Пастух вів своїх овець униз схилом."
+  },
+  {
+   "word": "shuttle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈʃʌtəl/",
+   "translation": "маршрутний автобус",
+   "translation_alt": "космічний човник; човник ткацького верстата",
+   "example_en": "A free shuttle runs between the hotel and the airport.",
+   "example_uk": "Між готелем і аеропортом курсує безкоштовний маршрутний автобус."
+  },
+  {
+   "word": "spotlight",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspɑːtˌlaɪt/",
+   "translation": "прожектор",
+   "translation_alt": "центр уваги; висвітлювати",
+   "example_en": "The singer stepped into the spotlight and smiled.",
+   "example_uk": "Співачка ступила у світло прожектора й усміхнулася."
+  },
+  {
+   "word": "stern",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈstɝːn/",
+   "translation": "суворий",
+   "translation_alt": "корма",
+   "example_en": "The judge gave him a stern look.",
+   "example_uk": "Суддя кинув на нього суворий погляд."
+  },
+  {
+   "word": "stiff",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈstɪf/",
+   "translation": "жорсткий",
+   "translation_alt": "затерплий; скутий; міцний",
+   "example_en": "My new leather boots are still stiff.",
+   "example_uk": "Мої нові шкіряні черевики ще жорсткі."
+  },
+  {
+   "word": "terrific",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/təˈrɪfɪk/",
+   "translation": "чудовий",
+   "translation_alt": "величезний",
+   "example_en": "You did a terrific job on that presentation!",
+   "example_uk": "Чудова робота, презентація вдалася!"
+  },
+  {
+   "word": "transparency",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/trænˈsperənsi/",
+   "translation": "прозорість",
+   "translation_alt": "",
+   "example_en": "Voters are demanding more transparency in government spending.",
+   "example_uk": "Виборці вимагають більшої прозорості державних витрат."
+  },
+  {
+   "word": "unemployed",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌʌnɪmˈplɔɪd/",
+   "translation": "безробітний",
+   "translation_alt": "",
+   "example_en": "My brother has been unemployed since the factory closed.",
+   "example_uk": "Мій брат безробітний, відколи закрився завод."
+  },
+  {
+   "word": "vault",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvɔːlt/",
+   "translation": "сховище",
+   "translation_alt": "склепіння; склеп; перестрибувати",
+   "example_en": "The thieves needed six hours to open the bank vault.",
+   "example_uk": "Злодіям знадобилося шість годин, щоб відкрити банківське сховище."
+  }
+ ]
+}

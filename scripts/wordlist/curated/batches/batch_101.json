@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "fatigue",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/fəˈtiːɡ/",
+   "translation": "втома",
+   "translation_alt": "",
+   "example_en": "Driver fatigue causes thousands of accidents every year.",
+   "example_uk": "Втома водіїв щороку спричиняє тисячі аварій."
+  },
+  {
+   "word": "fellowship",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfeloʊʃɪp/",
+   "translation": "дослідницька стипендія",
+   "translation_alt": "товариство; дружнє спілкування",
+   "example_en": "He won a fellowship to study ancient languages in Rome.",
+   "example_uk": "Він виграв дослідницьку стипендію на вивчення давніх мов у Римі.",
+   "confidence": "low"
+  },
+  {
+   "word": "fictional",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfɪkʃənəl/",
+   "translation": "вигаданий",
+   "translation_alt": "художній",
+   "example_en": "The novel takes place in a fictional town in Texas.",
+   "example_uk": "Події роману відбуваються у вигаданому містечку в Техасі."
+  },
+  {
+   "word": "fragile",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfrædʒəl/",
+   "translation": "крихкий",
+   "translation_alt": "тендітний; вразливий",
+   "example_en": "Wrap the fragile glasses in paper before you pack them.",
+   "example_uk": "Загорніть крихкі келихи в папір, перш ніж пакувати."
+  },
+  {
+   "word": "fringe",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfrɪndʒ/",
+   "translation": "бахрома",
+   "translation_alt": "край; периферія; чубчик (брит.)",
+   "example_en": "The cat was playing with the fringe on my scarf.",
+   "example_uk": "Кіт бавився бахромою на моєму шарфі."
+  },
+  {
+   "word": "handbook",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhændˌbʊk/",
+   "translation": "довідник",
+   "translation_alt": "посібник",
+   "example_en": "Check the employee handbook for the rules about vacation.",
+   "example_uk": "Правила щодо відпустки подивіться в довіднику для працівників."
+  },
+  {
+   "word": "judiciary",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dʒuˈdɪʃiˌeri/",
+   "translation": "судова влада",
+   "translation_alt": "суддівський корпус",
+   "example_en": "A democracy cannot survive without an independent judiciary.",
+   "example_uk": "Демократія не виживе без незалежної судової влади."
+  },
+  {
+   "word": "lime",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlaɪm/",
+   "translation": "лайм",
+   "translation_alt": "вапно",
+   "example_en": "Squeeze some lime over the fish before serving.",
+   "example_uk": "Перед подачею вичавіть на рибу трохи лайма."
+  },
+  {
+   "word": "lively",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlaɪvli/",
+   "translation": "жвавий",
+   "translation_alt": "",
+   "example_en": "We had a lively discussion about politics over dinner.",
+   "example_uk": "За вечерею в нас була жвава дискусія про політику."
+  },
+  {
+   "word": "maid",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmeɪd/",
+   "translation": "покоївка",
+   "translation_alt": "служниця",
+   "example_en": "The hotel maid found my passport under the bed.",
+   "example_uk": "Покоївка в готелі знайшла мій паспорт під ліжком."
+  },
+  {
+   "word": "maple",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmeɪpəl/",
+   "translation": "клен",
+   "translation_alt": "",
+   "example_en": "In October, the maples along our street turn bright red.",
+   "example_uk": "У жовтні клени на нашій вулиці стають яскраво-червоними."
+  },
+  {
+   "word": "midfielder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɪdˌfiːldɚ/",
+   "translation": "півзахисник",
+   "translation_alt": "",
+   "example_en": "The young midfielder scored twice in the final.",
+   "example_uk": "Молодий півзахисник забив два голи у фіналі."
+  },
+  {
+   "word": "mindset",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmaɪndˌset/",
+   "translation": "спосіб мислення",
+   "translation_alt": "",
+   "example_en": "Starting a business requires a completely different mindset.",
+   "example_uk": "Щоб започаткувати бізнес, потрібен зовсім інший спосіб мислення."
+  },
+  {
+   "word": "mistress",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɪstrəs/",
+   "translation": "коханка",
+   "translation_alt": "господиня",
+   "example_en": "His wife found out that he had a mistress.",
+   "example_uk": "Його дружина дізналася, що в нього є коханка."
+  },
+  {
+   "word": "mortal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmɔːrtəl/",
+   "translation": "смертний",
+   "translation_alt": "смертельний",
+   "example_en": "His heart attack reminded him that he was mortal.",
+   "example_uk": "Серцевий напад нагадав йому, що він смертний."
+  },
+  {
+   "word": "nonprofit",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌnɑːnˈprɑːfɪt/",
+   "translation": "неприбутковий",
+   "translation_alt": "неприбуткова організація",
+   "example_en": "She works for a nonprofit organization that helps refugees.",
+   "example_uk": "Вона працює в неприбутковій організації, яка допомагає біженцям."
+  },
+  {
+   "word": "relay",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːˌleɪ/",
+   "translation": "естафета",
+   "translation_alt": "реле",
+   "example_en": "Our swimmers won the relay by half a second.",
+   "example_uk": "Наші плавці виграли естафету з перевагою в пів секунди."
+  },
+  {
+   "word": "sunlight",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsʌnˌlaɪt/",
+   "translation": "сонячне світло",
+   "translation_alt": "",
+   "example_en": "These plants need a lot of sunlight to grow.",
+   "example_uk": "Щоб рости, цим рослинам потрібно багато сонячного світла."
+  },
+  {
+   "word": "thrust",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈθrʌst/",
+   "translation": "різко штовхати",
+   "translation_alt": "встромляти; поштовх; реактивна тяга",
+   "example_en": "The robber thrust him aside and ran for the exit.",
+   "example_uk": "Грабіжник різко штовхнув його вбік і побіг до виходу."
+  },
+  {
+   "word": "wheelchair",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwiːlˌtʃer/",
+   "translation": "колісне крісло",
+   "translation_alt": "",
+   "example_en": "After the accident, he used a wheelchair for six months.",
+   "example_uk": "Після аварії він пів року пересувався в колісному кріслі."
+  },
+  {
+   "word": "yourselves",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/jɚˈselvz/",
+   "translation": "себе",
+   "translation_alt": "самі",
+   "example_en": "Kids, take care of yourselves while we're away.",
+   "example_uk": "Діти, бережіть себе, поки нас не буде."
+  },
+  {
+   "word": "calf",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkæf/",
+   "translation": "теля",
+   "translation_alt": "литка",
+   "example_en": "The calf stood up an hour after it was born.",
+   "example_uk": "Теля звелося на ноги через годину після народження."
+  },
+  {
+   "word": "assassin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsæsən/",
+   "translation": "найманий убивця",
+   "translation_alt": "",
+   "example_en": "The assassin shot the president from a nearby roof.",
+   "example_uk": "Найманий убивця застрелив президента з сусіднього даху."
+  },
+  {
+   "word": "mute",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmjuːt/",
+   "translation": "вимикати звук",
+   "translation_alt": "німий; беззвучний",
+   "example_en": "I muted the TV when the phone rang.",
+   "example_uk": "Я вимкнув звук телевізора, коли задзвонив телефон."
+  },
+  {
+   "word": "rot",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈrɑːt/",
+   "translation": "гнити",
+   "translation_alt": "гниль",
+   "example_en": "Apples were rotting on the ground under the tree.",
+   "example_uk": "Яблука гнили на землі під деревом."
+  }
+ ]
+}

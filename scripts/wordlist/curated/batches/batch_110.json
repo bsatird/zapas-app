@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "snatch",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsnætʃ/",
+   "translation": "вихоплювати",
+   "translation_alt": "викрадати; уривок",
+   "example_en": "A thief snatched the phone right out of my hand.",
+   "example_uk": "Злодій вихопив телефон просто в мене з руки."
+  },
+  {
+   "word": "precaution",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/prɪˈkɔːʃən/",
+   "translation": "запобіжний захід",
+   "translation_alt": "",
+   "example_en": "The school was closed as a precaution after the storm.",
+   "example_uk": "Після бурі школу закрили як запобіжний захід."
+  },
+  {
+   "word": "camel",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkæməl/",
+   "translation": "верблюд",
+   "translation_alt": "",
+   "example_en": "A camel can live for days without water.",
+   "example_uk": "Верблюд може багато днів прожити без води."
+  },
+  {
+   "word": "flare",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfler/",
+   "translation": "сигнальна ракета",
+   "translation_alt": "спалах; спалахувати; розширюватися донизу",
+   "example_en": "The sailors fired a flare to call for help.",
+   "example_uk": "Моряки випустили сигнальну ракету, щоб покликати на допомогу."
+  },
+  {
+   "word": "blossom",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈblɑːsəm/",
+   "translation": "цвіт",
+   "translation_alt": "цвісти; розквітати",
+   "example_en": "In April the cherry trees are covered in white blossom.",
+   "example_uk": "У квітні вишні вкриті білим цвітом."
+  },
+  {
+   "word": "inflict",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈflɪkt/",
+   "translation": "завдавати",
+   "translation_alt": "нав’язувати",
+   "example_en": "The army inflicted heavy losses on the enemy.",
+   "example_uk": "Армія завдала ворогові важких втрат."
+  },
+  {
+   "word": "pigeon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɪdʒən/",
+   "translation": "голуб",
+   "translation_alt": "",
+   "example_en": "Tourists were feeding pigeons in the main square.",
+   "example_uk": "Туристи годували голубів на головній площі."
+  },
+  {
+   "word": "rapist",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈreɪpɪst/",
+   "translation": "ґвалтівник",
+   "translation_alt": "",
+   "example_en": "The rapist was sentenced to twenty years in prison.",
+   "example_uk": "Ґвалтівника засудили до двадцяти років ув’язнення."
+  },
+  {
+   "word": "strait",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈstreɪt/",
+   "translation": "протока",
+   "translation_alt": "",
+   "example_en": "Hundreds of ships pass through the narrow strait each week.",
+   "example_uk": "Щотижня вузькою протокою проходять сотні кораблів."
+  },
+  {
+   "word": "annex",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈneks/",
+   "translation": "анексувати",
+   "translation_alt": "",
+   "example_en": "The empire annexed several neighboring countries.",
+   "example_uk": "Імперія анексувала кілька сусідніх країн."
+  },
+  {
+   "word": "altar",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɔːltɚ/",
+   "translation": "вівтар",
+   "translation_alt": "жертовник",
+   "example_en": "The bride and groom stood in front of the altar.",
+   "example_uk": "Наречені стояли перед вівтарем."
+  },
+  {
+   "word": "awe",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɔː/",
+   "translation": "благоговіння",
+   "translation_alt": "вражати",
+   "example_en": "We stared in awe at the stars above the desert.",
+   "example_uk": "Ми з благоговінням дивилися на зорі над пустелею."
+  },
+  {
+   "word": "coffin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɔːfɪn/",
+   "translation": "труна",
+   "translation_alt": "",
+   "example_en": "Six men carried the coffin to the grave.",
+   "example_uk": "Шестеро чоловіків несли труну до могили."
+  },
+  {
+   "word": "colorful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkʌlɚfəl/",
+   "translation": "барвистий",
+   "translation_alt": "яскравий",
+   "example_en": "Children ran around with colorful balloons at the party.",
+   "example_uk": "На святі діти бігали з барвистими кульками."
+  },
+  {
+   "word": "constraint",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈstreɪnt/",
+   "translation": "обмеження",
+   "translation_alt": "скутість",
+   "example_en": "Because of budget constraints, we canceled the second concert.",
+   "example_uk": "Через бюджетні обмеження ми скасували другий концерт."
+  },
+  {
+   "word": "decisive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈsaɪsɪv/",
+   "translation": "вирішальний",
+   "translation_alt": "рішучий",
+   "example_en": "Her goal was the decisive moment of the match.",
+   "example_uk": "Її гол став вирішальним моментом матчу."
+  },
+  {
+   "word": "definitive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈfɪnɪtɪv/",
+   "translation": "остаточний",
+   "translation_alt": "найавторитетніший",
+   "example_en": "Scientists still have no definitive answer to this question.",
+   "example_uk": "Науковці досі не мають остаточної відповіді на це питання."
+  },
+  {
+   "word": "displace",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪsˈpleɪs/",
+   "translation": "витісняти",
+   "translation_alt": "змушувати покинути домівку; зміщувати",
+   "example_en": "Online stores have displaced many small local shops.",
+   "example_uk": "Інтернет-магазини витіснили багато місцевих крамничок."
+  },
+  {
+   "word": "eternity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈtɝːnəti/",
+   "translation": "вічність",
+   "translation_alt": "",
+   "example_en": "We waited for the doctor for what seemed like an eternity.",
+   "example_uk": "Ми чекали на лікаря, здавалося, цілу вічність."
+  },
+  {
+   "word": "fatty",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfæti/",
+   "translation": "жирний",
+   "translation_alt": "",
+   "example_en": "My doctor told me to eat less fatty food.",
+   "example_uk": "Лікар сказав мені їсти менше жирної їжі."
+  },
+  {
+   "word": "filthy",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfɪlθi/",
+   "translation": "брудний",
+   "translation_alt": "непристойний; мерзенний",
+   "example_en": "Take off those filthy boots before you come in!",
+   "example_uk": "Зніми ці брудні чоботи, перш ніж заходити!"
+  },
+  {
+   "word": "flush",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈflʌʃ/",
+   "translation": "змивати",
+   "translation_alt": "червоніти; промивати; рум’янець",
+   "example_en": "He flushed the old pills down the toilet.",
+   "example_uk": "Він змив старі таблетки в унітаз."
+  },
+  {
+   "word": "hairy",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈheri/",
+   "translation": "волохатий",
+   "translation_alt": "небезпечний (розм.)",
+   "example_en": "A big hairy spider was sitting in the bathtub.",
+   "example_uk": "У ванні сидів великий волохатий павук."
+  },
+  {
+   "word": "homicide",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhɑːmɪˌsaɪd/",
+   "translation": "убивство",
+   "translation_alt": "відділ убивств",
+   "example_en": "Detectives are investigating a homicide near the train station.",
+   "example_uk": "Детективи розслідують убивство біля вокзалу."
+  },
+  {
+   "word": "inheritance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈherɪtəns/",
+   "translation": "спадщина",
+   "translation_alt": "успадкування",
+   "example_en": "The brothers stopped talking after a fight over their inheritance.",
+   "example_uk": "Брати перестали розмовляти після сварки через спадщину."
+  }
+ ]
+}

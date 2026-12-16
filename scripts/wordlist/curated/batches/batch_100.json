@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "unstable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈsteɪbəl/",
+   "translation": "нестабільний",
+   "translation_alt": "хиткий; неврівноважений",
+   "example_en": "The political situation in the region remains unstable.",
+   "example_uk": "Політична ситуація в регіоні лишається нестабільною."
+  },
+  {
+   "word": "upstairs",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌʌpˈsterz/",
+   "translation": "нагорі",
+   "translation_alt": "нагору; верхній поверх",
+   "example_en": "Speak quietly, the children are sleeping upstairs.",
+   "example_uk": "Говори тихо, діти сплять нагорі."
+  },
+  {
+   "word": "vague",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈveɪɡ/",
+   "translation": "розпливчастий",
+   "translation_alt": "невиразний",
+   "example_en": "He gave a vague answer and changed the subject.",
+   "example_uk": "Він дав розпливчасту відповідь і змінив тему."
+  },
+  {
+   "word": "zip",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈzɪp/",
+   "translation": "застібати на блискавку",
+   "translation_alt": "архівувати файл; мчати (розм.)",
+   "example_en": "Zip your jacket, it's freezing outside.",
+   "example_uk": "Застібни куртку на блискавку, надворі мороз."
+  },
+  {
+   "word": "knit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈnɪt/",
+   "translation": "в’язати",
+   "translation_alt": "в’язаний; хмурити брови",
+   "example_en": "My grandma is knitting a scarf for my brother.",
+   "example_uk": "Бабуся в’яже шарф для мого брата."
+  },
+  {
+   "word": "chunk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtʃʌŋk/",
+   "translation": "шматок",
+   "translation_alt": "значна частина",
+   "example_en": "He cut off a big chunk of cheese.",
+   "example_uk": "Він відрізав великий шматок сиру."
+  },
+  {
+   "word": "contestant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈtestənt/",
+   "translation": "учасник конкурсу",
+   "translation_alt": "учасниця конкурсу",
+   "example_en": "Each contestant has one minute to answer five questions.",
+   "example_uk": "Кожен учасник конкурсу має одну хвилину, щоб відповісти на п’ять запитань."
+  },
+  {
+   "word": "appliance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈplaɪəns/",
+   "translation": "побутовий прилад",
+   "translation_alt": "",
+   "example_en": "Unplug every kitchen appliance before you go on vacation.",
+   "example_uk": "Перед відпусткою вимкни з розетки кожен побутовий прилад на кухні."
+  },
+  {
+   "word": "squirrel",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈskwɝːəl/",
+   "translation": "білка",
+   "translation_alt": "",
+   "example_en": "A squirrel ran up the tree with a nut.",
+   "example_uk": "Білка побігла вгору по дереву з горіхом."
+  },
+  {
+   "word": "milestone",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmaɪlˌstoʊn/",
+   "translation": "важлива віха",
+   "translation_alt": "",
+   "example_en": "The first human heart transplant was a milestone in medicine.",
+   "example_uk": "Перша пересадка людського серця стала важливою віхою в медицині."
+  },
+  {
+   "word": "kitten",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkɪtən/",
+   "translation": "кошеня",
+   "translation_alt": "",
+   "example_en": "Our cat has three white kittens.",
+   "example_uk": "У нашої кішки троє білих кошенят."
+  },
+  {
+   "word": "boast",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈboʊst/",
+   "translation": "хвалитися",
+   "translation_alt": "вихваляння",
+   "example_en": "He is always boasting about his expensive car.",
+   "example_uk": "Він постійно хвалиться своєю дорогою машиною."
+  },
+  {
+   "word": "spawn",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈspɔːn/",
+   "translation": "породжувати",
+   "translation_alt": "метати ікру; ікра",
+   "example_en": "The popular novel spawned two movies and a TV series.",
+   "example_uk": "Популярний роман породив два фільми й телесеріал."
+  },
+  {
+   "word": "fin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɪn/",
+   "translation": "плавник",
+   "translation_alt": "ласта",
+   "example_en": "Swimmers panicked when they saw a shark's fin.",
+   "example_uk": "Купальники запанікували, коли побачили плавник акули."
+  },
+  {
+   "word": "rehearsal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈhɝːsəl/",
+   "translation": "репетиція",
+   "translation_alt": "",
+   "example_en": "Two actors were late for the final rehearsal.",
+   "example_uk": "Двоє акторів спізнилися на останню репетицію."
+  },
+  {
+   "word": "strand",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈstrænd/",
+   "translation": "пасмо",
+   "translation_alt": "нитка; залишати у скрутному становищі",
+   "example_en": "She tucked a loose strand of hair behind her ear.",
+   "example_uk": "Вона заправила неслухняне пасмо волосся за вухо."
+  },
+  {
+   "word": "broadcaster",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbrɔːdˌkæstɚ/",
+   "translation": "мовник",
+   "translation_alt": "ведучий",
+   "example_en": "The national broadcaster showed the debate live.",
+   "example_uk": "Національний мовник показав дебати наживо."
+  },
+  {
+   "word": "concede",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈsiːd/",
+   "translation": "визнавати",
+   "translation_alt": "поступатися; пропускати гол",
+   "example_en": "The minister conceded that the reform had failed.",
+   "example_uk": "Міністр визнав, що реформа провалилася."
+  },
+  {
+   "word": "nationality",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˌnæʃəˈnæləti/",
+   "translation": "громадянство",
+   "translation_alt": "національність",
+   "example_en": "Please write your name and nationality on this form.",
+   "example_uk": "Напишіть, будь ласка, у цій анкеті своє ім’я та громадянство."
+  },
+  {
+   "word": "stalk",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈstɔːk/",
+   "translation": "переслідувати",
+   "translation_alt": "підкрадатися до здобичі; стебло",
+   "example_en": "Police arrested a man who had stalked the singer for months.",
+   "example_uk": "Поліція заарештувала чоловіка, який місяцями переслідував співачку."
+  },
+  {
+   "word": "abundance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈbʌndəns/",
+   "translation": "велика кількість",
+   "translation_alt": "достаток",
+   "example_en": "The lake attracts birds with its abundance of fish.",
+   "example_uk": "Озеро вабить птахів великою кількістю риби."
+  },
+  {
+   "word": "behavioral",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/bɪˈheɪvjərəl/",
+   "translation": "поведінковий",
+   "translation_alt": "",
+   "example_en": "Lack of sleep can cause behavioral problems in children.",
+   "example_uk": "Через нестачу сну в дітей можуть виникати поведінкові проблеми."
+  },
+  {
+   "word": "breeze",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbriːz/",
+   "translation": "вітерець",
+   "translation_alt": "бриз; проста справа (розм.)",
+   "example_en": "A cool breeze came in through the open window.",
+   "example_uk": "Крізь відчинене вікно повіяв прохолодний вітерець."
+  },
+  {
+   "word": "dough",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdoʊ/",
+   "translation": "тісто",
+   "translation_alt": "гроші (жарг.)",
+   "example_en": "Leave the pizza dough in a warm place for an hour.",
+   "example_uk": "Залиште тісто для піци на годину в теплому місці."
+  },
+  {
+   "word": "endanger",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈdeɪndʒɚ/",
+   "translation": "наражати на небезпеку",
+   "translation_alt": "",
+   "example_en": "Drunk drivers endanger the lives of other people.",
+   "example_uk": "П’яні водії наражають на небезпеку життя інших людей."
+  }
+ ]
+}

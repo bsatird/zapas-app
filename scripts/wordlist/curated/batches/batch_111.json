@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "luggage",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈlʌɡɪdʒ/",
+   "translation": "багаж",
+   "translation_alt": "",
+   "example_en": "Our luggage arrived two days after we did.",
+   "example_uk": "Наш багаж прибув на два дні пізніше за нас."
+  },
+  {
+   "word": "microwave",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmaɪkrəˌweɪv/",
+   "translation": "мікрохвильовка",
+   "translation_alt": "розігрівати в мікрохвильовці; мікрохвиля",
+   "example_en": "Heat the soup in the microwave for two minutes.",
+   "example_uk": "Розігрій суп у мікрохвильовці протягом двох хвилин."
+  },
+  {
+   "word": "predominantly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/prɪˈdɑːmənəntli/",
+   "translation": "переважно",
+   "translation_alt": "",
+   "example_en": "The audience was predominantly young and female.",
+   "example_uk": "Серед публіки були переважно молоді жінки."
+  },
+  {
+   "word": "providence",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈprɑːvədəns/",
+   "translation": "провидіння",
+   "translation_alt": "",
+   "example_en": "My grandmother trusted in divine providence, even during the war.",
+   "example_uk": "Моя бабуся вірила в Боже провидіння навіть під час війни."
+  },
+  {
+   "word": "reproductive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌriːprəˈdʌktɪv/",
+   "translation": "репродуктивний",
+   "translation_alt": "статевий",
+   "example_en": "Smoking can harm the reproductive health of both partners.",
+   "example_uk": "Куріння може зашкодити репродуктивному здоров’ю обох партнерів."
+  },
+  {
+   "word": "righteous",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈraɪtʃəs/",
+   "translation": "праведний",
+   "translation_alt": "справедливий",
+   "example_en": "The priest spoke about a righteous man who feared God.",
+   "example_uk": "Священник розповідав про праведного чоловіка, який боявся Бога."
+  },
+  {
+   "word": "rivalry",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈraɪvəlri/",
+   "translation": "суперництво",
+   "translation_alt": "",
+   "example_en": "The rivalry between the two brothers began in childhood.",
+   "example_uk": "Суперництво між двома братами почалося ще в дитинстві."
+  },
+  {
+   "word": "spicy",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈspaɪsi/",
+   "translation": "гострий",
+   "translation_alt": "пряний; пікантний",
+   "example_en": "I love spicy food, but my husband can't eat it.",
+   "example_uk": "Я обожнюю гостру їжу, а мій чоловік не може її їсти."
+  },
+  {
+   "word": "sticky",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈstɪki/",
+   "translation": "липкий",
+   "translation_alt": "клейкий; задушливий; скрутний (розм.)",
+   "example_en": "The kids' fingers were sticky from the honey.",
+   "example_uk": "Пальці в дітей були липкі від меду."
+  },
+  {
+   "word": "sting",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈstɪŋ/",
+   "translation": "жалити",
+   "translation_alt": "пекти; щипати; укус; жало",
+   "example_en": "Bees rarely sting people who stay calm.",
+   "example_uk": "Бджоли рідко жалять людей, які поводяться спокійно."
+  },
+  {
+   "word": "sufficiently",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/səˈfɪʃəntli/",
+   "translation": "достатньо",
+   "translation_alt": "",
+   "example_en": "He has not sufficiently recovered to return to work.",
+   "example_uk": "Він ще не достатньо одужав, щоб повернутися до роботи."
+  },
+  {
+   "word": "thankfully",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈθæŋkfəli/",
+   "translation": "на щастя",
+   "translation_alt": "вдячно",
+   "example_en": "Thankfully, nobody was hurt in the accident.",
+   "example_uk": "На щастя, в аварії ніхто не постраждав."
+  },
+  {
+   "word": "twentieth",
+   "pos": "numeral",
+   "level": "A2",
+   "ipa": "/ˈtwentiəθ/",
+   "translation": "двадцятий",
+   "translation_alt": "двадцята частина",
+   "example_en": "Their office is on the twentieth floor.",
+   "example_uk": "Їхній офіс на двадцятому поверсі."
+  },
+  {
+   "word": "unpleasant",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈplezənt/",
+   "translation": "неприємний",
+   "translation_alt": "",
+   "example_en": "An unpleasant smell was coming from the fridge.",
+   "example_uk": "З холодильника йшов неприємний запах."
+  },
+  {
+   "word": "unrelated",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌnrɪˈleɪtɪd/",
+   "translation": "не пов’язаний",
+   "translation_alt": "не споріднений",
+   "example_en": "Police say the two murders are unrelated.",
+   "example_uk": "У поліції кажуть, що ці два вбивства не пов’язані."
+  },
+  {
+   "word": "vacant",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈveɪkənt/",
+   "translation": "вільний",
+   "translation_alt": "порожній; вакантний",
+   "example_en": "We couldn't find a single vacant room in town.",
+   "example_uk": "Ми не змогли знайти в місті жодного вільного номера."
+  },
+  {
+   "word": "vicinity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/vəˈsɪnəti/",
+   "translation": "околиця",
+   "translation_alt": "близькість",
+   "example_en": "Several hotels are located in the vicinity of the airport.",
+   "example_uk": "В околицях аеропорту розташовано кілька готелів."
+  },
+  {
+   "word": "warmth",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɔːrmθ/",
+   "translation": "тепло",
+   "translation_alt": "сердечність",
+   "example_en": "The cat enjoyed the warmth of the fire.",
+   "example_uk": "Кіт насолоджувався теплом вогню."
+  },
+  {
+   "word": "disturbance",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈstɝːbəns/",
+   "translation": "порушення",
+   "translation_alt": "заворушення; розлад; перешкода",
+   "example_en": "Neighbors reported a disturbance of the peace around midnight.",
+   "example_uk": "Близько півночі сусіди повідомили про порушення громадського спокою."
+  },
+  {
+   "word": "harass",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/həˈræs/",
+   "translation": "переслідувати",
+   "translation_alt": "домагатися; цькувати",
+   "example_en": "Reporters kept harassing the victim's family for weeks.",
+   "example_uk": "Репортери тижнями переслідували родину жертви."
+  },
+  {
+   "word": "discard",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪˈskɑːrd/",
+   "translation": "викидати",
+   "translation_alt": "відкидати; скидати карту",
+   "example_en": "Discard any mushrooms that smell strange.",
+   "example_uk": "Викидайте всі гриби, які дивно пахнуть."
+  },
+  {
+   "word": "advertiser",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈædvɚˌtaɪzɚ/",
+   "translation": "рекламодавець",
+   "translation_alt": "",
+   "example_en": "The magazine lost its biggest advertiser last year.",
+   "example_uk": "Торік журнал втратив свого найбільшого рекламодавця."
+  },
+  {
+   "word": "batter",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbætɚ/",
+   "translation": "рідке тісто",
+   "translation_alt": "кляр; бити; відбивач",
+   "example_en": "Pour the pancake batter into a hot pan.",
+   "example_uk": "Вилийте рідке тісто для млинців на гарячу сковорідку."
+  },
+  {
+   "word": "cautious",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkɔːʃəs/",
+   "translation": "обережний",
+   "translation_alt": "",
+   "example_en": "Investors have become more cautious since the crisis.",
+   "example_uk": "Після кризи інвестори стали обережнішими."
+  },
+  {
+   "word": "constable",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɑːnstəbəl/",
+   "translation": "констебль",
+   "translation_alt": "",
+   "example_en": "A young constable stopped us and asked for our names.",
+   "example_uk": "Молодий констебль зупинив нас і запитав наші імена.",
+   "confidence": "low"
+  }
+ ]
+}

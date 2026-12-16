@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "positively",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈpɑːzətɪvli/",
+   "translation": "позитивно",
+   "translation_alt": "безперечно; просто-таки",
+   "example_en": "Most customers responded positively to the new menu.",
+   "example_uk": "Більшість клієнтів позитивно відреагувала на нове меню."
+  },
+  {
+   "word": "rogue",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈroʊɡ/",
+   "translation": "негідник",
+   "translation_alt": "шибеник; некерований",
+   "example_en": "In the film, a charming rogue steals the widow's money.",
+   "example_uk": "У фільмі чарівний негідник краде гроші вдови.",
+   "confidence": "low"
+  },
+  {
+   "word": "sharply",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈʃɑːrpli/",
+   "translation": "різко",
+   "translation_alt": "чітко",
+   "example_en": "Gas prices rose sharply after the hurricane.",
+   "example_uk": "Після урагану ціни на бензин різко зросли."
+  },
+  {
+   "word": "sincerely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/sɪnˈsɪrli/",
+   "translation": "щиро",
+   "translation_alt": "з повагою",
+   "example_en": "He sincerely apologized for missing our wedding.",
+   "example_uk": "Він щиро вибачився, що не був на нашому весіллі."
+  },
+  {
+   "word": "supernatural",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌsuːpɚˈnætʃɚəl/",
+   "translation": "надприродний",
+   "translation_alt": "",
+   "example_en": "My grandmother believes that some people have supernatural powers.",
+   "example_uk": "Моя бабуся вірить, що дехто має надприродні здібності."
+  },
+  {
+   "word": "umbrella",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ʌmˈbrelə/",
+   "translation": "парасолька",
+   "translation_alt": "",
+   "example_en": "Take an umbrella, it's going to rain.",
+   "example_uk": "Візьми парасольку, буде дощ."
+  },
+  {
+   "word": "voyage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvɔɪɪdʒ/",
+   "translation": "морська подорож",
+   "translation_alt": "космічний політ",
+   "example_en": "The voyage across the Atlantic took six weeks.",
+   "example_uk": "Морська подорож через Атлантику тривала шість тижнів."
+  },
+  {
+   "word": "sew",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsoʊ/",
+   "translation": "шити",
+   "translation_alt": "пришивати; зашивати",
+   "example_en": "My aunt sews all her own dresses.",
+   "example_uk": "Моя тітка сама шиє собі всі сукні."
+  },
+  {
+   "word": "attain",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈteɪn/",
+   "translation": "досягати",
+   "translation_alt": "здобувати",
+   "example_en": "Few athletes ever attain this level of success.",
+   "example_uk": "Мало хто зі спортсменів досягає такого рівня успіху."
+  },
+  {
+   "word": "tailor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈteɪlɚ/",
+   "translation": "кравець",
+   "translation_alt": "пристосовувати",
+   "example_en": "The tailor shortened my pants in an hour.",
+   "example_uk": "Кравець укоротив мої штани за годину."
+  },
+  {
+   "word": "vanish",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈvænɪʃ/",
+   "translation": "зникати",
+   "translation_alt": "",
+   "example_en": "The thief vanished into the crowd before police arrived.",
+   "example_uk": "Злодій зник у натовпі ще до приїзду поліції."
+  },
+  {
+   "word": "coil",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɔɪl/",
+   "translation": "моток",
+   "translation_alt": "котушка; спіраль; змотувати",
+   "example_en": "The climber carried a coil of rope over his shoulder.",
+   "example_uk": "Альпініст ніс на плечі моток мотузки."
+  },
+  {
+   "word": "erase",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪˈreɪs/",
+   "translation": "стирати",
+   "translation_alt": "видаляти",
+   "example_en": "Who erased my notes from the whiteboard?",
+   "example_uk": "Хто стер мої записи з дошки?"
+  },
+  {
+   "word": "shatter",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈʃætɚ/",
+   "translation": "розбивати",
+   "translation_alt": "розлітатися на друзки; руйнувати",
+   "example_en": "The explosion shattered every window on our street.",
+   "example_uk": "Вибух розбив усі вікна на нашій вулиці."
+  },
+  {
+   "word": "bead",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbiːd/",
+   "translation": "намистина",
+   "translation_alt": "краплина",
+   "example_en": "Her necklace broke, and beads rolled across the floor.",
+   "example_uk": "Її намисто порвалося, і намистини розкотилися по підлозі."
+  },
+  {
+   "word": "traitor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtreɪtɚ/",
+   "translation": "зрадник",
+   "translation_alt": "",
+   "example_en": "The traitor sold military secrets to the enemy.",
+   "example_uk": "Зрадник продав ворогові військові таємниці."
+  },
+  {
+   "word": "noodle",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnuːdəl/",
+   "translation": "локшина",
+   "translation_alt": "",
+   "example_en": "I often eat chicken soup with noodles for lunch.",
+   "example_uk": "Я часто їм на обід курячий суп з локшиною."
+  },
+  {
+   "word": "persist",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/pɚˈsɪst/",
+   "translation": "тривати",
+   "translation_alt": "наполегливо продовжувати",
+   "example_en": "If the pain persists, call your doctor.",
+   "example_uk": "Якщо біль триває, зателефонуйте лікареві."
+  },
+  {
+   "word": "choir",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkwaɪɚ/",
+   "translation": "хор",
+   "translation_alt": "",
+   "example_en": "Both my sisters sing in the church choir.",
+   "example_uk": "Обидві мої сестри співають у церковному хорі."
+  },
+  {
+   "word": "clutch",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈklʌtʃ/",
+   "translation": "стискати",
+   "translation_alt": "хапатися; зчеплення",
+   "example_en": "The little girl clutched her teddy bear during the storm.",
+   "example_uk": "Під час грози дівчинка міцно стискала плюшевого ведмедика."
+  },
+  {
+   "word": "coconut",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkoʊkəˌnʌt/",
+   "translation": "кокос",
+   "translation_alt": "",
+   "example_en": "We drank water straight from a fresh coconut.",
+   "example_uk": "Ми пили воду просто зі свіжого кокоса."
+  },
+  {
+   "word": "credibility",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌkredəˈbɪləti/",
+   "translation": "достовірність",
+   "translation_alt": "довіра; авторитет",
+   "example_en": "The lawyer questioned the credibility of the witness's story.",
+   "example_uk": "Адвокат поставив під сумнів достовірність розповіді свідка."
+  },
+  {
+   "word": "critically",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈkrɪtɪkli/",
+   "translation": "критично",
+   "translation_alt": "украй; тяжко",
+   "example_en": "Good teachers help students think critically about the news.",
+   "example_uk": "Хороші вчителі допомагають учням критично осмислювати новини."
+  },
+  {
+   "word": "fourteen",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˌfɔːrˈtiːn/",
+   "translation": "чотирнадцять",
+   "translation_alt": "",
+   "example_en": "My brother is fourteen years old.",
+   "example_uk": "Моєму братові чотирнадцять років."
+  },
+  {
+   "word": "gossip",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡɑːsəp/",
+   "translation": "плітки",
+   "translation_alt": "пліткар; пліткувати",
+   "example_en": "Don't believe all the gossip you hear at work.",
+   "example_uk": "Не вір усім пліткам, які чуєш на роботі."
+  }
+ ]
+}

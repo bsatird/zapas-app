@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "archbishop",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɑːrtʃˈbɪʃəp/",
+   "translation": "архієпископ",
+   "translation_alt": "",
+   "example_en": "The archbishop led the Easter service in the cathedral.",
+   "example_uk": "Архієпископ провів великодню службу в соборі."
+  },
+  {
+   "word": "assassination",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˌsæsəˈneɪʃən/",
+   "translation": "політичне вбивство",
+   "translation_alt": "убивство на замовлення",
+   "example_en": "The assassination of the minister led to a civil war.",
+   "example_uk": "Політичне вбивство міністра призвело до громадянської війни."
+  },
+  {
+   "word": "broadly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈbrɔːdli/",
+   "translation": "загалом",
+   "translation_alt": "широко",
+   "example_en": "Scientists broadly agree on the causes of the disease.",
+   "example_uk": "Учені загалом згодні щодо причин цієї хвороби."
+  },
+  {
+   "word": "certainty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɝːtənti/",
+   "translation": "упевненість",
+   "translation_alt": "неминучість; безсумнівний факт",
+   "example_en": "Nobody can say with certainty when the volcano will erupt.",
+   "example_uk": "Ніхто не може з упевненістю сказати, коли почнеться виверження вулкана."
+  },
+  {
+   "word": "collectively",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/kəˈlektɪvli/",
+   "translation": "спільно",
+   "translation_alt": "у сукупності",
+   "example_en": "Forty families collectively own the forest around the village.",
+   "example_uk": "Сорок родин спільно володіють лісом навколо села."
+  },
+  {
+   "word": "deliberate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dɪˈlɪbərət/",
+   "translation": "навмисний",
+   "translation_alt": "неквапливий; обдуманий",
+   "example_en": "Police believe the fire was a deliberate attack.",
+   "example_uk": "Поліція вважає, що пожежа була навмисним нападом."
+  },
+  {
+   "word": "despair",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈsper/",
+   "translation": "відчай",
+   "translation_alt": "втрачати надію",
+   "example_en": "He sold his wedding ring in despair.",
+   "example_uk": "У відчаї він продав свою обручку."
+  },
+  {
+   "word": "exemption",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪɡˈzempʃən/",
+   "translation": "звільнення від обов’язку",
+   "translation_alt": "податкова пільга; виняток",
+   "example_en": "Nursing mothers can get an exemption from jury duty.",
+   "example_uk": "Матері, які годують грудьми, можуть отримати звільнення від обов’язку бути присяжними."
+  },
+  {
+   "word": "hatch",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhætʃ/",
+   "translation": "вилуплюватися",
+   "translation_alt": "висиджувати; люк",
+   "example_en": "Six ducklings hatched in our barn last night.",
+   "example_uk": "Учора вночі в нашому сараї вилупилося шестеро каченят."
+  },
+  {
+   "word": "inadequate",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈædɪkwət/",
+   "translation": "недостатній",
+   "translation_alt": "неналежний; неспроможний",
+   "example_en": "The rural hospital closed because of inadequate funding.",
+   "example_uk": "Сільська лікарня закрилася через недостатнє фінансування."
+  },
+  {
+   "word": "infinity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈfɪnəti/",
+   "translation": "нескінченність",
+   "translation_alt": "",
+   "example_en": "In math, you can always count further toward infinity.",
+   "example_uk": "У математиці завжди можна рахувати далі, до нескінченності."
+  },
+  {
+   "word": "intentionally",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪnˈtenʃənəli/",
+   "translation": "навмисно",
+   "translation_alt": "",
+   "example_en": "Did you intentionally leave me off the guest list?",
+   "example_uk": "Ти навмисно не вніс мене до списку гостей?"
+  },
+  {
+   "word": "maiden",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmeɪdən/",
+   "translation": "діва",
+   "translation_alt": "дівочий; перший",
+   "example_en": "In the legend, a knight saves a maiden from a dragon.",
+   "example_uk": "У легенді лицар рятує діву від дракона."
+  },
+  {
+   "word": "marketplace",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɑːrkətˌpleɪs/",
+   "translation": "ринок",
+   "translation_alt": "базарна площа; маркетплейс",
+   "example_en": "Small farms struggle to compete in the global marketplace.",
+   "example_uk": "Малим фермам важко конкурувати на світовому ринку."
+  },
+  {
+   "word": "nap",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnæp/",
+   "translation": "короткий сон",
+   "translation_alt": "дрімати",
+   "example_en": "A nap after lunch gave me new energy.",
+   "example_uk": "Короткий сон після обіду додав мені сил."
+  },
+  {
+   "word": "niece",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈniːs/",
+   "translation": "племінниця",
+   "translation_alt": "",
+   "example_en": "My niece is starting first grade in September.",
+   "example_uk": "Моя племінниця у вересні йде в перший клас."
+  },
+  {
+   "word": "rainfall",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪnˌfɔːl/",
+   "translation": "кількість опадів",
+   "translation_alt": "дощ",
+   "example_en": "Average rainfall in the desert is extremely low.",
+   "example_uk": "Середня кількість опадів у пустелі надзвичайно мала."
+  },
+  {
+   "word": "reckless",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈrekləs/",
+   "translation": "необачний",
+   "translation_alt": "відчайдушний",
+   "example_en": "He lost his license because of reckless driving.",
+   "example_uk": "Через необачну їзду він втратив водійські права."
+  },
+  {
+   "word": "redemption",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈdempʃən/",
+   "translation": "спокута",
+   "translation_alt": "порятунок; викуп; погашення",
+   "example_en": "The former criminal sought redemption by helping homeless teenagers.",
+   "example_uk": "Колишній злочинець шукав спокути, допомагаючи бездомним підліткам."
+  },
+  {
+   "word": "replay",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈriːˌpleɪ/",
+   "translation": "повтор",
+   "translation_alt": "повторний матч",
+   "example_en": "The replay clearly showed that the ball was out.",
+   "example_uk": "Повтор чітко показав, що м’яч вийшов за межі поля."
+  },
+  {
+   "word": "scent",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsent/",
+   "translation": "аромат",
+   "translation_alt": "слід звіра; чути нюхом",
+   "example_en": "The scent of fresh lilacs filled the whole apartment.",
+   "example_uk": "Аромат свіжого бузку наповнив усю квартиру."
+  },
+  {
+   "word": "sunrise",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsʌnˌraɪz/",
+   "translation": "схід сонця",
+   "translation_alt": "світанок",
+   "example_en": "We climbed the hill to watch the sunrise.",
+   "example_uk": "Ми піднялися на пагорб, щоб подивитися на схід сонця."
+  },
+  {
+   "word": "surge",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsɝːdʒ/",
+   "translation": "сплеск",
+   "translation_alt": "стрімко зростати; ринути; стрибок напруги",
+   "example_en": "Hospitals are preparing for a surge in flu cases.",
+   "example_uk": "Лікарні готуються до сплеску захворювань на грип."
+  },
+  {
+   "word": "twilight",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtwaɪˌlaɪt/",
+   "translation": "сутінки",
+   "translation_alt": "занепад",
+   "example_en": "Bats came out to hunt at twilight.",
+   "example_uk": "У сутінках кажани вилетіли на полювання."
+  },
+  {
+   "word": "unprecedented",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ʌnˈpresəˌdentɪd/",
+   "translation": "безпрецедентний",
+   "translation_alt": "",
+   "example_en": "The storm caused unprecedented damage along the coast.",
+   "example_uk": "Буря завдала безпрецедентної шкоди узбережжю."
+  }
+ ]
+}

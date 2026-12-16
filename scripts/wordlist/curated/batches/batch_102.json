@@ -1,0 +1,262 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "uphold",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ʌpˈhoʊld/",
+   "translation": "відстоювати",
+   "translation_alt": "залишати в силі; підтримувати",
+   "example_en": "The new judge promised to uphold the rights of every citizen.",
+   "example_uk": "Новий суддя пообіцяв відстоювати права кожного громадянина."
+  },
+  {
+   "word": "adolescent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌædəˈlesənt/",
+   "translation": "підліток",
+   "translation_alt": "підлітковий",
+   "example_en": "Most adolescents need more sleep than their parents do.",
+   "example_uk": "Більшості підлітків потрібно більше сну, ніж їхнім батькам."
+  },
+  {
+   "word": "abolish",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈbɑːlɪʃ/",
+   "translation": "скасовувати",
+   "translation_alt": "ліквідовувати",
+   "example_en": "Many countries have abolished the death penalty.",
+   "example_uk": "Багато країн скасували смертну кару."
+  },
+  {
+   "word": "pointer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɔɪntɚ/",
+   "translation": "вказівник",
+   "translation_alt": "стрілка приладу; порада; указка",
+   "example_en": "Move the pointer over the picture and click twice.",
+   "example_uk": "Наведіть вказівник на малюнок і двічі клацніть."
+  },
+  {
+   "word": "query",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkwɪri/",
+   "translation": "запит",
+   "translation_alt": "запитання; ставити під сумнів",
+   "example_en": "Our support team answers customer queries within two hours.",
+   "example_uk": "Наша служба підтримки відповідає на запити клієнтів протягом двох годин."
+  },
+  {
+   "word": "tighten",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtaɪtən/",
+   "translation": "затягувати",
+   "translation_alt": "посилювати; натягувати",
+   "example_en": "He tightened the last screw and tested the shelf.",
+   "example_uk": "Він затягнув останній гвинт і перевірив полицю."
+  },
+  {
+   "word": "circulate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsɝːkjəˌleɪt/",
+   "translation": "циркулювати",
+   "translation_alt": "поширюватися; розсилати",
+   "example_en": "Blood circulates faster when you exercise.",
+   "example_uk": "Кров циркулює швидше, коли ви тренуєтеся."
+  },
+  {
+   "word": "reproduce",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌriːprəˈduːs/",
+   "translation": "відтворювати",
+   "translation_alt": "розмножуватися; копіювати",
+   "example_en": "Other scientists could not reproduce the results of the experiment.",
+   "example_uk": "Інші науковці не змогли відтворити результати експерименту."
+  },
+  {
+   "word": "attacker",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈtækɚ/",
+   "translation": "нападник",
+   "translation_alt": "",
+   "example_en": "The victim described her attacker to the police.",
+   "example_uk": "Потерпіла описала поліції свого нападника."
+  },
+  {
+   "word": "descendant",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈsendənt/",
+   "translation": "нащадок",
+   "translation_alt": "",
+   "example_en": "Descendants of the first settlers still live in this valley.",
+   "example_uk": "Нащадки перших поселенців досі живуть у цій долині."
+  },
+  {
+   "word": "stun",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈstʌn/",
+   "translation": "приголомшувати",
+   "translation_alt": "оглушувати",
+   "example_en": "The news of his sudden death stunned the whole town.",
+   "example_uk": "Звістка про його раптову смерть приголомшила все місто."
+  },
+  {
+   "word": "template",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtemplət/",
+   "translation": "шаблон",
+   "translation_alt": "",
+   "example_en": "I used a free template to write my resume.",
+   "example_uk": "Я написав резюме за безкоштовним шаблоном."
+  },
+  {
+   "word": "intercept",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌɪntɚˈsept/",
+   "translation": "перехоплювати",
+   "translation_alt": "",
+   "example_en": "Air defense intercepted six missiles during the night.",
+   "example_uk": "Уночі протиповітряна оборона перехопила шість ракет."
+  },
+  {
+   "word": "adore",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈdɔːr/",
+   "translation": "обожнювати",
+   "translation_alt": "поклонятися",
+   "example_en": "The twins adore their grandfather and his funny stories.",
+   "example_uk": "Близнюки обожнюють свого дідуся та його кумедні історії."
+  },
+  {
+   "word": "jumper",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒʌmpɚ/",
+   "translation": "светр (брит.)",
+   "translation_alt": "стрибун; сарафан",
+   "example_en": "It got cold, so Emma put on a wool jumper.",
+   "example_uk": "Похолоднішало, тож Емма вдягла вовняний светр.",
+   "confidence": "low"
+  },
+  {
+   "word": "solicitor",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səˈlɪsətɚ/",
+   "translation": "адвокат (брит.)",
+   "translation_alt": "",
+   "example_en": "Their solicitor in London prepared the papers for the house sale.",
+   "example_uk": "Їхній адвокат у Лондоні підготував документи для продажу будинку.",
+   "confidence": "low"
+  },
+  {
+   "word": "arbitrary",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈɑːrbəˌtreri/",
+   "translation": "довільний",
+   "translation_alt": "свавільний",
+   "example_en": "The choice of teams was completely arbitrary, without any rules.",
+   "example_uk": "Вибір команд був цілком довільний, без жодних правил."
+  },
+  {
+   "word": "bait",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbeɪt/",
+   "translation": "наживка",
+   "translation_alt": "дражнити",
+   "example_en": "We dug up some worms and used them as bait.",
+   "example_uk": "Ми накопали черв’яків і взяли їх як наживку."
+  },
+  {
+   "word": "brotherhood",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbrʌðɚˌhʊd/",
+   "translation": "братерство",
+   "translation_alt": "братство",
+   "example_en": "The soldiers felt a strong sense of brotherhood.",
+   "example_uk": "Солдати відчували міцне братерство."
+  },
+  {
+   "word": "correspondence",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌkɔːrəˈspɑːndəns/",
+   "translation": "листування",
+   "translation_alt": "відповідність",
+   "example_en": "Their correspondence lasted twenty years, but they never met.",
+   "example_uk": "Їхнє листування тривало двадцять років, але вони так і не зустрілися."
+  },
+  {
+   "word": "desirable",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈzaɪrəbəl/",
+   "translation": "бажаний",
+   "translation_alt": "привабливий",
+   "example_en": "Experience is desirable for this job but not required.",
+   "example_uk": "Досвід для цієї роботи бажаний, але не обов’язковий."
+  },
+  {
+   "word": "favorable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfeɪvərəbəl/",
+   "translation": "сприятливий",
+   "translation_alt": "схвальний; вигідний",
+   "example_en": "The boats will leave as soon as the wind is favorable.",
+   "example_uk": "Човни вийдуть, щойно вітер буде сприятливий."
+  },
+  {
+   "word": "gasoline",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡæsəˌliːn/",
+   "translation": "бензин",
+   "translation_alt": "",
+   "example_en": "We ran out of gasoline ten miles from the nearest town.",
+   "example_uk": "У нас закінчився бензин за десять миль від найближчого міста."
+  },
+  {
+   "word": "governmental",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɡʌvɚnˈmentəl/",
+   "translation": "урядовий",
+   "translation_alt": "державний",
+   "example_en": "Several governmental agencies are investigating the accident.",
+   "example_uk": "Аварію розслідують кілька урядових установ."
+  },
+  {
+   "word": "grandson",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡrændˌsʌn/",
+   "translation": "онук",
+   "translation_alt": "",
+   "example_en": "My grandson is five and loves dinosaurs.",
+   "example_uk": "Моєму онукові п’ять років, і він любить динозаврів."
+  }
+ ]
+}

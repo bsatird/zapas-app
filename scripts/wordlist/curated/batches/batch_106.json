@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "oversight",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈoʊvɚˌsaɪt/",
+   "translation": "нагляд",
+   "translation_alt": "недогляд",
+   "example_en": "The new agency has oversight of all private banks.",
+   "example_uk": "Нова установа здійснює нагляд за всіма приватними банками."
+  },
+  {
+   "word": "pumpkin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpʌmpkɪn/",
+   "translation": "гарбуз",
+   "translation_alt": "",
+   "example_en": "We carved a scary face into the pumpkin.",
+   "example_uk": "Ми вирізали на гарбузі страшне обличчя."
+  },
+  {
+   "word": "ramp",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈræmp/",
+   "translation": "пандус",
+   "translation_alt": "з’їзд з автостради; трап",
+   "example_en": "He pushed the wheelchair up the ramp to the library.",
+   "example_uk": "Він викотив інвалідний візок пандусом до бібліотеки."
+  },
+  {
+   "word": "refusal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈfjuːzəl/",
+   "translation": "відмова",
+   "translation_alt": "",
+   "example_en": "His refusal to apologize made everyone angry.",
+   "example_uk": "Його відмова вибачитися всіх розлютила."
+  },
+  {
+   "word": "sage",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈseɪdʒ/",
+   "translation": "шавлія",
+   "translation_alt": "мудрець; мудрий",
+   "example_en": "Add some fresh sage to the chicken before roasting it.",
+   "example_uk": "Перш ніж запікати курку, додайте трохи свіжої шавлії.",
+   "confidence": "low"
+  },
+  {
+   "word": "sickness",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɪknəs/",
+   "translation": "хвороба",
+   "translation_alt": "нудота",
+   "example_en": "Dirty water caused a lot of sickness in the camp.",
+   "example_uk": "Через брудну воду в таборі поширилися хвороби."
+  },
+  {
+   "word": "straightforward",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌstreɪtˈfɔːrwɚd/",
+   "translation": "простий",
+   "translation_alt": "відвертий",
+   "example_en": "The instructions were straightforward, so we finished quickly.",
+   "example_uk": "Інструкція була проста, тож ми впоралися швидко."
+  },
+  {
+   "word": "thoughtful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈθɔːtfəl/",
+   "translation": "уважний",
+   "translation_alt": "задумливий; продуманий",
+   "example_en": "Our neighbor is so thoughtful that he remembers everyone's birthday.",
+   "example_uk": "Наш сусід такий уважний, що пам’ятає про день народження кожного."
+  },
+  {
+   "word": "vicious",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈvɪʃəs/",
+   "translation": "жорстокий",
+   "translation_alt": "лютий; злісний",
+   "example_en": "Two men were arrested after a vicious attack downtown.",
+   "example_uk": "Після жорстокого нападу в центрі міста заарештували двох чоловіків."
+  },
+  {
+   "word": "wholly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈhoʊli/",
+   "translation": "цілком",
+   "translation_alt": "",
+   "example_en": "The court decided that the company was wholly responsible.",
+   "example_uk": "Суд вирішив, що компанія цілком відповідальна."
+  },
+  {
+   "word": "navigate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈnævɪˌɡeɪt/",
+   "translation": "орієнтуватися",
+   "translation_alt": "прокладати маршрут; керувати судном",
+   "example_en": "Long ago, sailors navigated by the stars.",
+   "example_uk": "Колись давно моряки орієнтувалися за зорями."
+  },
+  {
+   "word": "seeker",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsiːkɚ/",
+   "translation": "шукач",
+   "translation_alt": "",
+   "example_en": "The website helps job seekers write a better résumé.",
+   "example_uk": "Цей сайт допомагає шукачам роботи скласти краще резюме."
+  },
+  {
+   "word": "rhyme",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈraɪm/",
+   "translation": "рима",
+   "translation_alt": "віршик; римуватися",
+   "example_en": "The poet spent hours looking for the perfect rhyme.",
+   "example_uk": "Поет годинами шукав ідеальну риму."
+  },
+  {
+   "word": "fetch",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈfetʃ/",
+   "translation": "приносити",
+   "translation_alt": "приводити; продаватися за певну ціну",
+   "example_en": "Grandpa asked me to fetch some wood for the fire.",
+   "example_uk": "Дідусь попросив мене принести дров для вогнища."
+  },
+  {
+   "word": "nipple",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnɪpəl/",
+   "translation": "сосок",
+   "translation_alt": "соска на пляшечку",
+   "example_en": "The baby finally took the nipple and began to drink.",
+   "example_uk": "Немовля нарешті взяло сосок і почало смоктати."
+  },
+  {
+   "word": "tilt",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtɪlt/",
+   "translation": "нахиляти",
+   "translation_alt": "нахилятися; нахил",
+   "example_en": "Tilt your head back and open your mouth.",
+   "example_uk": "Нахиліть голову назад і відкрийте рота."
+  },
+  {
+   "word": "fuse",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfjuːz/",
+   "translation": "запобіжник",
+   "translation_alt": "ґніт; сплавляти",
+   "example_en": "The lights went out because a fuse had blown.",
+   "example_uk": "Світло згасло, бо перегорів запобіжник."
+  },
+  {
+   "word": "sip",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsɪp/",
+   "translation": "ковток",
+   "translation_alt": "попивати",
+   "example_en": "Can I have a sip of your lemonade?",
+   "example_uk": "Можна мені ковток твого лимонаду?"
+  },
+  {
+   "word": "contender",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈtendɚ/",
+   "translation": "претендент",
+   "translation_alt": "",
+   "example_en": "After three wins, he became a serious contender for the title.",
+   "example_uk": "Після трьох перемог він став серйозним претендентом на титул."
+  },
+  {
+   "word": "thug",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈθʌɡ/",
+   "translation": "бандит",
+   "translation_alt": "громила (розм.)",
+   "example_en": "Masked thugs beat the shop owner and took his money.",
+   "example_uk": "Бандити в масках побили власника крамниці й забрали його гроші."
+  },
+  {
+   "word": "disrupt",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/dɪsˈrʌpt/",
+   "translation": "порушувати",
+   "translation_alt": "зривати",
+   "example_en": "Heavy snow disrupted train traffic in the north.",
+   "example_uk": "Сильний снігопад порушив рух поїздів на півночі."
+  },
+  {
+   "word": "protagonist",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/proʊˈtæɡənɪst/",
+   "translation": "головний герой",
+   "translation_alt": "",
+   "example_en": "The protagonist of the novel is a lonely detective.",
+   "example_uk": "Головний герой роману — самотній детектив."
+  },
+  {
+   "word": "beginner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/bɪˈɡɪnɚ/",
+   "translation": "початківець",
+   "translation_alt": "",
+   "example_en": "This swimming class is for beginners only.",
+   "example_uk": "Це заняття з плавання лише для початківців."
+  },
+  {
+   "word": "harden",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhɑːrdən/",
+   "translation": "тверднути",
+   "translation_alt": "загартовувати; черствіти",
+   "example_en": "Wait until the glue hardens before you move the chair.",
+   "example_uk": "Не рухайте стілець, доки клей не затвердне."
+  },
+  {
+   "word": "accidental",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌæksəˈdentəl/",
+   "translation": "випадковий",
+   "translation_alt": "ненавмисний",
+   "example_en": "Their accidental meeting at the airport changed both their lives.",
+   "example_uk": "Їхня випадкова зустріч в аеропорту змінила життя обох."
+  }
+ ]
+}

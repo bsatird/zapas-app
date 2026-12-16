@@ -1,0 +1,250 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "curb",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkɝːb/",
+   "translation": "стримувати",
+   "translation_alt": "бордюр",
+   "example_en": "The government is trying to curb rising prices.",
+   "example_uk": "Уряд намагається стримувати зростання цін."
+  },
+  {
+   "word": "efficiently",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪˈfɪʃəntli/",
+   "translation": "ефективно",
+   "translation_alt": "",
+   "example_en": "The new heating system uses energy more efficiently.",
+   "example_uk": "Нова система опалення ефективніше використовує енергію."
+  },
+  {
+   "word": "encouragement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈkɝːɪdʒmənt/",
+   "translation": "підбадьорення",
+   "translation_alt": "заохочення",
+   "example_en": "A few words of encouragement helped me finish the race.",
+   "example_uk": "Кілька слів підбадьорення допомогли мені завершити забіг."
+  },
+  {
+   "word": "harmless",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhɑːrmləs/",
+   "translation": "нешкідливий",
+   "translation_alt": "безневинний",
+   "example_en": "Most spiders in this region are harmless to humans.",
+   "example_uk": "Більшість павуків у цьому регіоні нешкідливі для людини."
+  },
+  {
+   "word": "hesitate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhezəˌteɪt/",
+   "translation": "вагатися",
+   "translation_alt": "соромитися",
+   "example_en": "He hesitated for a moment before opening the letter.",
+   "example_uk": "Він мить вагався, перш ніж відкрити листа."
+  },
+  {
+   "word": "hopeful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhoʊpfəl/",
+   "translation": "сповнений надії",
+   "translation_alt": "обнадійливий; претендент",
+   "example_en": "After talking to the doctor, we felt hopeful again.",
+   "example_uk": "Після розмови з лікарем ми знову були сповнені надії."
+  },
+  {
+   "word": "horny",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhɔːrni/",
+   "translation": "збуджений (розм.)",
+   "translation_alt": "роговий; мозолистий",
+   "example_en": "He gets horny when he drinks too much wine.",
+   "example_uk": "Він стає збудженим, коли вип’є забагато вина."
+  },
+  {
+   "word": "imaginary",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈmædʒəˌneri/",
+   "translation": "уявний",
+   "translation_alt": "",
+   "example_en": "My little brother has an imaginary friend named Max.",
+   "example_uk": "Мій молодший брат має уявного друга на ім’я Макс."
+  },
+  {
+   "word": "inconsistent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɪnkənˈsɪstənt/",
+   "translation": "непослідовний",
+   "translation_alt": "суперечливий; нестабільний",
+   "example_en": "Parents who are inconsistent about rules often confuse their children.",
+   "example_uk": "Батьки, непослідовні щодо правил, часто збивають дітей з пантелику."
+  },
+  {
+   "word": "kindergarten",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɪndɚˌɡɑːrtən/",
+   "translation": "дитячий садок",
+   "translation_alt": "підготовчий клас",
+   "example_en": "Our daughter starts kindergarten in September.",
+   "example_uk": "Наша донька у вересні йде в дитячий садок."
+  },
+  {
+   "word": "loudly",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈlaʊdli/",
+   "translation": "голосно",
+   "translation_alt": "",
+   "example_en": "Someone was talking loudly on the phone in the library.",
+   "example_uk": "Хтось голосно говорив по телефону в бібліотеці."
+  },
+  {
+   "word": "oppression",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈpreʃən/",
+   "translation": "гноблення",
+   "translation_alt": "пригніченість",
+   "example_en": "Thousands of families fled the country to escape oppression.",
+   "example_uk": "Тисячі родин утекли з країни, рятуючись від гноблення."
+  },
+  {
+   "word": "playground",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpleɪˌɡraʊnd/",
+   "translation": "дитячий майданчик",
+   "translation_alt": "шкільне подвір’я",
+   "example_en": "The kids ran to the playground after lunch.",
+   "example_uk": "Після обіду діти побігли на дитячий майданчик."
+  },
+  {
+   "word": "populate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈpɑːpjəˌleɪt/",
+   "translation": "населяти",
+   "translation_alt": "заповнювати даними",
+   "example_en": "Hundreds of bird species populate these remote islands.",
+   "example_uk": "Ці віддалені острови населяють сотні видів птахів."
+  },
+  {
+   "word": "prejudice",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpredʒədɪs/",
+   "translation": "упередження",
+   "translation_alt": "налаштовувати проти",
+   "example_en": "Traveling helped him overcome his prejudice against foreigners.",
+   "example_uk": "Подорожі допомогли йому подолати упередження щодо іноземців."
+  },
+  {
+   "word": "probable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈprɑːbəbəl/",
+   "translation": "імовірний",
+   "translation_alt": "",
+   "example_en": "Police say the probable cause of the fire was a cigarette.",
+   "example_uk": "У поліції кажуть, що ймовірна причина пожежі — цигарка."
+  },
+  {
+   "word": "probation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/proʊˈbeɪʃən/",
+   "translation": "умовне покарання",
+   "translation_alt": "випробувальний термін",
+   "example_en": "Instead of prison, he got two years of probation.",
+   "example_uk": "Замість в’язниці він дістав два роки умовного покарання."
+  },
+  {
+   "word": "reproduction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌriːprəˈdʌkʃən/",
+   "translation": "розмноження",
+   "translation_alt": "відтворення; репродукція",
+   "example_en": "In biology class, we studied the reproduction of plants.",
+   "example_uk": "На уроці біології ми вивчали розмноження рослин."
+  },
+  {
+   "word": "shrimp",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃrɪmp/",
+   "translation": "креветка",
+   "translation_alt": "коротун (розм.)",
+   "example_en": "I ordered rice with shrimp and vegetables.",
+   "example_uk": "Я замовив рис із креветками й овочами."
+  },
+  {
+   "word": "spokesman",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspoʊksmən/",
+   "translation": "речник",
+   "translation_alt": "",
+   "example_en": "A company spokesman refused to answer reporters’ questions.",
+   "example_uk": "Речник компанії відмовився відповідати на запитання журналістів."
+  },
+  {
+   "word": "pancake",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpænˌkeɪk/",
+   "translation": "млинець",
+   "translation_alt": "оладка",
+   "example_en": "Dad makes pancakes with honey on Sundays.",
+   "example_uk": "У неділю тато смажить млинці з медом."
+  },
+  {
+   "word": "sermon",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsɝːmən/",
+   "translation": "проповідь",
+   "translation_alt": "повчання",
+   "example_en": "The priest gave a short sermon about forgiveness.",
+   "example_uk": "Священник виголосив коротку проповідь про прощення."
+  },
+  {
+   "word": "prevail",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/prɪˈveɪl/",
+   "translation": "переважати",
+   "translation_alt": "перемагати",
+   "example_en": "Strong west winds prevail along this part of the coast.",
+   "example_uk": "На цій ділянці узбережжя переважають сильні західні вітри."
+  },
+  {
+   "word": "bun",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʌn/",
+   "translation": "булочка",
+   "translation_alt": "гулька",
+   "example_en": "Put the burger in a warm bun and add some cheese.",
+   "example_uk": "Покладіть котлету в теплу булочку й додайте сиру."
+  }
+ ]
+}
