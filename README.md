@@ -14,14 +14,11 @@ through five stages of exercises and then review it at growing intervals.
 The interface is in Ukrainian. The app is not in the App Store: you run it yourself on your
 iPhone through [Expo Go](https://expo.dev/go), which loads it from your computer.
 
-<!-- SCREENSHOTS: uncomment this section after adding images of this app to docs/screenshots/.
-
 ## Screenshots
 
-<img src="docs/screenshots/words.png" width="220" alt="Word list">
-<img src="docs/screenshots/session.png" width="220" alt="Exercise">
-<img src="docs/screenshots/progress.png" width="220" alt="Progress">
--->
+| <img src="docs/screenshots/dictionary.jpg" width="200" alt="Dictionary tab"> | <img src="docs/screenshots/learning.jpg" width="200" alt="Learning tab"> | <img src="docs/screenshots/progress.jpg" width="200" alt="Progress tab"> | <img src="docs/screenshots/dark-theme.jpg" width="200" alt="Dictionary tab in the dark theme"> |
+|:---:|:---:|:---:|:---:|
+| Dictionary: words with levels, search and filters | Learning: the training card and the words in progress | Progress: streak, daily goal and counts by status | Dark theme |
 
 ## Features
 

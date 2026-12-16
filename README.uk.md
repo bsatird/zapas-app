@@ -14,14 +14,11 @@
 Інтерфейс український. Застосунку немає в App Store: ви самі запускаєте його на своєму iPhone
 через [Expo Go](https://expo.dev/go), який завантажує його з вашого комп'ютера.
 
-<!-- СКРІНИ: розкоментуйте цей розділ, коли додасте зображення цього застосунку в docs/screenshots/.
-
 ## Скріни
 
-<img src="docs/screenshots/words.png" width="220" alt="Список слів">
-<img src="docs/screenshots/session.png" width="220" alt="Вправа">
-<img src="docs/screenshots/progress.png" width="220" alt="Прогрес">
--->
+| <img src="docs/screenshots/dictionary.jpg" width="200" alt="Вкладка «Словник»"> | <img src="docs/screenshots/learning.jpg" width="200" alt="Вкладка «Вивчаю»"> | <img src="docs/screenshots/progress.jpg" width="200" alt="Вкладка «Прогрес»"> | <img src="docs/screenshots/dark-theme.jpg" width="200" alt="Вкладка «Словник» у темній темі"> |
+|:---:|:---:|:---:|:---:|
+| Словник: слова з рівнями, пошук і фільтри | Вивчаю: картка тренування й слова у вивченні | Прогрес: серія днів, ціль дня й кількість за статусами | Темна тема |
 
 ## Можливості
 
