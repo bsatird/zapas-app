@@ -10,7 +10,7 @@ import type { Word } from '../db/types';
 import { createRng } from '../srs/random';
 import { simple5 } from '../srs/simple5';
 import { normalizeAnswer } from './answers';
-import { hasTwin } from './homographs';
+import { canSpeakWord, hasTwin } from './homographs';
 import { createLearningService } from './LearningService';
 import { correctAnswer } from './testing/answers';
 import { zonedCalendar } from './testing/zonedCalendar';
@@ -70,4 +70,12 @@ test('a session on the full base never gives a listening exercise for a twin spe
   }
   expect([...listened].filter((id) => twinIds.includes(id))).toEqual([]);
   expect([...listened].filter((id) => plainIds.includes(id)).length).toBeGreaterThan(0);
+});
+
+test('the speaker button on a word card is off for exactly the 84 twin entries', () => {
+  const silent = words.filter((w) => !canSpeakWord(w, words));
+  expect(silent).toHaveLength(84);
+  expect(silent.every((w) => hasTwin(w, words))).toBe(true);
+  expect(words.filter((w) => !hasTwin(w, words)).every((w) => canSpeakWord(w, words))).toBe(true);
+  expect(silent.map((w) => w.word)).toEqual(expect.arrayContaining(['record', 'May', 'may']));
 });

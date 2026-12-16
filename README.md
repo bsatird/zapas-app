@@ -165,10 +165,9 @@ scripts\wordlist\.venv\Scripts\python -m pytest scripts/wordlist/tests
 - **Android is untested,** and the icons are iOS symbols.
 - **American English only:** spelling, IPA (General American) and examples follow US usage;
   British forms appear only as marked alternatives.
-- **Homographs are spoken with one pronunciation.** Words said differently by part of speech
-  (record, present, lead) have two entries, but the phone's voice says both the same way, so the
-  listening exercise is switched off for them (the speaker button on a word card still says
-  one pronunciation).
+- **Speech is switched off for homographs; the IPA shows the pronunciation.** Words said differently by
+  part of speech (record, present, lead) have two entries, but the phone's voice says both the same
+  way, so the listening exercise and the speaker button on the word card are off for them.
 - **Reminders carry the Expo Go name and icon,** and another project opened in Expo Go can
   cancel them.
 

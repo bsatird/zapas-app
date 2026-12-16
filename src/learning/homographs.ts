@@ -28,3 +28,9 @@ export function sharedSpellings(pool: readonly Word[]): ReadonlySet<string> {
 export function hasTwin(word: Word, pool: readonly Word[]): boolean {
   return sharedSpellings(pool).has(normalizeAnswer(word.word));
 }
+
+/** Speech (the "Слухай" exercise, the speaker button on a word card) is off for a word with a twin:
+ * the IPA shows the pronunciation instead. */
+export function canSpeakWord(word: Word, pool: readonly Word[]): boolean {
+  return !hasTwin(word, pool);
+}
