@@ -111,15 +111,15 @@ november,display,November
 january,display,January
 december,display,December
 february,display,February
-lead,translation_alt,очолювати; керувати; свинець (вимова інша)
-live,translation_alt,живий (вимова інша); наживо (вимова інша)
-close,translation_alt,закривати; близький (вимова інша)
-use,translation_alt,користуватися; користь (вимова інша)
-record,translation_alt,запис (вимова інша); рекорд (вимова інша); платівка (вимова інша)
-present,translation_alt,теперішній; присутній; дарувати (вимова інша)
-articulate,translation_alt,красномовний (вимова інша)
-associate,translation_alt,пов’язувати; спільник (вимова інша); партнер (вимова інша)
-separate,translation_alt,відокремлювати (вимова інша); розлучатися (вимова інша)
-increase,translation_alt,зростати; зростання (вимова інша)
-produce,translation_alt,створювати; продукція (вимова інша)
-update,translation_alt,оновлення (вимова інша)
+lead,translation_alt,очолювати; керувати
+live,translation_alt,мешкати; проживати
+close,translation_alt,закривати
+use,translation_alt,користуватися
+record,translation_alt,реєструвати; фіксувати
+present,translation_alt,теперішній; присутній
+articulate,translation_alt,формулювати
+associate,translation_alt,пов’язувати
+separate,translation_alt,різний; самостійний
+increase,translation_alt,зростати
+produce,translation_alt,створювати
+update,translation_alt,інформувати (про новини)
