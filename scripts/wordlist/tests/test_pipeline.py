@@ -142,6 +142,15 @@ def test_ids_are_stable_and_append_only(tmp_path):
     assert second == {"house": 1, "decide": 2, "apple": 3}
 
 
+def test_ids_never_refill_a_removed_id(tmp_path):
+    # `towards` (id 1110) left the base: its id stays a gap, new words get max + 1.
+    path = tmp_path / "ids.csv"
+    ids.save({"whose": 1109, "below": 1111}, path)
+    assert ids.assign(ids.load(path), ["towards", "newword"]) == {
+        "whose": 1109, "below": 1111, "towards": 1112, "newword": 1113}
+    assert 1110 not in ids.assign(ids.load(path), ["a", "b", "c"]).values()
+
+
 # --- stage sample ------------------------------------------------------------
 
 def kept_rows(levels):
