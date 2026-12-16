@@ -140,9 +140,6 @@ before,example_en,Let's meet before the concert.
 before,example_uk,Зустріньмося перед концертом.
 around,example_en,There are many cafes around the station.
 around,example_uk,Навколо вокзалу багато кав’ярень.
-towards,translation,у бік
-towards,translation_alt,до; щодо; назустріч
-towards,example_uk,Собака побіг у бік воріт.
 anyway,translation,усе одно
 anyway,translation_alt,так чи інакше; у будь-якому разі; утім
 anyway,example_uk,"Ішов дощ, але ми все одно вийшли надвір."
@@ -168,3 +165,21 @@ thus,example_uk,"Дорогу перекрили, тож нам довелося
 interested,example_en,I am very interested in this job.
 interested,example_uk,Я дуже зацікавлений у цій роботі.
 aware,example_uk,Ти обізнаний із ризиками цього плану?
+toward,translation,у бік
+toward,translation_alt,до; щодо; близько
+toward,example_uk,Пес побіг у бік дверей.
+lunch,example_en,We usually have lunch at one o'clock.
+lunch,example_uk,Обід у нас зазвичай о першій.
+fault,example_en,It's really not your fault.
+fault,example_uk,Це справді не твоя провина.
+bath,example_uk,Перед сном я люблю полежати в гарячій ванні.
+wednesday,example_en,The museum is closed on Wednesday.
+wednesday,example_uk,У середу музей зачинений.
+mate,translation_alt,товариш (брит.); спаровуватися
+entertainment,translation_alt,дозвілля
+shower,example_uk,Я щоранку миюся в душі.
+attitude,example_uk,У нього дуже позитивне ставлення до роботи.
+comparison,example_uk,"Порівняння з минулим роком показує, що ціни вищі."
+golden,example_uk,У неї гарне золоте волосся.
+worldwide,translation,в усьому світі
+worldwide,example_uk,Пісня швидко стала відомою в усьому світі.

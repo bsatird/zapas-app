@@ -97,6 +97,15 @@ def test_read_screen_rejects_bad_values_and_redefinitions(tmp_path):
         read_screen(tmp_path)
 
 
+def test_variant_flag_excludes_a_spelling_variant(tmp_path):
+    # `towards` next to `toward`: the American form stays, the variant is screened out.
+    (tmp_path / "01.json").write_text(
+        json.dumps({"groups": {"B1": "toward", "variant": "towards"}}), encoding="utf-8")
+    sel = select(lemmas("towards", "toward"), set(), read_screen(tmp_path), target=10)
+    assert [r["word"] for r in sel.kept] == ["toward"]
+    assert [(r["word"], r["reason"]) for r in sel.excluded] == [("towards", "variant")]
+
+
 # --- sample ------------------------------------------------------------------
 
 def test_quotas_are_proportional_and_sum_to_n():

@@ -45,15 +45,15 @@ DEFER_REASONS = ("closed_class", "later")
 # Reasons the current stage skips: none since 10b, which takes function words and `self`
 # (decision 108). 10a skipped ("closed_class", "later").
 STAGE_DEFERS: tuple[str, ...] = ()
-SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_lemma", "nonword")
+SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_lemma", "nonword", "variant")
 
 # 10b: 5062, not 5000: the 67 words returned by the 10b rescreen (false friends, coarse words)
 # would otherwise push simple tail words (snail, bakery, noisy) out (user decision, 2026-12-16).
 TARGET_TOTAL = 5062
 PILOT_SIZE = 300
 # Main words in the app after the current stage (10a: first 1000; 10b raises it in tranches of
-# ~500 entries, twins on top: tranche 1 = 493 main words, ranks 30-1761; tranche 2 = 495, ranks 1764-2580).
-STAGE_SIZE = 1988
+# ~500 entries, twins on top: tranche 1 = 492 main words (towards is a `variant`), ranks 30-1761; tranche 2 = 495, ranks 1764-2580).
+STAGE_SIZE = 1987
 # 10a: new words are the most frequent free ones, whatever their level (user decision: with level
 # quotas the 1000 lacked basic words like house, family, water). True: per-level quotas.
 STAGE_BY_LEVEL = False
