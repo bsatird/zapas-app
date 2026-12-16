@@ -40,6 +40,9 @@ def test_us_entry_passes():
     ({"ipa": "/ˈkʌlə/"}, None),  # GA charset allows it; CMUdict flags it (below)
     ({"ipa": "/ˈkɒlə/"}, "British sounds ɒ"),
     ({"ipa": "/ɡəʊ/"}, "British sounds əʊ"),
+    ({"ipa": "/ˈhɪə/"}, "British sounds ɪə"),
+    ({"ipa": "/ˈkʌlaɪə/"}, None),  # aɪə (proprietary, fire) is GA, not RP ɪə
+    ({"ipa": "/ˈkʌlaʊə/"}, None),  # aʊə (power) likewise
 ])
 def test_us_entries_are_checked_strictly(changes, msg):
     found = errors(**changes)

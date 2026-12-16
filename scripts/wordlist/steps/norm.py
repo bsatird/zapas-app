@@ -20,6 +20,9 @@ NORMS = ("US", "mixed")
 IPA_GA_CHARS = "bdfhjklmnprstvwzðθʃʒŋɡ" + "aeiouæɑɔəɜɪʊʌɚɝ" + "ˈˌː"
 IPA_GA_RE = re.compile(rf"^/[{IPA_GA_CHARS}]+/$")
 RP_MARKERS = ("ɒ", "əʊ", "ɪə", "eə", "ʊə")
+# A GA diphthong before schwa (fire /ˈfaɪə/... proprietary /prəˈpraɪəˌteri/, power /ˈpaʊə/) is not
+# an RP centring diphthong: the marker counts only when it does not end such a diphthong.
+RP_MARKER_RE = {m: re.compile(("(?<![aeɔo])" if m[0] in "ɪʊ" else "") + re.escape(m)) for m in RP_MARKERS}
 WORD_RE = re.compile(r"[a-z]+")
 
 
@@ -71,7 +74,7 @@ def ga_ipa_errors(ipa: str) -> list[str]:
     errs = []
     if not IPA_GA_RE.match(ipa):
         errs.append(f"ipa: invalid GA '{ipa}'")
-    found = [m for m in RP_MARKERS if m in ipa]
+    found = [m for m in RP_MARKERS if RP_MARKER_RE[m].search(ipa)]
     if found:
         errs.append(f"ipa: British sounds {' '.join(found)} in '{ipa}'")
     return errs
