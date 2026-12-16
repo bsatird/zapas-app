@@ -13,7 +13,7 @@ from pathlib import Path
 
 from .common import (
     BATCH_DIR, BATCH_SIZE, DATA, LEVELS, OVERRIDES_CSV, POS, SAMPLE_CSV, STRICT_FROM_BATCH,
-    PipelineStop, read_csv, write_csv,
+    PipelineStop, entry_key, key_pos, read_csv, spelling, write_csv,
 )
 
 TO_GENERATE_CSV = DATA / "interim" / "to_generate.csv"
@@ -42,12 +42,18 @@ REGISTERS = ("none", "colloq", "vulgar", "rude", "offensive")
 TAG_REGISTER = {"розм": "colloq", "жарг": "colloq", "сленг": "colloq", "груб": "rude",
                 "вульг": "vulgar", "образл": "offensive", "зневажл": "offensive"}
 VERB_ENDINGS = ("ти", "тися")
+# A generator may mark an entry it is unsure of (stage 10b); such entries always go to review.
+CONFIDENCE = ("", "low")
 
 FormsFn = Callable[[str], set[str]]
 
 
 def normalize(entry: dict) -> dict:
+    """Fields of an entry, trimmed. `key` is the word, or `word#pos` for a homograph's twin."""
     e = {k: (entry.get(k) or "").strip() for k in FIELDS}
+    if (entry.get("key") or "").strip():
+        e["key"] = entry["key"].strip()
+    e["confidence"] = (entry.get("confidence") or "").strip()
     e["ipa"] = e["ipa"].replace("g", "ɡ").replace(":", "ː").replace("'", "ˈ")
     for k in UK_FIELDS:
         e[k] = e[k].replace("'", "’").replace("ʼ", "’")
@@ -98,7 +104,7 @@ def extract_registers(entries: list[dict]) -> list[dict]:
 
 
 def apply_overrides(entries: list[dict], overrides: list[dict]) -> list[dict]:
-    by_word = {e["word"]: e for e in entries}
+    by_word = {entry_key(e): e for e in entries}  # the `word` column of overrides.csv holds the key
     for o in overrides:
         if o["word"] in by_word and o["field"] == "register":
             if o["value"] not in REGISTERS:
@@ -107,7 +113,7 @@ def apply_overrides(entries: list[dict], overrides: list[dict]) -> list[dict]:
             continue
         if o["word"] in by_word and o["field"] == "display":
             # Spelling shown in the database (June). The key stays lowercase, so ids cannot move.
-            if o["value"].casefold() != o["word"]:
+            if o["value"].casefold() != spelling(o["word"]):
                 raise ValueError(f"bad override: {o}")
             by_word[o["word"]]["display"] = o["value"]
             continue
@@ -115,6 +121,8 @@ def apply_overrides(entries: list[dict], overrides: list[dict]) -> list[dict]:
             raise ValueError(f"bad override: {o}")
         by_word[o["word"]][o["field"]] = o["value"]
         by_word[o["word"]].update(normalize(by_word[o["word"]]))
+        if key_pos(o["word"]) and o["field"] == "pos":
+            raise ValueError(f"bad override: {o} (a twin's part of speech is its key)")
     return entries
 
 
@@ -132,6 +140,14 @@ def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
     for k in REQUIRED:
         if not e[k]:
             errs.append(f"{k}: empty")
+    key = entry_key(e)
+    if spelling(key) != e["word"]:
+        errs.append(f"key: '{key}' is not the key of '{e['word']}'")
+    twin_pos = key_pos(key)
+    if twin_pos is not None and twin_pos != e["pos"]:
+        errs.append(f"key: '{key}' but pos '{e['pos']}'")
+    if e.get("confidence", "") not in CONFIDENCE:
+        errs.append(f"confidence: invalid '{e['confidence']}'")
     if e["level"] and e["level"] not in LEVELS:
         errs.append(f"level: invalid '{e['level']}'")
     if e["pos"] and e["pos"] not in POS:
@@ -182,14 +198,20 @@ def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
 
 
 def validate(entries: list[dict], sample_words: list[str], forms_fn: FormsFn) -> tuple[list[str], list[str]]:
-    """Returns (errors, missing sample words in sample order)."""
+    """Returns (errors, missing sample keys in sample order). `sample_words` are entry keys."""
     errors = []
     seen: dict[str, str] = {}
+    pos_of: dict[str, set[str]] = {}
     for e in entries:
-        if e["word"] in seen:
-            errors.append(f"{e['word']}: duplicate (in {seen[e['word']]} and {e['batch']})")
-        seen[e["word"]] = e.get("batch", "?")
-        errors.extend(f"{e['word']}: {msg}" for msg in check_entry(e, forms_fn))
+        key = entry_key(e)
+        if key in seen:
+            errors.append(f"{key}: duplicate (in {seen[key]} and {e['batch']})")
+        seen[key] = e.get("batch", "?")
+        pos_of.setdefault(e["word"], set())
+        if e["pos"] in pos_of[e["word"]]:
+            errors.append(f"{key}: a second '{e['word']}' with pos '{e['pos']}'")
+        pos_of[e["word"]].add(e["pos"])
+        errors.extend(f"{key}: {msg}" for msg in check_entry(e, forms_fn))
     sample_set = set(sample_words)
     errors.extend(f"{w}: not in sample" for w in seen if w not in sample_set)
     missing = [w for w in sample_words if w not in seen]
@@ -206,7 +228,7 @@ def warnings(entries: list[dict], provisional: dict[str, str]) -> dict[str, list
     by_translation: dict[str, list[str]] = {}
     by_example: dict[str, list[str]] = {}
     for e in entries:
-        w = e["word"]
+        w = entry_key(e)
         pre = provisional.get(w)
         if pre in LEVELS and e["level"] in LEVELS and abs(LEVELS.index(pre) - LEVELS.index(e["level"])) >= 2:
             warn(w, f"level {pre} -> {e['level']}")
@@ -214,6 +236,8 @@ def warnings(entries: list[dict], provisional: dict[str, str]) -> dict[str, list
             warn(w, "verb translation is not an infinitive")
         if not is_strict(e) and e["example_en"] and not example_length_ok(e):
             warn(w, f"example_en not {EXAMPLE_WORDS[0]}-{EXAMPLE_WORDS[1]} words")
+        if e.get("confidence") == "low":
+            warn(w, "low confidence")
         by_translation.setdefault(e["translation"], []).append(w)
         by_example.setdefault(e["example_en"].lower(), []).append(w)
     for groups, what in ((by_translation, "translation"), (by_example, "example_en")):

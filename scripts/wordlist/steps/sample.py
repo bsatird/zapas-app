@@ -8,6 +8,10 @@ the stage has the level shares of the kept list.
 Deferred words (curated/screen/deferred.csv, reasons in STAGE_DEFERS) count for the shares but
 are not taken.
 
+Homographs (stage 10b): the sample is drawn over lemmas; then every picked word brings its twins
+(curated/homographs.csv, key `word#pos`) with its own rank, right after it. Twins are on top of
+the stage size. In sample.csv the `word` column holds the entry key.
+
 Deterministic: quotas by the largest remainder method, no randomness.
 The pilot (stage 2) used `stratified`; it is kept for the record and its tests.
 """
@@ -15,8 +19,7 @@ from __future__ import annotations
 
 from .common import (
     KEPT_CSV, LEMMAS_CSV, LEVELS, PILOT_SIZE, SAMPLE_CSV, STAGE_BY_LEVEL, STAGE_DEFERS, STAGE_SIZE,
-    read_csv,
-    read_deferred, write_csv,
+    entry_key, key_pos, read_csv, read_deferred, read_homographs, spelling, write_csv,
 )
 
 
@@ -95,18 +98,37 @@ def stage_sample(
     return sorted(picked, key=lambda r: int(r["freq_rank"]))
 
 
+def with_twins(rows: list[dict], twins: dict[str, list[str]]) -> list[dict]:
+    """Rows of main words, each followed by its twins (same rank and level, key `word#pos`).
+
+    A twin already in `rows` (it has an id) stays where its main word is, once.
+    """
+    present = {r["word"] for r in rows}
+    stray = sorted(r["word"] for r in rows if key_pos(r["word"]) and spelling(r["word"]) not in present)
+    if stray:
+        raise ValueError(f"twins without their main word: {' '.join(stray)}")
+    result = []
+    for row in sorted((r for r in rows if not key_pos(r["word"])), key=lambda r: int(r["freq_rank"])):
+        result.append(row)
+        result.extend({**row, "word": key} for key in twins.get(row["word"], []))
+    extra = sorted(present - {r["word"] for r in result})
+    if extra:
+        raise ValueError(f"twins with an id but not in homographs.csv: {' '.join(extra)}")
+    return result
+
+
 def fixed_words() -> list[dict]:
-    """Words with an id, with their lemma rank and final level."""
+    """Entries with an id (keys), with their lemma rank and final level."""
     from . import ids as ids_mod
     from .validate import load_all
 
     with_id = ids_mod.load()
-    final = {e["word"]: e["level"] for e in load_all()}
+    final = {entry_key(e): e["level"] for e in load_all()}
     rank = {r["word"]: r["freq_rank"] for r in read_csv(LEMMAS_CSV)}
-    missing = sorted(w for w in with_id if w not in final or w not in rank)
+    missing = sorted(k for k in with_id if k not in final or spelling(k) not in rank)
     if missing:
         raise ValueError(f"words with an id but no batch entry or rank: {' '.join(missing)}")
-    return [{"freq_rank": rank[w], "word": w, "level": final[w]} for w in with_id]
+    return [{"freq_rank": rank[spelling(k)], "word": k, "level": final[k]} for k in with_id]
 
 
 def skipped_words() -> frozenset[str]:
@@ -119,7 +141,12 @@ def skipped_words() -> frozenset[str]:
 
 
 def run() -> int:
-    rows = stage_sample(read_csv(KEPT_CSV), fixed_words(), skip=skipped_words(),
-                        by_level=STAGE_BY_LEVEL)
+    fixed = fixed_words()
+    mains = [r for r in fixed if not key_pos(r["word"])]
+    rows = stage_sample(read_csv(KEPT_CSV), mains, skip=skipped_words(), by_level=STAGE_BY_LEVEL)
+    # A twin with an id keeps its own level; a new twin starts with its main word's level.
+    level = {r["word"]: r["level"] for r in fixed}
+    rows = [{**r, "level": level.get(r["word"], r["level"])}
+            for r in with_twins(rows + [r for r in fixed if key_pos(r["word"])], read_homographs())]
     write_csv(SAMPLE_CSV, ["freq_rank", "word", "level"], rows)
     return len(rows)

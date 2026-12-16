@@ -15,21 +15,21 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from steps.common import OUT, SAMPLE_CSV, read_csv, write_csv  # noqa: E402
+from steps.common import OUT, SAMPLE_CSV, entry_key, read_csv, write_csv  # noqa: E402
 from steps.validate import load_all, warnings  # noqa: E402
 
 REVIEW_SHARE = 0.2
-FIELDS = ["batch", "word", "level", "provisional", "pos", "ipa", "translation", "translation_alt", "register",
-          "example_en", "example_uk", "why", "ok", "fix"]
+FIELDS = ["batch", "key", "word", "level", "provisional", "pos", "ipa", "translation", "translation_alt", "register",
+          "example_en", "example_uk", "confidence", "why", "ok", "fix"]
 
 
 def pick(entries: list[dict], flagged: dict[str, list[str]], seed: int) -> list[dict]:
     k = round(len(entries) * REVIEW_SHARE)
-    chosen = {e["word"] for e in random.Random(seed).sample(entries, k)}
+    chosen = {entry_key(e) for e in random.Random(seed).sample(entries, k)}
     rows = []
     for e in entries:
-        why = flagged.get(e["word"], [])
-        if e["word"] in chosen:
+        why = flagged.get(entry_key(e), [])
+        if entry_key(e) in chosen:
             why = ["random", *why]
         if why:
             rows.append({**e, "why": "; ".join(why)})
@@ -47,7 +47,7 @@ def main(numbers: list[str]) -> int:
     # Duplicates are looked for across all batches, the rest only within the reviewed ones.
     flagged = warnings(everything, provisional)
     rows = pick(entries, flagged, seed=min(int(n) for n in numbers))
-    out = [{k: ({**r, "provisional": provisional.get(r["word"], "")}).get(k, "") for k in FIELDS}
+    out = [{k: ({**r, "provisional": provisional.get(entry_key(r), "")}).get(k, "") for k in FIELDS}
            for r in rows]
     write_csv(OUT / "review.csv", FIELDS, out, bom=True)
     random_rows = sum(1 for r in rows if r["why"].startswith("random"))

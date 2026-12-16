@@ -12,24 +12,25 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from steps import ids as ids_mod  # noqa: E402
-from steps.common import OUT, SAMPLE_CSV, read_csv, write_csv  # noqa: E402
+from steps.common import OUT, SAMPLE_CSV, entry_key, read_csv, write_csv  # noqa: E402
 from steps.validate import load_all, warnings  # noqa: E402
 
 FULL_CSV = OUT / "words_full.csv"
-FIELDS = ["id", "word", "level", "pos", "ipa", "translation", "translation_alt", "register", "example_en",
-          "example_uk", "batch", "flags"]
+FIELDS = ["id", "key", "word", "level", "pos", "ipa", "translation", "translation_alt", "register",
+          "example_en", "example_uk", "batch", "confidence", "flags"]
 FLAG_SEP = "; "
 
 
 def full_rows(entries: list[dict], ids: dict[str, int], provisional: dict[str, str]) -> list[dict]:
     """One row per entry, with its id and validator warnings, sorted by id."""
-    missing = sorted(e["word"] for e in entries if e["word"] not in ids)
+    missing = sorted(entry_key(e) for e in entries if entry_key(e) not in ids)
     if missing:
         raise ValueError(f"words without an id: {' '.join(missing)}")
     flagged = warnings(entries, provisional)
     rows = [
-        {**{k: e.get(k, "") for k in FIELDS}, "word": e.get("display", e["word"]), "id": ids[e["word"]],
-         "flags": FLAG_SEP.join(flagged.get(e["word"], []))}
+        {**{k: e.get(k, "") for k in FIELDS}, "key": entry_key(e), "word": e.get("display", e["word"]),
+         "id": ids[entry_key(e)],
+         "flags": FLAG_SEP.join(flagged.get(entry_key(e), []))}
         for e in entries
     ]
     return sorted(rows, key=lambda r: r["id"])

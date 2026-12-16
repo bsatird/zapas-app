@@ -25,6 +25,11 @@ OVERRIDES_CSV = CURATED / "overrides.csv"
 IDS_CSV = CURATED / "ids.csv"
 # Pilot (stage 2) id -> word pairs: frozen, the build fails if any of them changes.
 PILOT_SNAPSHOT_CSV = CURATED / "pilot_ids.snapshot.csv"
+# Homographs said differently by part of speech (record: verb and noun), stage 10b: one row per
+# extra entry, its "twin" (word,pos,note). The main entry keeps the key `word` and its id; the
+# twin's key is `word#pos`, so it gets an id of its own in ids.csv.
+HOMOGRAPHS_CSV = CURATED / "homographs.csv"
+KEY_SEP = "#"
 
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 POS = (
@@ -51,6 +56,25 @@ STAGE_BY_LEVEL = False
 STRICT_FROM_BATCH = 7
 BATCH_SIZE = 50
 SCREEN_CHUNK = 500
+
+
+def twin_key(word: str, pos: str) -> str:
+    return f"{word}{KEY_SEP}{pos}"
+
+
+def entry_key(entry: dict) -> str:
+    """The key of a generated entry: `key` for a homograph's twin, otherwise the word."""
+    return entry.get("key") or entry["word"]
+
+
+def spelling(key: str) -> str:
+    """'record#noun' -> 'record'; a plain word is its own key."""
+    return key.split(KEY_SEP, 1)[0]
+
+
+def key_pos(key: str) -> str | None:
+    """'record#noun' -> 'noun'; None for the key of a main entry."""
+    return key.split(KEY_SEP, 1)[1] if KEY_SEP in key else None
 
 
 class PipelineStop(Exception):
@@ -112,4 +136,20 @@ def read_deferred(path: Path = DEFERRED_CSV) -> dict[str, str]:
         if word in result:
             raise ValueError(f"{path.name}: '{word}' deferred twice")
         result[word] = reason
+    return result
+
+
+def read_homographs(path: Path = HOMOGRAPHS_CSV) -> dict[str, list[str]]:
+    """{word: [twin keys]} from homographs.csv: a known part of speech, each pair once."""
+    result: dict[str, list[str]] = {}
+    if not path.exists():
+        return result
+    for row in read_csv(path):
+        word, pos = row["word"].strip(), row["pos"].strip()
+        if pos not in POS:
+            raise ValueError(f"{path.name}: invalid pos '{pos}' for '{word}'")
+        key = twin_key(word, pos)
+        if key in result.get(word, []):
+            raise ValueError(f"{path.name}: '{key}' listed twice")
+        result.setdefault(word, []).append(key)
     return result
