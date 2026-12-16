@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "surgery",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɝːdʒɚi/",
+   "translation": "операція",
+   "translation_alt": "хірургія",
+   "example_en": "My father needs surgery on his knee.",
+   "example_uk": "Моєму батькові потрібна операція на коліні."
+  },
+  {
+   "word": "reflect",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈflekt/",
+   "translation": "відображати",
+   "translation_alt": "віддзеркалювати; розмірковувати",
+   "example_en": "The results reflect the hard work of our team.",
+   "example_uk": "Результати відображають наполегливу працю нашої команди."
+  },
+  {
+   "word": "passenger",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpæsəndʒɚ/",
+   "translation": "пасажир",
+   "translation_alt": "",
+   "example_en": "The bus can carry fifty passengers.",
+   "example_uk": "Автобус може перевозити п’ятдесят пасажирів."
+  },
+  {
+   "word": "button",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbʌtən/",
+   "translation": "кнопка",
+   "translation_alt": "ґудзик; значок",
+   "example_en": "Press the red button to start the machine.",
+   "example_uk": "Натисни червону кнопку, щоб увімкнути машину."
+  },
+  {
+   "word": "meat",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmiːt/",
+   "translation": "м’ясо",
+   "translation_alt": "",
+   "example_en": "I don't eat meat or fish.",
+   "example_uk": "Я не їм ні м’яса, ні риби."
+  },
+  {
+   "word": "angry",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈæŋɡri/",
+   "translation": "сердитий",
+   "translation_alt": "злий; розлючений",
+   "example_en": "Mom was angry because I came home late.",
+   "example_uk": "Мама була сердита, бо я прийшов додому пізно."
+  },
+  {
+   "word": "comfortable",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkʌmftɚbəl/",
+   "translation": "зручний",
+   "translation_alt": "затишний; заможний",
+   "example_en": "This old chair is very comfortable.",
+   "example_uk": "Це старе крісло дуже зручне."
+  },
+  {
+   "word": "everywhere",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈevriwer/",
+   "translation": "скрізь",
+   "translation_alt": "",
+   "example_en": "I looked everywhere for my keys.",
+   "example_uk": "Я шукав ключі скрізь."
+  },
+  {
+   "word": "internal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈtɝːnəl/",
+   "translation": "внутрішній",
+   "translation_alt": "",
+   "example_en": "The company is running an internal investigation.",
+   "example_uk": "Компанія проводить внутрішнє розслідування."
+  },
+  {
+   "word": "meal",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmiːl/",
+   "translation": "прийом їжі",
+   "translation_alt": "страва; трапеза",
+   "example_en": "We usually eat three meals a day.",
+   "example_uk": "Ми зазвичай маємо три прийоми їжі на день."
+  },
+  {
+   "word": "milk",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmɪlk/",
+   "translation": "молоко",
+   "translation_alt": "доїти",
+   "example_en": "Would you like some milk in your coffee?",
+   "example_uk": "Додати тобі молока в каву?"
+  },
+  {
+   "word": "relatively",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈrelətɪvli/",
+   "translation": "відносно",
+   "translation_alt": "порівняно",
+   "example_en": "The final test was relatively easy.",
+   "example_uk": "Підсумковий тест був відносно легким."
+  },
+  {
+   "word": "snow",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsnoʊ/",
+   "translation": "сніг",
+   "translation_alt": "",
+   "example_en": "The children played in the snow all afternoon.",
+   "example_uk": "Діти гралися на снігу цілий день."
+  },
+  {
+   "word": "jail",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʒeɪl/",
+   "translation": "в’язниця",
+   "translation_alt": "ув’язнювати",
+   "example_en": "He spent two years in jail for robbery.",
+   "example_uk": "Він провів два роки у в’язниці за пограбування."
+  },
+  {
+   "word": "consist",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈsɪst/",
+   "translation": "складатися",
+   "translation_alt": "полягати",
+   "example_en": "The team consists of five players.",
+   "example_uk": "Команда складається з п’яти гравців."
+  },
+  {
+   "word": "attract",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈtrækt/",
+   "translation": "приваблювати",
+   "translation_alt": "притягувати; залучати",
+   "example_en": "The beautiful beaches attract many tourists every summer.",
+   "example_uk": "Чудові пляжі щоліта приваблюють багато туристів."
+  },
+  {
+   "word": "proposal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/prəˈpoʊzəl/",
+   "translation": "пропозиція",
+   "translation_alt": "освідчення; проєкт",
+   "example_en": "The council rejected the proposal for a new road.",
+   "example_uk": "Рада відхилила пропозицію щодо нової дороги."
+  },
+  {
+   "word": "wage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈweɪdʒ/",
+   "translation": "заробітна плата",
+   "translation_alt": "",
+   "example_en": "Workers are asking for higher wages.",
+   "example_uk": "Робітники вимагають вищої заробітної плати."
+  },
+  {
+   "word": "mate",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmeɪt/",
+   "translation": "партнер",
+   "translation_alt": "товариш; спаровуватися",
+   "example_en": "Many birds keep the same mate for life.",
+   "example_uk": "Багато птахів мають одного партнера на все життя.",
+   "confidence": "low"
+  },
+  {
+   "word": "connect",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/kəˈnekt/",
+   "translation": "підключати",
+   "translation_alt": "з’єднувати; пов’язувати",
+   "example_en": "Connect your phone to the computer with this cable.",
+   "example_uk": "Підключи телефон до комп’ютера цим кабелем."
+  },
+  {
+   "word": "kingdom",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɪŋdəm/",
+   "translation": "королівство",
+   "translation_alt": "царство",
+   "example_en": "The old king ruled the kingdom for forty years.",
+   "example_uk": "Старий король правив королівством сорок років."
+  },
+  {
+   "word": "excuse",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ɪkˈskjuːz/",
+   "translation": "вибачати",
+   "translation_alt": "виправдовувати; звільняти",
+   "example_en": "Please excuse me for being late.",
+   "example_uk": "Вибачте мені, будь ласка, за запізнення."
+  },
+  {
+   "key": "excuse#noun",
+   "word": "excuse",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ɪkˈskjuːs/",
+   "translation": "виправдання",
+   "translation_alt": "відмовка; привід",
+   "example_en": "He always has an excuse for not doing homework.",
+   "example_uk": "У нього завжди є виправдання, чому він не зробив домашнього."
+  },
+  {
+   "word": "neck",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnek/",
+   "translation": "шия",
+   "translation_alt": "горлечко",
+   "example_en": "She wore a gold chain around her neck.",
+   "example_uk": "Вона носила золотий ланцюжок на шиї."
+  },
+  {
+   "word": "warning",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɔːrnɪŋ/",
+   "translation": "попередження",
+   "translation_alt": "застереження",
+   "example_en": "The doctor gave him a serious warning about smoking.",
+   "example_uk": "Лікар дав йому серйозне попередження щодо куріння."
+  },
+  {
+   "word": "contest",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːntest/",
+   "translation": "конкурс",
+   "translation_alt": "змагання; боротьба",
+   "example_en": "She won first prize in a singing contest.",
+   "example_uk": "Вона здобула перший приз на співочому конкурсі."
+  },
+  {
+   "key": "contest#verb",
+   "word": "contest",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈtest/",
+   "translation": "оскаржувати",
+   "translation_alt": "боротися за; заперечувати",
+   "example_en": "His family plans to contest the will in court.",
+   "example_uk": "Його родина збирається оскаржити заповіт у суді."
+  },
+  {
+   "word": "confidence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːnfədəns/",
+   "translation": "впевненість",
+   "translation_alt": "довіра; конфіденційність",
+   "example_en": "She speaks English with great confidence.",
+   "example_uk": "Вона говорить англійською з великою впевненістю."
+  },
+  {
+   "word": "numerous",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈnuːmɚəs/",
+   "translation": "численний",
+   "translation_alt": "",
+   "example_en": "The museum has numerous paintings from that period.",
+   "example_uk": "У музеї є численні картини того періоду."
+  },
+  {
+   "word": "specifically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/spəˈsɪfɪkli/",
+   "translation": "спеціально",
+   "translation_alt": "конкретно; саме",
+   "example_en": "This book was written specifically for beginners.",
+   "example_uk": "Ця книжка написана спеціально для початківців."
+  },
+  {
+   "word": "twenty",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈtwenti/",
+   "translation": "двадцять",
+   "translation_alt": "",
+   "example_en": "There are twenty students in our class.",
+   "example_uk": "У нашому класі двадцять учнів."
+  },
+  {
+   "word": "urban",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɝːbən/",
+   "translation": "міський",
+   "translation_alt": "",
+   "example_en": "More people now live in urban areas.",
+   "example_uk": "Тепер більше людей живе в міських районах."
+  },
+  {
+   "word": "definition",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌdefəˈnɪʃən/",
+   "translation": "визначення",
+   "translation_alt": "чіткість",
+   "example_en": "Look up the definition of this word in a dictionary.",
+   "example_uk": "Знайди визначення цього слова в словнику."
+  },
+  {
+   "word": "factory",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfæktɚi/",
+   "translation": "завод",
+   "translation_alt": "фабрика",
+   "example_en": "My uncle works in a car factory.",
+   "example_uk": "Мій дядько працює на автомобільному заводі."
+  },
+  {
+   "word": "compete",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kəmˈpiːt/",
+   "translation": "змагатися",
+   "translation_alt": "конкурувати",
+   "example_en": "Ten teams will compete in the final.",
+   "example_uk": "У фіналі змагатимуться десять команд."
+  },
+  {
+   "word": "suicide",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsuːəˌsaɪd/",
+   "translation": "самогубство",
+   "translation_alt": "",
+   "example_en": "The police believe the death was a suicide.",
+   "example_uk": "Поліція вважає, що це було самогубство."
+  },
+  {
+   "word": "mayor",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmeɪɚ/",
+   "translation": "мер",
+   "translation_alt": "",
+   "example_en": "The mayor opened the new library yesterday.",
+   "example_uk": "Учора мер відкрив нову бібліотеку."
+  },
+  {
+   "word": "bike",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbaɪk/",
+   "translation": "велосипед",
+   "translation_alt": "мотоцикл; їздити на велосипеді",
+   "example_en": "I ride my bike to school every day.",
+   "example_uk": "Я щодня їжджу до школи на велосипеді."
+  },
+  {
+   "word": "recover",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈkʌvɚ/",
+   "translation": "одужувати",
+   "translation_alt": "відновлюватися; повертати",
+   "example_en": "It took her a month to recover from the flu.",
+   "example_uk": "Їй знадобився місяць, щоб одужати від грипу."
+  },
+  {
+   "word": "explore",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪkˈsplɔːr/",
+   "translation": "досліджувати",
+   "translation_alt": "розвідувати; вивчати",
+   "example_en": "We spent the day exploring the old town.",
+   "example_uk": "Ми провели день, досліджуючи старе місто."
+  },
+  {
+   "word": "broad",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈbrɔːd/",
+   "translation": "широкий",
+   "translation_alt": "загальний",
+   "example_en": "He has broad shoulders and strong arms.",
+   "example_uk": "У нього широкі плечі й сильні руки."
+  },
+  {
+   "word": "hat",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈhæt/",
+   "translation": "капелюх",
+   "translation_alt": "шапка",
+   "example_en": "He wore a black hat to the party.",
+   "example_uk": "Він прийшов на вечірку в чорному капелюсі."
+  },
+  {
+   "word": "install",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈstɔːl/",
+   "translation": "встановлювати",
+   "translation_alt": "інсталювати; монтувати",
+   "example_en": "I need to install the new app on my phone.",
+   "example_uk": "Мені треба встановити новий застосунок на телефон."
+  },
+  {
+   "word": "chart",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʃɑːrt/",
+   "translation": "діаграма",
+   "translation_alt": "графік; таблиця; хіт-парад",
+   "example_en": "The chart shows how prices changed last year.",
+   "example_uk": "Діаграма показує, як змінювалися ціни торік."
+  },
+  {
+   "word": "ruin",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈruːɪn/",
+   "translation": "псувати",
+   "translation_alt": "руйнувати; руїни",
+   "example_en": "The heavy rain ruined our picnic.",
+   "example_uk": "Сильний дощ зіпсував нам пікнік."
+  },
+  {
+   "word": "expression",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪkˈspreʃən/",
+   "translation": "вираз",
+   "translation_alt": "вираження; вислів",
+   "example_en": "She had a sad expression on her face.",
+   "example_uk": "У неї був сумний вираз обличчя."
+  },
+  {
+   "word": "pitch",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɪtʃ/",
+   "translation": "подача",
+   "translation_alt": "висота звуку; смола; кидати",
+   "example_en": "The first pitch of the game was very fast.",
+   "example_uk": "Перша подача в грі була дуже швидкою.",
+   "confidence": "low"
+  },
+  {
+   "word": "contribution",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkɑːntrəˈbjuːʃən/",
+   "translation": "внесок",
+   "translation_alt": "пожертва; стаття",
+   "example_en": "Thank you for your contribution to the project.",
+   "example_uk": "Дякуємо за ваш внесок у проєкт."
+  },
+  {
+   "word": "assembly",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsembli/",
+   "translation": "збори",
+   "translation_alt": "асамблея; складання; монтаж",
+   "example_en": "The whole school gathered for a morning assembly.",
+   "example_uk": "Уся школа зібралася на ранкові збори."
+  },
+  {
+   "word": "observe",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əbˈzɝːv/",
+   "translation": "спостерігати",
+   "translation_alt": "помічати; дотримуватися",
+   "example_en": "Scientists observed the birds for several months.",
+   "example_uk": "Науковці спостерігали за птахами кілька місяців."
+  }
+ ]
+}

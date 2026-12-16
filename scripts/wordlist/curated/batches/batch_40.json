@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "cheat",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈtʃiːt/",
+   "translation": "шахраювати",
+   "translation_alt": "обманювати; списувати; шахрай",
+   "example_en": "He cheated at cards and lost all his friends.",
+   "example_uk": "Він шахраював у картах і втратив усіх друзів."
+  },
+  {
+   "word": "joy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdʒɔɪ/",
+   "translation": "радість",
+   "translation_alt": "втіха; щастя",
+   "example_en": "The children shouted with joy when it started snowing.",
+   "example_uk": "Діти закричали від радості, коли пішов сніг."
+  },
+  {
+   "word": "complaint",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/kəmˈpleɪnt/",
+   "translation": "скарга",
+   "translation_alt": "претензія; нарікання",
+   "example_en": "We sent a complaint about the noise to the landlord.",
+   "example_uk": "Ми надіслали власникові житла скаргу на шум."
+  },
+  {
+   "word": "shame",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃeɪm/",
+   "translation": "сором",
+   "translation_alt": "ганьба; шкода; соромити",
+   "example_en": "She felt deep shame after lying to her parents.",
+   "example_uk": "Збрехавши батькам, вона відчувала глибокий сором."
+  },
+  {
+   "word": "slip",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈslɪp/",
+   "translation": "послизатися",
+   "translation_alt": "вислизати; помилка; папірець",
+   "example_en": "Be careful, you might slip on the ice.",
+   "example_uk": "Обережно, можна послизнутися на льоду."
+  },
+  {
+   "word": "toy",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtɔɪ/",
+   "translation": "іграшка",
+   "translation_alt": "забавка",
+   "example_en": "My son left his toys all over the floor.",
+   "example_uk": "Мій син розкидав іграшки по всій підлозі."
+  },
+  {
+   "word": "convention",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈvenʃən/",
+   "translation": "з’їзд",
+   "translation_alt": "конвенція; звичай; умовність",
+   "example_en": "The party held its national convention in Chicago.",
+   "example_uk": "Партія провела свій національний з’їзд у Чикаго."
+  },
+  {
+   "word": "killer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɪlɚ/",
+   "translation": "убивця",
+   "translation_alt": "",
+   "example_en": "The police are still searching for the killer.",
+   "example_uk": "Поліція досі шукає вбивцю."
+  },
+  {
+   "word": "difficulty",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdɪfɪkəlti/",
+   "translation": "складність",
+   "translation_alt": "труднощі; утруднення",
+   "example_en": "The main difficulty is the lack of time.",
+   "example_uk": "Головна складність — брак часу."
+  },
+  {
+   "word": "steam",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstiːm/",
+   "translation": "пара",
+   "translation_alt": "готувати на парі; парувати",
+   "example_en": "Steam was rising from the hot soup.",
+   "example_uk": "Від гарячого супу піднімалася пара."
+  },
+  {
+   "word": "tune",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtuːn/",
+   "translation": "мелодія",
+   "translation_alt": "мотив; налаштовувати",
+   "example_en": "He was whistling a happy tune on his way home.",
+   "example_uk": "Дорогою додому він насвистував веселу мелодію."
+  },
+  {
+   "word": "tape",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈteɪp/",
+   "translation": "клейка стрічка",
+   "translation_alt": "скотч; касета; записувати",
+   "example_en": "Wrap the box with tape before you mail it.",
+   "example_uk": "Перед відправленням обмотай коробку клейкою стрічкою."
+  },
+  {
+   "word": "bunch",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌntʃ/",
+   "translation": "купа (розм.)",
+   "translation_alt": "букет; гроно; в’язка",
+   "example_en": "We have a bunch of work to do today.",
+   "example_uk": "Сьогодні в нас купа роботи."
+  },
+  {
+   "word": "cheese",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtʃiːz/",
+   "translation": "сир",
+   "translation_alt": "",
+   "example_en": "I'd like a sandwich with ham and cheese.",
+   "example_uk": "Мені, будь ласка, бутерброд із шинкою і сиром."
+  },
+  {
+   "word": "navy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈneɪvi/",
+   "translation": "військово-морський флот",
+   "translation_alt": "темно-синій",
+   "example_en": "Her father served in the navy for twenty years.",
+   "example_uk": "Її батько двадцять років служив у військово-морському флоті."
+  },
+  {
+   "word": "normally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈnɔːrməli/",
+   "translation": "зазвичай",
+   "translation_alt": "нормально; як правило",
+   "example_en": "I normally walk to work, but today I drove.",
+   "example_uk": "Зазвичай я ходжу на роботу пішки, але сьогодні поїхав машиною."
+  },
+  {
+   "word": "permanent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpɝːmənənt/",
+   "translation": "постійний",
+   "translation_alt": "незмінний; довічний",
+   "example_en": "She finally found a permanent job in the city.",
+   "example_uk": "Вона нарешті знайшла постійну роботу в місті."
+  },
+  {
+   "word": "personally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈpɝːsənəli/",
+   "translation": "особисто",
+   "translation_alt": "власноруч",
+   "example_en": "Personally, I like tea more than coffee.",
+   "example_uk": "Особисто я більше люблю чай, ніж каву."
+  },
+  {
+   "word": "storage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstɔːrɪdʒ/",
+   "translation": "зберігання",
+   "translation_alt": "сховище; комора; пам’ять",
+   "example_en": "We keep our old furniture in storage.",
+   "example_uk": "Старі меблі ми тримаємо на зберіганні."
+  },
+  {
+   "word": "transportation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌtrænspɚˈteɪʃən/",
+   "translation": "транспорт",
+   "translation_alt": "перевезення; транспортування",
+   "example_en": "Public transportation in this city is cheap and fast.",
+   "example_uk": "Громадський транспорт у цьому місті дешевий і швидкий."
+  },
+  {
+   "word": "ultimately",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈʌltəmətli/",
+   "translation": "зрештою",
+   "translation_alt": "по суті; в остаточному підсумку",
+   "example_en": "Ultimately, it is your decision to make.",
+   "example_uk": "Зрештою, вирішувати тобі."
+  },
+  {
+   "word": "unlike",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/ʌnˈlaɪk/",
+   "translation": "на відміну від",
+   "translation_alt": "несхожий на",
+   "example_en": "Unlike her sister, Anna really loves sports.",
+   "example_uk": "На відміну від сестри, Анна дуже любить спорт."
+  },
+  {
+   "word": "weekly",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈwiːkli/",
+   "translation": "щотижневий",
+   "translation_alt": "щотижня; тижневик",
+   "example_en": "We have a weekly meeting with the whole team.",
+   "example_uk": "У нас щотижнева нарада з усією командою."
+  },
+  {
+   "word": "dumb",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdʌm/",
+   "translation": "дурний (розм.)",
+   "translation_alt": "безглуздий",
+   "example_en": "That was a dumb idea, and I'm sorry.",
+   "example_uk": "Це була дурна ідея, вибач."
+  },
+  {
+   "word": "fighter",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfaɪtɚ/",
+   "translation": "боєць",
+   "translation_alt": "винищувач; борець",
+   "example_en": "He is a professional fighter with ten wins.",
+   "example_uk": "Він професійний боєць із десятьма перемогами."
+  },
+  {
+   "word": "strip",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstrɪp/",
+   "translation": "смуга",
+   "translation_alt": "стрічка; роздягатися; знімати",
+   "example_en": "Cut the paper into long, thin strips.",
+   "example_uk": "Розріж папір на довгі вузькі смуги."
+  },
+  {
+   "word": "slide",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈslaɪd/",
+   "translation": "ковзати",
+   "translation_alt": "сповзати; гірка; слайд",
+   "example_en": "The kids were sliding across the frozen pond.",
+   "example_uk": "Діти ковзали по замерзлому ставку."
+  },
+  {
+   "word": "bath",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbæθ/",
+   "translation": "ванна",
+   "translation_alt": "купання",
+   "example_en": "I like to take a hot bath before bed.",
+   "example_uk": "Перед сном я люблю приймати гарячу ванну."
+  },
+  {
+   "word": "gang",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡæŋ/",
+   "translation": "банда",
+   "translation_alt": "угруповання; ватага",
+   "example_en": "He joined a street gang at fifteen.",
+   "example_uk": "У п’ятнадцять він приєднався до вуличної банди."
+  },
+  {
+   "word": "cite",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsaɪt/",
+   "translation": "цитувати",
+   "translation_alt": "посилатися; наводити",
+   "example_en": "The author cites several studies in her book.",
+   "example_uk": "Авторка цитує кілька досліджень у своїй книжці."
+  },
+  {
+   "word": "calm",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkɑːm/",
+   "translation": "спокійний",
+   "translation_alt": "заспокоювати; тиша; штиль",
+   "example_en": "Try to stay calm during the exam.",
+   "example_uk": "Намагайся лишатися спокійним на іспиті."
+  },
+  {
+   "word": "hunt",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈhʌnt/",
+   "translation": "полювати",
+   "translation_alt": "шукати; полювання",
+   "example_en": "My grandfather used to hunt deer in the fall.",
+   "example_uk": "Мій дід колись полював на оленів восени."
+  },
+  {
+   "word": "occupy",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈɑːkjəpaɪ/",
+   "translation": "займати",
+   "translation_alt": "окуповувати; захоплювати",
+   "example_en": "Our office occupies the entire third floor.",
+   "example_uk": "Наш офіс займає весь третій поверх."
+  },
+  {
+   "word": "punch",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈpʌntʃ/",
+   "translation": "бити кулаком",
+   "translation_alt": "удар кулаком; пробивати; пунш",
+   "example_en": "He punched the wall in anger.",
+   "example_uk": "Він зі злості вдарив кулаком у стіну."
+  },
+  {
+   "word": "boot",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbuːt/",
+   "translation": "чобіт",
+   "translation_alt": "черевик; завантажувати",
+   "example_en": "My boots got wet in the deep snow.",
+   "example_uk": "Мої чоботи промокли в глибокому снігу."
+  },
+  {
+   "word": "partnership",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɑːrtnɚʃɪp/",
+   "translation": "партнерство",
+   "translation_alt": "товариство; співпраця",
+   "example_en": "The two companies formed a partnership last year.",
+   "example_uk": "Минулого року дві компанії створили партнерство."
+  },
+  {
+   "word": "diamond",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdaɪmənd/",
+   "translation": "діамант",
+   "translation_alt": "алмаз; ромб; бубни",
+   "example_en": "She wore a ring with a small diamond.",
+   "example_uk": "Вона носила каблучку з маленьким діамантом."
+  },
+  {
+   "word": "harm",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɑːrm/",
+   "translation": "шкода",
+   "translation_alt": "зло; шкодити; кривдити",
+   "example_en": "Too much sun can do serious harm to your skin.",
+   "example_uk": "Надмір сонця може завдати шкірі серйозної шкоди."
+  },
+  {
+   "word": "gap",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡæp/",
+   "translation": "проміжок",
+   "translation_alt": "щілина; розрив; прогалина",
+   "example_en": "There's a small gap between the door and the floor.",
+   "example_uk": "Між дверима і підлогою є невеликий проміжок."
+  },
+  {
+   "word": "chip",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʃɪp/",
+   "translation": "чип",
+   "translation_alt": "чипси; скалка; фішка",
+   "example_en": "This phone has a powerful new chip inside.",
+   "example_uk": "У цьому телефоні стоїть новий потужний чип."
+  },
+  {
+   "word": "retain",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈteɪn/",
+   "translation": "зберігати",
+   "translation_alt": "утримувати; запам’ятовувати",
+   "example_en": "The old town has retained its charm.",
+   "example_uk": "Старе містечко зберегло свій шарм."
+  },
+  {
+   "word": "knee",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈniː/",
+   "translation": "коліно",
+   "translation_alt": "",
+   "example_en": "I hurt my knee while playing soccer.",
+   "example_uk": "Я пошкодив коліно, коли грав у футбол."
+  },
+  {
+   "word": "participate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/pɑːrˈtɪsəpeɪt/",
+   "translation": "брати участь",
+   "translation_alt": "долучатися",
+   "example_en": "All students must participate in the discussion.",
+   "example_uk": "Усі студенти мають брати участь в обговоренні."
+  },
+  {
+   "word": "sink",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsɪŋk/",
+   "translation": "тонути",
+   "translation_alt": "занурюватися; раковина; мийка",
+   "example_en": "The boat started to sink during the storm.",
+   "example_uk": "Під час шторму човен почав тонути."
+  },
+  {
+   "word": "anybody",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/ˈenibɑːdi/",
+   "translation": "хтось",
+   "translation_alt": "будь-хто; ніхто",
+   "example_en": "Did anybody see my keys this morning?",
+   "example_uk": "Хтось бачив мої ключі сьогодні вранці?"
+  },
+  {
+   "word": "combat",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːmbæt/",
+   "translation": "бій",
+   "translation_alt": "боротьба; битва",
+   "example_en": "He was badly wounded in combat overseas.",
+   "example_uk": "Його тяжко поранили в бою за кордоном."
+  },
+  {
+   "word": "employment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪmˈplɔɪmənt/",
+   "translation": "працевлаштування",
+   "translation_alt": "зайнятість; робота",
+   "example_en": "The program helps young people find employment.",
+   "example_uk": "Програма допомагає молоді з працевлаштуванням."
+  },
+  {
+   "word": "grace",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡreɪs/",
+   "translation": "грація",
+   "translation_alt": "витонченість; благодать; молитва перед їжею",
+   "example_en": "She danced with great grace and skill.",
+   "example_uk": "Вона танцювала з великою грацією і майстерністю."
+  },
+  {
+   "word": "hopefully",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈhoʊpfəli/",
+   "translation": "сподіваюся",
+   "translation_alt": "з надією",
+   "example_en": "Hopefully, the weather will be better tomorrow.",
+   "example_uk": "Сподіваюся, завтра погода буде кращою."
+  },
+  {
+   "word": "importance",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪmˈpɔːrtəns/",
+   "translation": "важливість",
+   "translation_alt": "значення; значущість",
+   "example_en": "Never forget the importance of a good education.",
+   "example_uk": "Ніколи не забувай про важливість гарної освіти."
+  }
+ ]
+}

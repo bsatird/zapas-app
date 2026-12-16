@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "row",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈroʊ/",
+   "translation": "ряд",
+   "translation_alt": "веслувати",
+   "example_en": "We sat in the front row at the concert.",
+   "example_uk": "Ми сиділи в першому ряду на концерті."
+  },
+  {
+   "word": "chicken",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtʃɪkən/",
+   "translation": "курка",
+   "translation_alt": "курятина; курча",
+   "example_en": "We had roast chicken and potatoes for dinner.",
+   "example_uk": "На вечерю ми їли запечену курку з картоплею."
+  },
+  {
+   "word": "invest",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈvest/",
+   "translation": "інвестувати",
+   "translation_alt": "вкладати",
+   "example_en": "She decided to invest her savings in a small business.",
+   "example_uk": "Вона вирішила інвестувати свої заощадження в невеликий бізнес."
+  },
+  {
+   "word": "domestic",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dəˈmestɪk/",
+   "translation": "внутрішній",
+   "translation_alt": "домашній; побутовий",
+   "example_en": "Domestic flights leave from the other terminal.",
+   "example_uk": "Внутрішні рейси відлітають з іншого терміналу."
+  },
+  {
+   "word": "drawing",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdrɔːɪŋ/",
+   "translation": "малюнок",
+   "translation_alt": "креслення; малювання",
+   "example_en": "My son gave me a drawing of our house.",
+   "example_uk": "Син подарував мені малюнок нашого будинку."
+  },
+  {
+   "word": "expensive",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ɪkˈspensɪv/",
+   "translation": "дорогий",
+   "translation_alt": "коштовний",
+   "example_en": "This restaurant is too expensive for us.",
+   "example_uk": "Цей ресторан для нас надто дорогий."
+  },
+  {
+   "word": "honestly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈɑːnəstli/",
+   "translation": "чесно",
+   "translation_alt": "щиро кажучи; відверто",
+   "example_en": "Honestly, I don't know what to do now.",
+   "example_uk": "Чесно, я не знаю, що тепер робити."
+  },
+  {
+   "word": "originally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/əˈrɪdʒənəli/",
+   "translation": "спочатку",
+   "translation_alt": "оригінально",
+   "example_en": "The building was originally a school.",
+   "example_uk": "Спочатку в цій будівлі була школа."
+  },
+  {
+   "word": "suddenly",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈsʌdənli/",
+   "translation": "раптом",
+   "translation_alt": "раптово; несподівано",
+   "example_en": "Suddenly the lights went out.",
+   "example_uk": "Раптом згасло світло."
+  },
+  {
+   "word": "supreme",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/suˈpriːm/",
+   "translation": "верховний",
+   "translation_alt": "найвищий",
+   "example_en": "The case went all the way to the Supreme Court.",
+   "example_uk": "Справа дійшла аж до Верховного суду."
+  },
+  {
+   "word": "yellow",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈjeloʊ/",
+   "translation": "жовтий",
+   "translation_alt": "жовтіти",
+   "example_en": "She was wearing a bright yellow dress.",
+   "example_uk": "На ній була яскраво-жовта сукня."
+  },
+  {
+   "word": "fruit",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfruːt/",
+   "translation": "фрукт",
+   "translation_alt": "плід; результат",
+   "example_en": "Try to eat fresh fruit every day.",
+   "example_uk": "Намагайся щодня їсти свіжі фрукти."
+  },
+  {
+   "word": "journey",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒɝːni/",
+   "translation": "подорож",
+   "translation_alt": "поїздка; шлях",
+   "example_en": "The journey from the city took six hours.",
+   "example_uk": "Подорож із міста тривала шість годин."
+  },
+  {
+   "word": "smell",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsmel/",
+   "translation": "запах",
+   "translation_alt": "нюхати; пахнути",
+   "example_en": "I love the smell of fresh bread.",
+   "example_uk": "Я люблю запах свіжого хліба."
+  },
+  {
+   "word": "shake",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈʃeɪk/",
+   "translation": "трясти",
+   "translation_alt": "струшувати; тремтіти",
+   "example_en": "Shake the bottle well before you open it.",
+   "example_uk": "Добре струсніть пляшку, перш ніж відкрити її."
+  },
+  {
+   "word": "fault",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɔːlt/",
+   "translation": "провина",
+   "translation_alt": "вада; несправність",
+   "example_en": "It wasn't your fault that we missed the train.",
+   "example_uk": "Ти не винен, що ми спізнилися на потяг."
+  },
+  {
+   "word": "vision",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvɪʒən/",
+   "translation": "бачення",
+   "translation_alt": "зір; видіння",
+   "example_en": "The new leader has a clear vision for the company.",
+   "example_uk": "Новий керівник має чітке бачення розвитку компанії."
+  },
+  {
+   "word": "scream",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈskriːm/",
+   "translation": "кричати",
+   "translation_alt": "верещати; крик",
+   "example_en": "The children screamed when they saw the spider.",
+   "example_uk": "Діти закричали, коли побачили павука."
+  },
+  {
+   "word": "investigate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪnˈvestɪˌɡeɪt/",
+   "translation": "розслідувати",
+   "translation_alt": "досліджувати",
+   "example_en": "The police are investigating the cause of the fire.",
+   "example_uk": "Поліція розслідує причину пожежі."
+  },
+  {
+   "word": "fox",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfɑːks/",
+   "translation": "лисиця",
+   "translation_alt": "лис",
+   "example_en": "A fox ran across the road in front of us.",
+   "example_uk": "Перед нами через дорогу перебігла лисиця."
+  },
+  {
+   "word": "speaker",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈspiːkɚ/",
+   "translation": "доповідач",
+   "translation_alt": "динамік; носій мови; спікер",
+   "example_en": "The next speaker will talk about climate change.",
+   "example_uk": "Наступний доповідач говоритиме про зміну клімату."
+  },
+  {
+   "word": "ton",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʌn/",
+   "translation": "тонна",
+   "translation_alt": "купа (розм.)",
+   "example_en": "The truck was carrying ten tons of sand.",
+   "example_uk": "Вантажівка везла десять тонн піску."
+  },
+  {
+   "word": "lunch",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈlʌntʃ/",
+   "translation": "обід",
+   "translation_alt": "ланч; обідати",
+   "example_en": "Let's have lunch together tomorrow.",
+   "example_uk": "Давай завтра пообідаємо разом."
+  },
+  {
+   "word": "attitude",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈætɪˌtuːd/",
+   "translation": "ставлення",
+   "translation_alt": "позиція; зухвалість (розм.)",
+   "example_en": "He has a very positive attitude toward work.",
+   "example_uk": "Він дуже позитивно ставиться до роботи."
+  },
+  {
+   "word": "rape",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪp/",
+   "translation": "зґвалтування",
+   "translation_alt": "ґвалтувати; ріпак",
+   "example_en": "He was sent to prison for rape.",
+   "example_uk": "Його посадили до в’язниці за зґвалтування."
+  },
+  {
+   "word": "ancient",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈeɪnʃənt/",
+   "translation": "стародавній",
+   "translation_alt": "давній; старезний (розм.)",
+   "example_en": "We visited the ruins of an ancient city.",
+   "example_uk": "Ми відвідали руїни стародавнього міста."
+  },
+  {
+   "word": "split",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsplɪt/",
+   "translation": "розділяти",
+   "translation_alt": "розколювати; розходитися",
+   "example_en": "Let's split the bill between the four of us.",
+   "example_uk": "Давайте розділимо рахунок на чотирьох."
+  },
+  {
+   "word": "highlight",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈhaɪˌlaɪt/",
+   "translation": "підкреслювати",
+   "translation_alt": "виділяти; найяскравіший момент",
+   "example_en": "The report highlights the need for better schools.",
+   "example_uk": "Звіт підкреслює потребу в кращих школах."
+  },
+  {
+   "word": "height",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhaɪt/",
+   "translation": "висота",
+   "translation_alt": "зріст; розпал",
+   "example_en": "The height of the wall is about three meters.",
+   "example_uk": "Висота стіни — близько трьох метрів."
+  },
+  {
+   "word": "reader",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈriːdɚ/",
+   "translation": "читач",
+   "translation_alt": "читанка; зчитувач",
+   "example_en": "The magazine has over a million readers.",
+   "example_uk": "Журнал має понад мільйон читачів."
+  },
+  {
+   "word": "kitchen",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkɪtʃən/",
+   "translation": "кухня",
+   "translation_alt": "",
+   "example_en": "Mom is cooking dinner in the kitchen.",
+   "example_uk": "Мама готує вечерю на кухні."
+  },
+  {
+   "word": "repair",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/rɪˈper/",
+   "translation": "ремонтувати",
+   "translation_alt": "лагодити; ремонт",
+   "example_en": "It will cost a lot to repair the roof.",
+   "example_uk": "Ремонтувати дах буде дуже дорого."
+  },
+  {
+   "word": "swear",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈswer/",
+   "translation": "клястися",
+   "translation_alt": "лаятися; присягатися",
+   "example_en": "I swear I didn't take your money.",
+   "example_uk": "Клянуся, я не брав твоїх грошей."
+  },
+  {
+   "word": "trick",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtrɪk/",
+   "translation": "трюк",
+   "translation_alt": "хитрість; фокус; обманювати",
+   "example_en": "My dog can do a few simple tricks.",
+   "example_uk": "Мій пес уміє робити кілька простих трюків."
+  },
+  {
+   "word": "quiet",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈkwaɪət/",
+   "translation": "тихий",
+   "translation_alt": "спокійний; тиша",
+   "example_en": "We live on a quiet street near the park.",
+   "example_uk": "Ми живемо на тихій вулиці біля парку."
+  },
+  {
+   "word": "cute",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈkjuːt/",
+   "translation": "милий",
+   "translation_alt": "гарненький; привабливий",
+   "example_en": "What a cute little puppy!",
+   "example_uk": "Яке миле цуценя!"
+  },
+  {
+   "word": "bell",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbel/",
+   "translation": "дзвін",
+   "translation_alt": "дзвоник; дзвінок",
+   "example_en": "The church bell rang at noon.",
+   "example_uk": "Опівдні вдарив церковний дзвін."
+  },
+  {
+   "word": "golden",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɡoʊldən/",
+   "translation": "золотий",
+   "translation_alt": "золотистий",
+   "example_en": "She has beautiful golden hair.",
+   "example_uk": "У неї гарне золотисте волосся."
+  },
+  {
+   "word": "pool",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpuːl/",
+   "translation": "басейн",
+   "translation_alt": "калюжа; більярд",
+   "example_en": "The hotel has a large outdoor pool.",
+   "example_uk": "У готелі є великий відкритий басейн."
+  },
+  {
+   "word": "scientific",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌsaɪənˈtɪfɪk/",
+   "translation": "науковий",
+   "translation_alt": "",
+   "example_en": "There is no scientific evidence for this idea.",
+   "example_uk": "Для цієї ідеї немає наукових доказів."
+  },
+  {
+   "word": "shoulder",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃoʊldɚ/",
+   "translation": "плече",
+   "translation_alt": "узбіччя",
+   "example_en": "She put her hand on my shoulder.",
+   "example_uk": "Вона поклала руку мені на плече."
+  },
+  {
+   "word": "danger",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdeɪndʒɚ/",
+   "translation": "небезпека",
+   "translation_alt": "загроза",
+   "example_en": "The doctors say he is now out of danger.",
+   "example_uk": "Лікарі кажуть, що він уже поза небезпекою."
+  },
+  {
+   "word": "minor",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmaɪnɚ/",
+   "translation": "незначний",
+   "translation_alt": "другорядний; неповнолітній; мінорний",
+   "example_en": "He had a minor accident on the way home.",
+   "example_uk": "Дорогою додому він потрапив у незначну аварію."
+  },
+  {
+   "word": "lane",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈleɪn/",
+   "translation": "смуга",
+   "translation_alt": "провулок; доріжка",
+   "example_en": "Stay in the right lane on the highway.",
+   "example_uk": "На шосе тримайся правої смуги."
+  },
+  {
+   "word": "origin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɔːrədʒɪn/",
+   "translation": "походження",
+   "translation_alt": "джерело; початок",
+   "example_en": "Scientists still argue about the origin of life.",
+   "example_uk": "Науковці досі сперечаються про походження життя."
+  },
+  {
+   "word": "seed",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsiːd/",
+   "translation": "насіння",
+   "translation_alt": "зерно; кісточка",
+   "example_en": "We planted tomato seeds in the garden.",
+   "example_uk": "Ми посіяли в саду насіння помідорів."
+  },
+  {
+   "word": "chase",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈtʃeɪs/",
+   "translation": "переслідувати",
+   "translation_alt": "гнатися; гонитва",
+   "example_en": "The police chased the car through the city.",
+   "example_uk": "Поліція переслідувала автомобіль через усе місто."
+  },
+  {
+   "word": "employ",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪmˈplɔɪ/",
+   "translation": "наймати",
+   "translation_alt": "використовувати; застосовувати",
+   "example_en": "The factory employs about two hundred people.",
+   "example_uk": "Фабрика наймає близько двохсот людей."
+  },
+  {
+   "word": "appoint",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈpɔɪnt/",
+   "translation": "призначати",
+   "translation_alt": "",
+   "example_en": "The president appointed her as the new minister.",
+   "example_uk": "Президент призначив її новою міністеркою."
+  },
+  {
+   "word": "relative",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrelətɪv/",
+   "translation": "родич",
+   "translation_alt": "відносний",
+   "example_en": "We spent the holidays visiting relatives.",
+   "example_uk": "Свята ми провели, гостюючи в родичів."
+  }
+ ]
+}

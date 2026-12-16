@@ -127,6 +127,9 @@ monday,display,Monday
 friday,display,Friday
 saturday,display,Saturday
 sunday,display,Sunday
+tuesday,display,Tuesday
+wednesday,display,Wednesday
+thursday,display,Thursday
 may#noun,display,May
 shall,translation,бути повинним
 shall,translation_alt,буду; будемо

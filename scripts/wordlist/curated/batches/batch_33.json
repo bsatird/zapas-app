@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "violence",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈvaɪələns/",
+   "translation": "насильство",
+   "translation_alt": "жорстокість",
+   "example_en": "The film shows too much violence for children.",
+   "example_uk": "У фільмі забагато насильства для дітей."
+  },
+  {
+   "word": "emergency",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪˈmɝːdʒənsi/",
+   "translation": "надзвичайна ситуація",
+   "translation_alt": "невідкладний випадок; аварійний",
+   "example_en": "Call this number only in an emergency.",
+   "example_uk": "Телефонуй за цим номером лише в надзвичайній ситуації."
+  },
+  {
+   "word": "scare",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsker/",
+   "translation": "лякати",
+   "translation_alt": "страх; переляк",
+   "example_en": "The loud noise scared the little dog.",
+   "example_uk": "Гучний звук налякав маленького песика."
+  },
+  {
+   "word": "grab",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈɡræb/",
+   "translation": "хапати",
+   "translation_alt": "швидко брати; привертати",
+   "example_en": "She grabbed her bag and ran outside.",
+   "example_uk": "Вона схопила сумку й вибігла надвір."
+  },
+  {
+   "word": "solid",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈsɑːlɪd/",
+   "translation": "твердий",
+   "translation_alt": "міцний; суцільний; надійний",
+   "example_en": "Water becomes solid when it freezes.",
+   "example_uk": "Замерзаючи, вода стає твердою."
+  },
+  {
+   "word": "tank",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtæŋk/",
+   "translation": "бак",
+   "translation_alt": "резервуар; танк; акваріум",
+   "example_en": "Fill the tank before the long trip.",
+   "example_uk": "Наповни бак перед довгою поїздкою."
+  },
+  {
+   "word": "bottle",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbɑːtl/",
+   "translation": "пляшка",
+   "translation_alt": "флакон",
+   "example_en": "I bought a bottle of water at the station.",
+   "example_uk": "Я купив пляшку води на вокзалі."
+  },
+  {
+   "word": "bay",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbeɪ/",
+   "translation": "затока",
+   "translation_alt": "бухта; відсік",
+   "example_en": "Our hotel had a beautiful view of the bay.",
+   "example_uk": "З нашого готелю відкривався гарний вид на затоку."
+  },
+  {
+   "word": "assist",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈsɪst/",
+   "translation": "допомагати",
+   "translation_alt": "асистувати; сприяти",
+   "example_en": "The nurse assisted the doctor during the operation.",
+   "example_uk": "Медсестра допомагала лікареві під час операції."
+  },
+  {
+   "word": "painting",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpeɪntɪŋ/",
+   "translation": "картина",
+   "translation_alt": "живопис; фарбування",
+   "example_en": "There is an old painting above the fireplace.",
+   "example_uk": "Над каміном висить стара картина."
+  },
+  {
+   "word": "elect",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪˈlekt/",
+   "translation": "обирати",
+   "translation_alt": "вибирати; новообраний",
+   "example_en": "The people elected a new mayor last year.",
+   "example_uk": "Торік люди обрали нового мера."
+  },
+  {
+   "word": "initial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈnɪʃəl/",
+   "translation": "початковий",
+   "translation_alt": "перший; ініціал",
+   "example_en": "Our initial plan was to travel by train.",
+   "example_uk": "Наш початковий план був їхати потягом."
+  },
+  {
+   "word": "novel",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnɑːvəl/",
+   "translation": "роман",
+   "translation_alt": "новий; незвичний",
+   "example_en": "She is reading a long novel about the war.",
+   "example_uk": "Вона читає довгий роман про війну."
+  },
+  {
+   "word": "suspect",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/səˈspekt/",
+   "translation": "підозрювати",
+   "translation_alt": "припускати",
+   "example_en": "I suspect that he is lying to us.",
+   "example_uk": "Я підозрюю, що він нам бреше."
+  },
+  {
+   "key": "suspect#noun",
+   "word": "suspect",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsʌspekt/",
+   "translation": "підозрюваний",
+   "translation_alt": "підозрілий",
+   "example_en": "The police arrested the suspect near the bank.",
+   "example_uk": "Поліція затримала підозрюваного біля банку."
+  },
+  {
+   "word": "revenue",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈrevənuː/",
+   "translation": "дохід",
+   "translation_alt": "виручка; надходження",
+   "example_en": "The company's revenue grew by ten percent this year.",
+   "example_uk": "Цього року дохід компанії зріс на десять відсотків."
+  },
+  {
+   "word": "excited",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ɪkˈsaɪtɪd/",
+   "translation": "схвильований",
+   "translation_alt": "у захваті; збуджений",
+   "example_en": "The kids were excited before the trip to the zoo.",
+   "example_uk": "Перед поїздкою до зоопарку діти були радісно схвильовані."
+  },
+  {
+   "word": "forever",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/fɚˈevɚ/",
+   "translation": "назавжди",
+   "translation_alt": "вічно; дуже довго",
+   "example_en": "I will remember this day forever.",
+   "example_uk": "Я назавжди запам’ятаю цей день."
+  },
+  {
+   "word": "lovely",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈlʌvli/",
+   "translation": "чудовий",
+   "translation_alt": "гарний; милий",
+   "example_en": "We had a lovely dinner by the sea.",
+   "example_uk": "У нас була чудова вечеря біля моря."
+  },
+  {
+   "word": "mad",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmæd/",
+   "translation": "сердитий",
+   "translation_alt": "божевільний; шалений",
+   "example_en": "Mom was mad at me for coming home late.",
+   "example_uk": "Мама була сердита на мене, бо я пізно повернулася."
+  },
+  {
+   "word": "somewhere",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈsʌmwer/",
+   "translation": "десь",
+   "translation_alt": "кудись",
+   "example_en": "I left my keys somewhere in the kitchen.",
+   "example_uk": "Я десь на кухні залишив ключі."
+  },
+  {
+   "word": "web",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈweb/",
+   "translation": "павутина",
+   "translation_alt": "мережа; інтернет",
+   "example_en": "A big spider was sitting in its web.",
+   "example_uk": "Великий павук сидів у своїй павутині."
+  },
+  {
+   "word": "plate",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpleɪt/",
+   "translation": "тарілка",
+   "translation_alt": "пластина; номерний знак",
+   "example_en": "Put the dirty plates in the sink, please.",
+   "example_uk": "Будь ласка, склади брудні тарілки в мийку."
+  },
+  {
+   "word": "apartment",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/əˈpɑːrtmənt/",
+   "translation": "квартира",
+   "translation_alt": "помешкання",
+   "example_en": "They live in a small apartment downtown.",
+   "example_uk": "Вони живуть у маленькій квартирі в центрі."
+  },
+  {
+   "word": "native",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈneɪtɪv/",
+   "translation": "рідний",
+   "translation_alt": "корінний; місцевий; уродженець",
+   "example_en": "English is not my native language.",
+   "example_uk": "Англійська — не моя рідна мова."
+  },
+  {
+   "word": "capacity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəˈpæsəti/",
+   "translation": "місткість",
+   "translation_alt": "здатність; потужність",
+   "example_en": "The stadium has a capacity of fifty thousand people.",
+   "example_uk": "Місткість стадіону — п’ятдесят тисяч людей."
+  },
+  {
+   "word": "mess",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmes/",
+   "translation": "безлад",
+   "translation_alt": "халепа; бруд",
+   "example_en": "Your room is a complete mess!",
+   "example_uk": "У твоїй кімнаті цілковитий безлад!"
+  },
+  {
+   "word": "adopt",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈdɑːpt/",
+   "translation": "усиновлювати",
+   "translation_alt": "ухвалювати; запроваджувати; переймати",
+   "example_en": "The couple decided to adopt a child.",
+   "example_uk": "Подружжя вирішило усиновити дитину."
+  },
+  {
+   "word": "excellent",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈeksələnt/",
+   "translation": "відмінний",
+   "translation_alt": "чудовий; прекрасний",
+   "example_en": "Our teacher said my essay was excellent.",
+   "example_uk": "Наша вчителька сказала, що мій твір відмінний."
+  },
+  {
+   "word": "honest",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɑːnɪst/",
+   "translation": "чесний",
+   "translation_alt": "щирий; відвертий",
+   "example_en": "Please be honest and tell me the truth.",
+   "example_uk": "Будь ласка, будь чесним і скажи мені правду."
+  },
+  {
+   "word": "nuclear",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈnuːkliɚ/",
+   "translation": "ядерний",
+   "translation_alt": "атомний",
+   "example_en": "Many people are afraid of a nuclear war.",
+   "example_uk": "Багато людей бояться ядерної війни."
+  },
+  {
+   "word": "presence",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈprezəns/",
+   "translation": "присутність",
+   "translation_alt": "наявність",
+   "example_en": "Your presence at the meeting is very important.",
+   "example_uk": "Твоя присутність на зборах дуже важлива."
+  },
+  {
+   "word": "tea",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtiː/",
+   "translation": "чай",
+   "translation_alt": "",
+   "example_en": "My grandmother drinks green tea every morning.",
+   "example_uk": "Моя бабуся щоранку п’є зелений чай."
+  },
+  {
+   "word": "rent",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈrent/",
+   "translation": "орендувати",
+   "translation_alt": "здавати в оренду; орендна плата",
+   "example_en": "We rented a car for the weekend.",
+   "example_uk": "Ми орендували машину на вихідні."
+  },
+  {
+   "word": "lesson",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈlesən/",
+   "translation": "урок",
+   "translation_alt": "заняття; наука",
+   "example_en": "Our first lesson starts at nine o'clock.",
+   "example_uk": "Наш перший урок починається о дев’ятій."
+  },
+  {
+   "word": "affect",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈfekt/",
+   "translation": "впливати",
+   "translation_alt": "зачіпати; уражати",
+   "example_en": "Bad weather can affect your mood.",
+   "example_uk": "Погана погода може впливати на настрій."
+  },
+  {
+   "word": "asset",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈæset/",
+   "translation": "актив",
+   "translation_alt": "перевага; цінність; майно",
+   "example_en": "The company sold some assets to pay its debts.",
+   "example_uk": "Компанія продала частину активів, щоб сплатити борги."
+  },
+  {
+   "word": "error",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈerɚ/",
+   "translation": "помилка",
+   "translation_alt": "похибка",
+   "example_en": "There is an error in the second sentence.",
+   "example_uk": "У другому реченні є помилка."
+  },
+  {
+   "word": "inch",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪntʃ/",
+   "translation": "дюйм",
+   "translation_alt": "",
+   "example_en": "The snow was six inches deep this morning.",
+   "example_uk": "Зранку сніг був завглибшки шість дюймів."
+  },
+  {
+   "word": "admit",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ədˈmɪt/",
+   "translation": "визнавати",
+   "translation_alt": "зізнаватися; приймати; впускати",
+   "example_en": "He admitted that he had made a mistake.",
+   "example_uk": "Він визнав, що помилився."
+  },
+  {
+   "word": "generate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdʒenəreɪt/",
+   "translation": "виробляти",
+   "translation_alt": "генерувати; породжувати",
+   "example_en": "Wind farms generate electricity for thousands of homes.",
+   "example_uk": "Вітрові електростанції виробляють електроенергію для тисяч будинків."
+  },
+  {
+   "word": "delay",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈleɪ/",
+   "translation": "затримка",
+   "translation_alt": "відкладати; затримувати",
+   "example_en": "There was a long delay at the airport.",
+   "example_uk": "В аеропорту була довга затримка."
+  },
+  {
+   "word": "threaten",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈθretən/",
+   "translation": "погрожувати",
+   "translation_alt": "загрожувати",
+   "example_en": "The man threatened to call the police.",
+   "example_uk": "Чоловік погрожував викликати поліцію."
+  },
+  {
+   "word": "girlfriend",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡɝːlfrend/",
+   "translation": "дівчина",
+   "translation_alt": "подруга; кохана",
+   "example_en": "He is going to the movies with his girlfriend.",
+   "example_uk": "Він іде в кіно зі своєю дівчиною."
+  },
+  {
+   "word": "afternoon",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˌæftɚˈnuːn/",
+   "translation": "друга половина дня",
+   "translation_alt": "пообідня пора",
+   "example_en": "We go swimming every Saturday afternoon.",
+   "example_uk": "Щосуботи в другій половині дня ми ходимо плавати."
+  },
+  {
+   "word": "clothes",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkloʊðz/",
+   "translation": "одяг",
+   "translation_alt": "",
+   "example_en": "I need to buy some new clothes for school.",
+   "example_uk": "Мені треба купити новий одяг до школи."
+  },
+  {
+   "word": "electric",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ɪˈlektrɪk/",
+   "translation": "електричний",
+   "translation_alt": "",
+   "example_en": "My uncle drives an electric car.",
+   "example_uk": "Мій дядько їздить на електричному автомобілі."
+  },
+  {
+   "word": "entirely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪnˈtaɪɚli/",
+   "translation": "повністю",
+   "translation_alt": "цілком; зовсім",
+   "example_en": "I agree with you entirely.",
+   "example_uk": "Я повністю з тобою згоден."
+  },
+  {
+   "word": "ill",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɪl/",
+   "translation": "хворий",
+   "translation_alt": "поганий",
+   "example_en": "My grandmother has been ill for two weeks.",
+   "example_uk": "Моя бабуся вже два тижні хвора."
+  },
+  {
+   "word": "plenty",
+   "pos": "pronoun",
+   "level": "B1",
+   "ipa": "/ˈplenti/",
+   "translation": "багато",
+   "translation_alt": "достатньо; удосталь",
+   "example_en": "Don't hurry, we have plenty of time.",
+   "example_uk": "Не поспішай, у нас багато часу."
+  }
+ ]
+}

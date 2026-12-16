@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "recall",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/rɪˈkɔːl/",
+   "translation": "згадувати",
+   "translation_alt": "відкликати",
+   "example_en": "I can't recall the name of that hotel.",
+   "example_uk": "Не можу згадати назву того готелю."
+  },
+  {
+   "word": "boyfriend",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbɔɪfrend/",
+   "translation": "хлопець",
+   "translation_alt": "коханий",
+   "example_en": "Her boyfriend works at a local hospital.",
+   "example_uk": "Її хлопець працює в місцевій лікарні."
+  },
+  {
+   "word": "opposite",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɑːpəzɪt/",
+   "translation": "протилежний",
+   "translation_alt": "навпроти; протилежність",
+   "example_en": "They live on the opposite side of the street.",
+   "example_uk": "Вони живуть на протилежному боці вулиці."
+  },
+  {
+   "word": "ourselves",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/aʊɚˈselvz/",
+   "translation": "себе",
+   "translation_alt": "самі; собі",
+   "example_en": "We should take better care of ourselves.",
+   "example_uk": "Нам слід краще дбати про себе."
+  },
+  {
+   "word": "thursday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈθɝːzdeɪ/",
+   "translation": "четвер",
+   "translation_alt": "",
+   "example_en": "We have a team meeting on Thursday.",
+   "example_uk": "У четвер у нас нарада команди."
+  },
+  {
+   "word": "typically",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈtɪpɪkli/",
+   "translation": "зазвичай",
+   "translation_alt": "типово",
+   "example_en": "The trip typically takes about three hours.",
+   "example_uk": "Поїздка зазвичай триває близько трьох годин."
+  },
+  {
+   "word": "unfortunately",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ʌnˈfɔːrtʃənətli/",
+   "translation": "на жаль",
+   "translation_alt": "",
+   "example_en": "Unfortunately, the tickets were already sold out.",
+   "example_uk": "На жаль, квитки вже розпродали."
+  },
+  {
+   "word": "usual",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈjuːʒuəl/",
+   "translation": "звичайний",
+   "translation_alt": "",
+   "example_en": "I'll have my usual breakfast before work.",
+   "example_uk": "Перед роботою я з’їм свій звичайний сніданок."
+  },
+  {
+   "word": "voter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvoʊtɚ/",
+   "translation": "виборець",
+   "translation_alt": "",
+   "example_en": "Many young voters stayed home on election day.",
+   "example_uk": "Багато молодих виборців у день виборів лишилися вдома."
+  },
+  {
+   "word": "permit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/pɚˈmɪt/",
+   "translation": "дозволяти",
+   "translation_alt": "",
+   "example_en": "Smoking is not permitted inside the building.",
+   "example_uk": "Палити в будівлі не дозволено."
+  },
+  {
+   "key": "permit#noun",
+   "word": "permit",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɝːmɪt/",
+   "translation": "дозвіл",
+   "translation_alt": "перепустка",
+   "example_en": "You need a special permit to park here.",
+   "example_uk": "Щоб паркуватися тут, потрібен спеціальний дозвіл."
+  },
+  {
+   "word": "cancel",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈkænsəl/",
+   "translation": "скасовувати",
+   "translation_alt": "анулювати",
+   "example_en": "They canceled the flight because of the storm.",
+   "example_uk": "Рейс скасували через бурю."
+  },
+  {
+   "word": "tall",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈtɔːl/",
+   "translation": "високий",
+   "translation_alt": "заввишки",
+   "example_en": "My brother is very tall for his age.",
+   "example_uk": "Мій брат дуже високий як на свій вік."
+  },
+  {
+   "word": "sight",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsaɪt/",
+   "translation": "зір",
+   "translation_alt": "вигляд; видовище; пам’ятка",
+   "example_en": "My grandmother's sight is getting worse every year.",
+   "example_uk": "Зір моєї бабусі щороку погіршується."
+  },
+  {
+   "word": "enable",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪˈneɪbəl/",
+   "translation": "давати змогу",
+   "translation_alt": "уможливлювати; вмикати",
+   "example_en": "The scholarship enabled her to study abroad.",
+   "example_uk": "Стипендія дала їй змогу навчатися за кордоном."
+  },
+  {
+   "word": "spin",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈspɪn/",
+   "translation": "крутитися",
+   "translation_alt": "обертати; прясти; оберт",
+   "example_en": "The wheels kept spinning in the deep snow.",
+   "example_uk": "Колеса й далі крутилися в глибокому снігу."
+  },
+  {
+   "word": "bother",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbɑːðɚ/",
+   "translation": "турбувати",
+   "translation_alt": "заважати; клопіт",
+   "example_en": "Sorry to bother you, but can I ask something?",
+   "example_uk": "Вибачте, що турбую, але можна дещо запитати?"
+  },
+  {
+   "word": "repeat",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/rɪˈpiːt/",
+   "translation": "повторювати",
+   "translation_alt": "",
+   "example_en": "Could you repeat the question, please?",
+   "example_uk": "Чи не могли б ви повторити запитання?"
+  },
+  {
+   "word": "muscle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmʌsəl/",
+   "translation": "м’яз",
+   "translation_alt": "сила",
+   "example_en": "I hurt a muscle in my back yesterday.",
+   "example_uk": "Учора я пошкодив м’яз спини."
+  },
+  {
+   "word": "rescue",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈreskjuː/",
+   "translation": "рятувати",
+   "translation_alt": "порятунок",
+   "example_en": "Firefighters rescued two children from the burning house.",
+   "example_uk": "Пожежники врятували двох дітей із палаючого будинку."
+  },
+  {
+   "word": "noise",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈnɔɪz/",
+   "translation": "шум",
+   "translation_alt": "гамір; звук",
+   "example_en": "The noise from the street kept me awake.",
+   "example_uk": "Шум із вулиці не давав мені заснути."
+  },
+  {
+   "word": "visitor",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈvɪzɪtɚ/",
+   "translation": "відвідувач",
+   "translation_alt": "гість; турист",
+   "example_en": "The castle attracts thousands of visitors every summer.",
+   "example_uk": "Замок щоліта приваблює тисячі відвідувачів."
+  },
+  {
+   "word": "tight",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈtaɪt/",
+   "translation": "тісний",
+   "translation_alt": "тугий; щільний; суворий",
+   "example_en": "These shoes are too tight for me.",
+   "example_uk": "Ці черевики мені затісні."
+  },
+  {
+   "word": "cake",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkeɪk/",
+   "translation": "торт",
+   "translation_alt": "тістечко; пиріг",
+   "example_en": "Mom baked a chocolate cake for my birthday.",
+   "example_uk": "Мама спекла шоколадний торт на мій день народження."
+  },
+  {
+   "word": "empty",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈempti/",
+   "translation": "порожній",
+   "translation_alt": "спорожняти",
+   "example_en": "The fridge was completely empty when we got home.",
+   "example_uk": "Коли ми повернулися додому, холодильник був зовсім порожній."
+  },
+  {
+   "word": "breakfast",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbrekfəst/",
+   "translation": "сніданок",
+   "translation_alt": "",
+   "example_en": "What did you have for breakfast today?",
+   "example_uk": "Що ти їв сьогодні на сніданок?"
+  },
+  {
+   "word": "capable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkeɪpəbəl/",
+   "translation": "здатний",
+   "translation_alt": "умілий; компетентний",
+   "example_en": "She is capable of running the whole team.",
+   "example_uk": "Вона здатна керувати всією командою."
+  },
+  {
+   "word": "drunk",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdrʌŋk/",
+   "translation": "п’яний",
+   "translation_alt": "п’яниця",
+   "example_en": "He was too drunk to drive home.",
+   "example_uk": "Він був надто п’яний, щоб сідати за кермо."
+  },
+  {
+   "word": "familiar",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/fəˈmɪljɚ/",
+   "translation": "знайомий",
+   "translation_alt": "обізнаний; фамільярний",
+   "example_en": "Her face looks familiar to me.",
+   "example_uk": "Її обличчя здається мені знайомим."
+  },
+  {
+   "word": "guilty",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɡɪlti/",
+   "translation": "винний",
+   "translation_alt": "",
+   "example_en": "I feel guilty about forgetting her birthday.",
+   "example_uk": "Я почуваюся винним, бо забув про її день народження."
+  },
+  {
+   "word": "largely",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈlɑːrdʒli/",
+   "translation": "здебільшого",
+   "translation_alt": "",
+   "example_en": "The old town was largely destroyed during the war.",
+   "example_uk": "Старе місто здебільшого було зруйноване під час війни."
+  },
+  {
+   "word": "medium",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈmiːdiəm/",
+   "translation": "середній",
+   "translation_alt": "засіб; посередник",
+   "example_en": "I'd like a medium coffee with milk, please.",
+   "example_uk": "Мені середню каву з молоком, будь ласка."
+  },
+  {
+   "word": "perfectly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈpɝːfɪktli/",
+   "translation": "ідеально",
+   "translation_alt": "цілком; бездоганно",
+   "example_en": "The new jacket fits me perfectly.",
+   "example_uk": "Нова куртка сидить на мені ідеально."
+  },
+  {
+   "word": "relevant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈreləvənt/",
+   "translation": "доречний",
+   "translation_alt": "актуальний; відповідний",
+   "example_en": "Please include only relevant information in your report.",
+   "example_uk": "Будь ласка, додай у звіт лише доречну інформацію."
+  },
+  {
+   "word": "unable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈeɪbəl/",
+   "translation": "нездатний",
+   "translation_alt": "",
+   "example_en": "Many patients are unable to walk without help.",
+   "example_uk": "Багато пацієнтів нездатні ходити без допомоги."
+  },
+  {
+   "word": "pleasure",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpleʒɚ/",
+   "translation": "задоволення",
+   "translation_alt": "насолода; радість",
+   "example_en": "She reads for pleasure every evening.",
+   "example_uk": "Щовечора вона читає для задоволення."
+  },
+  {
+   "word": "deputy",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdepjəti/",
+   "translation": "заступник",
+   "translation_alt": "депутат",
+   "example_en": "The deputy will lead the meeting today.",
+   "example_uk": "Сьогодні нараду проводитиме заступник."
+  },
+  {
+   "word": "succeed",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/səkˈsiːd/",
+   "translation": "досягати успіху",
+   "translation_alt": "вдаватися; ставати наступником",
+   "example_en": "If you work hard, you will succeed.",
+   "example_uk": "Якщо наполегливо працюватимеш, досягнеш успіху."
+  },
+  {
+   "word": "loud",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈlaʊd/",
+   "translation": "гучний",
+   "translation_alt": "голосно; кричущий",
+   "example_en": "The music at the party was too loud.",
+   "example_uk": "Музика на вечірці була надто гучна."
+  },
+  {
+   "word": "supporter",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/səˈpɔːrtɚ/",
+   "translation": "прихильник",
+   "translation_alt": "уболівальник",
+   "example_en": "He has always been a strong supporter of the reform.",
+   "example_uk": "Він завжди був палким прихильником реформи."
+  },
+  {
+   "word": "wire",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwaɪɚ/",
+   "translation": "дріт",
+   "translation_alt": "провід; переказувати",
+   "example_en": "The fence is made of thin metal wire.",
+   "example_uk": "Огорожа зроблена з тонкого металевого дроту."
+  },
+  {
+   "word": "relate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈleɪt/",
+   "translation": "стосуватися",
+   "translation_alt": "пов’язувати; розповідати; розуміти",
+   "example_en": "These questions relate to your previous job.",
+   "example_uk": "Ці запитання стосуються вашої попередньої роботи."
+  },
+  {
+   "word": "penalty",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpenəlti/",
+   "translation": "покарання",
+   "translation_alt": "штраф; пенальті",
+   "example_en": "There is a strict penalty for drunk driving.",
+   "example_uk": "За водіння напідпитку передбачене суворе покарання."
+  },
+  {
+   "word": "pet",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈpet/",
+   "translation": "домашня тварина",
+   "translation_alt": "улюбленець; гладити",
+   "example_en": "Do you have any pets at home?",
+   "example_uk": "У тебе вдома є домашні тварини?"
+  },
+  {
+   "word": "saint",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈseɪnt/",
+   "translation": "святий",
+   "translation_alt": "праведник",
+   "example_en": "The church is named after a local saint.",
+   "example_uk": "Церкву названо на честь місцевого святого."
+  },
+  {
+   "word": "neighborhood",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈneɪbɚhʊd/",
+   "translation": "район",
+   "translation_alt": "околиця; сусідство",
+   "example_en": "We live in a quiet neighborhood near the park.",
+   "example_uk": "Ми живемо в тихому районі біля парку."
+  },
+  {
+   "word": "afford",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈfɔːrd/",
+   "translation": "дозволяти собі",
+   "translation_alt": "надавати",
+   "example_en": "We can't afford a new car this year.",
+   "example_uk": "Цього року ми не можемо дозволити собі нову машину."
+  },
+  {
+   "word": "log",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɔːɡ/",
+   "translation": "колода",
+   "translation_alt": "поліно; журнал; реєструвати",
+   "example_en": "He sat down on a fallen log in the forest.",
+   "example_uk": "Він сів на повалену колоду в лісі."
+  },
+  {
+   "word": "trail",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtreɪl/",
+   "translation": "стежка",
+   "translation_alt": "слід; волочити",
+   "example_en": "We followed a narrow trail up the mountain.",
+   "example_uk": "Ми піднімалися на гору вузькою стежкою."
+  },
+  {
+   "word": "appointment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈpɔɪntmənt/",
+   "translation": "запис",
+   "translation_alt": "домовлена зустріч; призначення",
+   "example_en": "I have a dentist appointment at three o'clock.",
+   "example_uk": "О третій у мене запис до стоматолога."
+  }
+ ]
+}
