@@ -123,7 +123,7 @@ def test_cmudict_ipa_puts_the_stress_mark_before_the_syllable():
 
 def test_cmudict_mismatch_is_a_warning_for_us_entries():
     entry = us(word="record", pos="verb", ipa="/rɪˈkɔːd/", translation="записувати", translation_alt="",
-               example_en="We record every meeting at work.", example_uk="Ми записуємо кожну нараду.")
+               example_en="We record every meeting at work.", example_uk="Треба записувати кожну нараду.")
     found = warnings([entry], {}, PRON)["record"]
     assert any("ipa differs from CMUdict (/rɪˈkɔːrd/, /ˈrekɚd/)" in m for m in found)
     assert "record" not in warnings([{**entry, "ipa": "/rɪˈkɔːrd/"}], {}, PRON)

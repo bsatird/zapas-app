@@ -2,7 +2,7 @@ import pytest
 
 from steps.validate import (
     apply_overrides, check_batch, check_entry, extract_registers, normalize, split_register, validate,
-    warnings,
+    translation_in_example, warnings,
 )
 
 GOOD = {
@@ -104,8 +104,9 @@ def test_check_batch_size_and_prompt_version():
     assert any("prompt_version" in m for m in check_batch("batch_07", {"meta": {"prompt_version": 1}, "words": [GOOD]}))
     assert check_batch("batch_07", {"meta": {"prompt_version": 2}, "words": [GOOD]}) == []
     assert check_batch("batch_17", {"meta": {"prompt_version": 3}, "words": [GOOD]}) == []
-    assert any("prompt_version" in m for m in check_batch("batch_17", {"meta": {"prompt_version": 5}, "words": [GOOD]}))
+    assert any("prompt_version" in m for m in check_batch("batch_17", {"meta": {"prompt_version": 6}, "words": [GOOD]}))
     assert check_batch("batch_21", {"meta": {"prompt_version": 4}, "words": [GOOD]}) == []
+    assert check_batch("batch_43", {"meta": {"prompt_version": 5}, "words": [GOOD]}) == []
 
 
 def test_warnings_mark_entries_for_review():
@@ -119,16 +120,46 @@ def test_warnings_mark_entries_for_review():
     ]
     found = warnings(entries, {"decide": "A2", "make": "B1", "can": "A1", "old": "A1"})
     assert "level B1 -> A1" in found["make"]
-    assert "can" not in found  # -ти is an infinitive
+    assert not any("infinitive" in m for m in found.get("can", []))  # -ти is an infinitive
     assert any("same translation" in m for m in found["old"])
     assert any("same example_en" in m for m in found["decide"])
     assert not any("infinitive" in m for m in found.get("make", []))
     odd = {**base, "word": "must", "pos": "verb", "translation": "мусиш"}
     assert "verb translation is not an infinitive" in warnings([odd], {})["must"]
     tagged = {**base, "word": "piss", "pos": "verb", "translation": "сцяти (вульг.)"}
-    assert "piss" not in warnings([tagged], {})  # a style mark after an infinitive is fine
+    # a style mark after an infinitive is fine
+    assert not any("infinitive" in m for m in warnings([tagged], {}).get("piss", []))
     pilot_long = {**normalize(GOOD), "batch": "batch_01", "example_en": "We decided."}
     assert any("5-12 words" in m for m in warnings([pilot_long], {})["decide"])
+
+
+@pytest.mark.parametrize(("translation", "example_uk"), [
+    ("ставлення", "У нього позитивне ставлення до роботи."),
+    ("золотий", "У неї гарне золоте волосся."),          # another form of the word
+    ("пляшка (розм.)", "Він купив пляшку води."),       # the style mark does not count
+    ("вдавати", "Він удавав, що спить."),                # «в» / «у» at the start
+    ("п’яний", "Він був надто пяний."),                  # apostrophes do not count
+    ("мати", "Моя мати вдома."),                         # a short word
+    ("останній (із двох названих)", "В останньому випадку ми все скасуємо."),
+    ("щоразу, коли", "Щоразу, коли я це чую, усміхаюся."),
+])
+def test_translation_in_example_finds_a_form(translation, example_uk):
+    assert translation_in_example(translation, example_uk)
+
+
+@pytest.mark.parametrize(("translation", "example_uk"), [
+    ("ставлення", "Він позитивно ставиться до роботи."),  # another part of speech
+    ("обід", "Давай завтра пообідаємо разом."),
+    ("провина", "Ти не винен, що ми спізнилися."),
+    ("друга половина дня", "Ми плаваємо в другій половині."),  # one word of the phrase is missing
+])
+def test_translation_in_example_misses(translation, example_uk):
+    assert not translation_in_example(translation, example_uk)
+
+
+def test_warning_when_the_translation_is_not_in_the_example():
+    e = {**normalize(GOOD), "batch": "batch_07", "translation": "обід"}
+    assert "main translation not in example_uk" in warnings([e], {})["decide"]
 
 
 def test_display_override_changes_only_the_case():

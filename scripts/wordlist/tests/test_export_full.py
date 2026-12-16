@@ -5,7 +5,7 @@ import export_full
 
 def entry(word, translation, batch="batch_17"):
     return {"word": word, "pos": "noun", "level": "A1", "ipa": "/x/", "translation": translation,
-            "translation_alt": "", "example_en": f"This is a {word} here.", "example_uk": "Це тут.",
+            "translation_alt": "", "example_en": f"This is a {word} here.", "example_uk": f"Тут {translation}.",
             "batch": batch}
 
 

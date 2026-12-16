@@ -35,8 +35,8 @@ SENTENCE_END_RE = re.compile(r"[.!?]$")
 EN_TOKEN_RE = re.compile(r"[a-z]+")
 EXAMPLE_WORDS = (5, 12)
 # Prompt versions accepted from STRICT_FROM_BATCH on: 2 (batches 07-16), 3 (17-20, adult register),
-# 4 (stage 10b: American English, homograph twins).
-PROMPT_VERSIONS = (2, 3, 4)
+# 4 (stage 10b: American English, homograph twins), 5 (from batch_43: translation in example_uk).
+PROMPT_VERSIONS = (2, 3, 4, 5)
 # Style marks a translation may end with, e.g. 'дупа (вульг.)' (prompt v3). The build moves the
 # mark of the main translation into `register`; marks inside translation_alt stay as text.
 STYLE_TAG_RE = re.compile(r" \((розм|груб|вульг|образл|зневажл|жарг|сленг)\.\)$")
@@ -299,6 +299,25 @@ def pos_mismatch(e: dict, forms_fn: FormsFn) -> str | None:
     return other if before and all(b in cues for b in before) else None
 
 
+def _plain(word: str) -> str:
+    """Lowercase, no apostrophes; «в» and «у» at the start are the same letter (euphony)."""
+    word = re.sub("[’']", "", word.lower()).strip("-")
+    return "у" + word[1:] if word.startswith("в") else word
+
+
+def translation_in_example(translation: str, example_uk: str) -> bool:
+    """Every word of the main translation (notes in brackets aside) has a word in the example
+    with the same stem: its first 70% of letters, at least 4 (a shorter word: all of them).
+    A heuristic for warnings only: it misses changes inside the stem («сіль» — «солі»)."""
+    text = NOTE_RE.sub("", STYLE_TAG_RE.sub("", translation))
+    found = [_plain(w) for w in UK_WORD_RE.findall(example_uk.lower())]
+    for word in filter(None, map(_plain, UK_WORD_RE.findall(text.lower()))):
+        stem = word[:max(4, round(len(word) * 0.7))]
+        if not any(w.startswith(stem) for w in found):
+            return False
+    return True
+
+
 def warnings(entries: list[dict], provisional: dict[str, str],
              pron: dict[str, list[list[str]]] | None = None,
              forms_fn: FormsFn | None = None) -> dict[str, list[str]]:
@@ -336,6 +355,8 @@ def warnings(entries: list[dict], provisional: dict[str, str],
             warn(w, f"example_en seems to use the word as a {other}, pos is {e['pos']}")
         if any(vsi_after_consonant(e[k]) for k in UK_FIELDS):
             warn(w, "«всі/все» → «усі/усе» (PROMPT v4)")
+        if not translation_in_example(e["translation"], e["example_uk"]):
+            warn(w, "main translation not in example_uk")
         by_translation.setdefault(e["translation"], []).append(w)
         by_example.setdefault(e["example_en"].lower(), []).append(w)
     for groups, what in ((by_translation, "translation"), (by_example, "example_en")):
