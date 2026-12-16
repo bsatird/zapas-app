@@ -128,3 +128,33 @@ friday,display,Friday
 saturday,display,Saturday
 sunday,display,Sunday
 may#noun,display,May
+shall,translation,бути повинним
+shall,translation_alt,буду; будемо
+shall,level,B2
+shall,example_en,All players shall wear a helmet.
+shall,example_uk,Усі гравці повинні носити шолом.
+before,example_en,Let's meet before the concert.
+before,example_uk,Зустріньмося перед концертом.
+around,example_en,There are many cafes around the station.
+around,example_uk,Навколо вокзалу багато кав’ярень.
+towards,translation,у бік
+towards,translation_alt,до; щодо; назустріч
+towards,example_uk,Собака побіг у бік воріт.
+anyway,translation,усе одно
+anyway,translation_alt,так чи інакше; у будь-якому разі; утім
+anyway,example_uk,"Ішов дощ, але ми все одно вийшли надвір."
+annual,example_uk,У липні в місті відбувається щорічний музичний фестиваль.
+advice,translation_alt,
+weak,translation_alt,кволий; неміцний
+fellow,translation,хлопець (розм.)
+fellow,translation_alt,товариш; колега; науковий співробітник
+within,translation_alt,у межах; усередині
+along,translation_alt,разом; уперед
+saturday,ipa,/ˈsætɚdeɪ/
+actual,translation,фактичний
+actual,translation_alt,справжній; дійсний
+actual,example_uk,"Фактична вартість виявилася набагато вищою, ніж ми очікували."
+majority,level,B1
+honor,level,B1
+survey,level,B1
+surround,level,B1
