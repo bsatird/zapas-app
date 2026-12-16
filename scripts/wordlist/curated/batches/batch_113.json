@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "attendant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈtendənt/",
+   "translation": "черговий",
+   "translation_alt": "доглядальник; супутній",
+   "example_en": "The parking attendant showed us where to leave the car.",
+   "example_uk": "Черговий на парковці показав нам, де залишити машину."
+  },
+  {
+   "word": "cavity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkævəti/",
+   "translation": "порожнина",
+   "translation_alt": "карієс; дупло",
+   "example_en": "The dentist found a small cavity in my tooth.",
+   "example_uk": "Стоматолог знайшов у моєму зубі невелику порожнину."
+  },
+  {
+   "word": "acquaintance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈkweɪntəns/",
+   "translation": "знайомий",
+   "translation_alt": "знайома; знайомство",
+   "example_en": "He is not a friend, just an acquaintance.",
+   "example_uk": "Він не друг, а просто знайомий."
+  },
+  {
+   "word": "hurdle",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhɝːdəl/",
+   "translation": "перешкода",
+   "translation_alt": "бар’єр",
+   "example_en": "Money was the biggest hurdle for our project.",
+   "example_uk": "Гроші були найбільшою перешкодою для нашого проєкту."
+  },
+  {
+   "word": "roam",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈroʊm/",
+   "translation": "блукати",
+   "translation_alt": "мандрувати",
+   "example_en": "Wild horses roam freely across the plains.",
+   "example_uk": "Дикі коні вільно блукають рівнинами."
+  },
+  {
+   "word": "stocking",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstɑːkɪŋ/",
+   "translation": "панчоха",
+   "translation_alt": "",
+   "example_en": "She wore black stockings to the party.",
+   "example_uk": "Вона вдягла на вечірку чорні панчохи."
+  },
+  {
+   "word": "alignment",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈlaɪnmənt/",
+   "translation": "вирівнювання",
+   "translation_alt": "узгодженість; відповідність",
+   "example_en": "The mechanic checked the wheel alignment on my car.",
+   "example_uk": "Механік перевірив вирівнювання коліс моєї машини."
+  },
+  {
+   "word": "backpack",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbækˌpæk/",
+   "translation": "рюкзак",
+   "translation_alt": "подорожувати з рюкзаком",
+   "example_en": "I put my books in my backpack.",
+   "example_uk": "Я поклав книжки в рюкзак."
+  },
+  {
+   "word": "bliss",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈblɪs/",
+   "translation": "блаженство",
+   "translation_alt": "безмежне щастя",
+   "example_en": "A quiet morning with coffee is pure bliss.",
+   "example_uk": "Тихий ранок із кавою — справжнє блаженство."
+  },
+  {
+   "word": "bodily",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈbɑːdəli/",
+   "translation": "тілесний",
+   "translation_alt": "фізичний; силоміць",
+   "example_en": "The attack caused serious bodily harm.",
+   "example_uk": "Напад завдав серйозних тілесних ушкоджень."
+  },
+  {
+   "word": "collaborative",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/kəˈlæbəˌreɪtɪv/",
+   "translation": "спільний",
+   "translation_alt": "колективний",
+   "example_en": "The book was a collaborative effort by three writers.",
+   "example_uk": "Книжка стала спільною працею трьох авторів."
+  },
+  {
+   "word": "daisy",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdeɪzi/",
+   "translation": "ромашка",
+   "translation_alt": "стокротка",
+   "example_en": "The field was full of white daisies.",
+   "example_uk": "Поле було вкрите білими ромашками."
+  },
+  {
+   "word": "definite",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdefənɪt/",
+   "translation": "чіткий",
+   "translation_alt": "певний; остаточний",
+   "example_en": "We need a definite answer by Friday.",
+   "example_uk": "Нам потрібна чітка відповідь до п’ятниці."
+  },
+  {
+   "word": "developmental",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˌveləpˈmentəl/",
+   "translation": "розвивальний",
+   "translation_alt": "пов’язаний з розвитком",
+   "example_en": "The school offers developmental programs for young children.",
+   "example_uk": "Школа пропонує розвивальні програми для маленьких дітей.",
+   "confidence": "low"
+  },
+  {
+   "word": "faint",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfeɪnt/",
+   "translation": "слабкий",
+   "translation_alt": "ледь помітний; непритомніти",
+   "example_en": "I heard a faint sound from the kitchen.",
+   "example_uk": "Я почув слабкий звук із кухні."
+  },
+  {
+   "word": "fertility",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/fɚˈtɪləti/",
+   "translation": "родючість",
+   "translation_alt": "плідність; народжуваність",
+   "example_en": "The fertility of the soil here is very high.",
+   "example_uk": "Родючість ґрунту тут дуже висока."
+  },
+  {
+   "word": "foremost",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈfɔːrmoʊst/",
+   "translation": "провідний",
+   "translation_alt": "найважливіший; передусім",
+   "example_en": "She is one of the foremost experts in this field.",
+   "example_uk": "Вона одна з провідних експертів у цій галузі."
+  },
+  {
+   "word": "greenhouse",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡriːnˌhaʊs/",
+   "translation": "теплиця",
+   "translation_alt": "парниковий",
+   "example_en": "My grandmother grows tomatoes in a greenhouse.",
+   "example_uk": "Моя бабуся вирощує помідори в теплиці."
+  },
+  {
+   "word": "invalid",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪnˈvælɪd/",
+   "translation": "недійсний",
+   "translation_alt": "хибний; некоректний",
+   "example_en": "This ticket is invalid because it has expired.",
+   "example_uk": "Цей квиток недійсний, бо термін його дії минув."
+  },
+  {
+   "word": "jointly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈdʒɔɪntli/",
+   "translation": "спільно",
+   "translation_alt": "разом",
+   "example_en": "The house is jointly owned by two brothers.",
+   "example_uk": "Будинок належить двом братам спільно."
+  },
+  {
+   "word": "lightweight",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlaɪtˌweɪt/",
+   "translation": "легкий",
+   "translation_alt": "несерйозний; легковаговик",
+   "example_en": "This lightweight jacket is perfect for spring.",
+   "example_uk": "Ця легка куртка ідеально підходить для весни."
+  },
+  {
+   "word": "newborn",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnuːˌbɔːrn/",
+   "translation": "новонароджений",
+   "translation_alt": "новонароджена",
+   "example_en": "Newborns sleep for most of the day.",
+   "example_uk": "Новонароджені сплять більшу частину дня."
+  },
+  {
+   "word": "notch",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈnɑːtʃ/",
+   "translation": "зарубка",
+   "translation_alt": "виїмка; щабель",
+   "example_en": "He cut a notch in the stick with his knife.",
+   "example_uk": "Він зробив ножем зарубку на палиці."
+  },
+  {
+   "word": "parental",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/pəˈrentəl/",
+   "translation": "батьківський",
+   "translation_alt": "",
+   "example_en": "This movie needs parental guidance for young children.",
+   "example_uk": "Для маленьких дітей цей фільм потребує батьківського нагляду."
+  },
+  {
+   "word": "parole",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/pəˈroʊl/",
+   "translation": "умовно-дострокове звільнення",
+   "translation_alt": "звільняти умовно-достроково",
+   "example_en": "After five years in prison, he was released on parole.",
+   "example_uk": "Після п’яти років у в’язниці він отримав умовно-дострокове звільнення."
+  }
+ ]
+}

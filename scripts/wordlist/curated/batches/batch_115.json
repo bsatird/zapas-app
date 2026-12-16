@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "complement",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkɑːmpləment/",
+   "translation": "доповнювати",
+   "translation_alt": "",
+   "example_en": "The wine complements the fish perfectly.",
+   "example_uk": "Вино чудово доповнює рибу."
+  },
+  {
+   "word": "conquest",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɑːnkwest/",
+   "translation": "завоювання",
+   "translation_alt": "підкорення",
+   "example_en": "The conquest of the city took three months.",
+   "example_uk": "Завоювання міста тривало три місяці."
+  },
+  {
+   "word": "continuity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌkɑːntəˈnuːəti/",
+   "translation": "безперервність",
+   "translation_alt": "наступність; послідовність",
+   "example_en": "The team needs continuity after so many changes.",
+   "example_uk": "Команді потрібна безперервність після стількох змін."
+  },
+  {
+   "word": "credible",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈkredəbəl/",
+   "translation": "достовірний",
+   "translation_alt": "правдоподібний; переконливий",
+   "example_en": "The police found no credible evidence against him.",
+   "example_uk": "Поліція не знайшла проти нього достовірних доказів."
+  },
+  {
+   "word": "delightful",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dɪˈlaɪtfəl/",
+   "translation": "чудовий",
+   "translation_alt": "чарівний; приємний",
+   "example_en": "We had a delightful evening with our neighbors.",
+   "example_uk": "Ми провели чудовий вечір із сусідами."
+  },
+  {
+   "word": "drainage",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdreɪnɪdʒ/",
+   "translation": "дренаж",
+   "translation_alt": "водовідведення; осушення",
+   "example_en": "Poor drainage caused flooding in the garden.",
+   "example_uk": "Через поганий дренаж сад затопило."
+  },
+  {
+   "word": "embarrassment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪmˈberəsmənt/",
+   "translation": "збентеження",
+   "translation_alt": "сором; ніяковість",
+   "example_en": "Her face turned red with embarrassment.",
+   "example_uk": "Її обличчя почервоніло від збентеження."
+  },
+  {
+   "word": "felony",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfeləni/",
+   "translation": "тяжкий злочин",
+   "translation_alt": "",
+   "example_en": "Robbery is a felony in every state.",
+   "example_uk": "Пограбування — тяжкий злочин у кожному штаті."
+  },
+  {
+   "word": "flint",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈflɪnt/",
+   "translation": "кремінь",
+   "translation_alt": "",
+   "example_en": "Early people made tools from flint.",
+   "example_uk": "Давні люди робили знаряддя з кременю."
+  },
+  {
+   "word": "floral",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈflɔːrəl/",
+   "translation": "квітковий",
+   "translation_alt": "квітчастий",
+   "example_en": "The room had a light floral smell.",
+   "example_uk": "У кімнаті був легкий квітковий запах."
+  },
+  {
+   "word": "fortress",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɔːrtrəs/",
+   "translation": "фортеця",
+   "translation_alt": "твердиня",
+   "example_en": "The old fortress stands on a high hill.",
+   "example_uk": "Стара фортеця стоїть на високому пагорбі."
+  },
+  {
+   "word": "fundamentally",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˌfʌndəˈmentəli/",
+   "translation": "докорінно",
+   "translation_alt": "по суті; в основі",
+   "example_en": "The internet has fundamentally changed how we work.",
+   "example_uk": "Інтернет докорінно змінив те, як ми працюємо."
+  },
+  {
+   "word": "herd",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɝːd/",
+   "translation": "стадо",
+   "translation_alt": "натовп; зганяти",
+   "example_en": "A herd of cows was crossing the road.",
+   "example_uk": "Через дорогу переходило стадо корів."
+  },
+  {
+   "word": "immortal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈmɔːrtəl/",
+   "translation": "безсмертний",
+   "translation_alt": "вічний",
+   "example_en": "In the story, the king wanted to be immortal.",
+   "example_uk": "В історії король хотів стати безсмертним."
+  },
+  {
+   "word": "incumbent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈkʌmbənt/",
+   "translation": "чинний посадовець",
+   "translation_alt": "чинний; обов’язковий",
+   "example_en": "The incumbent lost the election by a few votes.",
+   "example_uk": "Чинний посадовець програв вибори кількома голосами."
+  },
+  {
+   "word": "insufficient",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌɪnsəˈfɪʃənt/",
+   "translation": "недостатній",
+   "translation_alt": "",
+   "example_en": "The court found the evidence insufficient.",
+   "example_uk": "Суд визнав докази недостатніми."
+  },
+  {
+   "word": "jelly",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdʒeli/",
+   "translation": "джем",
+   "translation_alt": "желе (брит.)",
+   "example_en": "I made a peanut butter and jelly sandwich.",
+   "example_uk": "Я зробив бутерброд з арахісовою пастою і джемом.",
+   "confidence": "low"
+  },
+  {
+   "word": "lick",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈlɪk/",
+   "translation": "лизати",
+   "translation_alt": "облизувати",
+   "example_en": "The cat was licking its paws.",
+   "example_uk": "Кіт лизав лапи."
+  },
+  {
+   "word": "literal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈlɪtɚəl/",
+   "translation": "буквальний",
+   "translation_alt": "дослівний",
+   "example_en": "This is a literal translation of the poem.",
+   "example_uk": "Це буквальний переклад вірша."
+  },
+  {
+   "word": "lunar",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈluːnɚ/",
+   "translation": "місячний",
+   "translation_alt": "",
+   "example_en": "A lunar eclipse will happen next week.",
+   "example_uk": "Наступного тижня буде місячне затемнення."
+  },
+  {
+   "word": "maternal",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/məˈtɝːnəl/",
+   "translation": "материнський",
+   "translation_alt": "по матері",
+   "example_en": "She felt a strong maternal instinct.",
+   "example_uk": "Вона відчувала сильний материнський інстинкт."
+  },
+  {
+   "word": "mold",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmoʊld/",
+   "translation": "пліснява",
+   "translation_alt": "форма; формувати",
+   "example_en": "There was mold on the old bread.",
+   "example_uk": "На старому хлібі була пліснява."
+  },
+  {
+   "word": "oblige",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈblaɪdʒ/",
+   "translation": "зобов’язувати",
+   "translation_alt": "робити послугу",
+   "example_en": "The law obliges employers to pay the minimum wage.",
+   "example_uk": "Закон зобов’язує роботодавців платити мінімальну зарплату."
+  },
+  {
+   "word": "occurrence",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈkɝːəns/",
+   "translation": "явище",
+   "translation_alt": "випадок; подія",
+   "example_en": "Power outages are a common occurrence here in winter.",
+   "example_uk": "Узимку відключення світла тут — звичне явище."
+  },
+  {
+   "word": "outrageous",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/aʊtˈreɪdʒəs/",
+   "translation": "обурливий",
+   "translation_alt": "епатажний; неймовірний",
+   "example_en": "The prices in this restaurant are outrageous.",
+   "example_uk": "Ціни в цьому ресторані обурливі."
+  }
+ ]
+}

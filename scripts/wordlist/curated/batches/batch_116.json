@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "proclaim",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/proʊˈkleɪm/",
+   "translation": "проголошувати",
+   "translation_alt": "оголошувати; заявляти",
+   "example_en": "The country proclaimed its independence in 1991.",
+   "example_uk": "Країна проголосила незалежність у 1991 році."
+  },
+  {
+   "word": "prohibition",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌproʊəˈbɪʃən/",
+   "translation": "заборона",
+   "translation_alt": "сухий закон",
+   "example_en": "There is a strict prohibition on smoking here.",
+   "example_uk": "Тут діє сувора заборона на куріння."
+  },
+  {
+   "word": "registry",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈredʒɪstri/",
+   "translation": "реєстр",
+   "translation_alt": "реєстраційна служба",
+   "example_en": "Her name was added to the national registry.",
+   "example_uk": "Її ім’я внесли до національного реєстру."
+  },
+  {
+   "word": "remarkably",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/rɪˈmɑːrkəbli/",
+   "translation": "надзвичайно",
+   "translation_alt": "напрочуд; помітно",
+   "example_en": "The old car runs remarkably well.",
+   "example_uk": "Стара машина їздить надзвичайно добре."
+  },
+  {
+   "word": "simplicity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/sɪmˈplɪsəti/",
+   "translation": "простота",
+   "translation_alt": "",
+   "example_en": "I love the simplicity of this design.",
+   "example_uk": "Мені подобається простота цього дизайну."
+  },
+  {
+   "word": "softly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsɔːftli/",
+   "translation": "тихо",
+   "translation_alt": "м’яко; ніжно",
+   "example_en": "She spoke softly to the sleeping baby.",
+   "example_uk": "Вона тихо говорила до сплячого немовляти."
+  },
+  {
+   "word": "sustainability",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səˌsteɪnəˈbɪləti/",
+   "translation": "сталість",
+   "translation_alt": "стійкість; екологічність",
+   "example_en": "The company focuses on sustainability and clean energy.",
+   "example_uk": "Компанія зосереджується на сталості та чистій енергії."
+  },
+  {
+   "word": "undercover",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌʌndɚˈkʌvɚ/",
+   "translation": "таємний",
+   "translation_alt": "під прикриттям; негласний",
+   "example_en": "An undercover police officer joined the gang.",
+   "example_uk": "Таємний поліцейський проник у банду."
+  },
+  {
+   "word": "vegetation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌvedʒəˈteɪʃən/",
+   "translation": "рослинність",
+   "translation_alt": "",
+   "example_en": "The hills are covered with thick vegetation.",
+   "example_uk": "Пагорби вкриті густою рослинністю."
+  },
+  {
+   "word": "velvet",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvelvɪt/",
+   "translation": "оксамит",
+   "translation_alt": "",
+   "example_en": "The chair was covered in soft blue velvet.",
+   "example_uk": "Крісло було оббите м’яким синім оксамитом."
+  },
+  {
+   "word": "cherish",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈtʃerɪʃ/",
+   "translation": "дорожити",
+   "translation_alt": "плекати; берегти",
+   "example_en": "I will always cherish these memories.",
+   "example_uk": "Я завжди дорожитиму цими спогадами."
+  },
+  {
+   "word": "contemplate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈkɑːntəmˌpleɪt/",
+   "translation": "обмірковувати",
+   "translation_alt": "споглядати; розглядати можливість",
+   "example_en": "She contemplated moving to another city.",
+   "example_uk": "Вона обмірковувала переїзд до іншого міста."
+  },
+  {
+   "word": "dart",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdɑːrt/",
+   "translation": "дротик",
+   "translation_alt": "кидатися; метнутися",
+   "example_en": "He threw the dart at the board.",
+   "example_uk": "Він кинув дротик у мішень."
+  },
+  {
+   "word": "recycle",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/riˈsaɪkəl/",
+   "translation": "переробляти",
+   "translation_alt": "повторно використовувати",
+   "example_en": "We recycle plastic bottles and old newspapers.",
+   "example_uk": "Ми переробляємо пластикові пляшки й старі газети."
+  },
+  {
+   "word": "ape",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈeɪp/",
+   "translation": "мавпа",
+   "translation_alt": "мавпувати; наслідувати",
+   "example_en": "Gorillas and chimpanzees are large apes.",
+   "example_uk": "Горили й шимпанзе — великі людиноподібні мавпи."
+  },
+  {
+   "word": "brag",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbræɡ/",
+   "translation": "хвалитися",
+   "translation_alt": "",
+   "example_en": "He likes to brag about his new car.",
+   "example_uk": "Він любить хвалитися своєю новою машиною."
+  },
+  {
+   "word": "glacier",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡleɪʃɚ/",
+   "translation": "льодовик",
+   "translation_alt": "",
+   "example_en": "The glacier is melting faster every year.",
+   "example_uk": "Льодовик тане щороку швидше."
+  },
+  {
+   "word": "apostle",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/əˈpɑːsəl/",
+   "translation": "апостол",
+   "translation_alt": "поборник",
+   "example_en": "Peter was one of the twelve apostles.",
+   "example_uk": "Петро був одним із дванадцяти апостолів."
+  },
+  {
+   "word": "excerpt",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈeksɝːpt/",
+   "translation": "уривок",
+   "translation_alt": "витяг",
+   "example_en": "We read an excerpt from her new novel.",
+   "example_uk": "Ми прочитали уривок з її нового роману."
+  },
+  {
+   "word": "diaper",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdaɪpɚ/",
+   "translation": "підгузок",
+   "translation_alt": "",
+   "example_en": "The baby needs a clean diaper.",
+   "example_uk": "Малюкові потрібен чистий підгузок."
+  },
+  {
+   "word": "hardship",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhɑːrdʃɪp/",
+   "translation": "скрута",
+   "translation_alt": "нестаток; випробування",
+   "example_en": "The family faced great hardship during the war.",
+   "example_uk": "Під час війни родина зазнала великої скрути."
+  },
+  {
+   "word": "clap",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈklæp/",
+   "translation": "плескати",
+   "translation_alt": "аплодувати; ляскати",
+   "example_en": "The children clapped their hands to the music.",
+   "example_uk": "Діти плескали в долоні під музику."
+  },
+  {
+   "word": "dungeon",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʌndʒən/",
+   "translation": "підземелля",
+   "translation_alt": "темниця",
+   "example_en": "The prisoner was locked in a dark dungeon.",
+   "example_uk": "В’язня замкнули в темному підземеллі."
+  },
+  {
+   "word": "vineyard",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvɪnjɚd/",
+   "translation": "виноградник",
+   "translation_alt": "",
+   "example_en": "We visited a small vineyard in California.",
+   "example_uk": "Ми побували на невеликому винограднику в Каліфорнії."
+  },
+  {
+   "word": "amusing",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈmjuːzɪŋ/",
+   "translation": "кумедний",
+   "translation_alt": "дотепний",
+   "example_en": "He told us an amusing story about his dog.",
+   "example_uk": "Він розповів нам кумедну історію про свого собаку."
+  }
+ ]
+}

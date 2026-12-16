@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "prevalent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈprevələnt/",
+   "translation": "поширений",
+   "translation_alt": "переважаючий",
+   "example_en": "This disease is more prevalent in hot countries.",
+   "example_uk": "Ця хвороба більш поширена в жарких країнах."
+  },
+  {
+   "word": "prom",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈprɑːm/",
+   "translation": "випускний бал",
+   "translation_alt": "",
+   "example_en": "She bought a new dress for the prom.",
+   "example_uk": "Вона купила нову сукню на випускний бал."
+  },
+  {
+   "word": "questionable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkwestʃənəbəl/",
+   "translation": "сумнівний",
+   "translation_alt": "підозрілий",
+   "example_en": "His decision to sell the house was questionable.",
+   "example_uk": "Його рішення продати будинок було сумнівним."
+  },
+  {
+   "word": "queue",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkjuː/",
+   "translation": "черга",
+   "translation_alt": "стояти в черзі",
+   "example_en": "We waited in a long queue for tickets.",
+   "example_uk": "Ми чекали на квитки в довгій черзі."
+  },
+  {
+   "word": "seventy",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈsevənti/",
+   "translation": "сімдесят",
+   "translation_alt": "",
+   "example_en": "My grandfather is seventy years old today.",
+   "example_uk": "Моєму дідусеві сьогодні сімдесят років."
+  },
+  {
+   "word": "sparkle",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈspɑːrkəl/",
+   "translation": "блищати",
+   "translation_alt": "іскритися; блиск",
+   "example_en": "The lake sparkled in the morning sun.",
+   "example_uk": "Озеро блищало на ранковому сонці."
+  },
+  {
+   "word": "sweater",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈswetɚ/",
+   "translation": "светр",
+   "translation_alt": "",
+   "example_en": "It's cold, so wear a warm sweater.",
+   "example_uk": "Холодно, тож одягни теплий светр."
+  },
+  {
+   "word": "traction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtrækʃən/",
+   "translation": "зчеплення",
+   "translation_alt": "тяга; підтримка",
+   "example_en": "The tires lost traction on the icy road.",
+   "example_uk": "Шини втратили зчеплення з обледенілою дорогою."
+  },
+  {
+   "word": "trout",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtraʊt/",
+   "translation": "форель",
+   "translation_alt": "",
+   "example_en": "We caught three trout in the river.",
+   "example_uk": "Ми зловили в річці три форелі."
+  },
+  {
+   "word": "turnover",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtɝːnˌoʊvɚ/",
+   "translation": "плинність кадрів",
+   "translation_alt": "оборот (брит.); втрата м’яча",
+   "example_en": "High employee turnover is costly for small businesses.",
+   "example_uk": "Висока плинність кадрів дорого коштує малому бізнесу."
+  },
+  {
+   "word": "unwanted",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ʌnˈwɑːntɪd/",
+   "translation": "небажаний",
+   "translation_alt": "непотрібний",
+   "example_en": "Delete unwanted emails to free up space.",
+   "example_uk": "Видаляйте небажані листи, щоб звільнити місце."
+  },
+  {
+   "word": "visibility",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌvɪzəˈbɪləti/",
+   "translation": "видимість",
+   "translation_alt": "помітність",
+   "example_en": "Visibility was poor because of the thick fog.",
+   "example_uk": "Через густий туман видимість була поганою."
+  },
+  {
+   "word": "wherein",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/werˈɪn/",
+   "translation": "у якому",
+   "translation_alt": "де; в чому",
+   "example_en": "He described a situation wherein nobody was responsible.",
+   "example_uk": "Він описав ситуацію, у якій ніхто не був відповідальним."
+  },
+  {
+   "word": "mash",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈmæʃ/",
+   "translation": "товкти",
+   "translation_alt": "розминати; пюре",
+   "example_en": "Mash the potatoes with a little butter.",
+   "example_uk": "Товчіть картоплю з шматочком вершкового масла."
+  },
+  {
+   "word": "incur",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈkɝː/",
+   "translation": "зазнавати",
+   "translation_alt": "накликати; нести",
+   "example_en": "The company incurred heavy losses last year.",
+   "example_uk": "Минулого року компанія зазнала великих збитків."
+  },
+  {
+   "word": "loot",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈluːt/",
+   "translation": "грабувати",
+   "translation_alt": "мародерствувати; здобич",
+   "example_en": "Rioters looted shops in the city center.",
+   "example_uk": "Учасники заворушень грабували магазини в центрі міста."
+  },
+  {
+   "word": "voucher",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvaʊtʃɚ/",
+   "translation": "ваучер",
+   "translation_alt": "талон; купон",
+   "example_en": "I got a voucher for a free meal.",
+   "example_uk": "Я отримав ваучер на безкоштовний обід."
+  },
+  {
+   "word": "safeguard",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈseɪfˌɡɑːrd/",
+   "translation": "захищати",
+   "translation_alt": "охороняти; гарантія; запобіжний захід",
+   "example_en": "We must safeguard children from online dangers.",
+   "example_uk": "Ми маємо захищати дітей від небезпек в інтернеті."
+  },
+  {
+   "word": "wrestler",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreslɚ/",
+   "translation": "борець",
+   "translation_alt": "реслер",
+   "example_en": "The wrestler trained hard for the competition.",
+   "example_uk": "Борець наполегливо тренувався перед змаганнями."
+  },
+  {
+   "word": "foe",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈfoʊ/",
+   "translation": "ворог",
+   "translation_alt": "супротивник",
+   "example_en": "They were once friends but are now foes.",
+   "example_uk": "Колись вони були друзями, а тепер вороги."
+  },
+  {
+   "word": "heap",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhiːp/",
+   "translation": "купа",
+   "translation_alt": "безліч; звалювати",
+   "example_en": "There was a heap of dirty clothes on the floor.",
+   "example_uk": "На підлозі лежала купа брудного одягу."
+  },
+  {
+   "word": "swimmer",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈswɪmɚ/",
+   "translation": "плавець",
+   "translation_alt": "плавчиня",
+   "example_en": "My brother is a strong swimmer.",
+   "example_uk": "Мій брат — сильний плавець."
+  },
+  {
+   "word": "reviewer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈvjuːɚ/",
+   "translation": "рецензент",
+   "translation_alt": "оглядач; критик",
+   "example_en": "The reviewer praised the new restaurant.",
+   "example_uk": "Рецензент похвалив новий ресторан."
+  },
+  {
+   "word": "abundant",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/əˈbʌndənt/",
+   "translation": "рясний",
+   "translation_alt": "численний; багатий",
+   "example_en": "We had abundant rain this spring.",
+   "example_uk": "Цієї весни випали рясні дощі."
+  },
+  {
+   "word": "comparative",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kəmˈpærətɪv/",
+   "translation": "порівняльний",
+   "translation_alt": "відносний; вищий ступінь",
+   "example_en": "She wrote a comparative study of two languages.",
+   "example_uk": "Вона написала порівняльне дослідження двох мов."
+  }
+ ]
+}
