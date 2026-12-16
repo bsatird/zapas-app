@@ -266,8 +266,8 @@ freak,register,colloq
 discount#verb,translation_alt,відкидати; не брати до уваги
 sacrifice,example_uk,Заради її навчання батьки принесли чимало жертв.
 sue,example_uk,Вона збирається подати до суду на компанію за невиплачену зарплату.
-valuable,example_en,This old watch is very valuable.
-valuable,example_uk,Цей старий годинник дуже цінний.
+valuable,example_en,Thieves took cash and other valuable items.
+valuable,example_uk,Злодії забрали гроші й інші цінні речі.
 juice,example_en,I drink apple juice every morning.
 juice,example_uk,Щоранку я п’ю яблучний сік.
 legacy,example_en,His greatest legacy is the school he founded.
@@ -281,3 +281,5 @@ creator,level,B1
 viewer,level,B1
 survival,level,B1
 lifetime,level,B1
+enforcement,translation,контроль за дотриманням
+enforcement,example_uk,Суворий контроль за дотриманням обмежень швидкості врятував багато життів.
