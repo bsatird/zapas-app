@@ -216,3 +216,12 @@ def test_entry_register_is_checked():
 def test_forms_of_a_verb_the_dictionary_knows_only_in_its_base_form():
     assert {"dare", "dares", "dared", "daring"} <= lemminflect_forms("dare")
     assert {"decided", "deciding"} <= lemminflect_forms("decide")
+
+
+def test_a_sentence_may_start_with_a_quoted_word():
+    quoted = {"example_en": "“Decide” is a common verb in English.",
+              "example_uk": "«Вирішувати» — це поширене дієслово."}
+    assert errors_for(**quoted) == []
+    for field, value in (("example_en", "“decide” is a common verb in English."),
+                         ("example_uk", "«вирішувати» — це поширене дієслово.")):
+        assert any("not a full sentence" in e for e in errors_for(**{**quoted, field: value}))

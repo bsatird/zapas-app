@@ -32,6 +32,7 @@ LATIN_RE = re.compile(r"[A-Za-z]")
 CYRILLIC_RE = re.compile(r"[А-Яа-яЄєІіЇїҐґ]")
 RUSSIAN_ONLY_RE = re.compile(r"[ЫыЭэЁёЪъ]")
 SENTENCE_END_RE = re.compile(r"[.!?]$")
+OPENING_QUOTES = "“‘«„\"'"
 EN_TOKEN_RE = re.compile(r"[a-z]+")
 EXAMPLE_WORDS = (5, 12)
 # Prompt versions accepted from STRICT_FROM_BATCH on: 2 (batches 07-16), 3 (17-20, adult register),
@@ -166,6 +167,11 @@ def example_length_ok(e: dict) -> bool:
     return lo <= len(e["example_en"].split()) <= hi
 
 
+def starts_with_capital(text: str) -> bool:
+    """A sentence may open with a quoted word: “Decide” is a verb."""
+    return text.lstrip(OPENING_QUOTES)[:1].isupper()
+
+
 def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
     errs = []
     for k in REQUIRED:
@@ -224,14 +230,14 @@ def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
     if en:
         if CYRILLIC_RE.search(en) or CYRILLIC_RE.search(e["word"]):
             errs.append("example_en: Cyrillic letters")
-        if len(en.split()) < 3 or not SENTENCE_END_RE.search(en) or not en[0].isupper():
+        if len(en.split()) < 3 or not SENTENCE_END_RE.search(en) or not starts_with_capital(en):
             errs.append("example_en: not a full sentence")
         if is_strict(e) and not example_length_ok(e):
             errs.append(f"example_en: not {EXAMPLE_WORDS[0]}-{EXAMPLE_WORDS[1]} words")
         if e["word"] and not forms_fn(e["word"]) & set(EN_TOKEN_RE.findall(en.lower())):
             errs.append(f"example_en: does not contain '{e['word']}' or its form")
     uk = e["example_uk"]
-    if uk and (not SENTENCE_END_RE.search(uk) or not uk[0].isupper()):
+    if uk and (not SENTENCE_END_RE.search(uk) or not starts_with_capital(uk)):
         errs.append("example_uk: not a full sentence")
     return errs
 
