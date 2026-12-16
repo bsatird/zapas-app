@@ -29,9 +29,12 @@ export function gridLayout(counts: Squares, width: number, { cell, gap, radius }
   const side = short(cell - 2 * radius);
   const corner = (dx: number, dy: number) => `a${radius} ${radius} 0 0 1 ${dx} ${dy}`;
   // Everything after the starting point is relative, so it is the same for every square.
+  // Without a radius, a plain square: about a fifth of the text, which matters for 5000 words.
   const outline =
-    `h${side}${corner(radius, radius)}v${side}${corner(-radius, radius)}` +
-    `h${-side}${corner(-radius, -radius)}v${-side}${corner(radius, -radius)}z`;
+    radius > 0
+      ? `h${side}${corner(radius, radius)}v${side}${corner(-radius, radius)}` +
+        `h${-side}${corner(-radius, -radius)}v${-side}${corner(radius, -radius)}z`
+      : `h${side}v${side}h${-side}z`;
 
   let index = 0;
   const path = (count: number) => {

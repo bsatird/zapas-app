@@ -3,6 +3,7 @@ import type { Database, SqlValue } from './database';
 import { LEVELS, type ContentRepo, type Level, type Word, type WordFilter } from './types';
 
 const COLUMNS = `id, word, ipa, pos, level, translation, translation_alt AS translationAlt, register,
+  alt_register AS altRegister,
   example_en AS exampleEn, example_uk AS exampleUk, freq_rank AS freqRank`;
 
 export function emptyLevelCounts(): Record<Level, number> {

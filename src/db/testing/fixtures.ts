@@ -11,6 +11,7 @@ export function word(id: number, level: Level = 'A1', pos: PartOfSpeech = 'noun'
     translation: `слово${id}`,
     translationAlt: id % 2 ? null : 'ще; одне',
     register: id % 3 ? 'none' : 'colloq',
+    altRegister: 'none',
     exampleEn: `word${id} example`,
     exampleUk: 'приклад',
     freqRank: id * 10,
@@ -37,27 +38,34 @@ export function progress(wordId: number, patch: Partial<WordProgress> = {}): Wor
   };
 }
 
-// The words.db schema the pipeline produces (scripts/wordlist/steps/build.py).
-// `legacy`: the schema up to stage 10a, without `register` (the style mark sat in the translation).
+// The words.db schema the pipeline produces (scripts/wordlist/steps/build.py), or an older one
+// that a phone may still have: `stage10a` without `register` (the style mark sat in the
+// translation), `stage11a` without `alt_register`.
+export type ContentSchema = 'current' | 'stage11a' | 'stage10a';
+
 export async function seedContent(
   db: Database,
   words: Word[],
   contentVersion = 'v1',
-  { legacy = false }: { legacy?: boolean } = {},
+  { schema = 'current' }: { schema?: ContentSchema } = {},
 ) {
+  const register = schema !== 'stage10a';
+  const altRegister = schema === 'current';
   await db.exec(`
     CREATE TABLE words (id INTEGER PRIMARY KEY, word TEXT, ipa TEXT, pos TEXT, level TEXT,
-      translation TEXT, translation_alt TEXT, ${legacy ? '' : "register TEXT NOT NULL DEFAULT 'none',"}
+      translation TEXT, translation_alt TEXT, ${register ? "register TEXT NOT NULL DEFAULT 'none'," : ''}
+      ${altRegister ? "alt_register TEXT NOT NULL DEFAULT 'none'," : ''}
       example_en TEXT, example_uk TEXT, freq_rank INTEGER, image TEXT, audio TEXT);
     CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT);
   `);
   for (const w of words) {
-    const head = [w.id, w.word, w.ipa, w.pos, w.level, w.translation, w.translationAlt];
-    const tail = [w.exampleEn, w.exampleUk, w.freqRank];
-    await db.run(
-      `INSERT INTO words VALUES (${legacy ? '?, '.repeat(10) : '?, '.repeat(11)}NULL, NULL)`,
-      legacy ? [...head, ...tail] : [...head, w.register, ...tail],
-    );
+    const values = [
+      ...[w.id, w.word, w.ipa, w.pos, w.level, w.translation, w.translationAlt],
+      ...(register ? [w.register] : []),
+      ...(altRegister ? [w.altRegister] : []),
+      ...[w.exampleEn, w.exampleUk, w.freqRank],
+    ];
+    await db.run(`INSERT INTO words VALUES (${'?, '.repeat(values.length)}NULL, NULL)`, values);
   }
   const meta = { content_version: contentVersion, built_at: '2026-12-13', source_attribution: 'src' };
   for (const [key, value] of Object.entries(meta)) {

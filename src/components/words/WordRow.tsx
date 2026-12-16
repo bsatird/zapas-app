@@ -15,6 +15,7 @@ import { actionsFor, type WordAction } from '../../words/model';
 import { AppText } from '../AppText';
 import { PressableScale } from '../PressableScale';
 import { WordText } from '../WordText';
+import { PosTag } from '../PosTag';
 import { RegisterBadge } from '../RegisterBadge';
 import { LevelBadge } from './LevelBadge';
 import { showActions } from './showActions';
@@ -27,6 +28,7 @@ type Props = {
   done: number; // training steps, for learning words
   total: number;
   sessionOpen: boolean;
+  twin: boolean; // another word has the same spelling: show the part of speech
   onAction: (wordId: number, action: WordAction) => Promise<void>;
   onOpen: (wordId: number) => void;
 };
@@ -61,7 +63,7 @@ function SwipeAction({ action }: { action: WordAction }) {
 }
 
 export const WordRow = memo(function WordRow(props: Props) {
-  const { word, status, done, total, sessionOpen, onAction, onOpen } = props;
+  const { word, status, done, total, sessionOpen, twin, onAction, onOpen } = props;
   const theme = useTheme();
   const styles = useStyles.sheetOf(theme);
   const { colors } = theme;
@@ -106,6 +108,7 @@ export const WordRow = memo(function WordRow(props: Props) {
           accessibilityRole="button"
           accessibilityLabel={uk.words.row([
             word.word,
+            ...(twin ? [uk.pos[word.pos]] : []),
             ...(word.register === 'none' ? [] : [uk.register.full[word.register]]),
             status === 'new' ? word.level : status === 'learning' ? uk.words.step(done, total) : uk.words.knownMark,
           ])}
@@ -119,6 +122,7 @@ export const WordRow = memo(function WordRow(props: Props) {
           <WordText variant="wordList" english style={styles.word}>
             {word.word}
           </WordText>
+          {twin && <PosTag pos={word.pos} />}
           <RegisterBadge register={word.register} />
           {status === 'new' && <LevelBadge level={word.level} />}
           {status === 'learning' && <StageRing done={done} total={total} />}

@@ -18,6 +18,7 @@ import type { Verdict } from './answers';
 import { momentAt, type Calendar } from './calendar';
 import { buildExercise, evaluate, type Answer, type Exercise } from './exercises';
 import { forecastDays, type DayForecast } from './forecast';
+import { hasTwin } from './homographs';
 import { computeStreak, goalProgress, weekOf, type GoalProgress, type WeekDay } from './progress';
 import { pickQuizWords } from './quiz';
 import { createSessionQueue, planSession, type PlanResult, type SessionPlan, type Unavailable } from './session';
@@ -215,8 +216,10 @@ export function createLearningService(deps: LearningDeps): LearningService {
         exercise = null;
         return;
       }
-      const type = scheduler.nextExercise(cardOf(rows.get(id)!), rng, { audio });
-      exercise = buildExercise(type, byId.get(id)!, all, rng);
+      const word = byId.get(id)!;
+      // A spelling with two words (record: verb and noun) has one system voice: no listening.
+      const type = scheduler.nextExercise(cardOf(rows.get(id)!), rng, { audio: audio && !hasTwin(word, all) });
+      exercise = buildExercise(type, word, all, rng);
     };
 
     async function record(current: Exercise, correct: boolean) {

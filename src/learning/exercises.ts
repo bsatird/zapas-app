@@ -4,12 +4,14 @@ import { shuffle, type Rng } from '../srs/random';
 import type { ExerciseType } from '../srs/types';
 import { checkAssembly, checkSpelling, makeTiles, type Tile, type Verdict } from './answers';
 import { pickDistractors, type DistractorMode } from './distractors';
+import { hasTwin } from './homographs';
 import { synonymsOf } from './synonyms';
 
 export type Option = { wordId: number; text: string };
 
 export type Exercise =
-  | { type: 'chooseTranslation'; word: Word; prompt: string; options: Option[] }
+  // twin: another word is spelt the same (record: verb and noun), so the prompt names the part of speech.
+  | { type: 'chooseTranslation'; word: Word; prompt: string; options: Option[]; twin: boolean }
   | { type: 'chooseWord'; word: Word; prompt: string; options: Option[] }
   | { type: 'listen'; word: Word; options: Option[] }
   | { type: 'assemble'; word: Word; prompt: string; tiles: Tile[] }
@@ -29,7 +31,13 @@ function options(word: Word, pool: readonly Word[], mode: DistractorMode, rng: R
 export function buildExercise(type: ExerciseType, word: Word, pool: readonly Word[], rng: Rng): Exercise {
   switch (type) {
     case 'chooseTranslation':
-      return { type, word, prompt: word.word, options: options(word, pool, 'translation', rng) };
+      return {
+        type,
+        word,
+        prompt: word.word,
+        options: options(word, pool, 'translation', rng),
+        twin: hasTwin(word, pool),
+      };
     case 'chooseWord':
       return { type, word, prompt: word.translation, options: options(word, pool, 'word', rng) };
     case 'listen':

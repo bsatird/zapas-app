@@ -275,6 +275,19 @@ export const uk = {
     numeral: 'Числівник',
     interjection: 'Вигук',
   },
+  // Next to a word whose spelling another word shares (record: verb and noun).
+  posShort: {
+    noun: 'ім.',
+    verb: 'дієсл.',
+    adjective: 'прикм.',
+    adverb: 'присл.',
+    pronoun: 'займ.',
+    preposition: 'прийм.',
+    conjunction: 'спол.',
+    determiner: 'означ.',
+    numeral: 'числ.',
+    interjection: 'виг.',
+  },
   learn: {
     loading: 'Готуємо тренування…',
     close: 'Закрити',

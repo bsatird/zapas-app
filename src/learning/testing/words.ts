@@ -19,6 +19,7 @@ export function testWord(id: number, patch: Partial<Word> = {}): Word {
     translation: `переклад${id}`,
     translationAlt: null,
     register: 'none',
+    altRegister: 'none',
     exampleEn: `A ${word}.`,
     exampleUk: 'Приклад.',
     freqRank: id,
