@@ -5,8 +5,9 @@ screening says now, so a rescreen never drops a word that users may have progres
 is the final one (batch + overrides). The rest of the stage is the most frequent kept words not
 yet taken: either regardless of level (STAGE_BY_LEVEL = False, stage 10a) or per level, so that
 the stage has the level shares of the kept list.
-Deferred words (curated/screen/deferred.csv, reasons in STAGE_DEFERS) count for the shares but
-are not taken.
+Deferred words (curated/screen/deferred.csv) whose reason is in STAGE_DEFERS count for the shares
+but are not taken. STAGE_DEFERS is empty since 10b (decision 108): function words and `self` are
+taken like any other word, and deferred.csv is only a record.
 
 Homographs (stage 10b): the sample is drawn over lemmas; then every picked word brings its twins
 (curated/homographs.csv, key `word#pos`) with its own rank, right after it. Twins are on top of
@@ -131,13 +132,18 @@ def fixed_words() -> list[dict]:
     return [{"freq_rank": rank[spelling(k)], "word": k, "level": final[k]} for k in with_id]
 
 
+def skip_set(deferred: dict[str, str], reasons: tuple[str, ...] = STAGE_DEFERS) -> frozenset[str]:
+    """Deferred words the stage does not take: those whose reason is in `reasons`."""
+    return frozenset(w for w, reason in deferred.items() if reason in reasons)
+
+
 def skipped_words() -> frozenset[str]:
     deferred = read_deferred()
     known = {r["word"] for r in read_csv(LEMMAS_CSV)}
     unknown = sorted(set(deferred) - known)
     if unknown:
         raise ValueError(f"deferred words that are not candidates (typos?): {' '.join(unknown)}")
-    return frozenset(w for w, reason in deferred.items() if reason in STAGE_DEFERS)
+    return skip_set(deferred)
 
 
 def run() -> int:

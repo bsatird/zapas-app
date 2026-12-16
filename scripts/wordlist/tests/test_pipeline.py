@@ -3,7 +3,7 @@ import json
 import pytest
 
 from steps import ids, normalize, sample
-from steps.common import read_deferred, read_screen
+from steps.common import STAGE_DEFERS, read_deferred, read_screen
 from steps.filter import select
 
 FREQ = {"be": 0.004, "was": 0.006, "child": 0.0003, "children": 0.0003, "data": 0.0002,
@@ -186,6 +186,14 @@ def test_stage_sample_skips_deferred_words_but_keeps_their_share():
     assert not {"w1", "w3", "w21"} & set(words)
     assert [r["word"] for r in s if r["level"] == "A1"] == ["w2", "w4", "w5", "w6", "w7"]
     assert [r["word"] for r in s if r["level"] == "B1"] == ["w22", "w23", "w24", "w25", "w26"]
+
+
+def test_stage_10b_takes_function_words_and_self():
+    deferred = {"about": "closed_class", "self": "later", "will": "closed_class"}
+    assert STAGE_DEFERS == ()  # decision 108: deferred.csv is only a record now
+    assert sample.skip_set(deferred) == frozenset()
+    assert sample.skip_set(deferred, ("closed_class",)) == {"about", "will"}  # as 10a did
+    assert sample.skip_set(deferred, ("closed_class", "later")) == {"about", "self", "will"}
 
 
 def test_read_deferred_checks_reasons_and_repeats(tmp_path):

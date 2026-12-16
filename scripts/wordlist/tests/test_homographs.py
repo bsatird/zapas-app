@@ -4,7 +4,7 @@ import pytest
 from steps import build, ids
 from steps.common import entry_key, key_pos, read_homographs, spelling, twin_key
 from steps.sample import with_twins
-from steps.validate import apply_overrides, check_entry, normalize, validate
+from steps.validate import apply_overrides, assign_batches, check_entry, normalize, validate
 
 RECORD = {
     "word": "record", "pos": "verb", "level": "A2", "ipa": "/rɪˈkɔːd/",
@@ -96,3 +96,13 @@ def test_content_version_ignores_pipeline_fields():
     plain = build.content_version([row])
     assert plain == build.content_version([{**row, "batch": "batch_09", "key": "kid", "confidence": "low"}])
     assert plain != build.content_version([{**row, "pos": "verb"}])
+
+
+def test_to_generate_keeps_a_twin_in_the_batch_of_its_main_word():
+    # record would be the 4th of 4 and record#noun the 5th: both move to the next batch.
+    keys = ["a", "b", "c", "record", "record#noun", "d", "tear", "tear#noun", "tear#verb"]
+    assert assign_batches(keys, 22, size=4) == [
+        "batch_22", "batch_22", "batch_22", "batch_23", "batch_23", "batch_23",
+        "batch_24", "batch_24", "batch_24"]
+    # Without twins: plain slices of `size`.
+    assert assign_batches(list("abcde"), 1, size=2) == ["batch_01"] * 2 + ["batch_02"] * 2 + ["batch_03"]

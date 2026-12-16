@@ -364,6 +364,24 @@ def load_all() -> list[dict]:
     return extract_registers(apply_overrides(load_batches(), overrides))
 
 
+def assign_batches(keys: list[str], first: int, size: int = BATCH_SIZE) -> list[str]:
+    """Batch name per key, `size` keys a batch, but a twin (`word#pos`) stays in the batch of the
+    key before it (its main word or another twin), so a batch may close a little early."""
+    groups: list[list[str]] = []
+    for key in keys:
+        if key_pos(key) and groups and spelling(groups[-1][0]) == spelling(key):
+            groups[-1].append(key)
+        else:
+            groups.append([key])
+    names, number, filled = [], first, 0
+    for group in groups:
+        if filled and filled + len(group) > size:
+            number, filled = number + 1, 0
+        names.extend([f"batch_{number:02d}"] * len(group))
+        filled += len(group)
+    return names
+
+
 def run() -> int:
     sample = read_csv(SAMPLE_CSV)
     entries = load_all()
@@ -377,9 +395,8 @@ def run() -> int:
         first = len(list(BATCH_DIR.glob("batch_*.json"))) + 1 if BATCH_DIR.exists() else 1
         info = {r["word"]: r for r in sample}
         rows = [
-            {"batch": f"batch_{first + i // BATCH_SIZE:02d}", "freq_rank": info[w]["freq_rank"],
-             "word": w, "level": info[w]["level"]}
-            for i, w in enumerate(missing)
+            {"batch": batch, "freq_rank": info[w]["freq_rank"], "word": w, "level": info[w]["level"]}
+            for batch, w in zip(assign_batches(missing, first), missing)
         ]
         write_csv(TO_GENERATE_CSV, ["batch", "freq_rank", "word", "level"], rows)
         raise PipelineStop(f"generation needed: {len(missing)} words in {TO_GENERATE_CSV}")

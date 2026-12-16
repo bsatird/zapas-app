@@ -37,12 +37,14 @@ POS = (
     "conjunction", "determiner", "numeral", "interjection",
 )
 # closed_class: function words (pronouns, determiners, prepositions, conjunctions, modal and
-# auxiliary verbs, demonstratives, question words), left for stage 10b.
-# later: a content word without a clear main translation for a card (self), left for stage 10b.
+# auxiliary verbs, demonstratives, question words); 10a left them out.
+# later: a content word without a clear main translation for a card (self); 10a left it out.
 # (Until prompt v3 there was also `sensitive`; dropped: the dictionary is for adults.)
+# Since 10b deferred.csv is only a record of which words these are (decision 108).
 DEFER_REASONS = ("closed_class", "later")
-# Reasons the current stage skips (10b drops them from here).
-STAGE_DEFERS = ("closed_class", "later")
+# Reasons the current stage skips: none since 10b, which takes function words and `self`
+# (decision 108). 10a skipped ("closed_class", "later").
+STAGE_DEFERS: tuple[str, ...] = ()
 SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_lemma", "nonword")
 
 # 10b: 5062, not 5000: the 67 words returned by the 10b rescreen (false friends, coarse words)
