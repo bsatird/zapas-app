@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "dense",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdens/",
+   "translation": "густий",
+   "translation_alt": "щільний; тупий (розм.)",
+   "example_en": "We got lost in the dense forest.",
+   "example_uk": "Ми заблукали в густому лісі."
+  },
+  {
+   "word": "desperately",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈdespərətli/",
+   "translation": "відчайдушно",
+   "translation_alt": "конче",
+   "example_en": "The doctors fought desperately to save his life.",
+   "example_uk": "Лікарі відчайдушно боролися за його життя."
+  },
+  {
+   "word": "financially",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/faɪˈnænʃəli/",
+   "translation": "фінансово",
+   "translation_alt": "",
+   "example_en": "She became financially independent at twenty-two.",
+   "example_uk": "Вона стала фінансово незалежною у двадцять два роки."
+  },
+  {
+   "word": "furious",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfjʊriəs/",
+   "translation": "розлючений",
+   "translation_alt": "шалений; запеклий",
+   "example_en": "Dad was furious when I crashed his car.",
+   "example_uk": "Тато був розлючений, коли я розбив його машину."
+  },
+  {
+   "word": "hydrogen",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhaɪdrədʒən/",
+   "translation": "водень",
+   "translation_alt": "",
+   "example_en": "Hydrogen is the lightest of all chemical elements.",
+   "example_uk": "Водень — найлегший з усіх хімічних елементів."
+  },
+  {
+   "word": "intact",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈtækt/",
+   "translation": "неушкоджений",
+   "translation_alt": "",
+   "example_en": "Only one house remained intact after the bombing.",
+   "example_uk": "Після бомбардування неушкодженим лишився тільки один будинок."
+  },
+  {
+   "word": "intake",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɪnˌteɪk/",
+   "translation": "споживання",
+   "translation_alt": "набір учнів; впускний отвір",
+   "example_en": "My doctor told me to reduce my salt intake.",
+   "example_uk": "Лікарка порадила мені зменшити споживання солі."
+  },
+  {
+   "word": "irrelevant",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ɪˈreləvənt/",
+   "translation": "неістотний",
+   "translation_alt": "недоречний",
+   "example_en": "Your age is irrelevant; we only care about skills.",
+   "example_uk": "Ваш вік неістотний: нас цікавлять лише навички."
+  },
+  {
+   "word": "lawn",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɔːn/",
+   "translation": "газон",
+   "translation_alt": "",
+   "example_en": "Our neighbor mows his lawn on Saturdays.",
+   "example_uk": "Наш сусід косить газон щосуботи."
+  },
+  {
+   "word": "pity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɪti/",
+   "translation": "жалість",
+   "translation_alt": "шкода; жаліти",
+   "example_en": "I don't want your pity, I need your help.",
+   "example_uk": "Мені потрібна не твоя жалість, а допомога."
+  },
+  {
+   "word": "porter",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɔːrtɚ/",
+   "translation": "носій",
+   "translation_alt": "провідник у спальному вагоні; портер",
+   "example_en": "A porter carried our suitcases to the train.",
+   "example_uk": "Носій доніс наші валізи до поїзда."
+  },
+  {
+   "word": "prey",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpreɪ/",
+   "translation": "здобич",
+   "translation_alt": "жертва; полювати",
+   "example_en": "Owls hunt their prey at night.",
+   "example_uk": "Сови полюють на здобич уночі."
+  },
+  {
+   "word": "ruby",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈruːbi/",
+   "translation": "рубін",
+   "translation_alt": "рубіновий",
+   "example_en": "The finest rubies in the world come from Myanmar.",
+   "example_uk": "Найкращі у світі рубіни походять із М’янми."
+  },
+  {
+   "word": "seasonal",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsiːzənəl/",
+   "translation": "сезонний",
+   "translation_alt": "",
+   "example_en": "The farm hires seasonal workers to pick apples.",
+   "example_uk": "Ферма наймає сезонних працівників збирати яблука."
+  },
+  {
+   "word": "sensible",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsensəbəl/",
+   "translation": "розсудливий",
+   "translation_alt": "доцільний; практичний",
+   "example_en": "Emma is too sensible to drive after drinking.",
+   "example_uk": "Емма надто розсудлива, щоб сідати за кермо напідпитку."
+  },
+  {
+   "word": "township",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtaʊnˌʃɪp/",
+   "translation": "селищна громада",
+   "translation_alt": "містечко",
+   "example_en": "Our township has only one school and no hospital.",
+   "example_uk": "У нашій селищній громаді лише одна школа й жодної лікарні.",
+   "confidence": "low"
+  },
+  {
+   "word": "thrive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈθraɪv/",
+   "translation": "процвітати",
+   "translation_alt": "буйно рости",
+   "example_en": "Small businesses thrive when people shop locally.",
+   "example_uk": "Малий бізнес процвітає, коли люди купують у місцевих крамницях."
+  },
+  {
+   "word": "tease",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtiːz/",
+   "translation": "дражнити",
+   "translation_alt": "загравати",
+   "example_en": "His classmates teased him about his haircut.",
+   "example_uk": "Однокласники дражнили його через зачіску."
+  },
+  {
+   "word": "knot",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnɑːt/",
+   "translation": "вузол",
+   "translation_alt": "сучок; зав’язувати",
+   "example_en": "Can you untie this knot in my shoelace?",
+   "example_uk": "Можеш розв’язати вузол на моєму шнурку?"
+  },
+  {
+   "word": "bra",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbrɑː/",
+   "translation": "бюстгальтер",
+   "translation_alt": "",
+   "example_en": "She bought a sports bra for running.",
+   "example_uk": "Вона купила спортивний бюстгальтер для бігу."
+  },
+  {
+   "word": "highland",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhaɪlənd/",
+   "translation": "високогір’я",
+   "translation_alt": "високогірний",
+   "example_en": "Coffee grows well in the cool highlands of Ethiopia.",
+   "example_uk": "Кава добре росте на прохолодному високогір’ї Ефіопії."
+  },
+  {
+   "word": "stunt",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈstʌnt/",
+   "translation": "трюк",
+   "translation_alt": "витівка; сповільнювати ріст",
+   "example_en": "The actor performs all his own stunts.",
+   "example_uk": "Цей актор сам виконує всі свої трюки."
+  },
+  {
+   "word": "whore",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈhɔːr/",
+   "translation": "повія (образл.)",
+   "translation_alt": "шльондра (образл.)",
+   "example_en": "\"Whore\" is an insulting word, so don't use it.",
+   "example_uk": "«Повія» — образливе слово, тож не вживай його."
+  },
+  {
+   "word": "greeting",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡriːtɪŋ/",
+   "translation": "привітання",
+   "translation_alt": "",
+   "example_en": "He answered my greeting with a smile.",
+   "example_uk": "На моє привітання він відповів усмішкою."
+  },
+  {
+   "word": "stumble",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈstʌmbəl/",
+   "translation": "спотикатися",
+   "translation_alt": "запинатися; натрапляти",
+   "example_en": "I stumbled on the stairs and dropped the plates.",
+   "example_uk": "Я спіткнулася на сходах і впустила тарілки."
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Errors fail the build. Warnings do not: they mark entries for the human review
 (scripts/wordlist/review_batch.py). Sample words without generated content stop the pipeline and
-are listed in data/interim/to_generate.csv, split into batches of BATCH_SIZE.
+are listed in data/interim/to_generate.csv, split into batches of GENERATE_BATCH_SIZE.
 """
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from pathlib import Path
 
 from . import cmudict, norm
 from .common import (
-    BATCH_DIR, BATCH_SIZE, DATA, LEVELS, OVERRIDES_CSV, POS, SAMPLE_CSV, STRICT_FROM_BATCH,
+    BATCH_DIR, BATCH_SIZE, DATA, GENERATE_BATCH_SIZE, LEVELS, OVERRIDES_CSV, POS, SAMPLE_CSV, STRICT_FROM_BATCH,
     PipelineStop, entry_key, key_pos, read_csv, spelling, write_csv,
 )
 
@@ -434,7 +434,7 @@ def run() -> int:
         info = {r["word"]: r for r in sample}
         rows = [
             {"batch": batch, "freq_rank": info[w]["freq_rank"], "word": w, "level": info[w]["level"]}
-            for batch, w in zip(assign_batches(missing, first), missing)
+            for batch, w in zip(assign_batches(missing, first, GENERATE_BATCH_SIZE), missing)
         ]
         write_csv(TO_GENERATE_CSV, ["batch", "freq_rank", "word", "level"], rows)
         raise PipelineStop(f"generation needed: {len(missing)} words in {TO_GENERATE_CSV}")

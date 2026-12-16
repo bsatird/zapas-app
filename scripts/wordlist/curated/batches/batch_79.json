@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "void",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvɔɪd/",
+   "translation": "порожнеча",
+   "translation_alt": "недійсний; анулювати",
+   "example_en": "Her death left a void in our family.",
+   "example_uk": "Після її смерті в нашій родині лишилася порожнеча."
+  },
+  {
+   "word": "voluntary",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈvɑːlənˌteri/",
+   "translation": "добровільний",
+   "translation_alt": "волонтерський",
+   "example_en": "The donation is voluntary, so give as much as you want.",
+   "example_uk": "Внесок добровільний, тож дайте, скільки хочете."
+  },
+  {
+   "word": "wheat",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwiːt/",
+   "translation": "пшениця",
+   "translation_alt": "",
+   "example_en": "Fields of golden wheat stretched to the horizon.",
+   "example_uk": "Лани золотої пшениці тяглися до самого обрію."
+  },
+  {
+   "word": "advertise",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈædvɚˌtaɪz/",
+   "translation": "рекламувати",
+   "translation_alt": "давати оголошення",
+   "example_en": "The company advertises its new shoes on social media.",
+   "example_uk": "Компанія рекламує своє нове взуття в соцмережах."
+  },
+  {
+   "word": "clarify",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈklerəˌfaɪ/",
+   "translation": "уточнювати",
+   "translation_alt": "роз’яснювати",
+   "example_en": "Could you clarify the last point in your email?",
+   "example_uk": "Можете уточнити останній пункт у вашому листі?"
+  },
+  {
+   "word": "carve",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkɑːrv/",
+   "translation": "різьбити",
+   "translation_alt": "нарізати м’ясо",
+   "example_en": "My grandfather carved small animals out of wood.",
+   "example_uk": "Мій дідусь різьбив із дерева маленьких звірят."
+  },
+  {
+   "word": "educator",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈedʒəˌkeɪtɚ/",
+   "translation": "педагог",
+   "translation_alt": "просвітник",
+   "example_en": "As an educator, he has worked with teenagers for years.",
+   "example_uk": "Як педагог він багато років працює з підлітками."
+  },
+  {
+   "word": "empower",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪmˈpaʊɚ/",
+   "translation": "розширювати можливості",
+   "translation_alt": "уповноважувати; додавати впевненості",
+   "example_en": "The program empowers women who want to start a business.",
+   "example_uk": "Програма розширює можливості жінок, які хочуть відкрити власну справу."
+  },
+  {
+   "word": "brew",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbruː/",
+   "translation": "заварювати",
+   "translation_alt": "варити пиво; назрівати",
+   "example_en": "I'll brew some fresh coffee before the guests arrive.",
+   "example_uk": "Я заварю свіжої кави, поки не прийшли гості."
+  },
+  {
+   "word": "terminate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈtɝːməˌneɪt/",
+   "translation": "розривати",
+   "translation_alt": "звільняти з роботи; закінчуватися",
+   "example_en": "Either side may terminate the contract at any time.",
+   "example_uk": "Кожна зі сторін може розірвати договір будь-коли."
+  },
+  {
+   "word": "nod",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈnɑːd/",
+   "translation": "кивати",
+   "translation_alt": "кивок; дрімати сидячи",
+   "example_en": "He nodded but didn't say a word.",
+   "example_uk": "Він кивнув, але не сказав ні слова."
+  },
+  {
+   "word": "thigh",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈθaɪ/",
+   "translation": "стегно",
+   "translation_alt": "",
+   "example_en": "The cyclist has strong thighs from years of training.",
+   "example_uk": "У велосипедиста міцні стегна після багатьох років тренувань."
+  },
+  {
+   "word": "spit",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈspɪt/",
+   "translation": "плювати",
+   "translation_alt": "слина; рожен",
+   "example_en": "Don't spit on the sidewalk!",
+   "example_uk": "Не плюй на тротуар!"
+  },
+  {
+   "word": "acute",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/əˈkjuːt/",
+   "translation": "гострий",
+   "translation_alt": "проникливий",
+   "example_en": "Rural hospitals face an acute shortage of doctors.",
+   "example_uk": "Сільські лікарні відчувають гостру нестачу лікарів."
+  },
+  {
+   "word": "bury",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈberi/",
+   "translation": "закопувати",
+   "translation_alt": "ховати померлого",
+   "example_en": "Our dog buried a bone behind the garage.",
+   "example_uk": "Наш собака закопав кістку за гаражем."
+  },
+  {
+   "word": "chin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʃɪn/",
+   "translation": "підборіддя",
+   "translation_alt": "",
+   "example_en": "You have some sauce on your chin.",
+   "example_uk": "У тебе соус на підборідді."
+  },
+  {
+   "word": "civic",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈsɪvɪk/",
+   "translation": "громадянський",
+   "translation_alt": "міський",
+   "example_en": "Many people see voting as a civic duty.",
+   "example_uk": "Багато хто вважає голосування громадянським обов’язком."
+  },
+  {
+   "word": "considerably",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/kənˈsɪdɚəbli/",
+   "translation": "значно",
+   "translation_alt": "",
+   "example_en": "Rent is considerably higher in the city center.",
+   "example_uk": "У центрі міста оренда значно дорожча."
+  },
+  {
+   "word": "coup",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkuː/",
+   "translation": "державний переворот",
+   "translation_alt": "великий успіх",
+   "example_en": "The army seized power in a coup last night.",
+   "example_uk": "Минулої ночі армія захопила владу внаслідок державного перевороту."
+  },
+  {
+   "word": "crude",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈkruːd/",
+   "translation": "примітивний",
+   "translation_alt": "непристойний; неочищений; сира нафта",
+   "example_en": "The hikers built a crude shelter from branches.",
+   "example_uk": "Туристи збудували примітивний прихисток із гілок."
+  },
+  {
+   "word": "dash",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdæʃ/",
+   "translation": "мчати",
+   "translation_alt": "тире; дрібка",
+   "example_en": "We dashed to the station but missed the train.",
+   "example_uk": "Ми щодуху мчали на вокзал, але спізнилися на потяг."
+  },
+  {
+   "word": "disclosure",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪsˈkloʊʒɚ/",
+   "translation": "розголошення",
+   "translation_alt": "викриття",
+   "example_en": "He was fired for the disclosure of confidential data.",
+   "example_uk": "Його звільнили за розголошення конфіденційних даних."
+  },
+  {
+   "word": "disposal",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dɪˈspoʊzəl/",
+   "translation": "утилізація",
+   "translation_alt": "розпорядження",
+   "example_en": "The city pays for the safe disposal of old batteries.",
+   "example_uk": "Місто оплачує безпечну утилізацію старих батарейок."
+  },
+  {
+   "word": "distinctive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/dɪˈstɪŋktɪv/",
+   "translation": "характерний",
+   "translation_alt": "",
+   "example_en": "I recognized the singer by her distinctive voice.",
+   "example_uk": "Я впізнав співачку за її характерним голосом."
+  },
+  {
+   "word": "firmly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈfɝːmli/",
+   "translation": "твердо",
+   "translation_alt": "міцно",
+   "example_en": "Dad firmly refused to lend me his car.",
+   "example_uk": "Тато твердо відмовився позичити мені машину."
+  }
+ ]
+}

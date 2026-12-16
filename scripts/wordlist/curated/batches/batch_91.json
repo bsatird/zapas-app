@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "reunion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌriːˈjuːnjən/",
+   "translation": "возз’єднання",
+   "translation_alt": "зустріч випускників",
+   "example_en": "The family's reunion after the war was very emotional.",
+   "example_uk": "Возз’єднання родини після війни було дуже зворушливим."
+  },
+  {
+   "word": "revival",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/rɪˈvaɪvəl/",
+   "translation": "відродження",
+   "translation_alt": "пожвавлення; нова постановка",
+   "example_en": "Young musicians have led a revival of folk songs.",
+   "example_uk": "Молоді музиканти очолили відродження народної пісні."
+  },
+  {
+   "word": "sanctuary",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsæŋktʃuˌeri/",
+   "translation": "притулок",
+   "translation_alt": "заповідник; святилище",
+   "example_en": "Hundreds of refugees found sanctuary in a mountain monastery.",
+   "example_uk": "Сотні біженців знайшли притулок у гірському монастирі."
+  },
+  {
+   "word": "siege",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsiːdʒ/",
+   "translation": "облога",
+   "translation_alt": "",
+   "example_en": "The siege lasted nine months before the city surrendered.",
+   "example_uk": "Облога тривала дев’ять місяців, перш ніж місто здалося."
+  },
+  {
+   "word": "staple",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsteɪpəl/",
+   "translation": "основний продукт",
+   "translation_alt": "скоба для степлера; скріплювати степлером",
+   "example_en": "Rice is a staple in many Asian countries.",
+   "example_uk": "Рис — основний продукт харчування в багатьох країнах Азії."
+  },
+  {
+   "word": "tenure",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtenjɚ/",
+   "translation": "перебування на посаді",
+   "translation_alt": "постійна посада в університеті; право володіння",
+   "example_en": "Taxes fell twice during her tenure as governor.",
+   "example_uk": "За час її перебування на посаді губернатора податки знижували двічі."
+  },
+  {
+   "word": "thankful",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈθæŋkfəl/",
+   "translation": "вдячний",
+   "translation_alt": "",
+   "example_en": "She was thankful for a warm bed after the storm.",
+   "example_uk": "Після бурі вона була вдячна за тепле ліжко."
+  },
+  {
+   "word": "treasurer",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtreʒɚɚ/",
+   "translation": "скарбник",
+   "translation_alt": "",
+   "example_en": "Our club's treasurer collects the fees and pays the bills.",
+   "example_uk": "Скарбник нашого клубу збирає внески й оплачує рахунки."
+  },
+  {
+   "word": "triangle",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtraɪˌæŋɡəl/",
+   "translation": "трикутник",
+   "translation_alt": "",
+   "example_en": "Draw a triangle with three equal sides.",
+   "example_uk": "Намалюйте трикутник із трьома однаковими сторонами."
+  },
+  {
+   "word": "unclear",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈklɪr/",
+   "translation": "незрозумілий",
+   "translation_alt": "нечіткий; непевний",
+   "example_en": "The message was short, and its meaning was unclear.",
+   "example_uk": "Повідомлення було коротке, а його зміст — незрозумілий."
+  },
+  {
+   "word": "peel",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈpiːl/",
+   "translation": "чистити",
+   "translation_alt": "шкірка; лущитися; здирати",
+   "example_en": "Peel the apples and cut them into small pieces.",
+   "example_uk": "Почисть яблука й наріж їх маленькими шматочками."
+  },
+  {
+   "word": "counselor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkaʊnsəlɚ/",
+   "translation": "консультант",
+   "translation_alt": "психолог; вожатий; адвокат",
+   "example_en": "The school counselor helped him choose a college.",
+   "example_uk": "Шкільний консультант допоміг йому вибрати коледж."
+  },
+  {
+   "word": "regain",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/rɪˈɡeɪn/",
+   "translation": "відновлювати",
+   "translation_alt": "повертати собі",
+   "example_en": "He is slowly regaining his strength after the surgery.",
+   "example_uk": "Він поволі відновлює сили після операції."
+  },
+  {
+   "word": "carrot",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkerət/",
+   "translation": "морква",
+   "translation_alt": "заохочення",
+   "example_en": "Add one onion and two carrots to the soup.",
+   "example_uk": "Додайте до супу одну цибулину й дві моркви."
+  },
+  {
+   "word": "listener",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɪsənɚ/",
+   "translation": "слухач",
+   "translation_alt": "слухачка",
+   "example_en": "A listener called the radio station to request a song.",
+   "example_uk": "На радіостанцію зателефонував слухач і замовив пісню."
+  },
+  {
+   "word": "intimidate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈtɪməˌdeɪt/",
+   "translation": "залякувати",
+   "translation_alt": "викликати трепет",
+   "example_en": "The gang intimidated witnesses before the trial.",
+   "example_uk": "Перед судом банда залякувала свідків."
+  },
+  {
+   "word": "archer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːrtʃɚ/",
+   "translation": "лучник",
+   "translation_alt": "лучниця",
+   "example_en": "In battle, the archers stood behind the walls.",
+   "example_uk": "Під час битви лучники стояли за мурами."
+  },
+  {
+   "word": "pony",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpoʊni/",
+   "translation": "поні",
+   "translation_alt": "",
+   "example_en": "The children took turns riding a small brown pony.",
+   "example_uk": "Діти по черзі каталися на маленькому гнідому поні."
+  },
+  {
+   "word": "audition",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɔːˈdɪʃən/",
+   "translation": "прослуховування",
+   "translation_alt": "кінопроби; проходити прослуховування",
+   "example_en": "She was so nervous that she forgot her lines at the audition.",
+   "example_uk": "Вона так хвилювалася, що забула свої репліки на прослуховуванні."
+  },
+  {
+   "word": "vent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvent/",
+   "translation": "вентиляційний отвір",
+   "translation_alt": "виливати емоції; жерло вулкана",
+   "example_en": "Hot air escapes through a vent in the ceiling.",
+   "example_uk": "Гаряче повітря виходить крізь вентиляційний отвір у стелі."
+  },
+  {
+   "word": "uncover",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ʌnˈkʌvɚ/",
+   "translation": "викривати",
+   "translation_alt": "знаходити під час розкопок; знімати кришку",
+   "example_en": "Reporters uncovered a huge corruption scheme at city hall.",
+   "example_uk": "Журналісти викрили масштабну корупційну схему в мерії."
+  },
+  {
+   "word": "betray",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/bɪˈtreɪ/",
+   "translation": "зраджувати",
+   "translation_alt": "виказувати",
+   "example_en": "He betrayed his friends to save his own life.",
+   "example_uk": "Він зрадив друзів, щоб урятувати власне життя."
+  },
+  {
+   "word": "nutrient",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈnuːtriənt/",
+   "translation": "поживна речовина",
+   "translation_alt": "",
+   "example_en": "Plants get water and nutrients from the soil.",
+   "example_uk": "Рослини отримують воду й поживні речовини з ґрунту."
+  },
+  {
+   "word": "brace",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbreɪs/",
+   "translation": "фіксатор",
+   "translation_alt": "підпора; готуватися до найгіршого",
+   "example_en": "After the injury, he wore a knee brace for six weeks.",
+   "example_uk": "Після травми він шість тижнів носив фіксатор на коліні.",
+   "confidence": "low"
+  },
+  {
+   "word": "dictate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdɪkteɪt/",
+   "translation": "диктувати",
+   "translation_alt": "визначати; наказувати",
+   "example_en": "The lawyer dictated a letter while his assistant typed.",
+   "example_uk": "Адвокат диктував листа, а помічниця друкувала."
+  }
+ ]
+}

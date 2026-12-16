@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "eager",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈiːɡɚ/",
+   "translation": "охочий",
+   "translation_alt": "нетерплячий; завзятий",
+   "example_en": "The new students are curious and eager to learn.",
+   "example_uk": "Нові студенти допитливі й охочі до навчання."
+  },
+  {
+   "word": "fur",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfɝː/",
+   "translation": "хутро",
+   "translation_alt": "шерсть",
+   "example_en": "Arctic foxes have thick white fur in winter.",
+   "example_uk": "Узимку песці мають густе біле хутро."
+  },
+  {
+   "word": "junk",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒʌŋk/",
+   "translation": "мотлох",
+   "translation_alt": "викидати",
+   "example_en": "We finally cleared all the junk out of the garage.",
+   "example_uk": "Ми нарешті прибрали з гаража весь мотлох."
+  },
+  {
+   "word": "ladder",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlædɚ/",
+   "translation": "драбина",
+   "translation_alt": "ієрархія",
+   "example_en": "Hold the ladder while I change the light bulb.",
+   "example_uk": "Потримай драбину, поки я міняю лампочку."
+  },
+  {
+   "word": "mob",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɑːb/",
+   "translation": "натовп",
+   "translation_alt": "мафія; обступати",
+   "example_en": "An angry mob gathered outside the courthouse.",
+   "example_uk": "Біля суду зібрався розлючений натовп."
+  },
+  {
+   "word": "modest",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmɑːdəst/",
+   "translation": "скромний",
+   "translation_alt": "помірний; сором’язливий",
+   "example_en": "He is too modest to talk about his awards.",
+   "example_uk": "Він надто скромний, щоб розповідати про свої нагороди."
+  },
+  {
+   "word": "peninsula",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pəˈnɪnsələ/",
+   "translation": "півострів",
+   "translation_alt": "",
+   "example_en": "Spain and Portugal share the same peninsula.",
+   "example_uk": "Іспанія та Португалія розташовані на одному півострові."
+  },
+  {
+   "word": "pork",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpɔːrk/",
+   "translation": "свинина",
+   "translation_alt": "",
+   "example_en": "Muslims and many Jews do not eat pork.",
+   "example_uk": "Мусульмани й багато євреїв не їдять свинини."
+  },
+  {
+   "word": "profitable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈprɑːfətəbəl/",
+   "translation": "прибутковий",
+   "translation_alt": "корисний",
+   "example_en": "Their small bakery became profitable after two years.",
+   "example_uk": "Їхня маленька пекарня стала прибутковою через два роки."
+  },
+  {
+   "word": "reasonably",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈriːzənəbli/",
+   "translation": "досить",
+   "translation_alt": "розсудливо; обґрунтовано",
+   "example_en": "My brother speaks Spanish reasonably well.",
+   "example_uk": "Мій брат досить добре говорить іспанською."
+  },
+  {
+   "word": "remainder",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈmeɪndɚ/",
+   "translation": "решта",
+   "translation_alt": "остача від ділення",
+   "example_en": "You can pay the remainder of the money next month.",
+   "example_uk": "Решту грошей можете заплатити наступного місяця."
+  },
+  {
+   "word": "thereby",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˌðerˈbaɪ/",
+   "translation": "тим самим",
+   "translation_alt": "",
+   "example_en": "He signed the contract, thereby losing his right to appeal.",
+   "example_uk": "Він підписав договір і тим самим втратив право на оскарження."
+  },
+  {
+   "word": "threshold",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈθreʃhoʊld/",
+   "translation": "поріг",
+   "translation_alt": "гранична межа",
+   "example_en": "She stopped at the threshold and looked into the dark room.",
+   "example_uk": "Вона зупинилася на порозі й зазирнула в темну кімнату."
+  },
+  {
+   "word": "tin",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtɪn/",
+   "translation": "олово",
+   "translation_alt": "бляшанка; форма для випікання",
+   "example_en": "Bronze is a mixture of copper and tin.",
+   "example_uk": "Бронза — це сплав міді й олова."
+  },
+  {
+   "word": "trunk",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtrʌŋk/",
+   "translation": "багажник",
+   "translation_alt": "стовбур; хобот; скриня",
+   "example_en": "The spare tire is under the floor of the trunk.",
+   "example_uk": "Запасне колесо лежить під підлогою багажника."
+  },
+  {
+   "word": "verdict",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈvɝːdɪkt/",
+   "translation": "вердикт",
+   "translation_alt": "думка",
+   "example_en": "The jury reached a verdict after three days.",
+   "example_uk": "Присяжні винесли вердикт через три дні."
+  },
+  {
+   "word": "chant",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtʃænt/",
+   "translation": "скандувати",
+   "translation_alt": "монотонно співати; церковний наспів",
+   "example_en": "Thousands of fans were chanting the name of their team.",
+   "example_uk": "Тисячі вболівальників скандували назву своєї команди."
+  },
+  {
+   "word": "mat",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmæt/",
+   "translation": "килимок",
+   "translation_alt": "спортивний мат; підставка під тарілку",
+   "example_en": "Please wipe your feet on the mat before coming in.",
+   "example_uk": "Будь ласка, витріть ноги об килимок, перш ніж зайти."
+  },
+  {
+   "word": "outrage",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈaʊtˌreɪdʒ/",
+   "translation": "обурення",
+   "translation_alt": "неподобство; обурювати",
+   "example_en": "The court's decision caused public outrage across the country.",
+   "example_uk": "Рішення суду викликало обурення людей у всій країні."
+  },
+  {
+   "word": "traveler",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtrævəlɚ/",
+   "translation": "мандрівник",
+   "translation_alt": "мандрівниця",
+   "example_en": "Tired travelers were sleeping on the airport floor.",
+   "example_uk": "Утомлені мандрівники спали на підлозі в аеропорту."
+  },
+  {
+   "word": "counterpart",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkaʊntɚˌpɑːrt/",
+   "translation": "відповідник",
+   "translation_alt": "колега на такій самій посаді",
+   "example_en": "This English word has no exact counterpart in Ukrainian.",
+   "example_uk": "Це англійське слово не має точного відповідника в українській мові.",
+   "confidence": "low"
+  },
+  {
+   "word": "predator",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpredətɚ/",
+   "translation": "хижак",
+   "translation_alt": "сексуальний злочинець",
+   "example_en": "Wolves are predators that usually hunt in groups.",
+   "example_uk": "Вовки — хижаки, які зазвичай полюють зграями."
+  },
+  {
+   "word": "align",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/əˈlaɪn/",
+   "translation": "вирівнювати",
+   "translation_alt": "узгоджувати; ставати на чийсь бік",
+   "example_en": "Align the text with the left edge of the page.",
+   "example_uk": "Вирівняйте текст за лівим краєм сторінки."
+  },
+  {
+   "word": "plague",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpleɪɡ/",
+   "translation": "чума",
+   "translation_alt": "навала; мучити",
+   "example_en": "In the 14th century, the plague killed millions of Europeans.",
+   "example_uk": "У XIV столітті чума вбила мільйони європейців."
+  },
+  {
+   "word": "practitioner",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/prækˈtɪʃənɚ/",
+   "translation": "фахівець-практик",
+   "translation_alt": "лікар",
+   "example_en": "The course is taught by practitioners, not by academics.",
+   "example_uk": "Курс викладають фахівці-практики, а не науковці."
+  }
+ ]
+}

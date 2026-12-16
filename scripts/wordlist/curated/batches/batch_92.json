@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "affection",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈfekʃən/",
+   "translation": "ніжність",
+   "translation_alt": "прихильність",
+   "example_en": "She hugged her grandson with great affection.",
+   "example_uk": "Вона з великою ніжністю обійняла онука."
+  },
+  {
+   "word": "altitude",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæltɪˌtuːd/",
+   "translation": "висота",
+   "translation_alt": "",
+   "example_en": "At this altitude, it is hard to breathe.",
+   "example_uk": "На такій висоті важко дихати."
+  },
+  {
+   "word": "beautifully",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈbjuːtɪfli/",
+   "translation": "гарно",
+   "translation_alt": "чудово",
+   "example_en": "Your daughter sings and dances beautifully.",
+   "example_uk": "Ваша донька гарно співає й танцює."
+  },
+  {
+   "word": "debris",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/dəˈbriː/",
+   "translation": "уламки",
+   "translation_alt": "сміття",
+   "example_en": "The road was covered with debris after the explosion.",
+   "example_uk": "Після вибуху дорогу вкрили уламки."
+  },
+  {
+   "word": "enrollment",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈroʊlmənt/",
+   "translation": "зарахування",
+   "translation_alt": "кількість учнів",
+   "example_en": "Enrollment in the program requires a high school diploma.",
+   "example_uk": "Для зарахування на програму потрібен атестат про середню освіту."
+  },
+  {
+   "word": "fierce",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfɪrs/",
+   "translation": "лютий",
+   "translation_alt": "запеклий; шалений",
+   "example_en": "A fierce dog was guarding the gate.",
+   "example_uk": "Ворота охороняв лютий пес."
+  },
+  {
+   "word": "garlic",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡɑːrlɪk/",
+   "translation": "часник",
+   "translation_alt": "",
+   "example_en": "My husband hates the smell of garlic.",
+   "example_uk": "Мій чоловік терпіти не може запаху часнику."
+  },
+  {
+   "word": "gratitude",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡrætɪˌtuːd/",
+   "translation": "вдячність",
+   "translation_alt": "",
+   "example_en": "With tears of gratitude, he hugged the firefighter.",
+   "example_uk": "Зі сльозами вдячності він обійняв пожежника."
+  },
+  {
+   "word": "inequality",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪnɪˈkwɑːləti/",
+   "translation": "нерівність",
+   "translation_alt": "",
+   "example_en": "The new law aims to reduce inequality in schools.",
+   "example_uk": "Новий закон має зменшити нерівність у школах."
+  },
+  {
+   "word": "leisure",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈliːʒɚ/",
+   "translation": "дозвілля",
+   "translation_alt": "",
+   "example_en": "With two jobs, I have no time for leisure.",
+   "example_uk": "Я працюю на двох роботах і не маю часу на дозвілля."
+  },
+  {
+   "word": "lounge",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈlaʊndʒ/",
+   "translation": "зал очікування",
+   "translation_alt": "кімната відпочинку; сидіти розвалившись",
+   "example_en": "We waited for our flight in the airport lounge.",
+   "example_uk": "Ми чекали на свій рейс у залі очікування аеропорту."
+  },
+  {
+   "word": "luckily",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈlʌkəli/",
+   "translation": "на щастя",
+   "translation_alt": "",
+   "example_en": "The train was late, but luckily I had a book.",
+   "example_uk": "Потяг запізнювався, але, на щастя, я мав із собою книжку."
+  },
+  {
+   "word": "mint",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmɪnt/",
+   "translation": "м’ята",
+   "translation_alt": "м’ятна цукерка; монетний двір; карбувати",
+   "example_en": "Grandma grows mint in her garden for tea.",
+   "example_uk": "Бабуся вирощує на городі м’яту для чаю."
+  },
+  {
+   "word": "polite",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/pəˈlaɪt/",
+   "translation": "ввічливий",
+   "translation_alt": "",
+   "example_en": "The waiter was polite even to rude customers.",
+   "example_uk": "Офіціант був ввічливий навіть із грубими клієнтами."
+  },
+  {
+   "word": "reliability",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˌlaɪəˈbɪləti/",
+   "translation": "надійність",
+   "translation_alt": "достовірність",
+   "example_en": "People buy these cars because of their reliability.",
+   "example_uk": "Ці автомобілі купують за їхню надійність."
+  },
+  {
+   "word": "runway",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrʌnˌweɪ/",
+   "translation": "злітна смуга",
+   "translation_alt": "подіум",
+   "example_en": "Our plane stood on the runway for an hour.",
+   "example_uk": "Наш літак годину стояв на злітній смузі."
+  },
+  {
+   "word": "tenth",
+   "pos": "numeral",
+   "level": "A2",
+   "ipa": "/ˈtenθ/",
+   "translation": "десятий",
+   "translation_alt": "десята частина",
+   "example_en": "She finished tenth out of two hundred runners.",
+   "example_uk": "Вона фінішувала десятою з двохсот бігунів."
+  },
+  {
+   "word": "underwater",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌʌndɚˈwɔːtɚ/",
+   "translation": "підводний",
+   "translation_alt": "під водою",
+   "example_en": "Divers discovered an underwater cave near the island.",
+   "example_uk": "Біля острова водолази виявили підводну печеру."
+  },
+  {
+   "word": "velocity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/vəˈlɑːsəti/",
+   "translation": "швидкість",
+   "translation_alt": "",
+   "example_en": "Scientists measured the velocity of the falling rock.",
+   "example_uk": "Науковці виміряли швидкість падіння каменя."
+  },
+  {
+   "word": "wax",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwæks/",
+   "translation": "віск",
+   "translation_alt": "вушна сірка; натирати воском",
+   "example_en": "Hot wax dripped from the candle onto the tablecloth.",
+   "example_uk": "Гарячий віск капав зі свічки на скатертину."
+  },
+  {
+   "word": "enact",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪˈnækt/",
+   "translation": "ухвалювати",
+   "translation_alt": "розігрувати",
+   "example_en": "Parliament has the power to enact new laws.",
+   "example_uk": "Парламент має право ухвалювати нові закони."
+  },
+  {
+   "word": "sausage",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsɔːsɪdʒ/",
+   "translation": "ковбаса",
+   "translation_alt": "сосиска",
+   "example_en": "I want a pizza with sausage and mushrooms.",
+   "example_uk": "Я хочу піцу з ковбасою та грибами."
+  },
+  {
+   "word": "crab",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkræb/",
+   "translation": "краб",
+   "translation_alt": "",
+   "example_en": "A small crab ran across the sand.",
+   "example_uk": "Маленький краб пробіг по піску."
+  },
+  {
+   "word": "roar",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈrɔːr/",
+   "translation": "ревіти",
+   "translation_alt": "гуркотіти; рев",
+   "example_en": "From our tent, we heard lions roaring all night.",
+   "example_uk": "З намету ми всю ніч чули, як ревіли леви."
+  },
+  {
+   "word": "trench",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtrentʃ/",
+   "translation": "окоп",
+   "translation_alt": "траншея; океанічна западина",
+   "example_en": "The soldiers spent the whole winter in muddy trenches.",
+   "example_uk": "Солдати провели всю зиму в багнистих окопах."
+  }
+ ]
+}

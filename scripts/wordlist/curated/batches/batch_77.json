@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "machinery",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/məˈʃiːnəri/",
+   "translation": "техніка",
+   "translation_alt": "механізм",
+   "example_en": "Farmers here can't afford modern machinery.",
+   "example_uk": "Тутешнім фермерам сучасна техніка не по кишені."
+  },
+  {
+   "word": "mansion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmænʃən/",
+   "translation": "особняк",
+   "translation_alt": "",
+   "example_en": "The banker lives in a mansion with twenty rooms.",
+   "example_uk": "Банкір живе в особняку на двадцять кімнат."
+  },
+  {
+   "word": "namely",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈneɪmli/",
+   "translation": "а саме",
+   "translation_alt": "",
+   "example_en": "We face one serious problem, namely a lack of money.",
+   "example_uk": "Перед нами одна серйозна проблема, а саме брак грошей."
+  },
+  {
+   "word": "pending",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈpendɪŋ/",
+   "translation": "нерозглянутий",
+   "translation_alt": "майбутній; в очікуванні",
+   "example_en": "The court still has hundreds of pending cases.",
+   "example_uk": "У суді досі сотні нерозглянутих справ.",
+   "confidence": "low"
+  },
+  {
+   "word": "probability",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌprɑːbəˈbɪləti/",
+   "translation": "імовірність",
+   "translation_alt": "",
+   "example_en": "The probability of rain tomorrow is about 80 percent.",
+   "example_uk": "Імовірність дощу завтра — близько 80 відсотків."
+  },
+  {
+   "word": "resignation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌrezɪɡˈneɪʃən/",
+   "translation": "відставка",
+   "translation_alt": "заява про звільнення; покірність",
+   "example_en": "Protesters demanded the resignation of the prime minister.",
+   "example_uk": "Протестувальники вимагали відставки прем’єр-міністра."
+  },
+  {
+   "word": "utterly",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈʌtɚli/",
+   "translation": "цілковито",
+   "translation_alt": "",
+   "example_en": "After the divorce, he felt utterly alone.",
+   "example_uk": "Після розлучення він почувався цілковито самотнім."
+  },
+  {
+   "word": "width",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwɪdθ/",
+   "translation": "ширина",
+   "translation_alt": "",
+   "example_en": "Measure the width of the door before buying a sofa.",
+   "example_uk": "Виміряйте ширину дверей, перш ніж купувати диван."
+  },
+  {
+   "word": "weave",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈwiːv/",
+   "translation": "ткати",
+   "translation_alt": "плести; петляти",
+   "example_en": "My grandmother taught me to weave wool rugs.",
+   "example_uk": "Бабуся навчила мене ткати вовняні килими."
+  },
+  {
+   "word": "creep",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkriːp/",
+   "translation": "крастися",
+   "translation_alt": "повзти; огидний тип (розм.)",
+   "example_en": "I saw someone creeping toward the house in the dark.",
+   "example_uk": "Я побачив, як хтось крадеться в темряві до будинку."
+  },
+  {
+   "word": "digit",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdɪdʒɪt/",
+   "translation": "цифра",
+   "translation_alt": "палець",
+   "example_en": "Enter the last four digits of your card number.",
+   "example_uk": "Введіть останні чотири цифри номера картки."
+  },
+  {
+   "word": "textbook",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtekstˌbʊk/",
+   "translation": "підручник",
+   "translation_alt": "хрестоматійний",
+   "example_en": "Open your textbooks to page 30.",
+   "example_uk": "Розгорніть підручники на сторінці 30."
+  },
+  {
+   "word": "crane",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkreɪn/",
+   "translation": "підіймальний кран",
+   "translation_alt": "журавель; витягувати шию",
+   "example_en": "A crane lifted the steel beams onto the roof.",
+   "example_uk": "Підіймальний кран підняв сталеві балки на дах."
+  },
+  {
+   "word": "fist",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɪst/",
+   "translation": "кулак",
+   "translation_alt": "",
+   "example_en": "He got angry and hit the table with his fist.",
+   "example_uk": "Він розлютився і вдарив кулаком по столу."
+  },
+  {
+   "word": "foreigner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfɔːrənɚ/",
+   "translation": "іноземець",
+   "translation_alt": "іноземка",
+   "example_en": "Many foreigners come to our city in summer.",
+   "example_uk": "Улітку до нашого міста приїжджає багато іноземців."
+  },
+  {
+   "word": "necessity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/nəˈsesəti/",
+   "translation": "необхідність",
+   "translation_alt": "предмет першої потреби",
+   "example_en": "In the suburbs, a car is a necessity, not a luxury.",
+   "example_uk": "У передмісті авто — це необхідність, а не розкіш."
+  },
+  {
+   "word": "endure",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈdʊr/",
+   "translation": "витримувати",
+   "translation_alt": "тривати",
+   "example_en": "The prisoners endured hunger, cold, and constant beatings.",
+   "example_uk": "В’язні витримували голод, холод і постійні побої."
+  },
+  {
+   "word": "erect",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪˈrekt/",
+   "translation": "споруджувати",
+   "translation_alt": "прямий; ерегований",
+   "example_en": "The city erected a monument to the fallen soldiers.",
+   "example_uk": "Місто спорудило пам’ятник полеглим воїнам."
+  },
+  {
+   "word": "inmate",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈɪnˌmeɪt/",
+   "translation": "в’язень",
+   "translation_alt": "",
+   "example_en": "Two inmates escaped from the county jail last night.",
+   "example_uk": "Минулої ночі з окружної в’язниці втекли двоє в’язнів."
+  },
+  {
+   "word": "grape",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈɡreɪp/",
+   "translation": "виноград",
+   "translation_alt": "",
+   "example_en": "We bought cheese, bread, and some green grapes.",
+   "example_uk": "Ми купили сир, хліб і трохи зеленого винограду."
+  },
+  {
+   "word": "patron",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpeɪtrən/",
+   "translation": "меценат",
+   "translation_alt": "відвідувач; покровитель",
+   "example_en": "A wealthy patron paid for the young artist's studies.",
+   "example_uk": "Навчання молодого художника оплатив заможний меценат."
+  },
+  {
+   "word": "tile",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtaɪl/",
+   "translation": "плитка",
+   "translation_alt": "черепиця; викладати плиткою",
+   "example_en": "We chose blue tiles for the bathroom walls.",
+   "example_uk": "Для стін у ванній ми вибрали синю плитку."
+  },
+  {
+   "word": "herb",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɝːb/",
+   "translation": "пряна трава",
+   "translation_alt": "лікарська рослина",
+   "example_en": "Add fresh herbs to the soup just before serving.",
+   "example_uk": "Додайте до супу свіжі пряні трави перед самою подачею."
+  },
+  {
+   "word": "dislike",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/dɪsˈlaɪk/",
+   "translation": "не любити",
+   "translation_alt": "неприязнь",
+   "example_en": "My husband dislikes crowded beaches and loud music.",
+   "example_uk": "Мій чоловік не любить людних пляжів і гучної музики."
+  },
+  {
+   "word": "bark",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbɑːrk/",
+   "translation": "гавкати",
+   "translation_alt": "гавкіт; кора дерева",
+   "example_en": "Our dog barks whenever someone rings the doorbell.",
+   "example_uk": "Наш собака гавкає щоразу, коли хтось дзвонить у двері."
+  }
+ ]
+}

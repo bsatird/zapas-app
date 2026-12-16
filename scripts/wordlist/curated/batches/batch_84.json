@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "elbow",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈelboʊ/",
+   "translation": "лікоть",
+   "translation_alt": "штовхати ліктем",
+   "example_en": "Don't put your elbows on the table while eating.",
+   "example_uk": "Не став лікті на стіл під час їжі."
+  },
+  {
+   "word": "carriage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkerɪdʒ/",
+   "translation": "карета",
+   "translation_alt": "вагон (брит.); постава; каретка",
+   "example_en": "Two white horses pulled the royal carriage through the streets.",
+   "example_uk": "Двоє білих коней везли вулицями королівську карету."
+  },
+  {
+   "word": "seizure",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈsiːʒɚ/",
+   "translation": "судомний напад",
+   "translation_alt": "конфіскація; захоплення",
+   "example_en": "The patient had a seizure and lost consciousness.",
+   "example_uk": "У пацієнта стався судомний напад, і він знепритомнів."
+  },
+  {
+   "word": "booking",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʊkɪŋ/",
+   "translation": "бронювання",
+   "translation_alt": "",
+   "example_en": "The hotel canceled our booking without any explanation.",
+   "example_uk": "Готель скасував наше бронювання без жодних пояснень."
+  },
+  {
+   "word": "envelope",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈenvəˌloʊp/",
+   "translation": "конверт",
+   "translation_alt": "оболонка",
+   "example_en": "She sealed the envelope and wrote the address on it.",
+   "example_uk": "Вона заклеїла конверт і написала на ньому адресу."
+  },
+  {
+   "word": "billboard",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɪlˌbɔːrd/",
+   "translation": "рекламний щит",
+   "translation_alt": "",
+   "example_en": "A huge billboard by the highway advertises cheap car insurance.",
+   "example_uk": "Величезний рекламний щит біля траси пропонує дешеве автострахування."
+  },
+  {
+   "word": "scripture",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈskrɪptʃɚ/",
+   "translation": "священний текст",
+   "translation_alt": "Святе Письмо",
+   "example_en": "Monks spent years copying ancient scriptures by hand.",
+   "example_uk": "Ченці роками переписували від руки давні священні тексти."
+  },
+  {
+   "word": "amber",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈæmbɚ/",
+   "translation": "бурштин",
+   "translation_alt": "бурштиновий; жовте світло світлофора (брит.)",
+   "example_en": "Scientists found an ancient insect trapped in amber.",
+   "example_uk": "Науковці знайшли давню комаху, що застигла в бурштині."
+  },
+  {
+   "word": "armor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːrmɚ/",
+   "translation": "броня",
+   "translation_alt": "лицарський обладунок; бронетехніка",
+   "example_en": "The missile went straight through the tank's armor.",
+   "example_uk": "Ракета наскрізь пробила броню танка."
+  },
+  {
+   "word": "bachelor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbætʃəlɚ/",
+   "translation": "холостяк",
+   "translation_alt": "бакалавр",
+   "example_en": "He is a happy bachelor and has no plans to marry.",
+   "example_uk": "Він щасливий холостяк і одружуватися не планує."
+  },
+  {
+   "word": "caution",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɔːʃən/",
+   "translation": "обережність",
+   "translation_alt": "застереження; застерігати",
+   "example_en": "Drivers should use extra caution on icy roads.",
+   "example_uk": "На слизьких дорогах водіям потрібна особлива обережність."
+  },
+  {
+   "word": "compatible",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kəmˈpætəbəl/",
+   "translation": "сумісний",
+   "translation_alt": "",
+   "example_en": "Is this printer compatible with my old laptop?",
+   "example_uk": "Цей принтер сумісний з моїм старим ноутбуком?"
+  },
+  {
+   "word": "continuously",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/kənˈtɪnjuəsli/",
+   "translation": "безперервно",
+   "translation_alt": "",
+   "example_en": "It rained continuously for three days, and the river flooded.",
+   "example_uk": "Дощ ішов безперервно три дні, і річка вийшла з берегів."
+  },
+  {
+   "word": "curiosity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkjʊriˈɑːsəti/",
+   "translation": "цікавість",
+   "translation_alt": "дивовижа",
+   "example_en": "Out of curiosity, I opened the mysterious box.",
+   "example_uk": "Із цікавості я відкрив загадкову коробку."
+  },
+  {
+   "word": "dentist",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈdentɪst/",
+   "translation": "стоматолог",
+   "translation_alt": "",
+   "example_en": "My tooth hurts, so I need to see a dentist.",
+   "example_uk": "У мене болить зуб, тож мені треба до стоматолога."
+  },
+  {
+   "word": "fortunate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈfɔːrtʃənət/",
+   "translation": "щасливий",
+   "translation_alt": "вдалий",
+   "example_en": "By a fortunate coincidence, we were on the same train.",
+   "example_uk": "За щасливим збігом обставин ми їхали одним потягом."
+  },
+  {
+   "word": "fortunately",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈfɔːrtʃənətli/",
+   "translation": "на щастя",
+   "translation_alt": "",
+   "example_en": "Fortunately, we had an extra key in the car.",
+   "example_uk": "На щастя, у машині був запасний ключ."
+  },
+  {
+   "word": "frustrate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈfrʌˌstreɪt/",
+   "translation": "дратувати",
+   "translation_alt": "розчаровувати; зривати плани",
+   "example_en": "It frustrates me when nobody answers my emails.",
+   "example_uk": "Мене дратує, коли ніхто не відповідає на мої листи."
+  },
+  {
+   "word": "grasp",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈɡræsp/",
+   "translation": "осягати",
+   "translation_alt": "хапати; хватка; розуміння",
+   "example_en": "It took me weeks to grasp the basics of physics.",
+   "example_uk": "Мені знадобилися тижні, щоб осягнути основи фізики."
+  },
+  {
+   "word": "handy",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈhændi/",
+   "translation": "зручний",
+   "translation_alt": "вправний; під рукою",
+   "example_en": "We downloaded a handy app for finding cheap parking.",
+   "example_uk": "Ми завантажили зручний застосунок для пошуку дешевих парковок."
+  },
+  {
+   "word": "harmful",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈhɑːrmfəl/",
+   "translation": "шкідливий",
+   "translation_alt": "",
+   "example_en": "Smoking is harmful even to people standing nearby.",
+   "example_uk": "Куріння шкідливе навіть для тих, хто стоїть поруч."
+  },
+  {
+   "word": "inclusive",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ɪnˈkluːsɪv/",
+   "translation": "інклюзивний",
+   "translation_alt": "включно",
+   "example_en": "The school wants to create an inclusive environment for all students.",
+   "example_uk": "Школа хоче створити інклюзивне середовище для всіх учнів."
+  },
+  {
+   "word": "madness",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmædnəs/",
+   "translation": "божевілля",
+   "translation_alt": "",
+   "example_en": "Driving in this snowstorm would be pure madness.",
+   "example_uk": "Їхати в таку хуртовину було б справжнім божевіллям."
+  },
+  {
+   "word": "memorable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmemərəbəl/",
+   "translation": "незабутній",
+   "translation_alt": "легкий для запам’ятовування",
+   "example_en": "Our trip to Iceland was a truly memorable vacation.",
+   "example_uk": "Подорож до Ісландії стала для нас справді незабутньою відпусткою."
+  },
+  {
+   "word": "portable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈpɔːrtəbəl/",
+   "translation": "портативний",
+   "translation_alt": "",
+   "example_en": "Campers often bring a portable stove to cook outdoors.",
+   "example_uk": "Туристи часто беруть портативну плитку, щоб готувати надворі."
+  }
+ ]
+}
