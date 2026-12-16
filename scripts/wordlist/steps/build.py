@@ -14,7 +14,7 @@ from .common import (
 )
 from .validate import load_all
 
-CONTENT_VERSION = "0.3.0-stage11a"
+CONTENT_VERSION = "0.4.0-stage10b"
 ATTRIBUTION = (
     "Word frequencies: wordfreq by Robyn Speer (CC BY-SA 4.0), including data from "
     "SUBTLEX (Brysbaert, New et al.; SUBTLEX is freely available data), OpenSubtitles, "
@@ -32,6 +32,8 @@ CREATE TABLE words (
   translation_alt TEXT,
   register TEXT NOT NULL DEFAULT 'none'
     CHECK (register IN ('none', 'colloq', 'vulgar', 'rude', 'offensive')),
+  alt_register TEXT NOT NULL DEFAULT 'none'
+    CHECK (alt_register IN ('none', 'colloq', 'vulgar', 'rude', 'offensive')),
   example_en TEXT NOT NULL,
   example_uk TEXT NOT NULL,
   freq_rank INTEGER NOT NULL,
@@ -48,10 +50,10 @@ CREATE INDEX idx_words_word ON words(word);
 # Columns of `words` a build writes: the content version is a hash of these (and of the schema),
 # so pipeline-only fields (batch, key, confidence) never change it.
 DB_FIELDS = ("id", "word", "ipa", "pos", "level", "translation", "translation_alt", "register",
-             "example_en", "example_uk", "freq_rank")
+             "alt_register", "example_en", "example_uk", "freq_rank")
 
 REVIEW_FIELDS = ["id", "word", "level", "pos", "ipa", "translation", "translation_alt", "register",
-                 "example_en", "example_uk"]
+                 "alt_register", "example_en", "example_uk"]
 
 
 def built_at() -> str:
@@ -140,9 +142,9 @@ def write_db(path: Path, rows: list[dict], meta: dict[str, str]) -> None:
         con.executescript(SCHEMA)
         con.executemany(
             "INSERT INTO words (id, word, ipa, pos, level, translation, translation_alt, register, "
-            "example_en, example_uk, freq_rank) VALUES (:id, :word, :ipa, :pos, :level, "
-            ":translation, :translation_alt, :register, :example_en, :example_uk, :freq_rank)",
-            [{**r, "translation_alt": r["translation_alt"] or None, "register": r["register"]}
+            "alt_register, example_en, example_uk, freq_rank) VALUES (:id, :word, :ipa, :pos, :level, "
+            ":translation, :translation_alt, :register, :alt_register, :example_en, :example_uk, :freq_rank)",
+            [{**r, "translation_alt": r["translation_alt"] or None, "alt_register": r.get("alt_register", "none")}
              for r in rows],
         )
         con.executemany("INSERT INTO meta VALUES (?, ?)", sorted(meta.items()))

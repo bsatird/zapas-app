@@ -13,7 +13,13 @@ scripts/wordlist/.venv/Scripts/python -m pip install -r scripts/wordlist/require
 scripts/wordlist/.venv/Scripts/python scripts/wordlist/build_all.py
 ```
 2026-12-16: збірка з нуля відтворила `data/raw` і `data/interim` побайтово (звірено з
-попередньою копією). CMUdict для перевірок — `data/raw/cmudict.dict` (див. «Інструменти»).
+попередньою копією). CMUdict (BSD-подібна ліцензія; лише для перевірок, не комітиться):
+```
+mkdir -p scripts/wordlist/data/raw/cmudict && cd scripts/wordlist/data/raw/cmudict
+curl -sSfLO https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict
+curl -sSfLO https://raw.githubusercontent.com/cmusphinx/cmudict/master/LICENSE
+```
+Без нього збірка працює, але без звірки IPA; `find_homographs.py` без нього не працює.
 
 ## Порядок і стан
 

@@ -27,7 +27,12 @@ Speer, CC BY-SA 4.0; OpenSubtitles; SUBTLEX; LemmInflect зі SPECIALIST NLP Too
    `id` — з `curated/ids.csv` (лише доповнюється, id не змінюються).
 5. **validate** — автоматичні перевірки: схема й enum'и, IPA лише з допустимих символів,
    приклад містить слово (або його форму), немає дублікатів `word+pos`, довжина полів,
-   кирилиця в UK-полях і латиниця в EN-полях.
+   кирилиця в UK-полях і латиниця в EN-полях. З 10b (`steps/norm.py`, рішення 106): пакет
+   з `meta.norm = "US"` (PROMPT v4) — американська норма: британське написання із
+   `curated/spelling_variants.csv` у заголовку чи прикладі — помилка, IPA — GA без `ɒ əʊ ɪə eə ʊə`;
+   у старих пакетах (`mixed`) — попередження. IPA US-записів звіряється з CMUdict (приголосні й
+   наголошений склад, `steps/cmudict.py`; лише попередження). Позначка стилю в alt — окрема
+   примітка в кінці пункту; найсильніша — колонка `alt_register`.
 6. **review** — `review_<batch>.csv` для вибіркової перевірки (рекомендовано 10–15%
    кожного пакета + усі слова з прапорцями). Правки — у `overrides.csv`, який
    застосовується поверх генерації і не перезаписується при повторному запуску.
@@ -63,6 +68,7 @@ Oxford чи інших власницьких джерел, навіть з па
 | `translation` | TEXT | основний переклад |
 | `translation_alt` | TEXT NULL | додаткові варіанти через `; ` |
 | `register` | TEXT NOT NULL | none (типово), colloq, vulgar, rude, offensive (CHECK) — стиль перекладу, бейдж; з позначки в `translation` або з `overrides.csv` |
+| `alt_register` | TEXT NOT NULL | ті самі значення (10b) — найсильніша позначка серед `translation_alt` |
 | `example_en` | TEXT | приклад речення |
 | `example_uk` | TEXT | переклад прикладу |
 | `freq_rank` | INTEGER | ранг у wordfreq |

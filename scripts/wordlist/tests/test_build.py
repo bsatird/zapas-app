@@ -91,7 +91,7 @@ def test_schema_has_register_with_allowed_values(tmp_path):
     con.close()
 
 
-def test_content_version_is_stage_11a_and_follows_register():
-    assert build.CONTENT_VERSION.startswith("0.3.0")
+def test_content_version_is_stage_10b_and_follows_register():
+    assert build.CONTENT_VERSION.startswith("0.4.0")
     plain = build.content_version([row(1, "kid", "дитина")])
     assert plain != build.content_version([{**row(1, "kid", "дитина"), "register": "colloq"}])

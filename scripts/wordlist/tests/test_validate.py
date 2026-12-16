@@ -104,7 +104,8 @@ def test_check_batch_size_and_prompt_version():
     assert any("prompt_version" in m for m in check_batch("batch_07", {"meta": {"prompt_version": 1}, "words": [GOOD]}))
     assert check_batch("batch_07", {"meta": {"prompt_version": 2}, "words": [GOOD]}) == []
     assert check_batch("batch_17", {"meta": {"prompt_version": 3}, "words": [GOOD]}) == []
-    assert any("prompt_version" in m for m in check_batch("batch_17", {"meta": {"prompt_version": 4}, "words": [GOOD]}))
+    assert any("prompt_version" in m for m in check_batch("batch_17", {"meta": {"prompt_version": 5}, "words": [GOOD]}))
+    assert check_batch("batch_21", {"meta": {"prompt_version": 4}, "words": [GOOD]}) == []
 
 
 def test_warnings_mark_entries_for_review():

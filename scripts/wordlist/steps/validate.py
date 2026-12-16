@@ -11,6 +11,7 @@ import re
 from collections.abc import Callable
 from pathlib import Path
 
+from . import cmudict, norm
 from .common import (
     BATCH_DIR, BATCH_SIZE, DATA, LEVELS, OVERRIDES_CSV, POS, SAMPLE_CSV, STRICT_FROM_BATCH,
     PipelineStop, entry_key, key_pos, read_csv, spelling, write_csv,
@@ -24,7 +25,7 @@ UK_FIELDS = ("translation", "translation_alt", "example_uk")
 MAX_LEN = {"translation": 40, "translation_alt": 100, "example_en": 140, "example_uk": 160}
 ALT_SEP = "; "
 
-# British (RP-style) IPA: consonants, vowels, stress and length marks. ASCII g is normalized to ɡ.
+# British (RP-style) IPA of the "mixed" batches 01-20 before stage 10b; US batches: norm.IPA_GA_RE.
 IPA_CHARS = "bdfhjklmnprstvwzðθʃʒŋɡ" + "aeiouæɑɒɔəɜɪʊʌ" + "ˈˌː"
 IPA_RE = re.compile(rf"^/[{IPA_CHARS}]+/$")
 LATIN_RE = re.compile(r"[A-Za-z]")
@@ -33,15 +34,22 @@ RUSSIAN_ONLY_RE = re.compile(r"[ЫыЭэЁёЪъ]")
 SENTENCE_END_RE = re.compile(r"[.!?]$")
 EN_TOKEN_RE = re.compile(r"[a-z]+")
 EXAMPLE_WORDS = (5, 12)
-# Prompt versions accepted from STRICT_FROM_BATCH on: 2 (batches 07-16), 3 (17+, adult register).
-PROMPT_VERSIONS = (2, 3)
+# Prompt versions accepted from STRICT_FROM_BATCH on: 2 (batches 07-16), 3 (17-20, adult register),
+# 4 (stage 10b: American English, homograph twins).
+PROMPT_VERSIONS = (2, 3, 4)
 # Style marks a translation may end with, e.g. 'дупа (вульг.)' (prompt v3). The build moves the
 # mark of the main translation into `register`; marks inside translation_alt stay as text.
 STYLE_TAG_RE = re.compile(r" \((розм|груб|вульг|образл|зневажл|жарг|сленг)\.\)$")
 REGISTERS = ("none", "colloq", "vulgar", "rude", "offensive")
+# Mild to strong: the strongest mark among the alternatives becomes `alt_register` (stage 10b).
+REGISTER_ORDER = ("none", "colloq", "rude", "vulgar", "offensive")
+# Any style abbreviation inside brackets: it must be the whole note, at the end of its item.
+STYLE_WORD_RE = re.compile(r"(розм|груб|вульг|образл|зневажл|жарг|сленг)\.")
+NOTE_RE = re.compile(r"\(([^()]*)\)")
 TAG_REGISTER = {"розм": "colloq", "жарг": "colloq", "сленг": "colloq", "груб": "rude",
                 "вульг": "vulgar", "образл": "offensive", "зневажл": "offensive"}
 VERB_ENDINGS = ("ти", "тися")
+UK_WORD_RE = re.compile(r"[а-яєіїґ’-]+")
 # A generator may mark an entry it is unsure of (stage 10b); such entries always go to review.
 CONFIDENCE = ("", "low")
 
@@ -81,6 +89,7 @@ def load_batches(directory: Path = BATCH_DIR) -> list[dict]:
         for item in data["words"]:
             entry = normalize(item)
             entry["batch"] = path.stem
+            entry["norm"] = norm.batch_norm(data["meta"])
             entries.append(entry)
     if errs:
         raise ValueError("bad batches:\n  " + "\n  ".join(errs))
@@ -95,11 +104,33 @@ def split_register(translation: str) -> tuple[str, str]:
     return translation[:m.start()], TAG_REGISTER[m.group(1)]
 
 
+def alt_register(alt: str) -> str:
+    """The strongest style mark among the alternatives: 'біс; чорт (груб.)' -> 'rude'."""
+    found = [split_register(item)[1] for item in alt.split(ALT_SEP)] if alt else []
+    return max(found, key=REGISTER_ORDER.index, default="none")
+
+
+def mark_errors(field: str, text: str) -> list[str]:
+    """A style mark is a note of its own, at the end of its item: not '(груб., брит.)'."""
+    errs = []
+    for item in text.split(ALT_SEP) if field == "translation_alt" else [text]:
+        for m in NOTE_RE.finditer(item):
+            if not STYLE_WORD_RE.search(m.group(1)):
+                continue
+            if not STYLE_WORD_RE.fullmatch(m.group(1)):
+                errs.append(f"{field}: a style mark mixed with a note in '{item}'")
+            elif m.end() != len(item):
+                errs.append(f"{field}: a style mark not at the end of '{item}'")
+    return errs
+
+
 def extract_registers(entries: list[dict]) -> list[dict]:
-    """The style mark leaves the main translation; a `register` override wins over it."""
+    """The style mark leaves the main translation; a `register` override wins over it.
+    Marks in the alternatives stay as text; the strongest of them is `alt_register`."""
     for e in entries:
         e["translation"], found = split_register(e["translation"])
         e.setdefault("register", found)
+        e["alt_register"] = alt_register(e["translation_alt"])
     return entries
 
 
@@ -152,8 +183,16 @@ def check_entry(e: dict, forms_fn: FormsFn) -> list[str]:
         errs.append(f"level: invalid '{e['level']}'")
     if e["pos"] and e["pos"] not in POS:
         errs.append(f"pos: invalid '{e['pos']}'")
-    if e["ipa"] and not IPA_RE.match(e["ipa"]):
+    us = e.get("norm") == "US"
+    if e["ipa"] and us:
+        errs.extend(norm.ga_ipa_errors(e["ipa"]))
+    elif e["ipa"] and not IPA_RE.match(e["ipa"]):
         errs.append(f"ipa: invalid '{e['ipa']}'")
+    if us:
+        for w in norm.british_spellings(e["word"]) + norm.british_spellings(e["example_en"]):
+            errs.append(f"British spelling '{w}' (the norm is American)")
+    for k in ("translation", "translation_alt"):
+        errs.extend(mark_errors(k, e[k]))
     for k in UK_FIELDS:
         v = e[k]
         if not v:
@@ -218,8 +257,16 @@ def validate(entries: list[dict], sample_words: list[str], forms_fn: FormsFn) ->
     return errors, missing
 
 
-def warnings(entries: list[dict], provisional: dict[str, str]) -> dict[str, list[str]]:
-    """{word: [reason]} for entries a human should look at; they do not fail the build."""
+def infinitive(translation: str) -> bool:
+    """A verb is translated by an infinitive, maybe in a phrase: «бити ногою», «завдавати болю»."""
+    words = UK_WORD_RE.findall(STYLE_TAG_RE.sub("", translation).lower())
+    return any(w.endswith(VERB_ENDINGS) for w in words)
+
+
+def warnings(entries: list[dict], provisional: dict[str, str],
+             pron: dict[str, list[list[str]]] | None = None) -> dict[str, list[str]]:
+    """{key: [reason]} for entries a human should look at; they do not fail the build.
+    `pron`: CMUdict, to check the IPA of US entries (see steps/cmudict.py)."""
     found: dict[str, list[str]] = {}
 
     def warn(word: str, msg: str) -> None:
@@ -232,8 +279,17 @@ def warnings(entries: list[dict], provisional: dict[str, str]) -> dict[str, list
         pre = provisional.get(w)
         if pre in LEVELS and e["level"] in LEVELS and abs(LEVELS.index(pre) - LEVELS.index(e["level"])) >= 2:
             warn(w, f"level {pre} -> {e['level']}")
-        if e["pos"] == "verb" and not STYLE_TAG_RE.sub("", e["translation"]).endswith(VERB_ENDINGS):
+        if e["pos"] == "verb" and not infinitive(e["translation"]):
             warn(w, "verb translation is not an infinitive")
+        if e.get("norm") == "US":
+            for uk in norm.british_lexis(e["example_en"]):
+                warn(w, f"British word '{uk}' in example_en")
+            if pron and cmudict.ipa_matches(e["ipa"], e["word"], pron) is False:
+                variants = ", ".join(cmudict.to_ipa(p) for p in pron[e["word"].lower().split()[0]])
+                warn(w, f"ipa differs from CMUdict ({variants})")
+        else:
+            for uk in norm.british_spellings(e["example_en"]):
+                warn(w, f"British spelling '{uk}' in example_en")
         if not is_strict(e) and e["example_en"] and not example_length_ok(e):
             warn(w, f"example_en not {EXAMPLE_WORDS[0]}-{EXAMPLE_WORDS[1]} words")
         if e.get("confidence") == "low":
@@ -272,7 +328,7 @@ def run() -> int:
     errors, missing = validate(entries, [r["word"] for r in sample], lemminflect_forms)
     if errors:
         raise ValueError("validation failed:\n  " + "\n  ".join(errors))
-    flagged = warnings(entries, {r["word"]: r["level"] for r in sample})
+    flagged = warnings(entries, {r["word"]: r["level"] for r in sample}, cmudict.load())
     if flagged:
         print(f"[validate] {len(flagged)} words with warnings (review_batch.py lists them)")
     if missing:
