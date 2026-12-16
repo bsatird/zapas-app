@@ -1,7 +1,7 @@
 import pytest
 
 from steps.validate import (
-    apply_overrides, check_batch, check_entry, extract_registers, normalize, not_in_example, split_register, validate,
+    apply_overrides, check_batch, check_entry, extract_registers, lemminflect_forms, normalize, not_in_example, split_register, validate,
     translation_in_example, warnings,
 )
 
@@ -211,3 +211,8 @@ def test_entry_register_is_checked():
     assert any("register: invalid" in e for e in check_entry({**normalize(GOOD), "register": "x"}, forms))
     left = {**normalize({**GOOD, "translation": "вирішувати (розм.)"}), "register": "colloq"}
     assert any("style mark" in e for e in check_entry(left, forms))
+
+
+def test_forms_of_a_verb_the_dictionary_knows_only_in_its_base_form():
+    assert {"dare", "dares", "dared", "daring"} <= lemminflect_forms("dare")
+    assert {"decided", "deciding"} <= lemminflect_forms("decide")

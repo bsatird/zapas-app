@@ -380,6 +380,8 @@ def lemminflect_forms(word: str) -> set[str]:
     if not infl:
         for upos in ("NOUN", "VERB", "ADJ"):
             infl.update(getAllInflectionsOOV(word, upos))
+    elif "VB" in infl and "VBD" not in infl:  # the dictionary has no forms of 'dare' but the base one
+        infl.update(getAllInflectionsOOV(word, "VERB"))
     for values in infl.values():
         forms.update(values)
     return forms
