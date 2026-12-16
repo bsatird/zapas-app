@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "duty",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈduːti/",
+   "translation": "обов’язок",
+   "translation_alt": "мито; чергування",
+   "example_en": "It is your duty to help your family.",
+   "example_uk": "Твій обов’язок — допомагати родині."
+  },
+  {
+   "word": "honor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːnɚ/",
+   "translation": "честь",
+   "translation_alt": "пошана; шанувати",
+   "example_en": "It is an honor to meet you.",
+   "example_uk": "Для мене честь познайомитися з вами."
+  },
+  {
+   "word": "quote",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈkwoʊt/",
+   "translation": "цитувати",
+   "translation_alt": "цитата; називати ціну",
+   "example_en": "She quoted a line from her favorite poem.",
+   "example_uk": "Вона процитувала рядок зі свого улюбленого вірша."
+  },
+  {
+   "word": "bridge",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbrɪdʒ/",
+   "translation": "міст",
+   "translation_alt": "перенісся; бридж",
+   "example_en": "We walked across the old bridge.",
+   "example_uk": "Ми перейшли старий міст."
+  },
+  {
+   "word": "lawyer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlɔːjɚ/",
+   "translation": "юрист",
+   "translation_alt": "адвокат",
+   "example_en": "My sister works as a lawyer in the city.",
+   "example_uk": "Моя сестра працює юристкою в місті."
+  },
+  {
+   "word": "decade",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdekeɪd/",
+   "translation": "десятиліття",
+   "translation_alt": "",
+   "example_en": "Prices have doubled over the last decade.",
+   "example_uk": "За останнє десятиліття ціни подвоїлися."
+  },
+  {
+   "word": "edge",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈedʒ/",
+   "translation": "край",
+   "translation_alt": "лезо; перевага",
+   "example_en": "Don't stand too close to the edge.",
+   "example_uk": "Не стій занадто близько до краю."
+  },
+  {
+   "word": "hire",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈhaɪɚ/",
+   "translation": "наймати",
+   "translation_alt": "брати напрокат; найм",
+   "example_en": "The company hired ten new workers last month.",
+   "example_uk": "Минулого місяця компанія найняла десять нових працівників."
+  },
+  {
+   "word": "actual",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈæktʃuəl/",
+   "translation": "справжній",
+   "translation_alt": "фактичний; дійсний",
+   "example_en": "The actual cost was much higher than we expected.",
+   "example_uk": "Справжня вартість виявилася набагато вищою, ніж ми очікували."
+  },
+  {
+   "word": "glass",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡlæs/",
+   "translation": "склянка",
+   "translation_alt": "скло; келих",
+   "example_en": "Can I have a glass of water, please?",
+   "example_uk": "Можна мені склянку води?"
+  },
+  {
+   "word": "northern",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈnɔːrðɚn/",
+   "translation": "північний",
+   "translation_alt": "",
+   "example_en": "It is very cold in the northern part of the country.",
+   "example_uk": "У північній частині країни дуже холодно."
+  },
+  {
+   "word": "powerful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈpaʊɚfəl/",
+   "translation": "потужний",
+   "translation_alt": "могутній; впливовий",
+   "example_en": "The storm was so powerful that it destroyed many houses.",
+   "example_uk": "Буря була така потужна, що зруйнувала багато будинків."
+  },
+  {
+   "word": "prior",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈpraɪɚ/",
+   "translation": "попередній",
+   "translation_alt": "раніший; пріор",
+   "example_en": "You don't need any prior experience for this job.",
+   "example_uk": "Для цієї роботи не потрібен попередній досвід."
+  },
+  {
+   "word": "religious",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/rɪˈlɪdʒəs/",
+   "translation": "релігійний",
+   "translation_alt": "побожний; віруючий",
+   "example_en": "They celebrate many religious holidays every year.",
+   "example_uk": "Щороку вони відзначають багато релігійних свят."
+  },
+  {
+   "word": "species",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspiːʃiːz/",
+   "translation": "вид",
+   "translation_alt": "",
+   "example_en": "Many species of birds live in this forest.",
+   "example_uk": "У цьому лісі живе багато видів птахів."
+  },
+  {
+   "word": "whom",
+   "pos": "pronoun",
+   "level": "B2",
+   "ipa": "/ˈhuːm/",
+   "translation": "кого",
+   "translation_alt": "кому; якого",
+   "example_en": "Whom did you see at the party?",
+   "example_uk": "Кого ти бачив на вечірці?"
+  },
+  {
+   "word": "wonderful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈwʌndɚfəl/",
+   "translation": "чудовий",
+   "translation_alt": "дивовижний; прекрасний",
+   "example_en": "It was a wonderful day at the beach.",
+   "example_uk": "Це був чудовий день на пляжі."
+  },
+  {
+   "word": "border",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɔːrdɚ/",
+   "translation": "кордон",
+   "translation_alt": "межа; облямівка; межувати",
+   "example_en": "We crossed the border early in the morning.",
+   "example_uk": "Ми перетнули кордон рано-вранці."
+  },
+  {
+   "word": "propose",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/prəˈpoʊz/",
+   "translation": "пропонувати",
+   "translation_alt": "освідчуватися; мати намір",
+   "example_en": "He proposed a new plan to the team.",
+   "example_uk": "Він запропонував команді новий план."
+  },
+  {
+   "word": "representative",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌreprəˈzentətɪv/",
+   "translation": "представник",
+   "translation_alt": "типовий; показовий",
+   "example_en": "A company representative will call you tomorrow.",
+   "example_uk": "Завтра вам зателефонує представник компанії."
+  },
+  {
+   "word": "responsibility",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+   "translation": "відповідальність",
+   "translation_alt": "обов’язок",
+   "example_en": "Taking care of the dog is your responsibility.",
+   "example_uk": "Догляд за собакою — твоя відповідальність."
+  },
+  {
+   "word": "edition",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪˈdɪʃən/",
+   "translation": "видання",
+   "translation_alt": "випуск; наклад",
+   "example_en": "I bought the new edition of this dictionary.",
+   "example_uk": "Я купив нове видання цього словника."
+  },
+  {
+   "word": "appeal",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈpiːl/",
+   "translation": "заклик",
+   "translation_alt": "привабливість; апеляція; звертатися",
+   "example_en": "The police made an appeal for witnesses.",
+   "example_uk": "Поліція звернулася із закликом до свідків."
+  },
+  {
+   "word": "respond",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈspɑːnd/",
+   "translation": "відповідати",
+   "translation_alt": "реагувати",
+   "example_en": "She didn't respond to my email.",
+   "example_uk": "Вона не відповіла на мій лист."
+  },
+  {
+   "word": "flower",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈflaʊɚ/",
+   "translation": "квітка",
+   "translation_alt": "цвісти",
+   "example_en": "He gave her a beautiful red flower.",
+   "example_uk": "Він подарував їй гарну червону квітку."
+  },
+  {
+   "word": "prison",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈprɪzən/",
+   "translation": "в’язниця",
+   "translation_alt": "",
+   "example_en": "He spent five years in prison for robbery.",
+   "example_uk": "Він провів п’ять років у в’язниці за пограбування."
+  },
+  {
+   "word": "strength",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstreŋkθ/",
+   "translation": "сила",
+   "translation_alt": "міцність; сильна сторона",
+   "example_en": "He doesn't have the strength to lift that box.",
+   "example_uk": "Йому бракує сили підняти ту коробку."
+  },
+  {
+   "word": "encourage",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈkɝːɪdʒ/",
+   "translation": "заохочувати",
+   "translation_alt": "підбадьорювати; сприяти",
+   "example_en": "My parents always encouraged me to read.",
+   "example_uk": "Батьки завжди заохочували мене читати."
+  },
+  {
+   "word": "exercise",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈeksɚsaɪz/",
+   "translation": "вправа",
+   "translation_alt": "тренування; тренуватися",
+   "example_en": "Please do exercise three on page ten.",
+   "example_uk": "Будь ласка, виконайте вправу три на десятій сторінці."
+  },
+  {
+   "word": "yard",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈjɑːrd/",
+   "translation": "двір",
+   "translation_alt": "ярд",
+   "example_en": "The kids are playing in the yard.",
+   "example_uk": "Діти граються у дворі."
+  },
+  {
+   "word": "healthy",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈhelθi/",
+   "translation": "здоровий",
+   "translation_alt": "корисний",
+   "example_en": "Eat more fruit to stay healthy.",
+   "example_uk": "Їж більше фруктів, щоб бути здоровим."
+  },
+  {
+   "word": "quarter",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkwɔːrtɚ/",
+   "translation": "чверть",
+   "translation_alt": "квартал; двадцять п’ять центів",
+   "example_en": "I'll meet you at a quarter past six.",
+   "example_uk": "Зустрінемося о чверть на сьому."
+  },
+  {
+   "word": "secure",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/sɪˈkjʊr/",
+   "translation": "надійний",
+   "translation_alt": "безпечний; захищати; забезпечувати",
+   "example_en": "Keep your passwords in a secure place.",
+   "example_uk": "Зберігай паролі в надійному місці."
+  },
+  {
+   "word": "famous",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈfeɪməs/",
+   "translation": "відомий",
+   "translation_alt": "славетний",
+   "example_en": "This city is famous for its old churches.",
+   "example_uk": "Це місто відоме своїми старими церквами."
+  },
+  {
+   "word": "sad",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈsæd/",
+   "translation": "сумний",
+   "translation_alt": "жалюгідний",
+   "example_en": "Why do you look so sad today?",
+   "example_uk": "Чому ти сьогодні такий сумний?"
+  },
+  {
+   "word": "twice",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈtwaɪs/",
+   "translation": "двічі",
+   "translation_alt": "удвічі",
+   "example_en": "I go to the gym twice a week.",
+   "example_uk": "Я ходжу в спортзал двічі на тиждень."
+  },
+  {
+   "word": "celebrate",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈseləbreɪt/",
+   "translation": "святкувати",
+   "translation_alt": "відзначати; прославляти",
+   "example_en": "We celebrated her birthday at a small cafe.",
+   "example_uk": "Ми відсвяткували її день народження в невеликому кафе."
+  },
+  {
+   "word": "shut",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈʃʌt/",
+   "translation": "зачиняти",
+   "translation_alt": "закривати; зачинений",
+   "example_en": "Please shut the door when you leave.",
+   "example_uk": "Будь ласка, зачини двері, коли йтимеш."
+  },
+  {
+   "word": "manage",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈmænɪdʒ/",
+   "translation": "керувати",
+   "translation_alt": "упоратися; примудритися",
+   "example_en": "She manages a small hotel near the sea.",
+   "example_uk": "Вона керує невеликим готелем біля моря."
+  },
+  {
+   "word": "survive",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/sɚˈvaɪv/",
+   "translation": "виживати",
+   "translation_alt": "пережити",
+   "example_en": "Only three people survived the plane crash.",
+   "example_uk": "В авіакатастрофі вижили лише троє людей."
+  },
+  {
+   "word": "wing",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɪŋ/",
+   "translation": "крило",
+   "translation_alt": "флігель; фланг",
+   "example_en": "The bird hurt its wing and couldn't fly.",
+   "example_uk": "Пташка поранила крило й не могла літати."
+  },
+  {
+   "word": "hole",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhoʊl/",
+   "translation": "діра",
+   "translation_alt": "яма; отвір; лунка",
+   "example_en": "There is a hole in my sock.",
+   "example_uk": "У моїй шкарпетці діра."
+  },
+  {
+   "word": "attend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/əˈtend/",
+   "translation": "відвідувати",
+   "translation_alt": "бути присутнім; доглядати",
+   "example_en": "She attends a dance class every Tuesday.",
+   "example_uk": "Вона щовівторка відвідує заняття з танців."
+  },
+  {
+   "word": "suffer",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈsʌfɚ/",
+   "translation": "страждати",
+   "translation_alt": "зазнавати; терпіти",
+   "example_en": "Many people suffer from back pain.",
+   "example_uk": "Багато людей страждає від болю в спині."
+  },
+  {
+   "word": "sentence",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsentəns/",
+   "translation": "речення",
+   "translation_alt": "вирок; засуджувати",
+   "example_en": "Read the first sentence aloud.",
+   "example_uk": "Прочитай перше речення вголос."
+  },
+  {
+   "word": "route",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈruːt/",
+   "translation": "маршрут",
+   "translation_alt": "шлях",
+   "example_en": "We took the shortest route to the airport.",
+   "example_uk": "До аеропорту ми поїхали найкоротшим маршрутом."
+  },
+  {
+   "word": "escape",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪˈskeɪp/",
+   "translation": "тікати",
+   "translation_alt": "утеча; уникати",
+   "example_en": "The prisoner escaped through a window.",
+   "example_uk": "В’язень утік крізь вікно."
+  },
+  {
+   "word": "assume",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈsuːm/",
+   "translation": "припускати",
+   "translation_alt": "брати на себе; вважати",
+   "example_en": "I assume you already know the answer.",
+   "example_uk": "Припускаю, ти вже знаєш відповідь."
+  },
+  {
+   "word": "corner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkɔːrnɚ/",
+   "translation": "кут",
+   "translation_alt": "ріг; куток",
+   "example_en": "Put the chair in the corner of the room.",
+   "example_uk": "Постав стілець у кут кімнати."
+  },
+  {
+   "word": "fourth",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈfɔːrθ/",
+   "translation": "четвертий",
+   "translation_alt": "чверть",
+   "example_en": "Our apartment is on the fourth floor.",
+   "example_uk": "Наша квартира на четвертому поверсі."
+  }
+ ]
+}

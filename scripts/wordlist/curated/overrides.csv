@@ -123,3 +123,8 @@ separate,translation_alt,різний; самостійний
 increase,translation_alt,зростати
 produce,translation_alt,створювати
 update,translation_alt,інформувати (про новини)
+monday,display,Monday
+friday,display,Friday
+saturday,display,Saturday
+sunday,display,Sunday
+may#noun,display,May

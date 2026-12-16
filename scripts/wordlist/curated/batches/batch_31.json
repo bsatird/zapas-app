@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "proud",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpraʊd/",
+   "translation": "гордий",
+   "translation_alt": "зарозумілий; величний",
+   "example_en": "Her parents were very proud of her.",
+   "example_uk": "Батьки дуже нею пишалися."
+  },
+  {
+   "word": "youth",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈjuːθ/",
+   "translation": "молодість",
+   "translation_alt": "юнак; молодь",
+   "example_en": "He spent his youth in a small village.",
+   "example_uk": "Він провів молодість у маленькому селі."
+  },
+  {
+   "word": "remind",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈmaɪnd/",
+   "translation": "нагадувати",
+   "translation_alt": "",
+   "example_en": "Please remind me to call my mom.",
+   "example_uk": "Нагадай мені, будь ласка, подзвонити мамі."
+  },
+  {
+   "word": "expand",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪkˈspænd/",
+   "translation": "розширювати",
+   "translation_alt": "розширюватися; збільшуватися",
+   "example_en": "They want to expand their small business.",
+   "example_uk": "Вони хочуть розширити свій невеликий бізнес."
+  },
+  {
+   "word": "paint",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈpeɪnt/",
+   "translation": "фарбувати",
+   "translation_alt": "малювати; фарба",
+   "example_en": "We painted the kitchen white last weekend.",
+   "example_uk": "Минулих вихідних ми пофарбували кухню в білий колір."
+  },
+  {
+   "word": "chain",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʃeɪn/",
+   "translation": "ланцюг",
+   "translation_alt": "ланцюжок; мережа",
+   "example_en": "The dog was tied to a tree with a chain.",
+   "example_uk": "Собаку прив’язали до дерева ланцюгом."
+  },
+  {
+   "word": "mail",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmeɪl/",
+   "translation": "пошта",
+   "translation_alt": "листи; надсилати поштою",
+   "example_en": "Did we get any mail today?",
+   "example_uk": "Нам сьогодні була якась пошта?"
+  },
+  {
+   "word": "ray",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈreɪ/",
+   "translation": "промінь",
+   "translation_alt": "скат",
+   "example_en": "A ray of sunlight came through the window.",
+   "example_uk": "Крізь вікно пробився сонячний промінь."
+  },
+  {
+   "word": "medicine",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmedəsən/",
+   "translation": "ліки",
+   "translation_alt": "медицина",
+   "example_en": "Take this medicine twice a day.",
+   "example_uk": "Приймай ці ліки двічі на день."
+  },
+  {
+   "word": "bowl",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈboʊl/",
+   "translation": "миска",
+   "translation_alt": "чаша; ваза",
+   "example_en": "She ate a bowl of soup for lunch.",
+   "example_uk": "На обід вона з’їла миску супу."
+  },
+  {
+   "word": "attorney",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈtɝːni/",
+   "translation": "адвокат",
+   "translation_alt": "юрист; повірений",
+   "example_en": "You should talk to an attorney first.",
+   "example_uk": "Спершу тобі варто поговорити з адвокатом."
+  },
+  {
+   "word": "entry",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈentri/",
+   "translation": "вхід",
+   "translation_alt": "запис; заявка; вступ",
+   "example_en": "Entry to the museum is free on Sundays.",
+   "example_uk": "У неділю вхід до музею безкоштовний."
+  },
+  {
+   "word": "invite",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ɪnˈvaɪt/",
+   "translation": "запрошувати",
+   "translation_alt": "",
+   "example_en": "They invited us to their wedding.",
+   "example_uk": "Вони запросили нас на своє весілля."
+  },
+  {
+   "word": "housing",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhaʊzɪŋ/",
+   "translation": "житло",
+   "translation_alt": "корпус",
+   "example_en": "Housing in big cities is very expensive.",
+   "example_uk": "Житло у великих містах дуже дороге."
+  },
+  {
+   "word": "labor",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈleɪbɚ/",
+   "translation": "праця",
+   "translation_alt": "робоча сила; пологи; працювати",
+   "example_en": "Hard physical labor made him strong.",
+   "example_uk": "Важка фізична праця зробила його сильним."
+  },
+  {
+   "word": "leadership",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈliːdɚˌʃɪp/",
+   "translation": "керівництво",
+   "translation_alt": "лідерство",
+   "example_en": "The team improved under her leadership.",
+   "example_uk": "Під її керівництвом команда стала кращою."
+  },
+  {
+   "word": "lucky",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈlʌki/",
+   "translation": "везучий",
+   "translation_alt": "щасливий; вдалий",
+   "example_en": "You were lucky to find a free seat.",
+   "example_uk": "Тобі пощастило знайти вільне місце."
+  },
+  {
+   "word": "neither",
+   "pos": "pronoun",
+   "level": "B1",
+   "ipa": "/ˈniːðɚ/",
+   "translation": "жоден із двох",
+   "translation_alt": "ні той, ні інший; також не",
+   "example_en": "Neither of my parents speaks English.",
+   "example_uk": "Жоден із моїх батьків не говорить англійською."
+  },
+  {
+   "word": "onto",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/ˈɑːntu/",
+   "translation": "на",
+   "translation_alt": "у",
+   "example_en": "The cat jumped onto the table.",
+   "example_uk": "Кіт стрибнув на стіл."
+  },
+  {
+   "word": "possibly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈpɑːsəbli/",
+   "translation": "можливо",
+   "translation_alt": "",
+   "example_en": "The trip could possibly take three days.",
+   "example_uk": "Поїздка, можливо, триватиме три дні."
+  },
+  {
+   "word": "rare",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈrer/",
+   "translation": "рідкісний",
+   "translation_alt": "недосмажений",
+   "example_en": "This bird is very rare in Europe.",
+   "example_uk": "Цей птах дуже рідкісний у Європі."
+  },
+  {
+   "word": "software",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɔːftˌwer/",
+   "translation": "програмне забезпечення",
+   "translation_alt": "",
+   "example_en": "You need to update the software on your phone.",
+   "example_uk": "Тобі треба оновити програмне забезпечення на телефоні."
+  },
+  {
+   "word": "busy",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈbɪzi/",
+   "translation": "зайнятий",
+   "translation_alt": "жвавий; людний",
+   "example_en": "I'm too busy to talk right now.",
+   "example_uk": "Я зараз занадто зайнятий, щоб говорити."
+  },
+  {
+   "word": "debt",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdet/",
+   "translation": "борг",
+   "translation_alt": "",
+   "example_en": "They paid off all their debts last year.",
+   "example_uk": "Торік вони сплатили всі свої борги."
+  },
+  {
+   "word": "beauty",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbjuːti/",
+   "translation": "краса",
+   "translation_alt": "красуня; перевага",
+   "example_en": "Tourists come here for the beauty of the mountains.",
+   "example_uk": "Туристи приїжджають сюди заради краси гір."
+  },
+  {
+   "word": "pound",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpaʊnd/",
+   "translation": "фунт",
+   "translation_alt": "гатити; товкти; калатати",
+   "example_en": "These apples cost two dollars a pound.",
+   "example_uk": "Ці яблука коштують два долари за фунт."
+  },
+  {
+   "word": "declare",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈkler/",
+   "translation": "оголошувати",
+   "translation_alt": "заявляти; декларувати",
+   "example_en": "The government declared a state of emergency.",
+   "example_uk": "Уряд оголосив надзвичайний стан."
+  },
+  {
+   "word": "flat",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈflæt/",
+   "translation": "плоский",
+   "translation_alt": "рівний; спущений; квартира (брит.)",
+   "example_en": "Put the box on a flat surface.",
+   "example_uk": "Постав коробку на плоску поверхню."
+  },
+  {
+   "word": "sample",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsæmpəl/",
+   "translation": "зразок",
+   "translation_alt": "проба; вибірка; куштувати",
+   "example_en": "The doctor took a blood sample.",
+   "example_uk": "Лікар узяв зразок крові."
+  },
+  {
+   "word": "tend",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈtend/",
+   "translation": "мати схильність",
+   "translation_alt": "доглядати",
+   "example_en": "People tend to eat more in winter.",
+   "example_uk": "Узимку люди схильні їсти більше."
+  },
+  {
+   "word": "smoke",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈsmoʊk/",
+   "translation": "дим",
+   "translation_alt": "курити; диміти",
+   "example_en": "We saw black smoke above the trees.",
+   "example_uk": "Ми побачили чорний дим над деревами."
+  },
+  {
+   "word": "determine",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈtɝːmən/",
+   "translation": "визначати",
+   "translation_alt": "вирішувати; встановлювати",
+   "example_en": "Tests will determine the cause of the problem.",
+   "example_uk": "Аналізи визначать причину проблеми."
+  },
+  {
+   "word": "joint",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdʒɔɪnt/",
+   "translation": "суглоб",
+   "translation_alt": "з’єднання; спільний",
+   "example_en": "My knee joints hurt when it rains.",
+   "example_uk": "Коли йде дощ, у мене болять колінні суглоби."
+  },
+  {
+   "word": "stream",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstriːm/",
+   "translation": "струмок",
+   "translation_alt": "потік; транслювати",
+   "example_en": "We drank cold water from a mountain stream.",
+   "example_uk": "Ми пили холодну воду з гірського струмка."
+  },
+  {
+   "word": "newspaper",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈnuːzˌpeɪpɚ/",
+   "translation": "газета",
+   "translation_alt": "",
+   "example_en": "My grandfather reads the newspaper every morning.",
+   "example_uk": "Мій дідусь щоранку читає газету."
+  },
+  {
+   "word": "crowd",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkraʊd/",
+   "translation": "натовп",
+   "translation_alt": "глядачі; товпитися",
+   "example_en": "A large crowd gathered in the square.",
+   "example_uk": "На площі зібрався великий натовп."
+  },
+  {
+   "word": "alive",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/əˈlaɪv/",
+   "translation": "живий",
+   "translation_alt": "жвавий",
+   "example_en": "Is the fish still alive?",
+   "example_uk": "Риба ще жива?"
+  },
+  {
+   "word": "bond",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɑːnd/",
+   "translation": "зв’язок",
+   "translation_alt": "облігація; узи; скріплювати",
+   "example_en": "There is a strong bond between the two sisters.",
+   "example_uk": "Між двома сестрами міцний зв’язок."
+  },
+  {
+   "word": "weak",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈwiːk/",
+   "translation": "слабкий",
+   "translation_alt": "кволий; некріпкий",
+   "example_en": "She felt weak after the long illness.",
+   "example_uk": "Після тривалої хвороби вона почувалася слабкою."
+  },
+  {
+   "word": "chapter",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtʃæptɚ/",
+   "translation": "розділ",
+   "translation_alt": "етап; осередок",
+   "example_en": "I read the first chapter last night.",
+   "example_uk": "Учора ввечері я прочитав перший розділ."
+  },
+  {
+   "word": "evil",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈiːvəl/",
+   "translation": "злий",
+   "translation_alt": "лихий; зло",
+   "example_en": "The evil queen wanted to kill the princess.",
+   "example_uk": "Зла королева хотіла вбити принцесу."
+  },
+  {
+   "word": "draft",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈdræft/",
+   "translation": "чернетка",
+   "translation_alt": "проєкт; протяг; призов",
+   "example_en": "I've finished the first draft of my essay.",
+   "example_uk": "Я закінчив першу чернетку свого есе."
+  },
+  {
+   "word": "iron",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈaɪɚn/",
+   "translation": "залізо",
+   "translation_alt": "праска; прасувати",
+   "example_en": "The old gate is made of iron.",
+   "example_uk": "Стара брама зроблена із заліза."
+  },
+  {
+   "word": "core",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɔːr/",
+   "translation": "ядро",
+   "translation_alt": "серцевина; суть; основний",
+   "example_en": "The Earth's core is extremely hot.",
+   "example_uk": "Ядро Землі надзвичайно гаряче."
+  },
+  {
+   "word": "shift",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈʃɪft/",
+   "translation": "зміна",
+   "translation_alt": "зсув; переміщати",
+   "example_en": "My father works the night shift at the hospital.",
+   "example_uk": "Мій батько працює в нічну зміну в лікарні."
+  },
+  {
+   "word": "valley",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈvæli/",
+   "translation": "долина",
+   "translation_alt": "",
+   "example_en": "A small river runs through the valley.",
+   "example_uk": "Долиною тече невелика річка."
+  },
+  {
+   "word": "defeat",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈfiːt/",
+   "translation": "перемагати",
+   "translation_alt": "поразка",
+   "example_en": "Our team defeated the champions last night.",
+   "example_uk": "Учора ввечері наша команда перемогла чемпіонів."
+  },
+  {
+   "word": "behavior",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/bɪˈheɪvjɚ/",
+   "translation": "поведінка",
+   "translation_alt": "",
+   "example_en": "The teacher was angry about his bad behavior.",
+   "example_uk": "Учитель розсердився через його погану поведінку."
+  },
+  {
+   "word": "storm",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈstɔːrm/",
+   "translation": "буря",
+   "translation_alt": "гроза; шторм; штурмувати",
+   "example_en": "The storm destroyed several houses near the coast.",
+   "example_uk": "Буря зруйнувала кілька будинків біля узбережжя."
+  },
+  {
+   "word": "billion",
+   "pos": "numeral",
+   "level": "A2",
+   "ipa": "/ˈbɪljən/",
+   "translation": "мільярд",
+   "translation_alt": "",
+   "example_en": "The city spent two billion dollars on the new bridge.",
+   "example_uk": "Місто витратило два мільярди доларів на новий міст."
+  }
+ ]
+}

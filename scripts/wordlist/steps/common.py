@@ -51,8 +51,9 @@ SCREEN_FLAGS = ("too_basic", "cognate", "proper", "abbrev", "profanity", "not_le
 # would otherwise push simple tail words (snail, bakery, noisy) out (user decision, 2026-12-16).
 TARGET_TOTAL = 5062
 PILOT_SIZE = 300
-# Words in the app after the current stage (10a: first 1000; 10b raises it in tranches).
-STAGE_SIZE = 1000
+# Main words in the app after the current stage (10a: first 1000; 10b raises it in tranches of
+# ~500 entries, twins on top: tranche 1 = 493 main words, ranks 30-1761).
+STAGE_SIZE = 1493
 # 10a: new words are the most frequent free ones, whatever their level (user decision: with level
 # quotas the 1000 lacked basic words like house, family, water). True: per-level quotas.
 STAGE_BY_LEVEL = False

@@ -1,0 +1,513 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "camp",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkæmp/",
+   "translation": "табір",
+   "translation_alt": "кемпінг; ставити намет",
+   "example_en": "The children spent two weeks at a summer camp.",
+   "example_uk": "Діти провели два тижні в літньому таборі."
+  },
+  {
+   "word": "annual",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈænjuəl/",
+   "translation": "щорічний",
+   "translation_alt": "річний",
+   "example_en": "The town holds an annual music festival in July.",
+   "example_uk": "Місто щороку в липні проводить музичний фестиваль."
+  },
+  {
+   "word": "anymore",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˌeniˈmɔːr/",
+   "translation": "більше не",
+   "translation_alt": "уже не",
+   "example_en": "I don't live in that city anymore.",
+   "example_uk": "Я більше не живу в тому місті."
+  },
+  {
+   "word": "insurance",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪnˈʃʊrəns/",
+   "translation": "страхування",
+   "translation_alt": "страховка",
+   "example_en": "Do you have health insurance at your new job?",
+   "example_uk": "У тебе є медичне страхування на новій роботі?"
+  },
+  {
+   "word": "majority",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/məˈdʒɔːrəti/",
+   "translation": "більшість",
+   "translation_alt": "повноліття",
+   "example_en": "The majority of students passed the exam.",
+   "example_uk": "Більшість студентів склали іспит."
+  },
+  {
+   "word": "physical",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈfɪzɪkəl/",
+   "translation": "фізичний",
+   "translation_alt": "тілесний; матеріальний",
+   "example_en": "Regular physical activity is good for your heart.",
+   "example_uk": "Регулярна фізична активність корисна для серця."
+  },
+  {
+   "word": "seriously",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsɪriəsli/",
+   "translation": "серйозно",
+   "translation_alt": "тяжко",
+   "example_en": "You should take his advice seriously.",
+   "example_uk": "Тобі варто серйозно поставитися до його поради."
+  },
+  {
+   "word": "stupid",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈstuːpɪd/",
+   "translation": "дурний",
+   "translation_alt": "безглуздий",
+   "example_en": "I made a stupid mistake on the test.",
+   "example_uk": "Я зробив дурну помилку в тесті."
+  },
+  {
+   "word": "successful",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/səkˈsesfəl/",
+   "translation": "успішний",
+   "translation_alt": "вдалий",
+   "example_en": "She runs a successful bakery in the city center.",
+   "example_uk": "Вона має успішну пекарню в центрі міста."
+  },
+  {
+   "word": "map",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmæp/",
+   "translation": "карта",
+   "translation_alt": "мапа; наносити на карту",
+   "example_en": "Let's look at the map before we drive.",
+   "example_uk": "Подивімося на карту, перш ніж їхати."
+  },
+  {
+   "word": "feed",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈfiːd/",
+   "translation": "годувати",
+   "translation_alt": "живити; харчуватися; стрічка новин",
+   "example_en": "Can you feed the cat while I'm away?",
+   "example_uk": "Можеш погодувати кота, поки мене не буде?"
+  },
+  {
+   "word": "handle",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈhændəl/",
+   "translation": "давати раду",
+   "translation_alt": "поводитися; брати в руки; ручка",
+   "example_en": "She handles stress very well.",
+   "example_uk": "Вона дуже добре дає раду стресу."
+  },
+  {
+   "word": "stone",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈstoʊn/",
+   "translation": "камінь",
+   "translation_alt": "кам’яний",
+   "example_en": "The old house is made of stone.",
+   "example_uk": "Старий будинок збудований з каменю."
+  },
+  {
+   "word": "schedule",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈskedʒuːl/",
+   "translation": "розклад",
+   "translation_alt": "графік; планувати",
+   "example_en": "Check the train schedule before you leave.",
+   "example_uk": "Перевір розклад потягів, перш ніж вирушати."
+  },
+  {
+   "word": "earn",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈɝːn/",
+   "translation": "заробляти",
+   "translation_alt": "заслуговувати",
+   "example_en": "He earns enough money to rent an apartment.",
+   "example_uk": "Він заробляє достатньо, щоб винаймати квартиру."
+  },
+  {
+   "word": "conduct",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/kənˈdʌkt/",
+   "translation": "проводити",
+   "translation_alt": "диригувати; вести",
+   "example_en": "The team conducted a survey of local residents.",
+   "example_uk": "Команда провела опитування місцевих мешканців."
+  },
+  {
+   "key": "conduct#noun",
+   "word": "conduct",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːndʌkt/",
+   "translation": "поведінка",
+   "translation_alt": "ведення; проведення",
+   "example_en": "The player was punished for bad conduct.",
+   "example_uk": "Гравця покарали за погану поведінку."
+  },
+  {
+   "word": "wind",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɪnd/",
+   "translation": "вітер",
+   "translation_alt": "подих",
+   "example_en": "A strong wind blew the leaves off the trees.",
+   "example_uk": "Сильний вітер зірвав листя з дерев."
+  },
+  {
+   "key": "wind#verb",
+   "word": "wind",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈwaɪnd/",
+   "translation": "звиватися",
+   "translation_alt": "намотувати; заводити",
+   "example_en": "The road winds through the mountains.",
+   "example_uk": "Дорога звивається між горами."
+  },
+  {
+   "word": "device",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈvaɪs/",
+   "translation": "пристрій",
+   "translation_alt": "прилад; засіб",
+   "example_en": "Please turn off all electronic devices.",
+   "example_uk": "Будь ласка, вимкніть усі електронні пристрої."
+  },
+  {
+   "word": "firm",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfɝːm/",
+   "translation": "фірма",
+   "translation_alt": "компанія; твердий; рішучий",
+   "example_en": "She works for a law firm in Chicago.",
+   "example_uk": "Вона працює в юридичній фірмі в Чикаго."
+  },
+  {
+   "word": "horse",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈhɔːrs/",
+   "translation": "кінь",
+   "translation_alt": "",
+   "example_en": "My sister loves to ride horses.",
+   "example_uk": "Моя сестра любить їздити верхи."
+  },
+  {
+   "word": "facility",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/fəˈsɪləti/",
+   "translation": "заклад",
+   "translation_alt": "споруда; приміщення; обладнання",
+   "example_en": "The new medical facility opens next month.",
+   "example_uk": "Новий медичний заклад відкриється наступного місяця."
+  },
+  {
+   "word": "division",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈvɪʒən/",
+   "translation": "поділ",
+   "translation_alt": "відділ; ділення; дивізія",
+   "example_en": "The division of work in our team is fair.",
+   "example_uk": "Поділ роботи в нашій команді справедливий."
+  },
+  {
+   "word": "mountain",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmaʊntən/",
+   "translation": "гора",
+   "translation_alt": "гірський",
+   "example_en": "We climbed the mountain in four hours.",
+   "example_uk": "Ми піднялися на гору за чотири години."
+  },
+  {
+   "word": "struggle",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈstrʌɡəl/",
+   "translation": "боротися",
+   "translation_alt": "насилу впоруватися; боротьба",
+   "example_en": "The country is struggling with high prices.",
+   "example_uk": "Країна бореться з високими цінами."
+  },
+  {
+   "word": "skill",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈskɪl/",
+   "translation": "навичка",
+   "translation_alt": "майстерність",
+   "example_en": "Good communication is an important skill.",
+   "example_uk": "Уміння добре спілкуватися — важлива навичка."
+  },
+  {
+   "word": "civil",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsɪvəl/",
+   "translation": "громадянський",
+   "translation_alt": "цивільний; ввічливий",
+   "example_en": "The country was torn apart by civil war.",
+   "example_uk": "Громадянська війна розірвала країну."
+  },
+  {
+   "word": "none",
+   "pos": "pronoun",
+   "level": "B1",
+   "ipa": "/ˈnʌn/",
+   "translation": "жоден",
+   "translation_alt": "ніхто; ніщо",
+   "example_en": "I tried three keys, but none of them worked.",
+   "example_uk": "Я спробував три ключі, але жоден не підійшов."
+  },
+  {
+   "word": "spread",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈspred/",
+   "translation": "поширюватися",
+   "translation_alt": "намазувати; розстеляти; поширення",
+   "example_en": "The news spread quickly through the town.",
+   "example_uk": "Новина швидко поширилася містом."
+  },
+  {
+   "word": "executive",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪɡˈzekjətɪv/",
+   "translation": "керівник",
+   "translation_alt": "виконавчий",
+   "example_en": "She is a senior executive at a large bank.",
+   "example_uk": "Вона — одна з вищих керівниць великого банку."
+  },
+  {
+   "word": "select",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/səˈlekt/",
+   "translation": "вибирати",
+   "translation_alt": "відбирати; добірний",
+   "example_en": "Select the file you want to open.",
+   "example_uk": "Виберіть файл, який хочете відкрити."
+  },
+  {
+   "word": "environment",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ɪnˈvaɪrənmənt/",
+   "translation": "довкілля",
+   "translation_alt": "середовище; оточення",
+   "example_en": "We must do more to protect the environment.",
+   "example_uk": "Ми маємо робити більше, щоб захистити довкілля."
+  },
+  {
+   "word": "writer",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈraɪtɚ/",
+   "translation": "письменник",
+   "translation_alt": "автор",
+   "example_en": "My favorite writer has a new book out.",
+   "example_uk": "У мого улюбленого письменника вийшла нова книжка."
+  },
+  {
+   "word": "gift",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡɪft/",
+   "translation": "подарунок",
+   "translation_alt": "дар; талант",
+   "example_en": "Thank you for the lovely birthday gift.",
+   "example_uk": "Дякую за чудовий подарунок на день народження."
+  },
+  {
+   "word": "queen",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkwiːn/",
+   "translation": "королева",
+   "translation_alt": "ферзь; дама",
+   "example_en": "The queen lived in a large palace.",
+   "example_uk": "Королева жила у великому палаці."
+  },
+  {
+   "word": "jump",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/ˈdʒʌmp/",
+   "translation": "стрибати",
+   "translation_alt": "підскакувати; стрибок",
+   "example_en": "The kids jumped into the pool.",
+   "example_uk": "Діти стрибнули в басейн."
+  },
+  {
+   "word": "locate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈloʊkeɪt/",
+   "translation": "розташовувати",
+   "translation_alt": "знаходити; визначати місцезнаходження",
+   "example_en": "The hotel is located near the beach.",
+   "example_uk": "Готель розташований біля пляжу."
+  },
+  {
+   "word": "confirm",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/kənˈfɝːm/",
+   "translation": "підтверджувати",
+   "translation_alt": "затверджувати",
+   "example_en": "Please call to confirm your appointment.",
+   "example_uk": "Будь ласка, зателефонуйте, щоб підтвердити свій запис."
+  },
+  {
+   "word": "estimate",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈestəmeɪt/",
+   "translation": "оцінювати",
+   "translation_alt": "прикидати",
+   "example_en": "Experts estimate the cost at two million dollars.",
+   "example_uk": "Експерти оцінюють вартість у два мільйони доларів."
+  },
+  {
+   "key": "estimate#noun",
+   "word": "estimate",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈestəmət/",
+   "translation": "оцінка",
+   "translation_alt": "кошторис",
+   "example_en": "This number is only a rough estimate.",
+   "example_uk": "Це число — лише приблизна оцінка."
+  },
+  {
+   "word": "awesome",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈɔːsəm/",
+   "translation": "класний (розм.)",
+   "translation_alt": "приголомшливий; вражаючий",
+   "example_en": "We had an awesome time at the beach.",
+   "example_uk": "Ми класно провели час на пляжі."
+  },
+  {
+   "word": "cash",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkæʃ/",
+   "translation": "готівка",
+   "translation_alt": "гроші",
+   "example_en": "Do you want to pay by card or in cash?",
+   "example_uk": "Ви платитимете карткою чи готівкою?"
+  },
+  {
+   "word": "clearly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈklɪrli/",
+   "translation": "чітко",
+   "translation_alt": "очевидно; ясно",
+   "example_en": "Please speak clearly into the microphone.",
+   "example_uk": "Будь ласка, говоріть у мікрофон чітко."
+  },
+  {
+   "word": "multiple",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈmʌltəpəl/",
+   "translation": "численний",
+   "translation_alt": "множинний; кратне число",
+   "example_en": "He suffered multiple injuries in the crash.",
+   "example_uk": "В аварії він дістав численні травми."
+  },
+  {
+   "word": "sunday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈsʌndeɪ/",
+   "translation": "неділя",
+   "translation_alt": "",
+   "example_en": "We usually visit my grandparents on Sunday.",
+   "example_uk": "У неділю ми зазвичай навідуємо бабусю й дідуся."
+  },
+  {
+   "word": "bird",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbɝːd/",
+   "translation": "птах",
+   "translation_alt": "",
+   "example_en": "A small bird is singing outside my window.",
+   "example_uk": "За моїм вікном співає маленька пташка."
+  },
+  {
+   "word": "injury",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪndʒəri/",
+   "translation": "травма",
+   "translation_alt": "поранення; шкода",
+   "example_en": "He missed the game because of a knee injury.",
+   "example_uk": "Він пропустив гру через травму коліна."
+  },
+  {
+   "word": "loan",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈloʊn/",
+   "translation": "позика",
+   "translation_alt": "кредит; позичати",
+   "example_en": "They took out a loan to buy a house.",
+   "example_uk": "Вони взяли позику, щоб купити будинок."
+  },
+  {
+   "word": "burn",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈbɝːn/",
+   "translation": "горіти",
+   "translation_alt": "палити; обпікати; опік",
+   "example_en": "The fire burned all night.",
+   "example_uk": "Вогонь горів усю ніч."
+  }
+ ]
+}

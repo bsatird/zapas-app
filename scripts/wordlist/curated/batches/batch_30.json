@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "reply",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/rɪˈplaɪ/",
+   "translation": "відповідати",
+   "translation_alt": "відповідь",
+   "example_en": "She never replied to my message.",
+   "example_uk": "Вона так і не відповіла на моє повідомлення."
+  },
+  {
+   "word": "apparently",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/əˈpærəntli/",
+   "translation": "судячи з усього",
+   "translation_alt": "схоже; як виявилося",
+   "example_en": "Apparently, the store is closed on Sundays.",
+   "example_uk": "Судячи з усього, по неділях магазин зачинений."
+  },
+  {
+   "word": "engineering",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌendʒəˈnɪrɪŋ/",
+   "translation": "інженерія",
+   "translation_alt": "інженерна справа; машинобудування",
+   "example_en": "My brother studies engineering at the university.",
+   "example_uk": "Мій брат вивчає інженерію в університеті."
+  },
+  {
+   "word": "monday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmʌndeɪ/",
+   "translation": "понеділок",
+   "translation_alt": "",
+   "example_en": "I have a meeting on Monday morning.",
+   "example_uk": "У понеділок зранку в мене зустріч."
+  },
+  {
+   "word": "obviously",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈɑːbviəsli/",
+   "translation": "очевидно",
+   "translation_alt": "звісно; явно",
+   "example_en": "He was obviously tired after the long trip.",
+   "example_uk": "Після довгої поїздки він, очевидно, був утомлений."
+  },
+  {
+   "word": "somebody",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/ˈsʌmbɑːdi/",
+   "translation": "хтось",
+   "translation_alt": "важлива особа",
+   "example_en": "Somebody left the door open.",
+   "example_uk": "Хтось залишив двері відчиненими."
+  },
+  {
+   "word": "deny",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/dɪˈnaɪ/",
+   "translation": "заперечувати",
+   "translation_alt": "відмовляти; не визнавати",
+   "example_en": "He denied taking the money.",
+   "example_uk": "Він заперечував, що взяв гроші."
+  },
+  {
+   "word": "surround",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/səˈraʊnd/",
+   "translation": "оточувати",
+   "translation_alt": "обступати",
+   "example_en": "The house is surrounded by tall trees.",
+   "example_uk": "Будинок оточений високими деревами."
+  },
+  {
+   "word": "shoot",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈʃuːt/",
+   "translation": "стріляти",
+   "translation_alt": "знімати; фотографувати; пагін",
+   "example_en": "He learned to shoot in the army.",
+   "example_uk": "Він навчився стріляти в армії."
+  },
+  {
+   "word": "belong",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/bɪˈlɔːŋ/",
+   "translation": "належати",
+   "translation_alt": "бути своїм; бути на своєму місці",
+   "example_en": "This bag belongs to my sister.",
+   "example_uk": "Ця сумка належить моїй сестрі."
+  },
+  {
+   "word": "holiday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈhɑːlədeɪ/",
+   "translation": "свято",
+   "translation_alt": "канікули; відпустка (брит.)",
+   "example_en": "Christmas is my favorite holiday.",
+   "example_uk": "Різдво — моє улюблене свято."
+  },
+  {
+   "word": "failure",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfeɪljɚ/",
+   "translation": "невдача",
+   "translation_alt": "провал; неспроможність; несправність",
+   "example_en": "The plan ended in failure.",
+   "example_uk": "План закінчився невдачею."
+  },
+  {
+   "word": "chair",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈtʃer/",
+   "translation": "стілець",
+   "translation_alt": "крісло; голова зборів; головувати",
+   "example_en": "There is a chair next to the window.",
+   "example_uk": "Біля вікна стоїть стілець."
+  },
+  {
+   "word": "manufacture",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˌmænjəˈfæktʃɚ/",
+   "translation": "виготовляти",
+   "translation_alt": "виробляти; виробництво",
+   "example_en": "The company manufactures cars and trucks.",
+   "example_uk": "Компанія виготовляє легкові й вантажні автомобілі."
+  },
+  {
+   "word": "description",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/dɪˈskrɪpʃən/",
+   "translation": "опис",
+   "translation_alt": "зображення; характеристика",
+   "example_en": "The police asked for a description of the man.",
+   "example_uk": "Поліція попросила дати опис цього чоловіка."
+  },
+  {
+   "word": "pattern",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpætɚn/",
+   "translation": "візерунок",
+   "translation_alt": "закономірність; зразок; викрійка",
+   "example_en": "The dress has a pretty flower pattern.",
+   "example_uk": "На сукні гарний квітковий візерунок."
+  },
+  {
+   "word": "requirement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈkwaɪɚmənt/",
+   "translation": "вимога",
+   "translation_alt": "потреба; умова",
+   "example_en": "English is a basic requirement for this job.",
+   "example_uk": "Англійська — основна вимога для цієї роботи."
+  },
+  {
+   "word": "finger",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfɪŋɡɚ/",
+   "translation": "палець",
+   "translation_alt": "",
+   "example_en": "She cut her finger with a knife.",
+   "example_uk": "Вона порізала палець ножем."
+  },
+  {
+   "word": "forest",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfɔːrɪst/",
+   "translation": "ліс",
+   "translation_alt": "",
+   "example_en": "We went for a walk in the forest.",
+   "example_uk": "Ми пішли на прогулянку в ліс."
+  },
+  {
+   "word": "path",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpæθ/",
+   "translation": "стежка",
+   "translation_alt": "шлях; доріжка",
+   "example_en": "A narrow path leads to the lake.",
+   "example_uk": "До озера веде вузька стежка."
+  },
+  {
+   "word": "blame",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈbleɪm/",
+   "translation": "звинувачувати",
+   "translation_alt": "вина; відповідальність",
+   "example_en": "Don't blame me for your mistakes.",
+   "example_uk": "Не звинувачуй мене у своїх помилках."
+  },
+  {
+   "word": "edit",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈedɪt/",
+   "translation": "редагувати",
+   "translation_alt": "монтувати; виправляти",
+   "example_en": "I need to edit this text before Friday.",
+   "example_uk": "Мені треба відредагувати цей текст до п’ятниці."
+  },
+  {
+   "word": "truck",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtrʌk/",
+   "translation": "вантажівка",
+   "translation_alt": "",
+   "example_en": "A big truck stopped in front of our house.",
+   "example_uk": "Перед нашим будинком зупинилася велика вантажівка."
+  },
+  {
+   "word": "dangerous",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈdeɪndʒərəs/",
+   "translation": "небезпечний",
+   "translation_alt": "",
+   "example_en": "It is dangerous to swim here at night.",
+   "example_uk": "Плавати тут уночі небезпечно."
+  },
+  {
+   "word": "extremely",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ɪkˈstriːmli/",
+   "translation": "надзвичайно",
+   "translation_alt": "дуже; украй",
+   "example_en": "The test was extremely difficult.",
+   "example_uk": "Тест був надзвичайно складним."
+  },
+  {
+   "word": "indeed",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ɪnˈdiːd/",
+   "translation": "справді",
+   "translation_alt": "ба більше; ще б пак",
+   "example_en": "It was indeed a very cold winter.",
+   "example_uk": "Зима справді була дуже холодною."
+  },
+  {
+   "word": "till",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/ˈtɪl/",
+   "translation": "до",
+   "translation_alt": "поки не",
+   "example_en": "The shop is open till nine o'clock.",
+   "example_uk": "Магазин працює до дев’ятої."
+  },
+  {
+   "word": "graduate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "translation": "закінчувати навчання",
+   "translation_alt": "отримувати диплом",
+   "example_en": "She graduated from college last year.",
+   "example_uk": "Минулого року вона закінчила коледж."
+  },
+  {
+   "key": "graduate#noun",
+   "word": "graduate",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɡrædʒuət/",
+   "translation": "випускник",
+   "translation_alt": "",
+   "example_en": "He is a graduate of a law school.",
+   "example_uk": "Він випускник юридичного факультету."
+  },
+  {
+   "word": "dear",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈdɪr/",
+   "translation": "дорогий",
+   "translation_alt": "любий; коханий",
+   "example_en": "Dear friends, thank you for coming.",
+   "example_uk": "Дорогі друзі, дякую, що прийшли."
+  },
+  {
+   "word": "prepare",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/prɪˈper/",
+   "translation": "готувати",
+   "translation_alt": "готуватися",
+   "example_en": "Mom is preparing dinner in the kitchen.",
+   "example_uk": "Мама готує вечерю на кухні."
+  },
+  {
+   "word": "lift",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈlɪft/",
+   "translation": "піднімати",
+   "translation_alt": "скасовувати; підвезення; ліфт (брит.)",
+   "example_en": "This box is too heavy to lift.",
+   "example_uk": "Ця коробка надто важка, її не підняти."
+  },
+  {
+   "word": "wine",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwaɪn/",
+   "translation": "вино",
+   "translation_alt": "",
+   "example_en": "Would you like a glass of red wine?",
+   "example_uk": "Хочете келих червоного вина?"
+  },
+  {
+   "word": "cycle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsaɪkəl/",
+   "translation": "цикл",
+   "translation_alt": "кататися на велосипеді; велосипед",
+   "example_en": "Scientists studied the life cycle of this insect.",
+   "example_uk": "Науковці вивчали життєвий цикл цієї комахи."
+  },
+  {
+   "word": "crash",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkræʃ/",
+   "translation": "аварія",
+   "translation_alt": "гуркіт; крах; розбиватися",
+   "example_en": "Two people were hurt in the car crash.",
+   "example_uk": "В автомобільній аварії постраждали двоє людей."
+  },
+  {
+   "word": "consumer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈsuːmɚ/",
+   "translation": "споживач",
+   "translation_alt": "",
+   "example_en": "Consumers are spending less money this year.",
+   "example_uk": "Цього року споживачі витрачають менше грошей."
+  },
+  {
+   "word": "deserve",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈzɝːv/",
+   "translation": "заслуговувати",
+   "translation_alt": "",
+   "example_en": "You worked hard and you deserve a rest.",
+   "example_uk": "Ти багато працював і заслуговуєш на відпочинок."
+  },
+  {
+   "word": "sky",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈskaɪ/",
+   "translation": "небо",
+   "translation_alt": "",
+   "example_en": "The sky is clear and blue today.",
+   "example_uk": "Сьогодні небо ясне й блакитне."
+  },
+  {
+   "word": "birthday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbɝːθdeɪ/",
+   "translation": "день народження",
+   "translation_alt": "",
+   "example_en": "Happy birthday! Here is a small gift for you.",
+   "example_uk": "З днем народження! Ось тобі невеличкий подарунок."
+  },
+  {
+   "word": "switch",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈswɪtʃ/",
+   "translation": "перемикати",
+   "translation_alt": "міняти; вимикач",
+   "example_en": "Please switch the TV to the news channel.",
+   "example_uk": "Перемкни, будь ласка, телевізор на канал новин."
+  },
+  {
+   "word": "dry",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈdraɪ/",
+   "translation": "сухий",
+   "translation_alt": "сушити; висихати",
+   "example_en": "Keep the bread in a cool, dry place.",
+   "example_uk": "Зберігайте хліб у прохолодному сухому місці."
+  },
+  {
+   "word": "victory",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈvɪktəri/",
+   "translation": "перемога",
+   "translation_alt": "",
+   "example_en": "The team celebrated its victory in the final.",
+   "example_uk": "Команда святкувала перемогу у фіналі."
+  },
+  {
+   "word": "egg",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈeɡ/",
+   "translation": "яйце",
+   "translation_alt": "",
+   "example_en": "I usually eat two eggs for breakfast.",
+   "example_uk": "На сніданок я зазвичай їм два яйця."
+  },
+  {
+   "word": "apart",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/əˈpɑːrt/",
+   "translation": "окремо",
+   "translation_alt": "на частини; на відстані",
+   "example_en": "My parents live apart now.",
+   "example_uk": "Тепер мої батьки живуть окремо."
+  },
+  {
+   "word": "aware",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/əˈwer/",
+   "translation": "обізнаний",
+   "translation_alt": "свідомий",
+   "example_en": "Are you aware of the risks of this plan?",
+   "example_uk": "Ви знаєте про ризики цього плану?"
+  },
+  {
+   "word": "eastern",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈiːstɚn/",
+   "translation": "східний",
+   "translation_alt": "",
+   "example_en": "They live in the eastern part of the city.",
+   "example_uk": "Вони живуть у східній частині міста."
+  },
+  {
+   "word": "fifth",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈfɪfθ/",
+   "translation": "п’ятий",
+   "translation_alt": "п’ята частина",
+   "example_en": "Our office is on the fifth floor.",
+   "example_uk": "Наш офіс на п’ятому поверсі."
+  },
+  {
+   "word": "herself",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/hɚˈself/",
+   "translation": "себе",
+   "translation_alt": "сама; собі",
+   "example_en": "She looked at herself in the mirror.",
+   "example_uk": "Вона подивилася на себе в дзеркало."
+  },
+  {
+   "word": "impossible",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ɪmˈpɑːsəbəl/",
+   "translation": "неможливий",
+   "translation_alt": "",
+   "example_en": "It is impossible to finish this work today.",
+   "example_uk": "Закінчити цю роботу сьогодні неможливо."
+  },
+  {
+   "word": "nor",
+   "pos": "conjunction",
+   "level": "B2",
+   "ipa": "/ˈnɔːr/",
+   "translation": "ні",
+   "translation_alt": "також не",
+   "example_en": "She can neither swim nor ride a bike.",
+   "example_uk": "Вона не вміє ні плавати, ні їздити на велосипеді."
+  }
+ ]
+}

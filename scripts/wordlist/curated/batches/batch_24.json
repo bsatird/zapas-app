@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 4,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "except",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/ɪkˈsept/",
+   "translation": "крім",
+   "translation_alt": "за винятком",
+   "example_en": "Everyone came to the party except my brother.",
+   "example_uk": "На вечірку прийшли всі, крім мого брата."
+  },
+  {
+   "word": "via",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/ˈvaɪə/",
+   "translation": "через",
+   "translation_alt": "за допомогою; шляхом",
+   "example_en": "We flew to Rome via Paris.",
+   "example_uk": "Ми летіли до Рима через Париж."
+  },
+  {
+   "word": "block",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈblɑːk/",
+   "translation": "квартал",
+   "translation_alt": "брила; блок; блокувати",
+   "example_en": "The store is just two blocks from here.",
+   "example_uk": "Магазин лише за два квартали звідси."
+  },
+  {
+   "word": "content",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɑːntent/",
+   "translation": "зміст",
+   "translation_alt": "вміст; контент",
+   "example_en": "The content of the letter surprised everyone.",
+   "example_uk": "Зміст листа всіх здивував."
+  },
+  {
+   "word": "despite",
+   "pos": "preposition",
+   "level": "B1",
+   "ipa": "/dɪˈspaɪt/",
+   "translation": "незважаючи на",
+   "translation_alt": "попри",
+   "example_en": "We went for a walk despite the rain.",
+   "example_uk": "Ми пішли гуляти, незважаючи на дощ."
+  },
+  {
+   "word": "throughout",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/θruˈaʊt/",
+   "translation": "протягом",
+   "translation_alt": "по всьому; скрізь",
+   "example_en": "It rained heavily throughout the night.",
+   "example_uk": "Протягом усієї ночі лив сильний дощ."
+  },
+  {
+   "word": "beyond",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/bɪˈjɑːnd/",
+   "translation": "за",
+   "translation_alt": "поза; понад; далі",
+   "example_en": "Our village is just beyond those hills.",
+   "example_uk": "Наше село відразу за тими пагорбами."
+  },
+  {
+   "word": "unless",
+   "pos": "conjunction",
+   "level": "B1",
+   "ipa": "/ənˈles/",
+   "translation": "якщо не",
+   "translation_alt": "хіба що",
+   "example_en": "We'll go to the beach unless it rains.",
+   "example_uk": "Ми підемо на пляж, якщо не буде дощу."
+  },
+  {
+   "word": "beach",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbiːtʃ/",
+   "translation": "пляж",
+   "translation_alt": "морський берег",
+   "example_en": "We spent the whole day on the beach.",
+   "example_uk": "Ми провели на пляжі весь день."
+  },
+  {
+   "word": "hundred",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈhʌndrəd/",
+   "translation": "сто",
+   "translation_alt": "сотня",
+   "example_en": "About a hundred people came to the meeting.",
+   "example_uk": "На зустріч прийшло близько ста людей."
+  },
+  {
+   "word": "replace",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈpleɪs/",
+   "translation": "замінювати",
+   "translation_alt": "заміщати; ставити на місце",
+   "example_en": "I need to replace the batteries in my camera.",
+   "example_uk": "Мені треба замінити батарейки у фотоапараті."
+  },
+  {
+   "word": "engine",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈendʒɪn/",
+   "translation": "двигун",
+   "translation_alt": "мотор; локомотив",
+   "example_en": "The car's engine won't start in the cold.",
+   "example_uk": "У холод двигун машини не заводиться."
+  },
+  {
+   "word": "shape",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈʃeɪp/",
+   "translation": "форма",
+   "translation_alt": "фігура; стан; надавати форми",
+   "example_en": "The cake was in the shape of a heart.",
+   "example_uk": "Торт мав форму серця."
+  },
+  {
+   "word": "regular",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈreɡjəlɚ/",
+   "translation": "регулярний",
+   "translation_alt": "звичайний; постійний; правильний",
+   "example_en": "Regular exercise is good for your health.",
+   "example_uk": "Регулярні вправи корисні для здоров’я."
+  },
+  {
+   "word": "rich",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈrɪtʃ/",
+   "translation": "багатий",
+   "translation_alt": "ситний; насичений; родючий",
+   "example_en": "He became rich by selling old cars.",
+   "example_uk": "Він розбагатів, продаючи старі машини."
+  },
+  {
+   "word": "definitely",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈdefənətli/",
+   "translation": "точно",
+   "translation_alt": "безперечно; обов’язково",
+   "example_en": "I will definitely call you tomorrow.",
+   "example_uk": "Я точно подзвоню тобі завтра."
+  },
+  {
+   "word": "friday",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈfraɪdeɪ/",
+   "translation": "п’ятниця",
+   "translation_alt": "",
+   "example_en": "We usually go to the movies on Friday.",
+   "example_uk": "У п’ятницю ми зазвичай ходимо в кіно."
+  },
+  {
+   "word": "knowledge",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnɑːlɪdʒ/",
+   "translation": "знання",
+   "translation_alt": "обізнаність; відомості",
+   "example_en": "She has a good knowledge of history.",
+   "example_uk": "У неї добрі знання з історії."
+  },
+  {
+   "word": "particularly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/pɚˈtɪkjəlɚli/",
+   "translation": "особливо",
+   "translation_alt": "зокрема",
+   "example_en": "I particularly liked the last song.",
+   "example_uk": "Мені особливо сподобалася остання пісня."
+  },
+  {
+   "word": "skin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈskɪn/",
+   "translation": "шкіра",
+   "translation_alt": "шкірка; шкурка",
+   "example_en": "Use sunscreen to protect your skin.",
+   "example_uk": "Користуйся сонцезахисним кремом, щоб захистити шкіру."
+  },
+  {
+   "word": "print",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈprɪnt/",
+   "translation": "друкувати",
+   "translation_alt": "роздруковувати; шрифт; відбиток",
+   "example_en": "Can you print this document for me?",
+   "example_uk": "Можеш надрукувати мені цей документ?"
+  },
+  {
+   "word": "weapon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwepən/",
+   "translation": "зброя",
+   "translation_alt": "знаряддя",
+   "example_en": "The police found the weapon near the house.",
+   "example_uk": "Поліція знайшла зброю біля будинку."
+  },
+  {
+   "word": "senior",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsiːnjɚ/",
+   "translation": "старший",
+   "translation_alt": "вищий за посадою; старшокласник; літня людина",
+   "example_en": "She is a senior manager at a large bank.",
+   "example_uk": "Вона старша менеджерка у великому банку."
+  },
+  {
+   "word": "destroy",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈstrɔɪ/",
+   "translation": "руйнувати",
+   "translation_alt": "знищувати",
+   "example_en": "The storm destroyed many houses on the coast.",
+   "example_uk": "Буря зруйнувала багато будинків на узбережжі."
+  },
+  {
+   "word": "influence",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈɪnfluəns/",
+   "translation": "вплив",
+   "translation_alt": "впливати",
+   "example_en": "Her parents had a strong influence on her.",
+   "example_uk": "Батьки мали на неї сильний вплив."
+  },
+  {
+   "word": "discover",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/dɪˈskʌvɚ/",
+   "translation": "відкривати",
+   "translation_alt": "виявляти; дізнаватися",
+   "example_en": "Scientists discovered a new kind of fish.",
+   "example_uk": "Науковці відкрили новий вид риби."
+  },
+  {
+   "word": "cook",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/ˈkʊk/",
+   "translation": "готувати",
+   "translation_alt": "варити; кухар",
+   "example_en": "My dad cooks dinner every Sunday.",
+   "example_uk": "Мій тато щонеділі готує вечерю."
+  },
+  {
+   "word": "defense",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈfens/",
+   "translation": "захист",
+   "translation_alt": "оборона; сторона захисту",
+   "example_en": "The wall was built as a defense against attacks.",
+   "example_uk": "Стіну збудували для захисту від нападів."
+  },
+  {
+   "word": "sweet",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈswiːt/",
+   "translation": "солодкий",
+   "translation_alt": "милий; цукерка",
+   "example_en": "This cake is too sweet for me.",
+   "example_uk": "Цей торт для мене надто солодкий."
+  },
+  {
+   "word": "winner",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɪnɚ/",
+   "translation": "переможець",
+   "translation_alt": "",
+   "example_en": "The winner will get a new bike.",
+   "example_uk": "Переможець отримає новий велосипед."
+  },
+  {
+   "word": "steal",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈstiːl/",
+   "translation": "красти",
+   "translation_alt": "викрадати; цупити (розм.)",
+   "example_en": "Someone stole my phone on the bus.",
+   "example_uk": "Хтось украв у мене телефон в автобусі."
+  },
+  {
+   "word": "commercial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kəˈmɝːʃəl/",
+   "translation": "комерційний",
+   "translation_alt": "торговий; реклама",
+   "example_en": "The movie was a big commercial success.",
+   "example_uk": "Фільм мав великий комерційний успіх."
+  },
+  {
+   "word": "strike",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈstraɪk/",
+   "translation": "ударяти",
+   "translation_alt": "вражати; страйкувати; страйк",
+   "example_en": "Lightning struck the old tree in our yard.",
+   "example_uk": "Блискавка вдарила в старе дерево в нашому дворі."
+  },
+  {
+   "word": "fly",
+   "pos": "verb",
+   "level": "A1",
+   "ipa": "/ˈflaɪ/",
+   "translation": "літати",
+   "translation_alt": "пілотувати; муха",
+   "example_en": "We fly to Spain every summer.",
+   "example_uk": "Ми щоліта літаємо до Іспанії."
+  },
+  {
+   "word": "marriage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmerɪdʒ/",
+   "translation": "шлюб",
+   "translation_alt": "одруження; подружнє життя",
+   "example_en": "Their marriage lasted fifty years.",
+   "example_uk": "Їхній шлюб тривав п’ятдесят років."
+  },
+  {
+   "word": "agreement",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈɡriːmənt/",
+   "translation": "угода",
+   "translation_alt": "згода; договір",
+   "example_en": "The two countries signed a trade agreement.",
+   "example_uk": "Дві країни підписали торговельну угоду."
+  },
+  {
+   "word": "cat",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkæt/",
+   "translation": "кіт",
+   "translation_alt": "кішка",
+   "example_en": "Our cat sleeps on the sofa all day.",
+   "example_uk": "Наш кіт цілий день спить на дивані."
+  },
+  {
+   "word": "generally",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈdʒenərəli/",
+   "translation": "зазвичай",
+   "translation_alt": "загалом; взагалі",
+   "example_en": "I generally go to bed at eleven.",
+   "example_uk": "Я зазвичай лягаю спати об одинадцятій."
+  },
+  {
+   "word": "interested",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈɪntrəstɪd/",
+   "translation": "зацікавлений",
+   "translation_alt": "небайдужий",
+   "example_en": "Are you interested in modern art?",
+   "example_uk": "Ти зацікавлений у сучасному мистецтві?"
+  },
+  {
+   "word": "nobody",
+   "pos": "pronoun",
+   "level": "A2",
+   "ipa": "/ˈnoʊbɑːdi/",
+   "translation": "ніхто",
+   "translation_alt": "нікчема",
+   "example_en": "Nobody answered the phone when I called.",
+   "example_uk": "Коли я подзвонив, ніхто не відповів."
+  },
+  {
+   "word": "cancer",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkænsɚ/",
+   "translation": "рак",
+   "translation_alt": "онкологічна хвороба",
+   "example_en": "My grandfather died of lung cancer.",
+   "example_uk": "Мій дідусь помер від раку легень."
+  },
+  {
+   "word": "depend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈpend/",
+   "translation": "залежати",
+   "translation_alt": "покладатися; розраховувати",
+   "example_en": "Our plans depend on the weather.",
+   "example_uk": "Наші плани залежать від погоди."
+  },
+  {
+   "word": "bag",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈbæɡ/",
+   "translation": "сумка",
+   "translation_alt": "пакет; мішок",
+   "example_en": "She put her keys in her bag.",
+   "example_uk": "Вона поклала ключі в сумку."
+  },
+  {
+   "word": "flight",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈflaɪt/",
+   "translation": "рейс",
+   "translation_alt": "політ; переліт",
+   "example_en": "Our flight leaves at six in the morning.",
+   "example_uk": "Наш рейс вилітає о шостій ранку."
+  },
+  {
+   "word": "wood",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwʊd/",
+   "translation": "деревина",
+   "translation_alt": "дерево; дрова; ліс",
+   "example_en": "This chair is made of wood.",
+   "example_uk": "Цей стілець зроблений з дерева."
+  },
+  {
+   "word": "reference",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈrefərəns/",
+   "translation": "посилання",
+   "translation_alt": "згадка; рекомендація; довідка",
+   "example_en": "There is a reference to this study at the end.",
+   "example_uk": "Наприкінці є посилання на це дослідження."
+  },
+  {
+   "word": "competition",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌkɑːmpəˈtɪʃən/",
+   "translation": "змагання",
+   "translation_alt": "конкурс; конкуренція",
+   "example_en": "He took part in a swimming competition.",
+   "example_uk": "Він брав участь у змаганнях з плавання."
+  },
+  {
+   "word": "exchange",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪksˈtʃeɪndʒ/",
+   "translation": "обмінювати",
+   "translation_alt": "міняти; обмін; біржа",
+   "example_en": "Can I exchange this shirt for a bigger size?",
+   "example_uk": "Чи можна обміняти цю сорочку на більший розмір?"
+  },
+  {
+   "word": "independent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌɪndɪˈpendənt/",
+   "translation": "незалежний",
+   "translation_alt": "самостійний",
+   "example_en": "Ukraine became an independent country in 1991.",
+   "example_uk": "Україна стала незалежною державою 1991 року."
+  },
+  {
+   "word": "heat",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhiːt/",
+   "translation": "спека",
+   "translation_alt": "тепло; жар; нагрівати",
+   "example_en": "I can't sleep in this heat.",
+   "example_uk": "Я не можу спати в таку спеку."
+  }
+ ]
+}
