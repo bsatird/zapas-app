@@ -81,3 +81,6 @@
   попередженнями (115 «той самий переклад»), 5 розбіжностей з CMUdict, 5 low; 76 майже однакових прикладів
   замінено до звіту. Валідатор приймає речення, що починається з лапок (de7b16d). afterward — `variant`,
   у транш 8 зайшло brewery (f393f2e). Вибірка — `out/tranche4_sample.csv`. **Зупинка: чекаємо списку правок.**
+- **2026-12-16** — транш 4 прийнято з правками: у `overrides.csv` — nevertheless, casual, eligible, loser (colloq),
+  asshole, weed (alt розділено на «травка (розм.)» і «марихуана»), valuable (новий приклад), span і pad
+  (нові приклади), рівні 10 слів → B1 і disagree → A2; low знято з equity, bust, outdoor, starter, render. Далі — транш 5.
