@@ -1,0 +1,512 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "steady",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈstedi/",
+   "translation": "стабільний",
+   "translation_alt": "стійкий; рівномірний",
+   "example_en": "The doctor said her pulse was steady.",
+   "example_uk": "Лікар сказав, що пульс у неї стабільний."
+  },
+  {
+   "word": "triple",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈtrɪpəl/",
+   "translation": "потрійний",
+   "translation_alt": "потроювати; потроюватися",
+   "example_en": "He ordered a triple espresso after lunch.",
+   "example_uk": "Після обіду він замовив потрійний еспресо."
+  },
+  {
+   "word": "unlikely",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ʌnˈlaɪkli/",
+   "translation": "малоймовірний",
+   "translation_alt": "",
+   "example_en": "An easy victory seems unlikely now.",
+   "example_uk": "Легка перемога тепер видається малоймовірною."
+  },
+  {
+   "word": "burst",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbɝːst/",
+   "translation": "лопатися",
+   "translation_alt": "вриватися; спалах; порив",
+   "example_en": "The balloon burst with a loud noise.",
+   "example_uk": "Повітряна кулька голосно лопнула."
+  },
+  {
+   "word": "divide",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/dɪˈvaɪd/",
+   "translation": "ділити",
+   "translation_alt": "роз’єднувати; розкол",
+   "example_en": "Mom always divides the cake into equal pieces.",
+   "example_uk": "Мама завжди ділить торт на рівні шматки."
+  },
+  {
+   "word": "intend",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈtend/",
+   "translation": "мати намір",
+   "translation_alt": "призначати",
+   "example_en": "We intend to sell the house next spring.",
+   "example_uk": "Наступної весни ми маємо намір продати будинок."
+  },
+  {
+   "word": "rider",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈraɪdɚ/",
+   "translation": "вершник",
+   "translation_alt": "велосипедист; мотоцикліст; пасажир",
+   "example_en": "The rider fell off his horse.",
+   "example_uk": "Вершник упав із коня."
+  },
+  {
+   "word": "breathe",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈbriːð/",
+   "translation": "дихати",
+   "translation_alt": "",
+   "example_en": "Sit down and breathe slowly.",
+   "example_uk": "Сядь і дихай повільно."
+  },
+  {
+   "word": "designate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈdezɪɡˌneɪt/",
+   "translation": "призначати",
+   "translation_alt": "позначати; визначати",
+   "example_en": "The director designated her as his deputy.",
+   "example_uk": "Директор призначив її своєю заступницею."
+  },
+  {
+   "word": "correspond",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˌkɔːrəˈspɑːnd/",
+   "translation": "відповідати",
+   "translation_alt": "листуватися",
+   "example_en": "The numbers on the list correspond to the rooms.",
+   "example_uk": "Номери у списку відповідають кімнатам."
+  },
+  {
+   "word": "torture",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈtɔːrtʃɚ/",
+   "translation": "катування",
+   "translation_alt": "мука; катувати; мучити",
+   "example_en": "The prisoners described torture in the secret jail.",
+   "example_uk": "В’язні розповіли про катування в таємній в’язниці."
+  },
+  {
+   "word": "grain",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡreɪn/",
+   "translation": "зерно",
+   "translation_alt": "крупинка; волокно деревини",
+   "example_en": "The farmers store their grain in a large barn.",
+   "example_uk": "Фермери зберігають зерно у великій коморі."
+  },
+  {
+   "word": "horn",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɔːrn/",
+   "translation": "ріг",
+   "translation_alt": "гудок; автомобільний сигнал; валторна",
+   "example_en": "The old goat has one broken horn.",
+   "example_uk": "У старої кози один ріг зламаний."
+  },
+  {
+   "word": "extract",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ɪkˈstrækt/",
+   "translation": "видобувати",
+   "translation_alt": "витягати; видаляти",
+   "example_en": "They extract oil from under the sea.",
+   "example_uk": "Вони видобувають нафту з-під морського дна."
+  },
+  {
+   "word": "calculate",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈkælkjəˌleɪt/",
+   "translation": "обчислювати",
+   "translation_alt": "розраховувати",
+   "example_en": "This program calculates the total cost of the trip.",
+   "example_uk": "Ця програма обчислює загальну вартість поїздки."
+  },
+  {
+   "word": "agenda",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈdʒendə/",
+   "translation": "порядок денний",
+   "translation_alt": "план дій; прихований намір",
+   "example_en": "What is the first item on the agenda?",
+   "example_uk": "Яке перше питання порядку денного?"
+  },
+  {
+   "word": "cape",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkeɪp/",
+   "translation": "накидка",
+   "translation_alt": "мис",
+   "example_en": "The magician wore a long black cape.",
+   "example_uk": "Фокусник був у довгій чорній накидці."
+  },
+  {
+   "word": "equity",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈekwəti/",
+   "translation": "справедливість",
+   "translation_alt": "власний капітал; частка в компанії",
+   "example_en": "The new law promotes equity in education.",
+   "example_uk": "Новий закон сприяє справедливості в освіті.",
+   "confidence": "low"
+  },
+  {
+   "word": "hardware",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈhɑːrdˌwer/",
+   "translation": "апаратне забезпечення",
+   "translation_alt": "металеві вироби; військова техніка",
+   "example_en": "The company bought new computer hardware last year.",
+   "example_uk": "Торік компанія купила нове апаратне забезпечення."
+  },
+  {
+   "word": "involvement",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈvɑːlvmənt/",
+   "translation": "участь",
+   "translation_alt": "причетність; залучення",
+   "example_en": "He denied any involvement in the crime.",
+   "example_uk": "Він заперечив будь-яку участь у злочині."
+  },
+  {
+   "word": "outlet",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈaʊtˌlet/",
+   "translation": "розетка",
+   "translation_alt": "фірмовий магазин; вихідний отвір; віддушина",
+   "example_en": "There is only one outlet in this room.",
+   "example_uk": "У цій кімнаті лише одна розетка."
+  },
+  {
+   "word": "physically",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈfɪzɪkli/",
+   "translation": "фізично",
+   "translation_alt": "",
+   "example_en": "The job is physically hard but interesting.",
+   "example_uk": "Ця робота фізично важка, але цікава."
+  },
+  {
+   "word": "racial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈreɪʃəl/",
+   "translation": "расовий",
+   "translation_alt": "",
+   "example_en": "The law bans racial discrimination at work.",
+   "example_uk": "Закон забороняє расову дискримінацію на роботі."
+  },
+  {
+   "word": "similarly",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˈsɪməlɚli/",
+   "translation": "подібно",
+   "translation_alt": "так само",
+   "example_en": "The two words are spelled similarly.",
+   "example_uk": "Ці два слова пишуться подібно."
+  },
+  {
+   "word": "talented",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈtæləntɪd/",
+   "translation": "талановитий",
+   "translation_alt": "",
+   "example_en": "She is a talented young singer.",
+   "example_uk": "Вона талановита молода співачка."
+  },
+  {
+   "word": "wisdom",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈwɪzdəm/",
+   "translation": "мудрість",
+   "translation_alt": "",
+   "example_en": "People respected the old man for his wisdom.",
+   "example_uk": "Люди поважали старого за його мудрість."
+  },
+  {
+   "word": "surgeon",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsɝːdʒən/",
+   "translation": "хірург",
+   "translation_alt": "хірургиня",
+   "example_en": "The surgeon operated on his knee yesterday.",
+   "example_uk": "Учора хірург прооперував йому коліно."
+  },
+  {
+   "word": "particle",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈpɑːrtɪkəl/",
+   "translation": "частинка",
+   "translation_alt": "",
+   "example_en": "Tiny particles of dust floated in the air.",
+   "example_uk": "У повітрі літали крихітні частинки пилу."
+  },
+  {
+   "word": "noble",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈnoʊbəl/",
+   "translation": "благородний",
+   "translation_alt": "знатний; вельможа",
+   "example_en": "Helping strangers in need is a noble act.",
+   "example_uk": "Допомагати незнайомцям у біді — благородний учинок."
+  },
+  {
+   "word": "cock",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɑːk/",
+   "translation": "член (вульг.)",
+   "translation_alt": "півень; зводити курок",
+   "example_en": "He joked loudly about the size of his cock.",
+   "example_uk": "Він голосно жартував про розмір свого члена."
+  },
+  {
+   "word": "heal",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈhiːl/",
+   "translation": "загоюватися",
+   "translation_alt": "зцілювати",
+   "example_en": "The wound will heal in two weeks.",
+   "example_uk": "Рана загоїться за два тижні."
+  },
+  {
+   "word": "admission",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ədˈmɪʃən/",
+   "translation": "вступ",
+   "translation_alt": "зізнання; плата за вхід; госпіталізація",
+   "example_en": "College admission depends on your grades and essays.",
+   "example_uk": "Вступ до коледжу залежить від оцінок та есе."
+  },
+  {
+   "word": "medication",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˌmedɪˈkeɪʃən/",
+   "translation": "ліки",
+   "translation_alt": "",
+   "example_en": "Are you taking any medication for your allergy?",
+   "example_uk": "Ви приймаєте якісь ліки від алергії?"
+  },
+  {
+   "word": "scholarship",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈskɑːlɚˌʃɪp/",
+   "translation": "стипендія",
+   "translation_alt": "наукова діяльність",
+   "example_en": "She won a scholarship to study abroad.",
+   "example_uk": "Вона здобула стипендію на навчання за кордоном."
+  },
+  {
+   "word": "conversion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kənˈvɝːʒən/",
+   "translation": "перетворення",
+   "translation_alt": "переведення одиниць; навернення",
+   "example_en": "The conversion of heat into electricity is not simple.",
+   "example_uk": "Перетворення тепла на електрику — непростий процес."
+  },
+  {
+   "word": "prompt",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈprɑːmpt/",
+   "translation": "спонукати",
+   "translation_alt": "підказувати; негайний; підказка",
+   "example_en": "The scandal prompted the minister to resign.",
+   "example_uk": "Скандал спонукав міністра піти у відставку."
+  },
+  {
+   "word": "substitute",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈsʌbstɪˌtuːt/",
+   "translation": "замінник",
+   "translation_alt": "запасний гравець; замінювати",
+   "example_en": "Honey is a good substitute for sugar.",
+   "example_uk": "Мед — добрий замінник цукру."
+  },
+  {
+   "word": "anticipate",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ænˈtɪsəˌpeɪt/",
+   "translation": "передбачати",
+   "translation_alt": "очікувати; передчувати",
+   "example_en": "We did not anticipate so many problems.",
+   "example_uk": "Ми не передбачали стількох проблем."
+  },
+  {
+   "word": "treasure",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtreʒɚ/",
+   "translation": "скарб",
+   "translation_alt": "дорожити",
+   "example_en": "The pirates hid their treasure on the island.",
+   "example_uk": "Пірати сховали свій скарб на острові."
+  },
+  {
+   "word": "arrow",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈeroʊ/",
+   "translation": "стріла",
+   "translation_alt": "стрілка",
+   "example_en": "The arrow hit the center of the target.",
+   "example_uk": "Стріла влучила в центр мішені."
+  },
+  {
+   "word": "perceive",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/pɚˈsiːv/",
+   "translation": "сприймати",
+   "translation_alt": "помічати; відчувати",
+   "example_en": "Many people perceive him as a strong leader.",
+   "example_uk": "Багато людей сприймають його як сильного лідера."
+  },
+  {
+   "word": "riot",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈraɪət/",
+   "translation": "заворушення",
+   "translation_alt": "бунт; бунтувати",
+   "example_en": "Police used tear gas to stop the riot.",
+   "example_uk": "Поліція застосувала сльозогінний газ, щоб припинити заворушення."
+  },
+  {
+   "word": "dip",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdɪp/",
+   "translation": "вмочувати",
+   "translation_alt": "знижуватися; густий соус; коротке купання",
+   "example_en": "She dipped the bread in olive oil.",
+   "example_uk": "Вона вмочила хліб в оливкову олію."
+  },
+  {
+   "word": "companion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/kəmˈpænjən/",
+   "translation": "супутник",
+   "translation_alt": "товариш; супутниця",
+   "example_en": "The dog was his only companion on the journey.",
+   "example_uk": "Пес був його єдиним супутником у подорожі."
+  },
+  {
+   "word": "lap",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlæp/",
+   "translation": "коліна",
+   "translation_alt": "коло на трасі; хлебтати",
+   "example_en": "The cat fell asleep on my lap.",
+   "example_uk": "Кіт заснув у мене на колінах."
+  },
+  {
+   "word": "bust",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbʌst/",
+   "translation": "ламати (розм.)",
+   "translation_alt": "заарештовувати (розм.); погруддя; облава",
+   "example_en": "He busted his phone when he dropped it.",
+   "example_uk": "Він зламав телефон, коли впустив його.",
+   "confidence": "low"
+  },
+  {
+   "word": "dot",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈdɑːt/",
+   "translation": "крапка",
+   "translation_alt": "цятка",
+   "example_en": "She drew a small red dot on the map.",
+   "example_uk": "Вона намалювала на карті маленьку червону крапку."
+  },
+  {
+   "word": "awkward",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈɔːkwɚd/",
+   "translation": "незручний",
+   "translation_alt": "незграбний",
+   "example_en": "There was an awkward silence after his joke.",
+   "example_uk": "Після його жарту запала незручна тиша."
+  },
+  {
+   "word": "beef",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbiːf/",
+   "translation": "яловичина",
+   "translation_alt": "сварка (розм.)",
+   "example_en": "This soup is made with beef and vegetables.",
+   "example_uk": "Цей суп зварено з яловичини та овочів."
+  },
+  {
+   "word": "candy",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈkændi/",
+   "translation": "цукерка",
+   "translation_alt": "солодощі",
+   "example_en": "The children ate too much candy yesterday.",
+   "example_uk": "Учора діти з’їли забагато цукерок."
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "clay",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkleɪ/",
+   "translation": "глина",
+   "translation_alt": "",
+   "example_en": "She makes cups and bowls from clay.",
+   "example_uk": "Вона робить чашки й миски з глини."
+  },
+  {
+   "word": "default",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈfɔːlt/",
+   "translation": "стандартне налаштування",
+   "translation_alt": "дефолт; невиконання зобов’язань",
+   "example_en": "You can change the default in the main menu.",
+   "example_uk": "Стандартне налаштування можна змінити в головному меню."
+  },
+  {
+   "word": "distinct",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dɪˈstɪŋkt/",
+   "translation": "окремий",
+   "translation_alt": "виразний; несхожий",
+   "example_en": "This word has three distinct meanings.",
+   "example_uk": "Це слово має три окремі значення."
+  },
+  {
+   "word": "eligible",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈelɪdʒəbəl/",
+   "translation": "що має право",
+   "translation_alt": "придатний",
+   "example_en": "All workers eligible for a pension must complete this form.",
+   "example_uk": "Усі працівники, що мають право на пенсію, повинні заповнити цю форму."
+  },
+  {
+   "word": "fifty",
+   "pos": "numeral",
+   "level": "A1",
+   "ipa": "/ˈfɪfti/",
+   "translation": "п’ятдесят",
+   "translation_alt": "",
+   "example_en": "There are fifty people in the room.",
+   "example_uk": "У залі п’ятдесят людей."
+  },
+  {
+   "word": "furniture",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈfɝːnɪtʃɚ/",
+   "translation": "меблі",
+   "translation_alt": "",
+   "example_en": "We bought new furniture for the living room.",
+   "example_uk": "Ми купили нові меблі для вітальні."
+  },
+  {
+   "word": "intelligent",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ɪnˈtelɪdʒənt/",
+   "translation": "розумний",
+   "translation_alt": "інтелектуальний",
+   "example_en": "She asked the teacher some very intelligent questions.",
+   "example_uk": "Вона поставила вчителеві кілька дуже розумних запитань."
+  },
+  {
+   "word": "overseas",
+   "pos": "adverb",
+   "level": "B1",
+   "ipa": "/ˌoʊvɚˈsiːz/",
+   "translation": "за кордоном",
+   "translation_alt": "за кордон; закордонний",
+   "example_en": "The company sells most of its cars overseas.",
+   "example_uk": "Більшість своїх автомобілів компанія продає за кордоном."
+  },
+  {
+   "word": "plug",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈplʌɡ/",
+   "translation": "штепсель",
+   "translation_alt": "пробка; затикати",
+   "example_en": "This plug doesn't fit the socket.",
+   "example_uk": "Цей штепсель не підходить до розетки."
+  },
+  {
+   "word": "reliable",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/rɪˈlaɪəbəl/",
+   "translation": "надійний",
+   "translation_alt": "достовірний",
+   "example_en": "I need a reliable car for long trips.",
+   "example_uk": "Мені потрібна надійна машина для далеких поїздок."
+  },
+  {
+   "word": "remarkable",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/rɪˈmɑːrkəbəl/",
+   "translation": "дивовижний",
+   "translation_alt": "визначний",
+   "example_en": "She has a remarkable memory for names.",
+   "example_uk": "У неї дивовижна пам’ять на імена."
+  },
+  {
+   "word": "sole",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈsoʊl/",
+   "translation": "єдиний",
+   "translation_alt": "підошва; морський язик",
+   "example_en": "She is now the sole owner of the company.",
+   "example_uk": "Тепер вона єдина власниця компанії."
+  },
+  {
+   "word": "worship",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈwɝːʃɪp/",
+   "translation": "поклонятися",
+   "translation_alt": "обожнювати; богослужіння",
+   "example_en": "In ancient times, many people worshiped the sun.",
+   "example_uk": "У давнину багато людей поклонялися сонцю."
+  },
+  {
+   "word": "worthy",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈwɝːði/",
+   "translation": "гідний",
+   "translation_alt": "",
+   "example_en": "He wants to be worthy of her trust.",
+   "example_uk": "Він хоче бути гідним її довіри."
+  },
+  {
+   "word": "retire",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/rɪˈtaɪɚ/",
+   "translation": "виходити на пенсію",
+   "translation_alt": "іти у відставку; лягати спати",
+   "example_en": "Many teachers here retire at the age of sixty.",
+   "example_uk": "Багато вчителів тут виходять на пенсію в шістдесят років."
+  },
+  {
+   "word": "convict",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈvɪkt/",
+   "translation": "визнавати винним",
+   "translation_alt": "засуджувати",
+   "example_en": "The jury convicted him of murder.",
+   "example_uk": "Присяжні визнали його винним у вбивстві."
+  },
+  {
+   "key": "convict#noun",
+   "word": "convict",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɑːnvɪkt/",
+   "translation": "засуджений",
+   "translation_alt": "каторжник",
+   "example_en": "The convict spent twenty years behind bars.",
+   "example_uk": "Засуджений провів за ґратами двадцять років."
+  },
+  {
+   "word": "drill",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈdrɪl/",
+   "translation": "дриль",
+   "translation_alt": "тренування; свердлити; бурити",
+   "example_en": "I need a drill to make holes in the wall.",
+   "example_uk": "Мені потрібен дриль, щоб зробити отвори в стіні."
+  },
+  {
+   "word": "chick",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈtʃɪk/",
+   "translation": "курча",
+   "translation_alt": "пташеня; дівчина (розм.)",
+   "example_en": "The hen walked around the yard with her chicks.",
+   "example_uk": "Курка ходила подвір’ям зі своїми курчатами."
+  },
+  {
+   "word": "brake",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbreɪk/",
+   "translation": "гальмо",
+   "translation_alt": "гальмувати",
+   "example_en": "Press the brake gently before the turn.",
+   "example_uk": "Плавно натисніть на гальмо перед поворотом."
+  },
+  {
+   "word": "strain",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈstreɪn/",
+   "translation": "напруження",
+   "translation_alt": "розтягнення; штам; проціджувати",
+   "example_en": "The constant strain at work affected her health.",
+   "example_uk": "Постійне напруження на роботі позначилося на її здоров’ї."
+  },
+  {
+   "word": "differ",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdɪfɚ/",
+   "translation": "відрізнятися",
+   "translation_alt": "розходитися в думках",
+   "example_en": "Twins can differ greatly in character.",
+   "example_uk": "Близнюки можуть дуже відрізнятися характером."
+  },
+  {
+   "word": "pie",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈpaɪ/",
+   "translation": "пиріг",
+   "translation_alt": "",
+   "example_en": "My grandmother makes the best apple pie.",
+   "example_uk": "Моя бабуся пече найкращий яблучний пиріг."
+  },
+  {
+   "word": "bin",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbɪn/",
+   "translation": "контейнер",
+   "translation_alt": "ящик; смітник (брит.)",
+   "example_en": "Put the empty bottles in the recycling bin.",
+   "example_uk": "Викинь порожні пляшки в контейнер для переробки."
+  },
+  {
+   "word": "fade",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈfeɪd/",
+   "translation": "вицвітати",
+   "translation_alt": "згасати; поступово зникати",
+   "example_en": "These jeans will fade if you wash them often.",
+   "example_uk": "Ці джинси вицвітатимуть, якщо їх часто прати."
+  },
+  {
+   "word": "miracle",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈmɪrəkəl/",
+   "translation": "диво",
+   "translation_alt": "",
+   "example_en": "It was a miracle that nobody died.",
+   "example_uk": "Це було диво, що ніхто не загинув."
+  },
+  {
+   "word": "hammer",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈhæmɚ/",
+   "translation": "молоток",
+   "translation_alt": "забивати",
+   "example_en": "He hit the nail with a hammer.",
+   "example_uk": "Він ударив по цвяху молотком."
+  },
+  {
+   "word": "oak",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈoʊk/",
+   "translation": "дуб",
+   "translation_alt": "",
+   "example_en": "A huge old oak grows behind our house.",
+   "example_uk": "За нашим будинком росте величезний старий дуб."
+  },
+  {
+   "word": "bloody",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈblʌdi/",
+   "translation": "кривавий",
+   "translation_alt": "закривавлений; клятий (груб.)",
+   "example_en": "It was a long and bloody war.",
+   "example_uk": "Це була довга й кривава війна."
+  },
+  {
+   "word": "crucial",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈkruːʃəl/",
+   "translation": "вирішальний",
+   "translation_alt": "украй важливий",
+   "example_en": "Her vote played a crucial role in the decision.",
+   "example_uk": "Її голос відіграв вирішальну роль у цьому рішенні."
+  },
+  {
+   "word": "dependent",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/dɪˈpendənt/",
+   "translation": "залежний",
+   "translation_alt": "утриманець",
+   "example_en": "He is still dependent on his parents' money.",
+   "example_uk": "Він досі залежний від грошей батьків."
+  },
+  {
+   "word": "gulf",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡʌlf/",
+   "translation": "затока",
+   "translation_alt": "прірва",
+   "example_en": "Several large ships were crossing the gulf.",
+   "example_uk": "Кілька великих кораблів перетинали затоку."
+  },
+  {
+   "word": "intent",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ɪnˈtent/",
+   "translation": "намір",
+   "translation_alt": "зосереджений; сповнений рішучості",
+   "example_en": "The letter clearly showed his intent to sell the house.",
+   "example_uk": "Лист чітко засвідчив його намір продати будинок."
+  },
+  {
+   "word": "odds",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɑːdz/",
+   "translation": "шанси",
+   "translation_alt": "букмекерські коефіцієнти",
+   "example_en": "The odds of winning the lottery are very small.",
+   "example_uk": "Шанси виграти в лотерею дуже малі."
+  },
+  {
+   "word": "peaceful",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈpiːsfəl/",
+   "translation": "мирний",
+   "translation_alt": "спокійний",
+   "example_en": "The protest was peaceful, and nobody was hurt.",
+   "example_uk": "Протест був мирним, і ніхто не постраждав."
+  },
+  {
+   "word": "prevention",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/prɪˈvenʃən/",
+   "translation": "запобігання",
+   "translation_alt": "профілактика",
+   "example_en": "Crime prevention is a job for the whole community.",
+   "example_uk": "Запобігання злочинності — справа всієї громади."
+  },
+  {
+   "word": "publicly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈpʌblɪkli/",
+   "translation": "публічно",
+   "translation_alt": "",
+   "example_en": "The minister publicly apologized for his mistake.",
+   "example_uk": "Міністр публічно вибачився за свою помилку."
+  },
+  {
+   "word": "revenge",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈvendʒ/",
+   "translation": "помста",
+   "translation_alt": "реванш",
+   "example_en": "He wanted revenge for his brother's death.",
+   "example_uk": "Він прагнув помсти за смерть брата."
+  },
+  {
+   "word": "surprising",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/sɚˈpraɪzɪŋ/",
+   "translation": "несподіваний",
+   "translation_alt": "дивовижний",
+   "example_en": "The test gave us a surprising result.",
+   "example_uk": "Тест дав нам несподіваний результат."
+  },
+  {
+   "word": "seize",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsiːz/",
+   "translation": "захоплювати",
+   "translation_alt": "хапати; конфісковувати",
+   "example_en": "The rebels seized the airport early this morning.",
+   "example_uk": "Сьогодні рано-вранці повстанці захопили аеропорт."
+  },
+  {
+   "word": "merchant",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈmɝːtʃənt/",
+   "translation": "купець",
+   "translation_alt": "торговельний",
+   "example_en": "The rich merchant sold silk and spices.",
+   "example_uk": "Багатий купець продавав шовк і прянощі."
+  },
+  {
+   "word": "withdraw",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/wɪðˈdrɔː/",
+   "translation": "виводити",
+   "translation_alt": "знімати гроші; відкликати; відступати",
+   "example_en": "The president promised to withdraw the troops by spring.",
+   "example_uk": "Президент пообіцяв вивести війська до весни."
+  },
+  {
+   "word": "spark",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈspɑːrk/",
+   "translation": "іскра",
+   "translation_alt": "спричиняти; іскрити",
+   "example_en": "A single spark can start a forest fire.",
+   "example_uk": "Одна іскра може спричинити лісову пожежу."
+  },
+  {
+   "word": "slot",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈslɑːt/",
+   "translation": "проріз",
+   "translation_alt": "часовий проміжок; гніздо",
+   "example_en": "Put a coin in the slot and press the button.",
+   "example_uk": "Вставте монету в проріз і натисніть кнопку."
+  },
+  {
+   "word": "forecast",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈfɔːrkæst/",
+   "translation": "прогноз",
+   "translation_alt": "прогнозувати",
+   "example_en": "The weather forecast says it will rain tomorrow.",
+   "example_uk": "За прогнозом погоди, завтра буде дощ."
+  },
+  {
+   "word": "enforce",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ɪnˈfɔːrs/",
+   "translation": "забезпечувати дотримання",
+   "translation_alt": "нав’язувати",
+   "example_en": "The police must enforce the law fairly.",
+   "example_uk": "Поліція повинна справедливо забезпечувати дотримання закону."
+  },
+  {
+   "word": "burden",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈbɝːdən/",
+   "translation": "тягар",
+   "translation_alt": "обтяжувати",
+   "example_en": "She doesn't want to be a burden to her children.",
+   "example_uk": "Вона не хоче бути тягарем для своїх дітей."
+  },
+  {
+   "word": "monkey",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈmʌŋki/",
+   "translation": "мавпа",
+   "translation_alt": "",
+   "example_en": "The monkey is eating a banana.",
+   "example_uk": "Мавпа їсть банан."
+  },
+  {
+   "word": "quantity",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkwɑːntəti/",
+   "translation": "кількість",
+   "translation_alt": "",
+   "example_en": "The factory uses large quantities of water.",
+   "example_uk": "Фабрика використовує велику кількість води."
+  },
+  {
+   "word": "conviction",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/kənˈvɪkʃən/",
+   "translation": "засудження",
+   "translation_alt": "судимість; переконання",
+   "example_en": "The new evidence led to his conviction for fraud.",
+   "example_uk": "Нові докази призвели до його засудження за шахрайство."
+  }
+ ]
+}

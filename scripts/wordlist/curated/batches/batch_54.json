@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "conservation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌkɑːnsɚˈveɪʃən/",
+   "translation": "охорона природи",
+   "translation_alt": "збереження; ощадливе використання",
+   "example_en": "She works for a small conservation group in Oregon.",
+   "example_uk": "Вона працює в невеликій організації з охорони природи в Орегоні."
+  },
+  {
+   "word": "density",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈdensəti/",
+   "translation": "щільність",
+   "translation_alt": "густина",
+   "example_en": "The city has a very high population density.",
+   "example_uk": "У місті дуже висока щільність населення."
+  },
+  {
+   "word": "elementary",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌeləˈmentɚi/",
+   "translation": "початковий",
+   "translation_alt": "елементарний",
+   "example_en": "My daughter is still in elementary school.",
+   "example_uk": "Моя донька ще навчається в початковій школі."
+  },
+  {
+   "word": "foster",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈfɑːstɚ/",
+   "translation": "сприяти",
+   "translation_alt": "плекати; брати дитину на виховання; прийомний",
+   "example_en": "The program fosters cooperation between local schools.",
+   "example_uk": "Програма сприяє співпраці між місцевими школами."
+  },
+  {
+   "word": "greatly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈɡreɪtli/",
+   "translation": "значно",
+   "translation_alt": "дуже",
+   "example_en": "Your advice has greatly improved our work.",
+   "example_uk": "Ваші поради значно поліпшили нашу роботу."
+  },
+  {
+   "word": "guidance",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈɡaɪdəns/",
+   "translation": "наставництво",
+   "translation_alt": "порада; керівництво; наведення",
+   "example_en": "Young players need guidance from an experienced coach.",
+   "example_uk": "Молодим гравцям потрібне наставництво досвідченого тренера."
+  },
+  {
+   "word": "participation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/pɑːrˌtɪsəˈpeɪʃən/",
+   "translation": "участь",
+   "translation_alt": "",
+   "example_en": "Participation in the survey is completely voluntary.",
+   "example_uk": "Участь в опитуванні цілком добровільна."
+  },
+  {
+   "word": "precious",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈpreʃəs/",
+   "translation": "дорогоцінний",
+   "translation_alt": "любий",
+   "example_en": "Don't waste precious time on small details.",
+   "example_uk": "Не марнуй дорогоцінний час на дрібниці."
+  },
+  {
+   "word": "prominent",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈprɑːmənənt/",
+   "translation": "видатний",
+   "translation_alt": "помітний; випнутий",
+   "example_en": "Her father was a prominent lawyer in Boston.",
+   "example_uk": "Її батько був видатним юристом у Бостоні."
+  },
+  {
+   "word": "residential",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˌrezəˈdenʃəl/",
+   "translation": "житловий",
+   "translation_alt": "з проживанням",
+   "example_en": "A tall residential building is going up near the station.",
+   "example_uk": "Біля вокзалу зводять високий житловий будинок."
+  },
+  {
+   "word": "substantial",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/səbˈstænʃəl/",
+   "translation": "значний",
+   "translation_alt": "ситний; міцний",
+   "example_en": "They spent a substantial amount of money on repairs.",
+   "example_uk": "Вони витратили на ремонт значну суму грошей."
+  },
+  {
+   "word": "wildlife",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈwaɪldˌlaɪf/",
+   "translation": "дика природа",
+   "translation_alt": "дикі тварини",
+   "example_en": "The new road is a danger to local wildlife.",
+   "example_uk": "Нова дорога — небезпека для місцевої дикої природи."
+  },
+  {
+   "word": "hint",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈhɪnt/",
+   "translation": "натяк",
+   "translation_alt": "підказка; натякати",
+   "example_en": "He dropped a hint about the surprise party.",
+   "example_uk": "Він зробив натяк на вечірку-сюрприз."
+  },
+  {
+   "word": "inform",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ɪnˈfɔːrm/",
+   "translation": "повідомляти",
+   "translation_alt": "доносити",
+   "example_en": "Please inform us of any changes to your address.",
+   "example_uk": "Будь ласка, повідомляйте нас про будь-які зміни адреси."
+  },
+  {
+   "word": "weigh",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈweɪ/",
+   "translation": "важити",
+   "translation_alt": "зважувати; обмірковувати",
+   "example_en": "This suitcase weighs more than twenty kilograms.",
+   "example_uk": "Ця валіза важить понад двадцять кілограмів."
+  },
+  {
+   "word": "apologize",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/əˈpɑːləˌdʒaɪz/",
+   "translation": "вибачатися",
+   "translation_alt": "",
+   "example_en": "He apologized for being late to the meeting.",
+   "example_uk": "Він вибачився за запізнення на зустріч."
+  },
+  {
+   "word": "curve",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈkɝːv/",
+   "translation": "вигин",
+   "translation_alt": "крива лінія; вигинатися",
+   "example_en": "The car slowed down before the sharp curve.",
+   "example_uk": "Машина сповільнилася перед крутим вигином дороги."
+  },
+  {
+   "word": "ram",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈræm/",
+   "translation": "баран",
+   "translation_alt": "таран; таранити",
+   "example_en": "An old ram was leading the sheep up the hill.",
+   "example_uk": "Старий баран вів овець угору схилом."
+  },
+  {
+   "word": "apparent",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/əˈperənt/",
+   "translation": "очевидний",
+   "translation_alt": "позірний",
+   "example_en": "She left the party for no apparent reason.",
+   "example_uk": "Вона пішла з вечірки без очевидної причини."
+  },
+  {
+   "word": "courage",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɝːɪdʒ/",
+   "translation": "мужність",
+   "translation_alt": "",
+   "example_en": "It takes courage to admit your mistakes.",
+   "example_uk": "Щоб визнавати свої помилки, потрібна мужність."
+  },
+  {
+   "word": "desperate",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈdespərət/",
+   "translation": "відчайдушний",
+   "translation_alt": "доведений до відчаю; безвихідний",
+   "example_en": "They made a desperate attempt to save the ship.",
+   "example_uk": "Вони зробили відчайдушну спробу врятувати корабель."
+  },
+  {
+   "word": "diversity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/dɪˈvɝːsəti/",
+   "translation": "різноманітність",
+   "translation_alt": "",
+   "example_en": "We should protect the diversity of life in the oceans.",
+   "example_uk": "Ми маємо оберігати різноманітність життя в океанах."
+  },
+  {
+   "word": "eve",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈiːv/",
+   "translation": "переддень",
+   "translation_alt": "вечір перед святом",
+   "example_en": "On the eve of the wedding, nobody could sleep.",
+   "example_uk": "У переддень весілля ніхто не міг заснути."
+  },
+  {
+   "word": "feedback",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfiːdˌbæk/",
+   "translation": "відгук",
+   "translation_alt": "зворотний зв’язок",
+   "example_en": "The teacher gave me useful feedback on my essay.",
+   "example_uk": "Учителька дала мені корисний відгук на есе."
+  },
+  {
+   "word": "humanity",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/hjuˈmænəti/",
+   "translation": "людство",
+   "translation_alt": "людяність",
+   "example_en": "Climate change is a threat to all humanity.",
+   "example_uk": "Зміна клімату — загроза для всього людства."
+  },
+  {
+   "word": "legislative",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈledʒəˌsleɪtɪv/",
+   "translation": "законодавчий",
+   "translation_alt": "",
+   "example_en": "Congress is the legislative branch of the US government.",
+   "example_uk": "Конгрес — це законодавча гілка влади США."
+  },
+  {
+   "word": "ongoing",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈɑːnˌɡoʊɪŋ/",
+   "translation": "поточний",
+   "translation_alt": "який триває",
+   "example_en": "The police refused to comment on the ongoing investigation.",
+   "example_uk": "Поліція відмовилася коментувати поточне розслідування."
+  },
+  {
+   "word": "painful",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈpeɪnfəl/",
+   "translation": "болючий",
+   "translation_alt": "тяжкий; прикрий",
+   "example_en": "The injection was quick but a little painful.",
+   "example_uk": "Укол був швидкий, але трохи болючий."
+  },
+  {
+   "word": "purple",
+   "pos": "adjective",
+   "level": "A1",
+   "ipa": "/ˈpɝːpəl/",
+   "translation": "фіолетовий",
+   "translation_alt": "пурпуровий",
+   "example_en": "Mix red and blue to get purple paint.",
+   "example_uk": "Змішай червоне й синє — і вийде фіолетова фарба."
+  },
+  {
+   "word": "sufficient",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/səˈfɪʃənt/",
+   "translation": "достатній",
+   "translation_alt": "",
+   "example_en": "We don't have sufficient evidence to arrest him.",
+   "example_uk": "У нас немає достатніх доказів, щоб його заарештувати."
+  },
+  {
+   "word": "underground",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈʌndɚˌɡraʊnd/",
+   "translation": "підземний",
+   "translation_alt": "підпільний; підпілля",
+   "example_en": "There is an underground parking lot near the office.",
+   "example_uk": "Біля офісу є підземна автостоянка."
+  },
+  {
+   "word": "versus",
+   "pos": "preposition",
+   "level": "B2",
+   "ipa": "/ˈvɝːsəs/",
+   "translation": "проти",
+   "translation_alt": "порівняно з",
+   "example_en": "Tonight's game is Canada versus Sweden.",
+   "example_uk": "Сьогодні ввечері грає Канада проти Швеції."
+  },
+  {
+   "word": "nightmare",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnaɪtˌmer/",
+   "translation": "кошмар",
+   "translation_alt": "",
+   "example_en": "The child woke up crying from a nightmare.",
+   "example_uk": "Дитина прокинулася в сльозах від кошмару."
+  },
+  {
+   "word": "attraction",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/əˈtrækʃən/",
+   "translation": "визначна пам’ятка",
+   "translation_alt": "потяг; привабливість; атракціон",
+   "example_en": "The old castle is the city's main attraction.",
+   "example_uk": "Старий замок — головна визначна пам’ятка міста."
+  },
+  {
+   "word": "toe",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈtoʊ/",
+   "translation": "палець ноги",
+   "translation_alt": "носок взуття",
+   "example_en": "I hit my toe on the table leg.",
+   "example_uk": "Я вдарився пальцем ноги об ніжку стола."
+  },
+  {
+   "word": "upload",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈʌpˌloʊd/",
+   "translation": "завантажувати",
+   "translation_alt": "викладати в інтернет",
+   "example_en": "You can upload your photos to our website.",
+   "example_uk": "Ви можете завантажити свої фото на наш сайт."
+  },
+  {
+   "word": "spray",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/ˈspreɪ/",
+   "translation": "обприскувати",
+   "translation_alt": "розпилювати; спрей; бризки",
+   "example_en": "The farmer sprayed the apple trees against insects.",
+   "example_uk": "Фермер обприскав яблуні від комах."
+  },
+  {
+   "word": "fold",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈfoʊld/",
+   "translation": "складати",
+   "translation_alt": "загинати; складка",
+   "example_en": "Please fold your clothes and put them away.",
+   "example_uk": "Склади, будь ласка, свій одяг і прибери його."
+  },
+  {
+   "word": "controversy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈkɑːntrəˌvɝːsi/",
+   "translation": "суперечка",
+   "translation_alt": "",
+   "example_en": "The new law caused a lot of controversy.",
+   "example_uk": "Новий закон викликав багато суперечок."
+  },
+  {
+   "word": "cave",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈkeɪv/",
+   "translation": "печера",
+   "translation_alt": "",
+   "example_en": "The children found an old cave near the beach.",
+   "example_uk": "Діти знайшли стару печеру біля пляжу."
+  },
+  {
+   "word": "lens",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈlenz/",
+   "translation": "лінза",
+   "translation_alt": "об’єктив; кришталик ока",
+   "example_en": "He cleaned the lenses of his glasses with a cloth.",
+   "example_uk": "Він протер лінзи окулярів серветкою."
+  },
+  {
+   "word": "bubble",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈbʌbəl/",
+   "translation": "бульбашка",
+   "translation_alt": "булькати",
+   "example_en": "Children love to blow soap bubbles in the yard.",
+   "example_uk": "Діти люблять пускати мильні бульбашки у дворі."
+  },
+  {
+   "word": "assumption",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/əˈsʌmpʃən/",
+   "translation": "припущення",
+   "translation_alt": "",
+   "example_en": "Your plan is based on a false assumption.",
+   "example_uk": "Твій план ґрунтується на хибному припущенні."
+  },
+  {
+   "word": "palm",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɑːm/",
+   "translation": "долоня",
+   "translation_alt": "пальма",
+   "example_en": "She held a small shell in her palm.",
+   "example_uk": "Вона тримала на долоні маленьку мушлю."
+  },
+  {
+   "word": "preference",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈprefərəns/",
+   "translation": "вподобання",
+   "translation_alt": "перевага",
+   "example_en": "The menu has dishes for every taste and preference.",
+   "example_uk": "У меню є страви на будь-який смак і вподобання."
+  },
+  {
+   "word": "footage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈfʊtɪdʒ/",
+   "translation": "відеозапис",
+   "translation_alt": "знятий матеріал; довжина у футах",
+   "example_en": "Police are studying footage from the security cameras.",
+   "example_uk": "Поліція вивчає відеозаписи з камер спостереження."
+  },
+  {
+   "word": "implementation",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˌɪmpləmənˈteɪʃən/",
+   "translation": "упровадження",
+   "translation_alt": "виконання",
+   "example_en": "The city began the implementation of the plan last spring.",
+   "example_uk": "Минулої весни місто почало впровадження цього плану."
+  },
+  {
+   "word": "literary",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈlɪtəˌreri/",
+   "translation": "літературний",
+   "translation_alt": "книжний",
+   "example_en": "She won a literary prize for her first novel.",
+   "example_uk": "Вона отримала літературну премію за свій перший роман."
+  },
+  {
+   "word": "midnight",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈmɪdˌnaɪt/",
+   "translation": "північ",
+   "translation_alt": "",
+   "example_en": "We sat by the fire and talked until midnight.",
+   "example_uk": "Ми сиділи біля вогню й розмовляли до півночі."
+  },
+  {
+   "word": "relation",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/rɪˈleɪʃən/",
+   "translation": "зв’язок",
+   "translation_alt": "відношення; родич",
+   "example_en": "There is a clear relation between sleep and health.",
+   "example_uk": "Між сном і здоров’ям є чіткий зв’язок."
+  }
+ ]
+}

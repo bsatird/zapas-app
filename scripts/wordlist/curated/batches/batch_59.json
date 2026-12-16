@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "grandfather",
+   "pos": "noun",
+   "level": "A1",
+   "ipa": "/ˈɡrændˌfɑːðɚ/",
+   "translation": "дідусь",
+   "translation_alt": "",
+   "example_en": "My grandfather tells us funny stories about the old days.",
+   "example_uk": "Дідусь розповідає нам смішні історії про давні часи."
+  },
+  {
+   "word": "jealous",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈdʒeləs/",
+   "translation": "ревнивий",
+   "translation_alt": "заздрісний",
+   "example_en": "Her jealous husband read all her messages.",
+   "example_uk": "Її ревнивий чоловік прочитав усі її повідомлення."
+  },
+  {
+   "word": "naval",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈneɪvəl/",
+   "translation": "військово-морський",
+   "translation_alt": "флотський",
+   "example_en": "The ship returned to the naval base.",
+   "example_uk": "Корабель повернувся на військово-морську базу."
+  },
+  {
+   "word": "pussy",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpʊsi/",
+   "translation": "пизда (вульг.)",
+   "translation_alt": "боягуз (образл.); кицька",
+   "example_en": "“Pussy” is a vulgar word for the vagina.",
+   "example_uk": "«Пизда» — це вульгарна назва піхви."
+  },
+  {
+   "word": "sacred",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈseɪkrɪd/",
+   "translation": "священний",
+   "translation_alt": "недоторканний",
+   "example_en": "This mountain is sacred to the local people.",
+   "example_uk": "Ця гора священна для місцевих жителів."
+  },
+  {
+   "word": "suspension",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səˈspenʃən/",
+   "translation": "відсторонення",
+   "translation_alt": "призупинення; підвіска; суспензія",
+   "example_en": "The player received a suspension for three games.",
+   "example_uk": "Гравець отримав відсторонення на три матчі."
+  },
+  {
+   "word": "treasury",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈtreʒɚi/",
+   "translation": "казначейство",
+   "translation_alt": "скарбниця",
+   "example_en": "The treasury published new figures on government spending.",
+   "example_uk": "Казначейство оприлюднило нові дані про державні видатки."
+  },
+  {
+   "word": "sack",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈsæk/",
+   "translation": "мішок",
+   "translation_alt": "звільняти з роботи; розграбовувати",
+   "example_en": "He carried a heavy sack of potatoes.",
+   "example_uk": "Він ніс важкий мішок картоплі."
+  },
+  {
+   "word": "valve",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈvælv/",
+   "translation": "клапан",
+   "translation_alt": "вентиль",
+   "example_en": "This valve controls the flow of water.",
+   "example_uk": "Цей клапан регулює потік води."
+  },
+  {
+   "word": "rage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈreɪdʒ/",
+   "translation": "лють",
+   "translation_alt": "лютувати",
+   "example_en": "His face was red with rage.",
+   "example_uk": "Його обличчя почервоніло від люті."
+  },
+  {
+   "word": "bounce",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈbaʊns/",
+   "translation": "відбиватися",
+   "translation_alt": "підстрибувати; відскік",
+   "example_en": "The ball bounced off the wall.",
+   "example_uk": "М’яч відбився від стіни."
+  },
+  {
+   "word": "pearl",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈpɝːl/",
+   "translation": "перлина",
+   "translation_alt": "перловий",
+   "example_en": "She found a pearl inside the shell.",
+   "example_uk": "Вона знайшла в мушлі перлину."
+  },
+  {
+   "word": "elder",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/ˈeldɚ/",
+   "translation": "старший",
+   "translation_alt": "старійшина; бузина",
+   "example_en": "Her elder sister is already married.",
+   "example_uk": "Її старша сестра вже заміжня."
+  },
+  {
+   "word": "await",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈweɪt/",
+   "translation": "очікувати",
+   "translation_alt": "",
+   "example_en": "We are awaiting your reply to our letter.",
+   "example_uk": "Ми очікуємо на вашу відповідь на наш лист."
+  },
+  {
+   "word": "bias",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈbaɪəs/",
+   "translation": "упередженість",
+   "translation_alt": "схильність; ухил",
+   "example_en": "The newspaper was accused of political bias.",
+   "example_uk": "Газету звинуватили в політичній упередженості."
+  },
+  {
+   "word": "boil",
+   "pos": "verb",
+   "level": "A2",
+   "ipa": "/ˈbɔɪl/",
+   "translation": "кип’ятити",
+   "translation_alt": "кипіти; варити; фурункул",
+   "example_en": "You should boil this water before drinking it.",
+   "example_uk": "Цю воду треба кип’ятити, перш ніж пити."
+  },
+  {
+   "word": "cliff",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈklɪf/",
+   "translation": "скеля",
+   "translation_alt": "урвище",
+   "example_en": "We stood on a high cliff above the sea.",
+   "example_uk": "Ми стояли на високій скелі над морем."
+  },
+  {
+   "word": "cease",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/ˈsiːs/",
+   "translation": "припиняти",
+   "translation_alt": "переставати",
+   "example_en": "The factory ceased production last year.",
+   "example_uk": "Торік завод припинив виробництво."
+  },
+  {
+   "word": "behave",
+   "pos": "verb",
+   "level": "B1",
+   "ipa": "/bɪˈheɪv/",
+   "translation": "поводитися",
+   "translation_alt": "бути чемним",
+   "example_en": "The children behaved very well at the party.",
+   "example_uk": "Діти дуже добре поводилися на святі."
+  },
+  {
+   "word": "blessing",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈblesɪŋ/",
+   "translation": "благословення",
+   "translation_alt": "схвалення; щастя",
+   "example_en": "The priest gave the young couple his blessing.",
+   "example_uk": "Священник дав молодому подружжю своє благословення."
+  },
+  {
+   "word": "seller",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈselɚ/",
+   "translation": "продавець",
+   "translation_alt": "",
+   "example_en": "The seller offered me a good price.",
+   "example_uk": "Продавець запропонував мені добру ціну."
+  },
+  {
+   "word": "premise",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpremɪs/",
+   "translation": "засновок",
+   "translation_alt": "припущення; передумова",
+   "example_en": "The book starts from the premise that people are kind.",
+   "example_uk": "Книжка виходить із засновку, що люди добрі."
+  },
+  {
+   "word": "pioneer",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˌpaɪəˈnɪr/",
+   "translation": "першопрохідець",
+   "translation_alt": "піонер; започатковувати",
+   "example_en": "He was a pioneer of modern heart surgery.",
+   "example_uk": "Він був першопрохідцем сучасної кардіохірургії."
+  },
+  {
+   "word": "condemn",
+   "pos": "verb",
+   "level": "C1",
+   "ipa": "/kənˈdem/",
+   "translation": "засуджувати",
+   "translation_alt": "прирікати",
+   "example_en": "World leaders condemned the attack on the hospital.",
+   "example_uk": "Світові лідери засудили напад на лікарню."
+  },
+  {
+   "word": "blend",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈblend/",
+   "translation": "змішувати",
+   "translation_alt": "поєднуватися; суміш",
+   "example_en": "Blend the butter with the sugar and eggs.",
+   "example_uk": "Змішайте масло з цукром та яйцями."
+  },
+  {
+   "word": "baker",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈbeɪkɚ/",
+   "translation": "пекар",
+   "translation_alt": "пекарка",
+   "example_en": "The baker took a tray of hot rolls from the oven.",
+   "example_uk": "Пекар вийняв із печі деко гарячих булочок."
+  },
+  {
+   "word": "casual",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈkæʒuəl/",
+   "translation": "повсякденний",
+   "translation_alt": "невимушений; випадковий",
+   "example_en": "You can wear casual clothes to the office.",
+   "example_uk": "В офіс можна ходити в повсякденному одязі."
+  },
+  {
+   "word": "controversial",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˌkɑːntrəˈvɝːʃəl/",
+   "translation": "суперечливий",
+   "translation_alt": "скандальний",
+   "example_en": "He wrote a controversial book about religion.",
+   "example_uk": "Він написав суперечливу книжку про релігію."
+  },
+  {
+   "word": "differently",
+   "pos": "adverb",
+   "level": "A2",
+   "ipa": "/ˈdɪfrəntli/",
+   "translation": "по-іншому",
+   "translation_alt": "по-різному",
+   "example_en": "Next time I will do it differently.",
+   "example_uk": "Наступного разу я зроблю це по-іншому."
+  },
+  {
+   "word": "disgusting",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/dɪsˈɡʌstɪŋ/",
+   "translation": "огидний",
+   "translation_alt": "обурливий",
+   "example_en": "He has a disgusting habit of spitting on the street.",
+   "example_uk": "У нього огидна звичка плювати на вулиці."
+  },
+  {
+   "word": "furthermore",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈfɝːðɚˌmɔːr/",
+   "translation": "крім того",
+   "translation_alt": "",
+   "example_en": "The house is old; furthermore, it needs a new roof.",
+   "example_uk": "Будинок старий; крім того, йому потрібен новий дах."
+  },
+  {
+   "word": "instantly",
+   "pos": "adverb",
+   "level": "B2",
+   "ipa": "/ˈɪnstəntli/",
+   "translation": "миттєво",
+   "translation_alt": "",
+   "example_en": "I instantly recognized her voice on the phone.",
+   "example_uk": "Я миттєво впізнав її голос у телефоні."
+  },
+  {
+   "word": "invasion",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ɪnˈveɪʒən/",
+   "translation": "вторгнення",
+   "translation_alt": "навала; посягання",
+   "example_en": "The country was not ready for an invasion.",
+   "example_uk": "Країна не була готова до вторгнення."
+  },
+  {
+   "word": "outdoor",
+   "pos": "adjective",
+   "level": "A2",
+   "ipa": "/ˈaʊtˌdɔːr/",
+   "translation": "вуличний",
+   "translation_alt": "відкритий; просто неба",
+   "example_en": "The restaurant has outdoor tables in summer.",
+   "example_uk": "Улітку в ресторані є вуличні столики.",
+   "confidence": "low"
+  },
+  {
+   "word": "regulatory",
+   "pos": "adjective",
+   "level": "C1",
+   "ipa": "/ˈreɡjələˌtɔːri/",
+   "translation": "регуляторний",
+   "translation_alt": "нормативний",
+   "example_en": "Banks must follow strict regulatory requirements.",
+   "example_uk": "Банки мають дотримуватися суворих регуляторних вимог."
+  },
+  {
+   "word": "rubber",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈrʌbɚ/",
+   "translation": "гума",
+   "translation_alt": "гумовий; каучук; презерватив (розм.)",
+   "example_en": "The smell of burning rubber filled the garage.",
+   "example_uk": "Гараж наповнився запахом горілої гуми."
+  },
+  {
+   "word": "strict",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˈstrɪkt/",
+   "translation": "суворий",
+   "translation_alt": "точний",
+   "example_en": "Our teacher is strict but fair.",
+   "example_uk": "Наш учитель суворий, але справедливий."
+  },
+  {
+   "word": "subsequently",
+   "pos": "adverb",
+   "level": "C1",
+   "ipa": "/ˈsʌbsɪkwəntli/",
+   "translation": "згодом",
+   "translation_alt": "",
+   "example_en": "He was arrested and subsequently sent to prison.",
+   "example_uk": "Його заарештували і згодом відправили до в’язниці."
+  },
+  {
+   "word": "unexpected",
+   "pos": "adjective",
+   "level": "B1",
+   "ipa": "/ˌʌnɪkˈspektɪd/",
+   "translation": "несподіваний",
+   "translation_alt": "",
+   "example_en": "We had an unexpected guest last night.",
+   "example_uk": "Учора ввечері в нас був несподіваний гість."
+  },
+  {
+   "word": "usage",
+   "pos": "noun",
+   "level": "B2",
+   "ipa": "/ˈjuːsɪdʒ/",
+   "translation": "використання",
+   "translation_alt": "слововживання; споживання",
+   "example_en": "Water usage always goes up in the summer.",
+   "example_uk": "Улітку використання води завжди зростає."
+  },
+  {
+   "word": "witch",
+   "pos": "noun",
+   "level": "A2",
+   "ipa": "/ˈwɪtʃ/",
+   "translation": "відьма",
+   "translation_alt": "",
+   "example_en": "The old witch lived alone in the forest.",
+   "example_uk": "Стара відьма жила сама в лісі."
+  },
+  {
+   "word": "corrupt",
+   "pos": "adjective",
+   "level": "B2",
+   "ipa": "/kəˈrʌpt/",
+   "translation": "корумпований",
+   "translation_alt": "розбещувати; пошкоджений",
+   "example_en": "The corrupt officials took money from companies.",
+   "example_uk": "Корумповані чиновники брали гроші в компаній."
+  },
+  {
+   "word": "dine",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/ˈdaɪn/",
+   "translation": "вечеряти",
+   "translation_alt": "обідати",
+   "example_en": "We dined at a small restaurant by the sea.",
+   "example_uk": "Ми вечеряли в маленькому ресторані біля моря."
+  },
+  {
+   "word": "nest",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈnest/",
+   "translation": "гніздо",
+   "translation_alt": "гніздитися",
+   "example_en": "Two birds built a nest in our tree.",
+   "example_uk": "Дві пташки звили гніздо на нашому дереві."
+  },
+  {
+   "word": "adjust",
+   "pos": "verb",
+   "level": "B2",
+   "ipa": "/əˈdʒʌst/",
+   "translation": "регулювати",
+   "translation_alt": "пристосовуватися; поправляти",
+   "example_en": "You can adjust the height of this chair.",
+   "example_uk": "Висоту цього крісла можна регулювати."
+  },
+  {
+   "word": "submission",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/səbˈmɪʃən/",
+   "translation": "подання",
+   "translation_alt": "покора",
+   "example_en": "The deadline for the submission of applications is Friday.",
+   "example_uk": "Останній день подання заявок — п’ятниця."
+  },
+  {
+   "word": "pledge",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈpledʒ/",
+   "translation": "обіцянка",
+   "translation_alt": "присяга; застава; зобов’язуватися",
+   "example_en": "The president kept his pledge to cut taxes.",
+   "example_uk": "Президент дотримав своєї обіцянки знизити податки."
+  },
+  {
+   "word": "loser",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈluːzɚ/",
+   "translation": "невдаха (зневажл.)",
+   "translation_alt": "переможений",
+   "example_en": "He felt like a loser after failing the exam.",
+   "example_uk": "Проваливши іспит, він почувався невдахою."
+  },
+  {
+   "word": "statue",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈstætʃuː/",
+   "translation": "статуя",
+   "translation_alt": "",
+   "example_en": "There is a large stone statue in the park.",
+   "example_uk": "У парку стоїть велика кам’яна статуя."
+  },
+  {
+   "word": "merit",
+   "pos": "noun",
+   "level": "C1",
+   "ipa": "/ˈmerɪt/",
+   "translation": "заслуга",
+   "translation_alt": "перевага; цінність; заслуговувати",
+   "example_en": "People here are promoted on merit, not on age.",
+   "example_uk": "Тут людей підвищують за заслуги, а не за вік."
+  }
+ ]
+}
