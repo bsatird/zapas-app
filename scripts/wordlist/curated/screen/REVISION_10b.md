@@ -120,3 +120,13 @@ route, research), форми минулого часу (read, wound, dove) аб�
 
 Оцінювач 1 — основна сесія. Чесне застереження: вона бачила поточні рівні до оцінки, тож
 повністю сліпа лише оцінка 2 (окремий субагент без доступу до файлів).
+
+## 9. Сліпа переоцінка 4062 слів двома оцінювачами (застосовано вибірково)
+
+Бачили лише слово. Згода 85%; консенсус ≠ поточний — 922. Застосовано 306: угору 49 (крім
+грубих shit ass crap bloody і backup mammal ray), B2→A2 6, A2→A1 91, B1→A2 160.
+B2→B1 (392) і C1→B2 (136) відкладено до перекладів (`docs/08-open-questions.md`).
+
+**Відхилено A2→A1 (21)** — службові, абстрактні, багатозначні: off through few enough myself yourself behind outside above inside rich bear correct glass exercise famous plane dear excited afraid pool.
+
+**Відхилено B1→A2 (60):** however patient bar whose interview gas except block regular competition anymore successful schedule skill clearly grade stick recommend anyway necessary blow pack trouble wave quarter belong description proud remind onto pound iron mad honest toward topic row trick chart complain whenever pleasure string normally chip sink brilliant habit nail discount routine disappointed costume underground pollution anytime beside disagree invention gum.
