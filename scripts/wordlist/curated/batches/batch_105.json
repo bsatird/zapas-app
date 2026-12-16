@@ -62,7 +62,7 @@
    "level": "C1",
    "ipa": "/dɪˈkeɪ/",
    "translation": "гниття",
-   "translation_alt": "занепад; карієс; розпад (у фізиці); гнити",
+   "translation_alt": "занепад; карієс; гнити",
    "example_en": "Salt protects meat from decay.",
    "example_uk": "Сіль захищає м’ясо від гниття."
   },
@@ -154,7 +154,7 @@
    "translation": "углиб суходолу",
    "translation_alt": "далеко від моря; внутрішній",
    "example_en": "The storm moved inland and quickly lost its strength.",
-   "example_uk": "Буря рушила углиб суходолу й швидко втратила силу."
+   "example_uk": "Буря рушила вглиб суходолу й швидко втратила силу."
   },
   {
    "word": "innocence",
@@ -184,7 +184,7 @@
    "translation": "виправдання",
    "translation_alt": "обґрунтування",
    "example_en": "There is no justification for hitting a child.",
-   "example_uk": "Немає жодного виправдання тому, хто б’є дитину."
+   "example_uk": "Побиттю дитини немає жодного виправдання."
   },
   {
    "word": "livestock",
@@ -193,8 +193,8 @@
    "ipa": "/ˈlaɪvˌstɑːk/",
    "translation": "худоба",
    "translation_alt": "",
-   "example_en": "Farmers lost most of their livestock during the flood.",
-   "example_uk": "Під час повені фермери втратили більшість худоби."
+   "example_en": "The family keeps livestock and grows vegetables.",
+   "example_uk": "Родина тримає худобу й вирощує овочі."
   },
   {
    "word": "mosquito",

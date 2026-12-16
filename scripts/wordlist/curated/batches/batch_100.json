@@ -32,7 +32,7 @@
    "level": "B2",
    "ipa": "/ˈveɪɡ/",
    "translation": "розпливчастий",
-   "translation_alt": "невиразний",
+   "translation_alt": "смутний",
    "example_en": "He gave a vague answer and changed the subject.",
    "example_uk": "Він дав розпливчасту відповідь і змінив тему."
   },
@@ -43,8 +43,8 @@
    "ipa": "/ˈzɪp/",
    "translation": "застібати на блискавку",
    "translation_alt": "архівувати файл; мчати (розм.)",
-   "example_en": "Zip your jacket, it's freezing outside.",
-   "example_uk": "Застібни куртку на блискавку, надворі мороз."
+   "example_en": "Can you zip up the back of my dress?",
+   "example_uk": "Можеш застібнути мені сукню на блискавку ззаду?"
   },
   {
    "word": "knit",
@@ -144,7 +144,7 @@
    "translation": "плавник",
    "translation_alt": "ласта",
    "example_en": "Swimmers panicked when they saw a shark's fin.",
-   "example_uk": "Купальники запанікували, коли побачили плавник акули."
+   "example_uk": "Люди у воді запанікували, коли побачили плавник акули."
   },
   {
    "word": "rehearsal",
@@ -193,8 +193,8 @@
    "ipa": "/ˌnæʃəˈnæləti/",
    "translation": "громадянство",
    "translation_alt": "національність",
-   "example_en": "Please write your name and nationality on this form.",
-   "example_uk": "Напишіть, будь ласка, у цій анкеті своє ім’я та громадянство."
+   "example_en": "She has dual nationality, American and Ukrainian.",
+   "example_uk": "Вона має подвійне громадянство — американське й українське."
   },
   {
    "word": "stalk",
@@ -232,9 +232,9 @@
    "level": "B1",
    "ipa": "/ˈbriːz/",
    "translation": "вітерець",
-   "translation_alt": "бриз; проста справа (розм.)",
-   "example_en": "A cool breeze came in through the open window.",
-   "example_uk": "Крізь відчинене вікно повіяв прохолодний вітерець."
+   "translation_alt": "проста справа (розм.)",
+   "example_en": "The flags were flapping gently in the evening breeze.",
+   "example_uk": "Прапори тихо майоріли на вечірньому вітерці."
   },
   {
    "word": "dough",

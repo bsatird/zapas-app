@@ -13,8 +13,8 @@
    "ipa": "/ˌɑːrtʃˈbɪʃəp/",
    "translation": "архієпископ",
    "translation_alt": "",
-   "example_en": "The archbishop led the Easter service in the cathedral.",
-   "example_uk": "Архієпископ провів великодню службу в соборі."
+   "example_en": "The new archbishop was appointed by the Pope.",
+   "example_uk": "Нового архієпископа призначив Папа Римський."
   },
   {
    "word": "assassination",
@@ -22,7 +22,7 @@
    "level": "C1",
    "ipa": "/əˌsæsəˈneɪʃən/",
    "translation": "політичне вбивство",
-   "translation_alt": "убивство на замовлення",
+   "translation_alt": "",
    "example_en": "The assassination of the minister led to a civil war.",
    "example_uk": "Політичне вбивство міністра призвело до громадянської війни."
   },
@@ -63,8 +63,8 @@
    "ipa": "/dɪˈlɪbərət/",
    "translation": "навмисний",
    "translation_alt": "неквапливий; обдуманий",
-   "example_en": "Police believe the fire was a deliberate attack.",
-   "example_uk": "Поліція вважає, що пожежа була навмисним нападом."
+   "example_en": "The referee said it was a deliberate foul.",
+   "example_uk": "Суддя сказав, що це був навмисний фол."
   },
   {
    "word": "despair",
@@ -113,8 +113,8 @@
    "ipa": "/ɪnˈfɪnəti/",
    "translation": "нескінченність",
    "translation_alt": "",
-   "example_en": "In math, you can always count further toward infinity.",
-   "example_uk": "У математиці завжди можна рахувати далі, до нескінченності."
+   "example_en": "The symbol for infinity looks like a sideways eight.",
+   "example_uk": "Символ нескінченності схожий на покладену набік вісімку."
   },
   {
    "word": "intentionally",
@@ -133,8 +133,8 @@
    "ipa": "/ˈmeɪdən/",
    "translation": "діва",
    "translation_alt": "дівочий; перший",
-   "example_en": "In the legend, a knight saves a maiden from a dragon.",
-   "example_uk": "У легенді лицар рятує діву від дракона."
+   "example_en": "The old song tells of a maiden waiting for her lover.",
+   "example_uk": "Стара пісня розповідає про діву, яка чекає на коханого."
   },
   {
    "word": "marketplace",
@@ -183,8 +183,8 @@
    "ipa": "/ˈrekləs/",
    "translation": "необачний",
    "translation_alt": "відчайдушний",
-   "example_en": "He lost his license because of reckless driving.",
-   "example_uk": "Через необачну їзду він втратив водійські права."
+   "example_en": "That was a reckless decision, and we all paid for it.",
+   "example_uk": "Це було необачне рішення, і всі ми за нього поплатилися."
   },
   {
    "word": "redemption",
@@ -223,8 +223,8 @@
    "ipa": "/ˈsʌnˌraɪz/",
    "translation": "схід сонця",
    "translation_alt": "світанок",
-   "example_en": "We climbed the hill to watch the sunrise.",
-   "example_uk": "Ми піднялися на пагорб, щоб подивитися на схід сонця."
+   "example_en": "The fishermen left the harbor before sunrise.",
+   "example_uk": "Рибалки вийшли з гавані ще до сходу сонця."
   },
   {
    "word": "surge",
@@ -253,8 +253,8 @@
    "ipa": "/ʌnˈpresəˌdentɪd/",
    "translation": "безпрецедентний",
    "translation_alt": "",
-   "example_en": "The storm caused unprecedented damage along the coast.",
-   "example_uk": "Буря завдала безпрецедентної шкоди узбережжю."
+   "example_en": "The company saw unprecedented growth during the pandemic.",
+   "example_uk": "Під час пандемії компанія пережила безпрецедентне зростання."
   }
  ]
 }

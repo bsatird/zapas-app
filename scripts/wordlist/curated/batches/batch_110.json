@@ -112,7 +112,7 @@
    "level": "B2",
    "ipa": "/ˈɔːltɚ/",
    "translation": "вівтар",
-   "translation_alt": "жертовник",
+   "translation_alt": "",
    "example_en": "The bride and groom stood in front of the altar.",
    "example_uk": "Наречені стояли перед вівтарем."
   },
@@ -142,7 +142,7 @@
    "level": "A2",
    "ipa": "/ˈkʌlɚfəl/",
    "translation": "барвистий",
-   "translation_alt": "яскравий",
+   "translation_alt": "колоритний",
    "example_en": "Children ran around with colorful balloons at the party.",
    "example_uk": "На святі діти бігали з барвистими кульками."
   },
@@ -213,8 +213,8 @@
    "ipa": "/ˈfɪlθi/",
    "translation": "брудний",
    "translation_alt": "непристойний; мерзенний",
-   "example_en": "Take off those filthy boots before you come in!",
-   "example_uk": "Зніми ці брудні чоботи, перш ніж заходити!"
+   "example_en": "The hotel room was filthy, so we asked for another.",
+   "example_uk": "Номер у готелі був брудний, тож ми попросили інший."
   },
   {
    "word": "flush",
@@ -233,8 +233,8 @@
    "ipa": "/ˈheri/",
    "translation": "волохатий",
    "translation_alt": "небезпечний (розм.)",
-   "example_en": "A big hairy spider was sitting in the bathtub.",
-   "example_uk": "У ванні сидів великий волохатий павук."
+   "example_en": "My grandfather has big hairy arms.",
+   "example_uk": "У мого дідуся великі волохаті руки."
   },
   {
    "word": "homicide",
@@ -243,8 +243,8 @@
    "ipa": "/ˈhɑːmɪˌsaɪd/",
    "translation": "убивство",
    "translation_alt": "відділ убивств",
-   "example_en": "Detectives are investigating a homicide near the train station.",
-   "example_uk": "Детективи розслідують убивство біля вокзалу."
+   "example_en": "The city recorded fewer homicides this year than last year.",
+   "example_uk": "Цього року в місті зареєстрували менше вбивств, ніж торік."
   },
   {
    "word": "inheritance",
