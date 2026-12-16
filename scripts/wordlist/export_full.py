@@ -13,9 +13,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from steps import cmudict, ids as ids_mod  # noqa: E402
 from steps.common import OUT, SAMPLE_CSV, entry_key, read_csv, write_csv  # noqa: E402
-from steps.validate import lemminflect_forms, load_all, warnings  # noqa: E402
+from steps.validate import lemminflect_forms, load_all, not_in_example, warnings  # noqa: E402
 
 FULL_CSV = OUT / "words_full.csv"
+# A report, not a warning: entries whose main translation is not found in example_uk.
+NOT_IN_EXAMPLE_CSV = OUT / "translation_not_in_example.csv"
+NOT_IN_EXAMPLE_FIELDS = ["key", "translation", "example_uk", "batch"]
 FIELDS = ["id", "key", "word", "level", "pos", "ipa", "translation", "translation_alt", "register", "alt_register",
           "example_en", "example_uk", "batch", "confidence", "flags"]
 FLAG_SEP = "; "
@@ -38,8 +41,10 @@ def full_rows(entries: list[dict], ids: dict[str, int], provisional: dict[str, s
 
 def run() -> int:
     provisional = {r["word"]: r["level"] for r in read_csv(SAMPLE_CSV)}
-    rows = full_rows(load_all(), ids_mod.load(), provisional)
+    entries = load_all()
+    rows = full_rows(entries, ids_mod.load(), provisional)
     write_csv(FULL_CSV, FIELDS, rows, bom=True)
+    write_csv(NOT_IN_EXAMPLE_CSV, NOT_IN_EXAMPLE_FIELDS, not_in_example(entries), bom=True)
     return len(rows)
 
 

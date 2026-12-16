@@ -308,7 +308,7 @@ def _plain(word: str) -> str:
 def translation_in_example(translation: str, example_uk: str) -> bool:
     """Every word of the main translation (notes in brackets aside) has a word in the example
     with the same stem: its first 70% of letters, at least 4 (a shorter word: all of them).
-    A heuristic for warnings only: it misses changes inside the stem («сіль» — «солі»)."""
+    A heuristic for a report only (not_in_example): it misses changes inside the stem («сіль» — «солі»)."""
     text = NOTE_RE.sub("", STYLE_TAG_RE.sub("", translation))
     found = [_plain(w) for w in UK_WORD_RE.findall(example_uk.lower())]
     for word in filter(None, map(_plain, UK_WORD_RE.findall(text.lower()))):
@@ -316,6 +316,13 @@ def translation_in_example(translation: str, example_uk: str) -> bool:
         if not any(w.startswith(stem) for w in found):
             return False
     return True
+
+
+def not_in_example(entries: list[dict]) -> list[dict]:
+    """Entries whose main translation is not found in example_uk. Information only: not a warning,
+    so it does not put an entry in the review sample (out/translation_not_in_example.csv)."""
+    return [{"key": entry_key(e), "translation": e["translation"], "example_uk": e["example_uk"], "batch": e["batch"]}
+            for e in entries if not translation_in_example(e["translation"], e["example_uk"])]
 
 
 def warnings(entries: list[dict], provisional: dict[str, str],
@@ -355,8 +362,6 @@ def warnings(entries: list[dict], provisional: dict[str, str],
             warn(w, f"example_en seems to use the word as a {other}, pos is {e['pos']}")
         if any(vsi_after_consonant(e[k]) for k in UK_FIELDS):
             warn(w, "«всі/все» → «усі/усе» (PROMPT v4)")
-        if not translation_in_example(e["translation"], e["example_uk"]):
-            warn(w, "main translation not in example_uk")
         by_translation.setdefault(e["translation"], []).append(w)
         by_example.setdefault(e["example_en"].lower(), []).append(w)
     for groups, what in ((by_translation, "translation"), (by_example, "example_en")):

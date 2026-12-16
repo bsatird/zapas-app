@@ -1,7 +1,7 @@
 import pytest
 
 from steps.validate import (
-    apply_overrides, check_batch, check_entry, extract_registers, normalize, split_register, validate,
+    apply_overrides, check_batch, check_entry, extract_registers, normalize, not_in_example, split_register, validate,
     translation_in_example, warnings,
 )
 
@@ -157,9 +157,13 @@ def test_translation_in_example_misses(translation, example_uk):
     assert not translation_in_example(translation, example_uk)
 
 
-def test_warning_when_the_translation_is_not_in_the_example():
-    e = {**normalize(GOOD), "batch": "batch_07", "translation": "обід"}
-    assert "main translation not in example_uk" in warnings([e], {})["decide"]
+def test_translation_not_in_the_example_is_a_report_not_a_warning():
+    good = {**normalize(GOOD), "batch": "batch_07", "translation": "вирішити"}
+    odd = {**good, "word": "lunch", "pos": "noun", "translation": "обід"}
+    assert warnings([odd], {}) == {}  # so it neither enters the review sample nor asks for a new example
+    assert not_in_example([good, odd]) == [
+        {"key": "lunch", "translation": "обід", "example_uk": odd["example_uk"], "batch": "batch_07"},
+    ]
 
 
 def test_display_override_changes_only_the_case():
