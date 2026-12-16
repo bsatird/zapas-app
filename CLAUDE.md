@@ -86,3 +86,4 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/11-motivation.md](docs/11-motivation.md) — нагадування, досягнення, аватари.
 - [docs/12-publishing.md](docs/12-publishing.md) — як опублікувати репозиторій на GitHub.
 - [docs/14-stage-10b.md](docs/14-stage-10b.md) — етап 10b: стан, транші, що робити далі.
+- [docs/15-stage-10b-log.md](docs/15-stage-10b-log.md) — етап 10b: журнал сесій.
