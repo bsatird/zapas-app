@@ -1,0 +1,20 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": 5,
+  "norm": "US",
+  "date": "2026-12-16"
+ },
+ "words": [
+  {
+   "word": "cardboard",
+   "pos": "noun",
+   "level": "B1",
+   "ipa": "/ˈkɑːrdbɔːrd/",
+   "translation": "картон",
+   "translation_alt": "картонний",
+   "example_en": "The kids built a castle out of cardboard.",
+   "example_uk": "Діти збудували замок із картону."
+  }
+ ]
+}
