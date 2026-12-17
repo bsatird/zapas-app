@@ -163,6 +163,9 @@ scripts\wordlist\.venv\Scripts\python -m pytest scripts/wordlist/tests
 - **Your progress lives inside Expo Go.** Deleting Expo Go deletes it. Export a backup from
   the «Профіль» tab now and then.
 - **Android is untested,** and the icons are iOS symbols.
+- **Navigation gestures rely on an internal expo-router API** and may need fixes after an SDK
+  upgrade.
+- **The «glass» effect on the tab bar needs iOS 26;** older versions show a plain pill.
 - **American English only:** spelling, IPA (General American) and examples follow US usage;
   British forms appear only as marked alternatives.
 - **Speech is switched off for homographs; the IPA shows the pronunciation.** Words said differently by
