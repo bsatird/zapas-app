@@ -6,6 +6,7 @@ import { legacyKnownVia } from '../db/knownVia';
 import { LEVELS, type EarnedAchievement, type Settings, type UserData, type WordProgress } from '../db/types';
 import { isMinuteOfDay } from '../db/settingsRepo';
 import { getScheduler } from '../srs/registry';
+import { DEFAULT_PALETTE, isPaletteId } from '../theme/paletteIds';
 
 export const FORMAT_VERSION = 1;
 export const MAX_NAME_LENGTH = 30;
@@ -88,6 +89,8 @@ const SETTINGS: Record<keyof Omit<Settings, 'checkCounter'>, Check> = {
   speakTranslation: isBoolean,
   playInSilentMode: isBoolean,
   theme: (v) => THEMES.includes(v),
+  // Anything: one this app does not know (a later app, a broken value) becomes the default below.
+  palette: () => true,
   reminders: isBoolean,
   reminderTime: isMinuteOfDay,
   // A text here; one this catalog does not know (a later app) is left out below, not refused.
@@ -129,6 +132,12 @@ function knownAvatar(settings: UserData['settings']): UserData['settings'] {
   return rest;
 }
 
+/** A palette this app does not know: the default palette applies instead, the file is still taken. */
+function knownPalette(settings: UserData['settings']): UserData['settings'] {
+  if (!('palette' in settings) || isPaletteId(settings.palette)) return settings;
+  return { ...settings, palette: DEFAULT_PALETTE };
+}
+
 function readData(value: unknown): UserData {
   if (!isObject(value) || !isObject(value.settings)) throw new Invalid();
   const stored = value.settings;
@@ -142,7 +151,7 @@ function readData(value: unknown): UserData {
       perfectSessions: day.perfectSessions ?? 0,
     })),
     testAttempts: list<UserData['testAttempts'][number]>(value.testAttempts, ATTEMPT),
-    settings: knownAvatar(pick<UserData['settings']>(stored, present)),
+    settings: knownPalette(knownAvatar(pick<UserData['settings']>(stored, present))),
     // Ids this app does not know (a later catalog) are left out rather than refused.
     achievements:
       value.achievements === undefined

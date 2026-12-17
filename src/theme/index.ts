@@ -1,9 +1,12 @@
 // Design tokens. Components take colours and sizes only from here.
-// Palette A «М'ята і корал» (docs/05-decisions.md), light and dark with the same keys.
+// The default palette «М'ята і корал» (docs/05-decisions.md), light and dark with the same keys,
+// and five more the user can pick (`palettes`).
 // Components read colours through useTheme()/themed() (./useTheme.ts), never a palette
 // directly. Rules for shape, depth and motion: docs/07-design-polish.md; contrast of every
 // pair: docs/10-accessibility.md.
 import { StyleSheet } from 'react-native';
+
+import type { PaletteId } from './paletteIds';
 
 const light = {
   primary: '#0E7C6B',
@@ -84,12 +87,11 @@ const dark: Palette = {
 
 export const palette: Record<Scheme, Palette> = { light, dark };
 
-// ТИМЧАСОВО, видалити після вибору (гілка theme-experiments): варіанти палітри, щоб порівняти
-// їх на iPhone. Ті самі ключі, що й у `palette`; кожна пара з ./pairs.ts перевіряється в
-// contrast.test.ts для кожного варіанта. Перемикач — src/components/profile/PalettePicker.tsx.
-// Після вибору: переможець стає `light`/`dark` вище, а цей блок, PALETTE_IDS і перемикач зникають.
+// The other palettes the user can pick in «Профіль» (docs/07-palettes.md). The same keys as
+// `palette`; every pair of ./pairs.ts is checked for each of them in contrast.test.ts. A new
+// palette = its tokens here + its id in ./paletteIds.ts + its name in uk.palettes.
 
-/** Status and avatar colours of the new light variants: as in `light`, but `success` and
+/** Status and avatar colours of the other light palettes: as in `light`, but `success` and
  * `warning` a shade darker, so they still read on the slightly darker pages and wells. */
 const statusLight = {
   success: '#1A8F4C',
@@ -107,7 +109,7 @@ const statusLight = {
   onAvatarPlum: '#5E2F72',
 } as const;
 
-/** Status and avatar colours of the new dark variants: the same as in `dark`. */
+/** Status and avatar colours of the other dark palettes: the same as in `dark`. */
 const statusDark = {
   success: dark.success,
   successText: dark.successText,
@@ -125,11 +127,11 @@ const statusDark = {
   shadow: dark.shadow,
 } as const;
 
-export const PALETTE_IDS = ['current', 'sea', 'clay', 'graphite', 'forest', 'violet'] as const;
-export type PaletteId = (typeof PALETTE_IDS)[number];
+export { DEFAULT_PALETTE, isPaletteId, PALETTE_IDS, type PaletteId } from './paletteIds';
 
 export const palettes: Record<PaletteId, Record<Scheme, Palette>> = {
-  current: palette,
+  /** «М'ята і корал», the default. */
+  mint: palette,
   /** «Спокійне море»: deep sea blue and sunlit sand, cool pages. */
   sea: {
     light: {

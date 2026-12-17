@@ -16,8 +16,7 @@ import { MotivationProvider } from '../src/components/MotivationProvider';
 import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
-import { applyThemeChoice } from '../src/theme/appearance';
-import { restorePalette } from '../src/theme/paletteExperiment';
+import { applyPalette, applyThemeChoice } from '../src/theme/appearance';
 import { useTheme, type Theme } from '../src/theme/useTheme';
 
 SplashScreen.preventAutoHideAsync();
@@ -52,11 +51,12 @@ export default function RootLayout() {
   useEffect(() => {
     if (!data) return;
     data.settings.get('playInSilentMode').then(applyAudioMode).catch(console.warn);
-    // The saved theme is applied behind the splash screen: no flash of the other one.
-    // ТИМЧАСОВО (theme-experiments): the palette variant is read too; without the picker it is not.
-    Promise.all([data.settings.get('theme').then(applyThemeChoice).catch(console.warn), restorePalette()]).finally(() =>
-      setThemeRead(true),
-    );
+    // The saved theme and palette are applied behind the splash screen (its own colour is the default
+    // palette's, app.json): no flash of another theme once the app draws.
+    Promise.all([
+      data.settings.get('theme').then(applyThemeChoice).catch(console.warn),
+      data.settings.get('palette').then(applyPalette).catch(console.warn),
+    ]).finally(() => setThemeRead(true));
   }, [data]);
 
   // A failed font load must not block the app: its text falls back to the system font.

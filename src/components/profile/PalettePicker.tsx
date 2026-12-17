@@ -1,62 +1,62 @@
-// ТИМЧАСОВО, видалити після вибору (гілка theme-experiments): варіанти палітри в «Профілі», щоб
-// порівняти їх на iPhone. Показується лише з ENABLE_PALETTE_PICKER (src/theme/paletteExperiment.ts).
-// Кожен рядок — назва і чотири кружки його палітри в поточній темі: тло, поверхня, основний, акцент.
+// The palette choice in «Профіль», under the theme. Each row: four circles of that palette in the
+// current scheme (page, card, main colour, accent), its name and a check on the chosen one.
+// VoiceOver reads each row as a radio button, "Палітра: <name>", selected or not.
 import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
-import { useStore } from 'zustand';
 
 import { uk } from '../../i18n/uk';
-import { PALETTE_IDS, palettes, rounded, sizes, spacing, type ColorName } from '../../theme';
-import { choosePalette } from '../../theme/paletteExperiment';
-import { paletteChoice, themed, useTheme } from '../../theme/useTheme';
+import { PALETTE_IDS, palettes, rounded, sizes, spacing, type ColorName, type PaletteId } from '../../theme';
+import { themed, useTheme } from '../../theme/useTheme';
 import { AppText } from '../AppText';
 import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
-import { Section } from './Section';
+import { Label } from './rows';
 
 const SWATCHES: readonly ColorName[] = ['bg', 'surface', 'primary', 'accent'];
 
-export function PalettePicker() {
+type Props = { value: PaletteId; onChange: (id: PaletteId) => void };
+
+export function PalettePicker({ value, onChange }: Props) {
   const theme = useTheme();
   const styles = useStyles.sheetOf(theme);
-  const chosen = useStore(paletteChoice, (s) => s.id);
-  const text = uk.paletteExperiment;
+  const title = uk.profile.palette;
   return (
-    <Section title={text.title}>
+    <View style={styles.root}>
+      <Label icon="paintpalette.fill" title={title} />
       <PressZone>
-        <AppText variant="caption" color="textMuted" style={styles.hint}>
-          {text.hint}
-        </AppText>
-        {PALETTE_IDS.map((id) => {
+        {PALETTE_IDS.map((id, index) => {
           const colors = palettes[id][theme.scheme];
-          const selected = id === chosen;
+          const selected = id === value;
+          const name = uk.palettes[id];
           return (
             <PressableScale
               key={id}
               accessibilityRole="radio"
               accessibilityState={{ checked: selected }}
-              accessibilityLabel={uk.profile.choice(text.title, text.names[id])}
+              accessibilityLabel={uk.profile.choice(title, name)}
               scale={false}
-              onPress={() => choosePalette(id)}
-              style={[styles.row, styles.divided]}>
+              onPress={() => onChange(id)}
+              style={[styles.row, index > 0 && styles.divided]}>
               <View style={styles.swatches} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-                {SWATCHES.map((name) => (
-                  <View key={name} style={[styles.swatch, { backgroundColor: colors[name] }]} />
+                {SWATCHES.map((color) => (
+                  <View key={color} style={[styles.swatch, { backgroundColor: colors[color] }]} />
                 ))}
               </View>
-              <AppText style={styles.name}>{text.names[id]}</AppText>
-              {selected && <SymbolView name="checkmark" tintColor={theme.colors.primary} size={sizes.icon} weight="bold" />}
+              <AppText style={styles.name}>{name}</AppText>
+              <View style={styles.mark}>
+                {selected && <SymbolView name="checkmark" tintColor={theme.colors.primary} size={sizes.icon} weight="bold" />}
+              </View>
             </PressableScale>
           );
         })}
       </PressZone>
-    </Section>
+    </View>
   );
 }
 
 const useStyles = themed(({ colors }) =>
   StyleSheet.create({
-    hint: { paddingVertical: spacing.sm },
+    root: { paddingTop: spacing.md, gap: spacing.sm },
     row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, minHeight: sizes.option, paddingVertical: spacing.sm },
     divided: { borderTopWidth: sizes.hairline, borderTopColor: colors.border },
     swatches: { flexDirection: 'row', gap: spacing.xs },
@@ -68,5 +68,6 @@ const useStyles = themed(({ colors }) =>
       borderColor: colors.borderStrong,
     },
     name: { flex: 1 },
+    mark: { width: sizes.icon, alignItems: 'center' },
   }),
 );

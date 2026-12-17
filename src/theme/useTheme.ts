@@ -1,19 +1,20 @@
-// The colours of the current theme. The scheme is the user's choice in the profile, or the
-// system's appearance when the choice is "system"; a change re-renders without a restart.
+// The colours of the current theme: the palette chosen in the profile, in its light or dark
+// scheme. The scheme is the user's choice, or the system's appearance when the choice is
+// "system"; a change of either re-renders without a restart.
 import { useColorScheme } from 'react-native';
 import { useStore } from 'zustand';
 import { createStore } from 'zustand/vanilla';
 
-import { PALETTE_IDS, palettes, shadows, type Elevation, type Palette, type PaletteId, type Scheme } from './index';
+import { DEFAULT_PALETTE, PALETTE_IDS, palettes, shadows, type Elevation, type Palette, type PaletteId, type Scheme } from './index';
 
 export type ThemeChoice = 'system' | 'light' | 'dark';
 
 /** The saved choice; set through applyThemeChoice (./appearance.ts). */
 export const themeChoice = createStore<{ choice: ThemeChoice }>()(() => ({ choice: 'system' }));
 
-/** ТИМЧАСОВО, видалити після вибору: the palette variant being tried (./paletteExperiment.ts).
- * 'current' is the palette of ./index.ts; a change re-renders every themed screen in place. */
-export const paletteChoice = createStore<{ id: PaletteId }>()(() => ({ id: 'current' }));
+/** The saved palette; set through applyPalette (./appearance.ts). A change re-renders every
+ * themed screen in place. */
+export const paletteChoice = createStore<{ id: PaletteId }>()(() => ({ id: DEFAULT_PALETTE }));
 
 export type Theme = { scheme: Scheme; colors: Palette; elevation: Elevation };
 

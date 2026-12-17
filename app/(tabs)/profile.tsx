@@ -27,8 +27,7 @@ import { createProfileModel, DAILY_OPTIONS, remindersBlocked, remindersOn, shown
 import { voicesForLanguage } from '../../src/speech/voices';
 
 import manifest from '../../assets/db/words.manifest.json';
-import { applyThemeChoice } from '../../src/theme/appearance';
-import { ENABLE_PALETTE_PICKER } from '../../src/theme/paletteExperiment';
+import { applyPalette, applyThemeChoice } from '../../src/theme/appearance';
 import { useTheme } from '../../src/theme/useTheme';
 import { useAnnounce } from '../../src/components/useAnnounce';
 
@@ -56,6 +55,7 @@ export default function ProfileScreen() {
       ukrainianVoice: async () => voicesForLanguage(await Speech.getAvailableVoicesAsync(), 'uk').length > 0,
       applyAudioMode,
       applyTheme: applyThemeChoice,
+      applyPalette,
       onDataChanged: async () => {
         // Reminders and achievements follow the new data even if the word lists fail to refresh.
         try {
@@ -156,11 +156,9 @@ export default function ProfileScreen() {
               value={stored.theme}
               onChange={(v) => set('theme', v)}
             />
+            <PalettePicker value={stored.palette} onChange={(id) => set('palette', id)} />
             <ValueRow icon="globe" title={text.language} value={text.languageUk} />
           </Section>
-
-          {/* ТИМЧАСОВО, видалити після вибору: варіанти палітри. */}
-          {ENABLE_PALETTE_PICKER && <PalettePicker />}
 
           <Section title={text.remindersTitle}>
             <ReminderRows

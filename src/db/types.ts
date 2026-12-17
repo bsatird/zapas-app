@@ -1,4 +1,5 @@
 // Domain types and repository contracts. Learning logic and screens depend on this file only.
+import type { PaletteId } from '../theme/paletteIds';
 
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
 export type Level = (typeof LEVELS)[number];
@@ -91,6 +92,7 @@ export type Settings = {
   speakTranslation: boolean;
   playInSilentMode: boolean;
   theme: 'system' | 'light' | 'dark';
+  palette: PaletteId; // src/theme/paletteIds.ts; kept by «Скинути прогрес»
   reminders: boolean; // the user's wish; shown as on only while iOS allows notifications
   reminderTime: number; // minutes after local midnight
   avatar: string; // "<icon>.<colour>" from src/avatars/catalog.ts

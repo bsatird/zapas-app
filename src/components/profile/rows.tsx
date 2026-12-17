@@ -12,7 +12,7 @@ import { PressableScale } from '../PressableScale';
 
 type Icon = SymbolViewProps['name'];
 
-function Label({ icon, title, hint, danger }: { icon: Icon; title: string; hint?: string; danger?: boolean }) {
+export function Label({ icon, title, hint, danger }: { icon: Icon; title: string; hint?: string; danger?: boolean }) {
   const styles = useStyles();
   const { colors } = useTheme();
   return (

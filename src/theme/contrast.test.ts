@@ -1,5 +1,6 @@
 import { contrastRatio, luminance, MIN_RATIO } from './contrast';
-import { PALETTE_IDS, palette, palettes, type Scheme } from './index';
+import { uk } from '../i18n/uk';
+import { DEFAULT_PALETTE, PALETTE_IDS, palette, palettes, type Scheme } from './index';
 import { PAIRS } from './pairs';
 
 describe('contrastRatio', () => {
@@ -22,7 +23,7 @@ test('both themes have the same colours', () => {
   expect(Object.keys(palette.dark).sort()).toEqual(Object.keys(palette.light).sort());
 });
 
-// Every palette variant (ТИМЧАСОВО, theme-experiments) meets the same pairs as the current one.
+// Every palette the user can pick, in both schemes, meets every pair (docs/07-palettes.md).
 const VARIANTS = PALETTE_IDS.flatMap((id) => SCHEMES.map((scheme) => [id, scheme] as const));
 
 describe.each(VARIANTS)('%s palette, %s theme', (id, scheme) => {
@@ -38,10 +39,23 @@ describe.each(VARIANTS)('%s palette, %s theme', (id, scheme) => {
   });
 });
 
-describe('palette variants', () => {
-  test('the first one is the current palette, unchanged', () => {
-    expect(PALETTE_IDS[0]).toBe('current');
-    expect(palettes.current).toBe(palette);
+describe('palettes', () => {
+  test('the default is the first one, «М’ята і корал», unchanged', () => {
+    expect(DEFAULT_PALETTE).toBe('mint');
+    expect(PALETTE_IDS[0]).toBe(DEFAULT_PALETTE);
+    expect(palettes.mint).toBe(palette);
+  });
+
+  test('ids and names are unique, every palette is named', () => {
+    expect(new Set(PALETTE_IDS).size).toBe(PALETTE_IDS.length);
+    expect(Object.keys(uk.palettes).sort()).toEqual([...PALETTE_IDS].sort());
+    const names = PALETTE_IDS.map((id) => uk.palettes[id]);
+    expect(new Set(names).size).toBe(names.length);
+  });
+
+  test('no two palettes share their main colours', () => {
+    const keys = PALETTE_IDS.flatMap((id) => SCHEMES.map((scheme) => palettes[id][scheme].primary + palettes[id][scheme].accent));
+    expect(new Set(keys).size).toBe(keys.length);
   });
 
   test.each(VARIANTS)('%s, %s: every token, each a valid colour', (id, scheme) => {
@@ -53,7 +67,7 @@ describe('palette variants', () => {
     }
   });
 
-  test('every variant has its own name', () => {
+  test('every palette has tokens', () => {
     expect(Object.keys(palettes).sort()).toEqual([...PALETTE_IDS].sort());
   });
 });

@@ -45,6 +45,31 @@ it('ignores fields and settings it does not know', () => {
   expect(result.ok && result.backup.data).toEqual(DATA);
 });
 
+describe('palette', () => {
+  it('is carried over', () => {
+    const data = { ...DATA, settings: { ...DATA.settings, palette: 'clay' as const } };
+    const result = parse(serializeBackup(data, META));
+    expect(result.ok && result.backup.data.settings.palette).toBe('clay');
+  });
+
+  it.each([['an unknown one (a later app)', 'neon'], ['not text', 7], ['null', null]])(
+    '%s becomes the default and the file is still taken',
+    (_, palette) => {
+      const value = file();
+      value.data.settings.palette = palette;
+      const result = parse(value);
+      expect(result.ok && result.backup.data.settings.palette).toBe('mint');
+    },
+  );
+
+  it('a file from before palettes has none, so the current one stays', () => {
+    const value = file();
+    delete value.data.settings.palette;
+    const result = parse(value);
+    expect(result.ok && 'palette' in result.backup.data.settings).toBe(false);
+  });
+});
+
 it('leaves out a setting the file does not have', () => {
   const value = file();
   delete value.data.settings.sounds;
