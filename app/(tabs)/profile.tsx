@@ -10,6 +10,7 @@ import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
 import { ProfileHeader } from '../../src/components/profile/ProfileHeader';
+import { PalettePicker } from '../../src/components/profile/PalettePicker';
 import { askImport, askReset } from '../../src/components/profile/questions';
 import { ActionRow, ChoiceRow, SwitchRow, ValueRow } from '../../src/components/profile/rows';
 import { Section } from '../../src/components/profile/Section';
@@ -27,6 +28,7 @@ import { voicesForLanguage } from '../../src/speech/voices';
 
 import manifest from '../../assets/db/words.manifest.json';
 import { applyThemeChoice } from '../../src/theme/appearance';
+import { ENABLE_PALETTE_PICKER } from '../../src/theme/paletteExperiment';
 import { useTheme } from '../../src/theme/useTheme';
 import { useAnnounce } from '../../src/components/useAnnounce';
 
@@ -156,6 +158,9 @@ export default function ProfileScreen() {
             />
             <ValueRow icon="globe" title={text.language} value={text.languageUk} />
           </Section>
+
+          {/* ТИМЧАСОВО, видалити після вибору: варіанти палітри. */}
+          {ENABLE_PALETTE_PICKER && <PalettePicker />}
 
           <Section title={text.remindersTitle}>
             <ReminderRows

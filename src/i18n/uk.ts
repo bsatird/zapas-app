@@ -350,6 +350,19 @@ export const uk = {
       done: 'Готово',
     },
   },
+  // ТИМЧАСОВО, видалити після вибору: перемикач варіантів палітри (src/components/profile/PalettePicker.tsx).
+  paletteExperiment: {
+    title: 'Палітра (тимчасово)',
+    hint: 'Варіанти кольорів для порівняння. Вибір діє одразу й зберігається.',
+    names: {
+      current: 'Поточна',
+      sea: 'Спокійне море',
+      clay: 'Тепла глина',
+      graphite: 'Графіт',
+      forest: 'Лісова',
+      violet: 'Вечірня фіалка',
+    },
+  },
   profile: {
     loading: 'Відкриваємо профіль…',
     name: 'Ім’я',

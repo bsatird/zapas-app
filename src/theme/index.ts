@@ -84,6 +84,234 @@ const dark: Palette = {
 
 export const palette: Record<Scheme, Palette> = { light, dark };
 
+// ТИМЧАСОВО, видалити після вибору (гілка theme-experiments): варіанти палітри, щоб порівняти
+// їх на iPhone. Ті самі ключі, що й у `palette`; кожна пара з ./pairs.ts перевіряється в
+// contrast.test.ts для кожного варіанта. Перемикач — src/components/profile/PalettePicker.tsx.
+// Після вибору: переможець стає `light`/`dark` вище, а цей блок, PALETTE_IDS і перемикач зникають.
+
+/** Status and avatar colours of the new light variants: as in `light`, but `success` and
+ * `warning` a shade darker, so they still read on the slightly darker pages and wells. */
+const statusLight = {
+  success: '#1A8F4C',
+  successText: '#157A41',
+  error: '#D64545',
+  errorText: '#B83232',
+  warning: '#8F5F00',
+  successSoft: '#E3F4EA',
+  errorSoft: '#FBE9E9',
+  avatarSand: '#F4E4C1',
+  onAvatarSand: '#6E4A0E',
+  avatarSky: '#D8E9F6',
+  onAvatarSky: '#1F4F75',
+  avatarPlum: '#ECDDF2',
+  onAvatarPlum: '#5E2F72',
+} as const;
+
+/** Status and avatar colours of the new dark variants: the same as in `dark`. */
+const statusDark = {
+  success: dark.success,
+  successText: dark.successText,
+  error: dark.error,
+  errorText: dark.errorText,
+  warning: dark.warning,
+  successSoft: dark.successSoft,
+  errorSoft: dark.errorSoft,
+  avatarSand: dark.avatarSand,
+  onAvatarSand: dark.onAvatarSand,
+  avatarSky: dark.avatarSky,
+  onAvatarSky: dark.onAvatarSky,
+  avatarPlum: dark.avatarPlum,
+  onAvatarPlum: dark.onAvatarPlum,
+  shadow: dark.shadow,
+} as const;
+
+export const PALETTE_IDS = ['current', 'sea', 'clay', 'graphite', 'forest', 'violet'] as const;
+export type PaletteId = (typeof PALETTE_IDS)[number];
+
+export const palettes: Record<PaletteId, Record<Scheme, Palette>> = {
+  current: palette,
+  /** «Спокійне море»: deep sea blue and sunlit sand, cool pages. */
+  sea: {
+    light: {
+      ...statusLight,
+      primary: '#1D5F8A',
+      primarySoft: '#DCEBF5',
+      accent: '#E8B86D',
+      accentStrong: '#A8701A',
+      onAccent: '#122532',
+      bg: '#F4F7FA',
+      surface: '#FFFFFF',
+      surfaceSunken: '#E9EFF4',
+      border: '#DCE4EB',
+      borderStrong: '#7F8D99',
+      text: '#122532',
+      textMuted: '#56687A',
+      onPrimary: '#FFFFFF',
+      shadow: '18, 37, 50',
+    },
+    dark: {
+      ...statusDark,
+      primary: '#6FB4E2',
+      primarySoft: '#16334A',
+      accent: '#EDC27E',
+      accentStrong: '#EDC27E',
+      onAccent: '#0B1C28',
+      bg: '#0B1218',
+      surface: '#141E27',
+      surfaceSunken: '#070C11',
+      border: '#263441',
+      borderStrong: '#627384',
+      text: '#E5EDF3',
+      textMuted: '#9AABBA',
+      onPrimary: '#0B1C28',
+    },
+  },
+  /** «Тепла глина»: terracotta and sage on cream. */
+  clay: {
+    light: {
+      ...statusLight,
+      primary: '#A0492A',
+      primarySoft: '#F5E1D8',
+      accent: '#8FB884',
+      accentStrong: '#4F7A43',
+      onAccent: '#251812',
+      bg: '#FAF6F1',
+      surface: '#FFFDFA',
+      surfaceSunken: '#F1E9E0',
+      border: '#E8DED3',
+      borderStrong: '#958677',
+      text: '#251812',
+      textMuted: '#6E5D50',
+      onPrimary: '#FFFFFF',
+      shadow: '37, 24, 18',
+    },
+    dark: {
+      ...statusDark,
+      primary: '#E89472',
+      primarySoft: '#43261B',
+      accent: '#A2CB96',
+      accentStrong: '#A2CB96',
+      onAccent: '#1C120C',
+      bg: '#16100C',
+      surface: '#221A14',
+      surfaceSunken: '#0F0A07',
+      border: '#3A2E25',
+      borderStrong: '#7A6A5C',
+      text: '#F1E8E1',
+      textMuted: '#B5A496',
+      onPrimary: '#1C120C',
+    },
+  },
+  /** «Графіт»: near-neutral greys with one lime accent. */
+  graphite: {
+    light: {
+      ...statusLight,
+      primary: '#2E3A45',
+      primarySoft: '#E2E6EA',
+      accent: '#B8D43F',
+      accentStrong: '#5E7313',
+      onAccent: '#16191C',
+      bg: '#F4F4F3',
+      surface: '#FFFFFF',
+      surfaceSunken: '#E9E9E7',
+      border: '#DEDEDB',
+      borderStrong: '#85888B',
+      text: '#16191C',
+      textMuted: '#5F6469',
+      onPrimary: '#FFFFFF',
+      shadow: '22, 25, 28',
+    },
+    dark: {
+      ...statusDark,
+      primary: '#C3CDD6',
+      primarySoft: '#2A3138',
+      accent: '#C6E052',
+      accentStrong: '#C6E052',
+      onAccent: '#121416',
+      bg: '#111214',
+      surface: '#1B1C1F',
+      surfaceSunken: '#09090A',
+      border: '#2E3034',
+      borderStrong: '#6D7177',
+      text: '#ECEDEE',
+      textMuted: '#A3A7AC',
+      onPrimary: '#121416',
+    },
+  },
+  /** «Лісова»: pine green and rowan-berry pink, moss-tinted pages. */
+  forest: {
+    light: {
+      ...statusLight,
+      primary: '#2F6A36',
+      primarySoft: '#DFEDDC',
+      accent: '#E77CA0',
+      accentStrong: '#B83D68',
+      onAccent: '#162016',
+      bg: '#F4F6F0',
+      surface: '#FFFFFF',
+      surfaceSunken: '#E8EDE2',
+      border: '#DCE3D5',
+      borderStrong: '#7F8C7B',
+      text: '#162016',
+      textMuted: '#5A6857',
+      onPrimary: '#FFFFFF',
+      shadow: '22, 32, 22',
+    },
+    dark: {
+      ...statusDark,
+      primary: '#7DC487',
+      primarySoft: '#1B3820',
+      accent: '#F28FB0',
+      accentStrong: '#F28FB0',
+      onAccent: '#0B160C',
+      bg: '#0C120D',
+      surface: '#151E16',
+      surfaceSunken: '#080C08',
+      border: '#283328',
+      borderStrong: '#63725F',
+      text: '#E5EDE3',
+      textMuted: '#9DAD99',
+      onPrimary: '#0B160C',
+    },
+  },
+  /** «Вечірня фіалка»: violet and apricot, lilac-tinted pages. */
+  violet: {
+    light: {
+      ...statusLight,
+      primary: '#5B3FA6',
+      primarySoft: '#E9E2F7',
+      accent: '#FFA270',
+      accentStrong: '#C25A22',
+      onAccent: '#1D1528',
+      bg: '#F7F5FA',
+      surface: '#FFFFFF',
+      surfaceSunken: '#ECE8F2',
+      border: '#E2DDEA',
+      borderStrong: '#8A8496',
+      text: '#1D1528',
+      textMuted: '#635B70',
+      onPrimary: '#FFFFFF',
+      shadow: '29, 21, 40',
+    },
+    dark: {
+      ...statusDark,
+      primary: '#B8A1F0',
+      primarySoft: '#2E2448',
+      accent: '#FFAD82',
+      accentStrong: '#FFAD82',
+      onAccent: '#140E1E',
+      bg: '#110D18',
+      surface: '#1B1624',
+      surfaceSunken: '#0A0810',
+      border: '#2F283B',
+      borderStrong: '#6F6880',
+      text: '#ECE7F3',
+      textMuted: '#A9A1B8',
+      onPrimary: '#140E1E',
+    },
+  },
+};
+
 export const spacing = { xxs: 2, xs: 4, sm: 8, md: 16, lg: 24, xl: 32, xxl: 48 } as const;
 
 /**

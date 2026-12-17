@@ -1,5 +1,5 @@
 import { contrastRatio, luminance, MIN_RATIO } from './contrast';
-import { palette, type Scheme } from './index';
+import { PALETTE_IDS, palette, palettes, type Scheme } from './index';
 import { PAIRS } from './pairs';
 
 describe('contrastRatio', () => {
@@ -22,8 +22,11 @@ test('both themes have the same colours', () => {
   expect(Object.keys(palette.dark).sort()).toEqual(Object.keys(palette.light).sort());
 });
 
-describe.each(SCHEMES)('%s theme', (scheme) => {
-  const colors = palette[scheme];
+// Every palette variant (ТИМЧАСОВО, theme-experiments) meets the same pairs as the current one.
+const VARIANTS = PALETTE_IDS.flatMap((id) => SCHEMES.map((scheme) => [id, scheme] as const));
+
+describe.each(VARIANTS)('%s palette, %s theme', (id, scheme) => {
+  const colors = palettes[id][scheme];
   it.each(PAIRS.map((p) => [`${p.fg} on ${p.bg} (${p.kind}: ${p.where})`, p] as const))('%s', (_, p) => {
     const ratio = contrastRatio(colors[p.fg], colors[p.bg]);
     // On failure the message names the pair and how far it is from the threshold.
@@ -32,5 +35,25 @@ describe.each(SCHEMES)('%s theme', (scheme) => {
       ok: true,
       ratio: Number(ratio.toFixed(2)),
     });
+  });
+});
+
+describe('palette variants', () => {
+  test('the first one is the current palette, unchanged', () => {
+    expect(PALETTE_IDS[0]).toBe('current');
+    expect(palettes.current).toBe(palette);
+  });
+
+  test.each(VARIANTS)('%s, %s: every token, each a valid colour', (id, scheme) => {
+    const colors = palettes[id][scheme];
+    expect(Object.keys(colors).sort()).toEqual(Object.keys(palette.light).sort());
+    for (const [name, value] of Object.entries(colors)) {
+      if (name === 'shadow') expect(value).toMatch(/^\d{1,3}, \d{1,3}, \d{1,3}$/);
+      else expect(() => luminance(value)).not.toThrow();
+    }
+  });
+
+  test('every variant has its own name', () => {
+    expect(Object.keys(palettes).sort()).toEqual([...PALETTE_IDS].sort());
   });
 });
