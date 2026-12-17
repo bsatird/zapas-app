@@ -6,14 +6,15 @@ import { rounded, sizes } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
 import { PressableScale } from '../PressableScale';
 
-export function SpeakButton({ text, label }: { text: string; label: string }) {
+/** `voice` is for the voice choice only: elsewhere the saved one reads. */
+export function SpeakButton({ text, label, voice }: { text: string; label: string; voice?: string }) {
   const styles = useStyles();
   const { colors } = useTheme();
   return (
     <PressableScale
       accessibilityRole="button"
       accessibilityLabel={label}
-      onPress={() => speakEnglish(text)}
+      onPress={() => speakEnglish(text, voice)}
       style={styles.button}>
       <SymbolView name="speaker.wave.2.fill" tintColor={colors.primary} size={sizes.icon} />
     </PressableScale>

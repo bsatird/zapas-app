@@ -164,6 +164,8 @@ describe.each([
         playInSilentMode: false,
         theme: 'system',
         palette: 'mint',
+        speechVoice: 'auto',
+        speechRate: 1,
         reminders: false,
         reminderTime: 1140,
         avatar: 'letter.mintSoft',

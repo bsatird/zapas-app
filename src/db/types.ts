@@ -93,6 +93,8 @@ export type Settings = {
   playInSilentMode: boolean;
   theme: 'system' | 'light' | 'dark';
   palette: PaletteId; // src/theme/paletteIds.ts; kept by «Скинути прогрес»
+  speechVoice: string; // a voice identifier or 'auto' (src/speech); kept by «Скинути прогрес»
+  speechRate: number; // one of SPEECH_RATES
   reminders: boolean; // the user's wish; shown as on only while iOS allows notifications
   reminderTime: number; // minutes after local midnight
   avatar: string; // "<icon>.<colour>" from src/avatars/catalog.ts
