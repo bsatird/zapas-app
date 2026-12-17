@@ -170,6 +170,8 @@ export const motion = {
   },
   pressScale: 0.97,
   pulse: 1.04,
+  /** The pill of the bottom bar while a finger holds it. Its lower edge stays, so labels are clear. */
+  lift: 1.12,
   shake: 8,
   /** Pause between the summary parts appearing. */
   stagger: 90,

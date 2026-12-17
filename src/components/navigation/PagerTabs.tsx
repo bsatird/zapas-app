@@ -21,19 +21,23 @@ import {
   unstable_useReconcileTabHistory as useReconcileTabHistory,
   type NavigatorContentProps,
 } from 'expo-router';
-import { useEffect, useLayoutEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
-import Animated, { useAnimatedStyle, useSharedValue } from 'react-native-reanimated';
+import Animated, { useAnimatedStyle } from 'react-native-reanimated';
 import { Screen, ScreenContainer } from 'react-native-screens';
 
+import type { TabTick } from '../../feedback/tabTick';
 import { focusedPage, mountedPages, nextToMount, pageState } from '../../navigation/pager';
 import { themed } from '../../theme/useTheme';
 import { TabBar, type TabItem } from './TabBar';
+import { useTabDrag } from './useTabDrag';
 
 type Props = {
   tabs: readonly TabItem[];
   /** The first screen is drawn: from now on the neighbours may be mounted ahead of time. */
   settled: boolean;
+  /** Told when the pill is taken and when it passes from tab to tab. Keeps its identity. */
+  tick: TabTick;
 };
 
 type ContentProps = NavigatorContentProps<
@@ -58,25 +62,25 @@ function whenIdle(task: () => void): () => void {
   };
 }
 
-function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, settled }: ContentProps) {
+function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, settled, tick }: ContentProps) {
   useReconcileTabHistory();
   const styles = useStyles();
   const { width } = useWindowDimensions();
   const active = focusedPage(routeNames, state);
 
-  // Where the row of pages stands, in pages. A press moves it at once, without an animation.
-  const position = useSharedValue(active);
+  const open = (page: number) => actions.navigate(routeNames[page]);
+
+  // A press moves the row of pages at once; under a finger it goes together with the pill.
+  const { pill, moving, shown } = useTabDrag({ active, count: routeNames.length, width, tick, onOpen: open });
+  const { position } = pill;
   const row = useAnimatedStyle(() => ({ transform: [{ translateX: -position.value * width }] }));
-  const [shown, setShown] = useState(active);
-  useLayoutEffect(() => {
-    position.value = active;
-    // By the next frame the row has moved, and the page it left may be taken off the screen.
-    const frame = requestAnimationFrame(() => setShown(active));
-    return () => cancelAnimationFrame(frame);
-  }, [active, position]);
 
   // Neighbours come one at a time: a mounted one is in `state.routes`, and that asks for the next.
-  const next = settled ? nextToMount(active, mountedPages(routeNames, state.routes), routeNames.length) : null;
+  // A pill under a finger may go to any tab, so then the others come too.
+  const next =
+    settled || moving
+      ? nextToMount(active, mountedPages(routeNames, state.routes), routeNames.length, moving)
+      : null;
   useEffect(() => {
     if (next === null) return;
     return whenIdle(() => preload(routeNames[next]));
@@ -91,14 +95,14 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
           {routeNames.map((name, page) => {
             const route = state.routes.find((item) => item.name === name);
             if (!route) return null;
-            const kind = pageState(page, active, shown);
-            const open = kind === 'open';
+            const kind = pageState(page, active, shown, moving);
+            const isOpen = kind === 'open';
             return (
               <View
                 key={name}
                 collapsable={false}
-                aria-hidden={!open}
-                pointerEvents={open ? 'auto' : 'none'}
+                aria-hidden={!isOpen}
+                pointerEvents={isOpen ? 'auto' : 'none'}
                 style={[styles.page, { left: page * width, width }]}>
                 <ScreenContainer style={styles.root}>
                   <Screen activityState={ACTIVITY[kind]} freezeOnBlur={false} style={StyleSheet.absoluteFill}>
@@ -110,7 +114,7 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
           })}
         </Animated.View>
       </View>
-      <TabBar tabs={tabs} active={active} onSelect={(page) => actions.navigate(routeNames[page])} />
+      <TabBar tabs={tabs} active={active} pill={pill} onSelect={open} />
     </View>
   );
 }
@@ -118,9 +122,9 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
 const Navigator = createStandardRouterNavigator(PagerContent, TabRouter, { createProps: createBaseTabProps });
 
 /** `tabs` in the order of the bar; every name is a file beside the layout. */
-export function PagerTabs({ tabs, settled }: Props) {
+export function PagerTabs({ tabs, settled, tick }: Props) {
   return (
-    <Navigator tabs={tabs} settled={settled}>
+    <Navigator tabs={tabs} settled={settled} tick={tick}>
       {tabs.map(({ name }) => (
         <Navigator.Screen key={name} name={name} />
       ))}

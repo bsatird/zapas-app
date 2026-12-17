@@ -1,6 +1,7 @@
 import { motion, spacing } from '../theme';
 import {
   clampPosition,
+  crossedPage,
   dragPosition,
   focusedPage,
   isNearby,
@@ -10,7 +11,10 @@ import {
   pageState,
   pageVelocity,
   releasePage,
+  releaseThumb,
+  tabWeight,
   thumbPosition,
+  thumbScale,
 } from './pager';
 
 const TABS = ['words', 'test', 'progress', 'profile'];
@@ -229,4 +233,90 @@ test('mounting through a visit: the open tab, then its neighbours, and nothing i
   expect(order).toEqual(['words', 'test', 'profile', 'progress']);
   visit(0);
   expect(order).toHaveLength(COUNT);
+});
+
+describe('tabWeight', () => {
+  const weights = (position: number) => TABS.map((_, page) => tabWeight(page, position, COUNT));
+
+  test('the tab nearest to the pill is lit, and it is always exactly one', () => {
+    expect(weights(0)).toEqual([1, 0, 0, 0]);
+    expect(weights(1.49)).toEqual([0, 1, 0, 0]);
+    expect(weights(1.5)).toEqual([0, 0, 1, 0]);
+    expect(weights(3)).toEqual([0, 0, 0, 1]);
+  });
+});
+
+describe('crossedPage', () => {
+  test('changes a little past the border between two tabs, in both directions', () => {
+    expect(crossedPage(1, 1.5, COUNT)).toBe(1);
+    expect(crossedPage(1, 1.56, COUNT)).toBe(2);
+    expect(crossedPage(2, 1.5, COUNT)).toBe(2);
+    expect(crossedPage(2, 1.44, COUNT)).toBe(1);
+  });
+
+  test('a finger that trembles on the border is felt once', () => {
+    let last = 0;
+    let ticks = 0;
+    for (const position of [0.4, 0.49, 0.51, 0.49, 0.56, 0.49, 0.51, 0.48, 0.6]) {
+      const next = crossedPage(last, position, COUNT);
+      if (next !== last) ticks += 1;
+      last = next;
+    }
+    expect([last, ticks]).toEqual([1, 1]);
+  });
+
+  test('a jump over several tabs is one change', () => expect(crossedPage(0, 3, COUNT)).toBe(3));
+});
+
+describe('releaseThumb', () => {
+  // Tabs of 100 pt: their middles are at 50, 150, 250, 350.
+  const release = (x: number, velocity = 0) =>
+    releaseThumb({ x, velocity, width: WIDTH, fling: motion.fling, count: COUNT });
+
+  test('a slow release stops at the nearer tab, however far the open one is', () => {
+    expect(release(190)).toBe(1);
+    expect(release(210)).toBe(2);
+    expect(release(350)).toBe(3);
+  });
+
+  test('a fling goes on to the next tab on the way of the finger: right is forward', () => {
+    expect(release(160, motion.fling)).toBe(2);
+    expect(release(140, -motion.fling)).toBe(0);
+  });
+
+  test('a fling towards the nearer tab stops there and does not pass it', () => {
+    expect(release(140, motion.fling)).toBe(1);
+    expect(release(160, -motion.fling)).toBe(1);
+  });
+
+  test('a finger outside the bar leaves the pill at its end', () => {
+    expect(release(-50, -motion.fling)).toBe(0);
+    expect(release(WIDTH + 50, motion.fling)).toBe(3);
+  });
+});
+
+describe('thumbScale', () => {
+  test('grows with the hold and is back to its size at the end', () => {
+    expect(thumbScale(0, 1.2, false)).toBe(1);
+    expect(thumbScale(0.5, 1.2, false)).toBeCloseTo(1.1);
+    expect(thumbScale(1, 1.2, false)).toBeCloseTo(1.2);
+  });
+
+  test('stays as it is with "Reduce Motion"', () => expect(thumbScale(1, 1.2, true)).toBe(1));
+});
+
+describe('while the pill is dragged', () => {
+  test('every page is mounted, the nearest ones first', () => {
+    expect(nextToMount(0, [0], COUNT, true)).toBe(1);
+    expect(nextToMount(0, [0, 1], COUNT, true)).toBe(2);
+    expect(nextToMount(0, [0, 1, 2], COUNT, true)).toBe(3);
+    expect(nextToMount(2, [2, 3], COUNT, true)).toBe(1);
+    expect(nextToMount(2, [2, 3, 1], COUNT, true)).toBe(0);
+    expect(nextToMount(0, [0, 1, 2, 3], COUNT, true)).toBeNull();
+  });
+
+  test('every mounted page is on the screen, and only the open one is read and touched', () => {
+    const states = TABS.map((_, page) => pageState(page, 0, 0, true));
+    expect(states).toEqual(['open', 'near', 'near', 'near']);
+  });
 });

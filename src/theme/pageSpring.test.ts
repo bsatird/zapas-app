@@ -2,12 +2,12 @@
 import type { WithSpringConfig } from 'react-native-reanimated';
 
 import { motion } from './index';
-import { pageSpring, settlePage } from './motion';
+import { pageSpring, settlePage, springTo, stableSpring } from './motion';
 import { reducedMotion } from './reducedMotion';
 
 jest.mock('react-native-reanimated', () => ({
   ReduceMotion: { System: 'system', Always: 'always', Never: 'never' },
-  withSpring: (value: number, config: WithSpringConfig) => ({ value, config }),
+  withSpring: (value: number, config: WithSpringConfig, done?: () => void) => ({ value, config, done }),
 }));
 
 const setReduced = (reduced: boolean) => reducedMotion.setState({ reduced });
@@ -34,4 +34,14 @@ test('settlePage goes to the page with the speed of the drag and leaves the conf
   const config = pageSpring();
   expect(settlePage(2, 1.5, config)).toEqual({ value: 2, config: { ...config, velocity: 1.5 } });
   expect(config).not.toHaveProperty('velocity');
+});
+
+test('settlePage tells when the page has come to rest', () => {
+  const done = jest.fn();
+  expect(settlePage(1, 0, pageSpring(), done)).toMatchObject({ value: 1, done });
+});
+
+test('springTo moves any other value of a gesture with a spring taken in JS', () => {
+  const config = stableSpring('press');
+  expect(springTo(1, config)).toEqual({ value: 1, config });
 });

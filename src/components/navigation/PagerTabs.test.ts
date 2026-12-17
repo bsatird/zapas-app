@@ -9,6 +9,7 @@ import { createRoot, type Root, type TestInstance } from 'test-renderer'; // com
 import { useStore } from 'zustand';
 import { createStore } from 'zustand/vanilla';
 
+import { motion } from '../../theme';
 import { PagerTabs } from './PagerTabs';
 import type { TabItem } from './TabBar';
 import { useReadOnShow } from './useReadOnShow';
@@ -21,11 +22,37 @@ jest.mock('react-native-reanimated', () => {
     default: { View },
     ReduceMotion: { System: 'system', Always: 'always', Never: 'never' },
     useReducedMotion: () => false,
-    useSharedValue: (value: number) => useState(() => ({ value }))[0],
+    useSharedValue: (initial: unknown) =>
+      useState(() => {
+        const shared = { value: initial, get: () => shared.value, set: (next: unknown) => void (shared.value = next) };
+        return shared;
+      })[0],
     useAnimatedStyle: (style: () => object) => style(),
-    withSpring: (value: number) => value,
+    useAnimatedReaction: () => undefined,
+    // An animation is at its end at once; that it has come to rest is told by rest().
+    withSpring: (value: number, _: object, done?: (finished: boolean) => void) => {
+      if (done) mockResting.push(done);
+      return value;
+    },
   };
 });
+// One thread: what is sent to the other one runs here and now.
+jest.mock('react-native-worklets', () => ({
+  scheduleOnRN: (task: (...args: unknown[]) => void, ...args: unknown[]) => task(...args),
+  scheduleOnUI: (task: (...args: unknown[]) => void, ...args: unknown[]) => task(...args),
+}));
+// The gesture is what the bar asks for; the tests below move the finger by calling it.
+jest.mock('react-native-gesture-handler', () => ({
+  usePanGesture: (config: Pan) => {
+    mockPan.renders += 1;
+    return (mockPan.current = config);
+  },
+  GestureDetector: ({ children }: { children: unknown }) => children,
+}));
+type Finger = { x: number; velocityX: number; canceled: boolean };
+type Pan = Record<'onActivate' | 'onUpdate' | 'onDeactivate', (event: Finger) => void>;
+const mockPan: { current: Pan | null; renders: number } = { current: null, renders: 0 };
+let mockResting: ((finished: boolean) => void)[] = [];
 (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
 const TABS: readonly TabItem[] = [
@@ -50,11 +77,12 @@ const screen = (name: string) =>
     useReadOnShow(read[name]);
     return createElement(Text, null, `screen ${name}`);
   };
+const tick = { grab: () => void log.push('grab'), cross: () => void log.push('cross') };
 const start = createStore(() => ({ settled: false }));
 const settle = (settled: boolean) => start.setState({ settled });
 function Layout() {
   const settled = useStore(start, (s) => s.settled);
-  return createElement(PagerTabs, { tabs: TABS, settled });
+  return createElement(PagerTabs, { tabs: TABS, settled, tick });
 }
 
 const context = inMemoryContext({
@@ -110,12 +138,30 @@ const away = (left: number) => ({ left, hidden: true, touches: 'none', screen: 0
 const selected = () => buttons().map((button) => button.props.accessibilityState.selected);
 const press = (page: number) => during(() => buttons()[page].props.onClick({ preventDefault: () => undefined }));
 
+/** The finger on the bar at the middle of a tab, or at a fraction between two. */
+const finger = (page: number, velocityX = 0, canceled = false): Finger => ({
+  x: ((page + 0.5) * WIDTH) / TABS.length,
+  velocityX,
+  canceled,
+});
+const grab = (page: number) => during(() => mockPan.current?.onActivate(finger(page)));
+const drag = (page: number) => during(() => mockPan.current?.onUpdate(finger(page)));
+const release = (page: number, velocityX = 0, canceled = false) =>
+  during(() => mockPan.current?.onDeactivate(finger(page, velocityX, canceled)));
+/** The pages and the pill have come to rest. */
+const rest = () => {
+  const done = mockResting;
+  mockResting = [];
+  return during(() => done.forEach((tell) => tell(true)));
+};
+
 const buttons = () => find(root.container, (p) => p.accessibilityLargeContentTitle !== undefined);
 
 beforeEach(() => {
   jest.useFakeTimers();
   log = [];
   idle = [];
+  mockResting = [];
   settle(false);
   Object.assign(globalThis, {
     requestIdleCallback: (task: () => void) => idle.push(task),
@@ -195,4 +241,91 @@ test('closing a modal reads the open tab again and no other', () => {
   freeMoment();
   expect(during(() => router.push('/modal' as Href))).toEqual([]);
   expect(during(() => router.back())).toEqual(['read test']);
+});
+
+describe('a drag of the pill', () => {
+  beforeEach(() => {
+    during(() => settle(true));
+    freeMoment();
+  });
+
+  test('puts every page on the screen, mounts the missing ones, and opens nothing on the way', () => {
+    expect(grab(0)).toEqual(['grab']);
+    expect(freeMoment()).toEqual(['mount progress', 'read progress']);
+    expect(freeMoment()).toEqual(['mount profile', 'read profile']);
+    expect(drag(2)).toEqual(['cross']);
+    expect(pages()).toEqual([open(0), near(1), near(2), near(3)]);
+    expect(selected()).toEqual([true, false, false, false]);
+  });
+
+  test('renders nothing while the finger moves: pages and pill follow the same shared position', () => {
+    grab(0);
+    freeMoment();
+    freeMoment();
+    const before = mockPan.renders;
+    drag(0.3);
+    drag(0.45);
+    drag(1);
+    expect(mockPan.renders).toBe(before);
+  });
+
+  test('opens the tab at the moment of the release; pages are put away when the row is at rest', () => {
+    grab(0);
+    freeMoment();
+    freeMoment();
+    drag(2.8);
+    expect(release(2.8)).toEqual(['read profile']);
+    expect(selected()).toEqual([false, false, false, true]);
+    expect(shifts()).toEqual([-3 * WIDTH, (3 * WIDTH) / TABS.length]);
+    expect(pages()).toEqual([near(0), near(1), near(2), open(3)]);
+    expect(rest()).toEqual([]);
+    expect(pages()).toEqual([away(0), away(1), near(2), open(3)]);
+  });
+
+  test('a fling opens the next tab and is felt, though the finger has not reached it', () => {
+    grab(0);
+    expect(drag(0.2)).toEqual([]);
+    expect(release(0.2, motion.fling)).toEqual(['cross', 'read test']);
+  });
+
+  test('back to the open tab: nothing is opened or read again', () => {
+    grab(0);
+    drag(0.3);
+    expect(release(0.3)).toEqual([]);
+    expect(shifts()).toEqual([-0, 0]);
+    rest();
+    expect(selected()).toEqual([true, false, false, false]);
+    expect(pages()).toEqual([open(0), near(1)]);
+  });
+
+  test('a gesture the system has cancelled leaves the open tab open', () => {
+    grab(0);
+    freeMoment();
+    drag(2);
+    expect(release(2, 0, true)).toEqual([]);
+    expect(selected()).toEqual([true, false, false, false]);
+    expect(shifts()).toEqual([-0, 0]);
+  });
+
+  test('a press while the pages still come to rest opens its tab and puts the others away', () => {
+    grab(0);
+    freeMoment();
+    freeMoment();
+    drag(1);
+    release(1);
+    expect(press(3)).toEqual(['read profile']);
+    expect(shifts()).toEqual([-3 * WIDTH, (3 * WIDTH) / TABS.length]);
+    expect(pages()).toEqual([away(0), away(1), near(2), open(3)]);
+  });
+
+  test('a press after a drag jumps as before', () => {
+    grab(0);
+    drag(1);
+    release(1);
+    rest();
+    expect(press(0)).toEqual(['read words']);
+    expect(shifts()).toEqual([-0, 0]);
+    expect(press(1)).toEqual(['read test']);
+    expect(shifts()).toEqual([-WIDTH, WIDTH / TABS.length]);
+  });
 });

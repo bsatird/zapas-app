@@ -69,6 +69,49 @@ export function thumbPosition(x: number, width: number, count: number, pad = 0):
   return clampPosition((x - pad / 2) / step - 0.5, count);
 }
 
+export type ThumbRelease = {
+  x: number; // of the finger on the bar, pt
+  velocity: number; // of the finger, pt per second; to the left is negative
+  width: number; // of the bar, pt
+  fling: number;
+  count: number;
+};
+
+/**
+ * The tab where the pill stops when the finger lets go of it. The same rule as for pages, with two
+ * differences: the pill goes with the finger and not against it, and one drag passes any number of
+ * tabs, so the rule counts from the tab that is nearest now and not from the open one.
+ */
+export function releaseThumb({ x, velocity, width, fling, count }: ThumbRelease): number {
+  'worklet';
+  const position = thumbPosition(x, width, count);
+  return releasePage({ position, active: nearestPage(position, count), velocity: 0 - velocity, fling, count });
+}
+
+/** 1 for the tab that is lit while the pill stands at `position`, 0 for the others. */
+export function tabWeight(page: number, position: number, count: number): 0 | 1 {
+  'worklet';
+  return page === nearestPage(position, count) ? 1 : 0;
+}
+
+/** How far past the border, in tabs, the pill must go to be felt: about 5 pt. */
+const CROSS_MARGIN = 0.05;
+
+/**
+ * The tab the finger has come to, for the vibration on a border. `last` is the previous answer: a
+ * finger that trembles right on the border does not change it.
+ */
+export function crossedPage(last: number, position: number, count: number): number {
+  'worklet';
+  return Math.abs(clampPosition(position, count) - last) > 0.5 + CROSS_MARGIN ? nearestPage(position, count) : last;
+}
+
+/** The size of the pill: `held` goes from 0 to 1 when it is taken, `lifted` is its size at 1. */
+export function thumbScale(held: number, lifted: number, reduced: boolean): number {
+  'worklet';
+  return reduced ? 1 : 1 + (lifted - 1) * held;
+}
+
 /** The page of the focused route. The router keeps visited routes only, in the order of visits. */
 export function focusedPage(
   pages: readonly string[],
@@ -82,12 +125,24 @@ export function isNearby(page: number, active: number): boolean {
   return Math.abs(page - active) <= 1;
 }
 
-/** The neighbour to mount next, one at a time, the following page first; null when both are there. */
-export function nextToMount(active: number, mounted: readonly number[], count: number): number | null {
-  const missing = [active + 1, active - 1].find(
-    (page) => page >= 0 && page < count && !mounted.includes(page),
-  );
-  return missing ?? null;
+/**
+ * The page to mount next, one at a time, the nearest first and the following one before the
+ * previous; null when nothing is missing. Only the neighbours, or `all` while the pill is dragged:
+ * it may go to any tab.
+ */
+export function nextToMount(
+  active: number,
+  mounted: readonly number[],
+  count: number,
+  all = false,
+): number | null {
+  for (let step = 1; step <= (all ? count - 1 : 1); step += 1) {
+    const missing = [active + step, active - step].find(
+      (page) => page >= 0 && page < count && !mounted.includes(page),
+    );
+    if (missing !== undefined) return missing;
+  }
+  return null;
 }
 
 /** Pages that are mounted: the router's routes, in the order of visits, as page numbers. */
@@ -104,9 +159,10 @@ export type PageState = 'open' | 'near' | 'away';
 
 /**
  * `shown` is the page the row of pages still stands at: it moves a moment after the tab changes,
- * and until then that page stays attached, so that no empty frame is seen.
+ * and until then that page stays attached, so that no empty frame is seen. While the row is
+ * `moving` under a finger or comes to rest, any page may pass by, and all of them are attached.
  */
-export function pageState(page: number, active: number, shown: number): PageState {
+export function pageState(page: number, active: number, shown: number, moving = false): PageState {
   if (page === active) return 'open';
-  return isNearby(page, active) || page === shown ? 'near' : 'away';
+  return moving || isNearby(page, active) || page === shown ? 'near' : 'away';
 }

@@ -52,11 +52,23 @@ export const pageSpring = (): WithSpringConfig => {
 
 /**
  * For a gesture on the UI thread, where the functions above cannot run: take `pageSpring()` while
- * rendering and pass it in. `velocity` is in pages per second (pageVelocity).
+ * rendering and pass it in. `velocity` is in pages per second (pageVelocity); `done` is a worklet
+ * called at the end, with false when something else has moved the page meanwhile.
  */
-export function settlePage(page: number, velocity: number, config: WithSpringConfig) {
+export function settlePage(
+  page: number,
+  velocity: number,
+  config: WithSpringConfig,
+  done?: (finished?: boolean) => void,
+) {
   'worklet';
-  return withSpring(page, { ...config, velocity });
+  return withSpring(page, { ...config, velocity }, done);
+}
+
+/** The same for any other value of a gesture: the config is taken in JS with stableSpring(). */
+export function springTo(value: number, config: WithSpringConfig) {
+  'worklet';
+  return withSpring(value, config);
 }
 
 export const timing = (duration: number): WithTimingConfig => ({ duration, reduceMotion: reduceMotionMode() });
