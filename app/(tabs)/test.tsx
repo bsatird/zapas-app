@@ -1,12 +1,13 @@
 // The "Test" tab: level, its record and chart, the start button and every past attempt.
-import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useState } from 'react';
+import { useRouter } from 'expo-router';
+import { useState } from 'react';
 import { ActivityIndicator, Alert, FlatList, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
+import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
 import { HistoryRow } from '../../src/components/quiz/HistoryRow';
 import { LevelPicker } from '../../src/components/quiz/LevelPicker';
 import { StatsCard } from '../../src/components/quiz/StatsCard';
@@ -33,11 +34,7 @@ export default function TestScreen() {
   const { load, setLevel } = model.getState();
 
   // Also the way back from a test: it brings the new attempt.
-  useFocusEffect(
-    useCallback(() => {
-      load();
-    }, [load]),
-  );
+  useReadOnShow(load);
 
   if (status !== 'ready') {
     return (

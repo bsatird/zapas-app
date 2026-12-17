@@ -4,8 +4,10 @@ import {
   dragPosition,
   focusedPage,
   isNearby,
+  mountedPages,
   nearestPage,
   nextToMount,
+  pageState,
   pageVelocity,
   releasePage,
   thumbPosition,
@@ -167,4 +169,64 @@ describe('nextToMount', () => {
     expect(nextToMount(0, [0, 1], COUNT)).toBeNull();
     expect(nextToMount(0, [0], 1)).toBeNull();
   });
+});
+
+describe('mountedPages', () => {
+  test('the router keeps visited and preloaded tabs in the order they came', () => {
+    expect(mountedPages(TABS, [{ name: 'words' }, { name: 'profile' }, { name: 'progress' }])).toEqual([0, 3, 2]);
+  });
+
+  test('a route that is not a tab is no page', () => {
+    expect(mountedPages(TABS, [{ name: '+not-found' }, { name: 'test' }])).toEqual([1]);
+  });
+});
+
+describe('pageState', () => {
+  const states = (active: number, shown = active) => TABS.map((_, page) => pageState(page, active, shown));
+
+  test.each([
+    [0, ['open', 'near', 'away', 'away']],
+    [1, ['near', 'open', 'near', 'away']],
+    [3, ['away', 'away', 'near', 'open']],
+  ])('on page %i', (active, expected) => expect(states(active)).toEqual(expected));
+
+  test('one page is open, whatever is still on the screen', () => {
+    for (const active of [0, 1, 2, 3]) {
+      for (const shown of [0, 1, 2, 3]) {
+        expect(states(active, shown).filter((state) => state === 'open')).toHaveLength(1);
+        expect(pageState(active, active, shown)).toBe('open');
+      }
+    }
+  });
+
+  test('the page that was on the screen stays attached until the row has moved', () => {
+    expect(states(3, 0)).toEqual(['near', 'away', 'near', 'open']);
+    expect(states(3, 3)).toEqual(['away', 'away', 'near', 'open']);
+  });
+});
+
+// Presses one after another, each with time to mount what it needs.
+test('mounting through a visit: the open tab, then its neighbours, and nothing is unmounted', () => {
+  const routes: { name: string }[] = [];
+  const order: string[] = [];
+  const visit = (active: number) => {
+    const mount = (page: number) => {
+      if (routes.some((route) => route.name === TABS[page])) return;
+      routes.push({ name: TABS[page] });
+      order.push(TABS[page]);
+    };
+    mount(active);
+    for (;;) {
+      const next = nextToMount(active, mountedPages(TABS, routes), COUNT);
+      if (next === null) break;
+      mount(next);
+    }
+    expect(focusedPage(TABS, { index: routes.findIndex((r) => r.name === TABS[active]), routes })).toBe(active);
+  };
+  visit(0);
+  expect(order).toEqual(['words', 'test']);
+  visit(3);
+  expect(order).toEqual(['words', 'test', 'profile', 'progress']);
+  visit(0);
+  expect(order).toHaveLength(COUNT);
 });

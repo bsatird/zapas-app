@@ -89,3 +89,24 @@ export function nextToMount(active: number, mounted: readonly number[], count: n
   );
   return missing ?? null;
 }
+
+/** Pages that are mounted: the router's routes, in the order of visits, as page numbers. */
+export function mountedPages(pages: readonly string[], routes: readonly { name: string }[]): number[] {
+  return routes.map((route) => pages.indexOf(route.name)).filter((page) => page >= 0);
+}
+
+/**
+ * - `open`: the page the learner sees. Only this one is read by VoiceOver and takes touches.
+ * - `near`: attached beside it, ready to come in, hidden and untouchable.
+ * - `away`: mounted, so it keeps its scroll position, but taken off the screen.
+ */
+export type PageState = 'open' | 'near' | 'away';
+
+/**
+ * `shown` is the page the row of pages still stands at: it moves a moment after the tab changes,
+ * and until then that page stays attached, so that no empty frame is seen.
+ */
+export function pageState(page: number, active: number, shown: number): PageState {
+  if (page === active) return 'open';
+  return isNearby(page, active) || page === shown ? 'near' : 'away';
+}

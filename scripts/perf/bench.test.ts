@@ -20,6 +20,7 @@ import { createLearningService, type LearningService } from '../../src/learning/
 import { synonymsOf } from '../../src/learning/synonyms';
 import { correctAnswer } from '../../src/learning/testing/answers';
 import { createProgressModel } from '../../src/progress/model';
+import { createQuizHomeModel } from '../../src/quiz/home';
 import { createWordsModel } from '../../src/words/model';
 import { gridCell, gridLayout } from '../../src/progress/grid';
 import { progressStats } from '../../src/progress/stats';
@@ -288,6 +289,18 @@ describe('achievements', () => {
     const shared = { ...repos(), content: shareWordList(createContentRepo(contentDb)) };
     withinBudget(await measure('achievements: facts', ONCE, () => collectFacts(shared), 15));
   });
+});
+
+// Since stage 12 the «Тест» tab is mounted ahead of time, right after «Слова» shows its list: this
+// is what it reads then. That it waits for the list is checked in PagerTabs.test.ts; how long the
+// first screen really takes is seen only on the phone (docs/16-stage-12.md).
+test('the neighbour of the first tab reads its data', async () => {
+  withinBudget(
+    await measure('Test: read ahead, after the first list', ONCE, () => {
+      const model = createQuizHomeModel({ ...repos(), learning: service });
+      return model.getState().load();
+    }, 15),
+  );
 });
 
 describe('progress tab', () => {

@@ -1,13 +1,14 @@
 // The profile tab: layout only, the state lives in src/profile.
 import * as Speech from 'expo-speech';
-import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useEffect, useState } from 'react';
+import { useRouter } from 'expo-router';
+import { useEffect, useState } from 'react';
 import { ActivityIndicator, AppState } from 'react-native';
 import { useStore } from 'zustand';
 import { useShallow } from 'zustand/react/shallow';
 
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
+import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
 import { ProfileHeader } from '../../src/components/profile/ProfileHeader';
 import { askImport, askReset } from '../../src/components/profile/questions';
 import { ActionRow, ChoiceRow, SwitchRow, ValueRow } from '../../src/components/profile/rows';
@@ -76,11 +77,7 @@ export default function ProfileScreen() {
   const { load, set, setName, exportData, importData, reset, setReminders, checkNotifications } = model.getState();
 
   // The number of learned words may have changed on another tab.
-  useFocusEffect(
-    useCallback(() => {
-      load();
-    }, [load]),
-  );
+  useReadOnShow(load);
 
   // Notifications may have been allowed or taken away in iOS Settings meanwhile.
   useEffect(() => {
