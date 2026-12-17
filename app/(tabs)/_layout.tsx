@@ -1,53 +1,33 @@
-import { Tabs } from 'expo-router/js-tabs';
-import { SymbolView, type SymbolViewProps } from 'expo-symbols';
-import { StyleSheet, Text, View, type ColorValue } from 'react-native';
+import { useMemo } from 'react';
+import { StyleSheet, View } from 'react-native';
 
 import { AchievementToast } from '../../src/components/AchievementToast';
-
+import { PagerTabs } from '../../src/components/navigation/PagerTabs';
+import type { TabItem } from '../../src/components/navigation/TabBar';
+import { useWordsState } from '../../src/components/words/WordsProvider';
+import { useData } from '../../src/db/DataProvider';
+import { createEffects } from '../../src/feedback/effects';
+import { createTabTick } from '../../src/feedback/tabTick';
 import { uk } from '../../src/i18n/uk';
-import { fontScale, sizes, typography } from '../../src/theme';
-import { useTheme } from '../../src/theme/useTheme';
 
-// The bar keeps its height: labels grow with Dynamic Type, but only so far (not switched off).
-function TabLabel({ color, children }: { color: ColorValue; children: string }) {
-  return (
-    <Text style={[typography.tab, { color }]} maxFontSizeMultiplier={fontScale.compactMax} numberOfLines={1}>
-      {children}
-    </Text>
-  );
-}
-
-const icon = (name: SymbolViewProps['name']) =>
-  function TabIcon({ color }: { color: ColorValue }) {
-    return <SymbolView name={name} tintColor={color} size={sizes.tabIcon} />;
-  };
+const TABS: readonly TabItem[] = [
+  { name: 'words', label: uk.tabs.words, icon: 'book', dragFromEdge: true },
+  { name: 'test', label: uk.tabs.test, icon: 'checkmark.circle' },
+  { name: 'progress', label: uk.tabs.progress, icon: 'chart.bar' },
+  { name: 'profile', label: uk.tabs.profile, icon: 'person.crop.circle' },
+];
 
 export default function TabsLayout() {
-  const { colors } = useTheme();
+  // «Слова» opens first and reads the whole base: nothing else is mounted until its list is there.
+  const settled = useWordsState((s) => s.status !== 'loading');
+  const { settings } = useData();
+  const tick = useMemo(() => {
+    const effects = createEffects();
+    return createTabTick(() => settings.get('haptics'), () => effects.haptic('tap'));
+  }, [settings]);
   return (
     <View style={styles.root}>
-      <Tabs
-        screenOptions={{
-          headerShown: false,
-          tabBarActiveTintColor: colors.primary,
-          tabBarInactiveTintColor: colors.textMuted,
-          tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
-          tabBarLabel: TabLabel,
-        }}>
-        <Tabs.Screen name="words" options={{ title: uk.tabs.words, tabBarIcon: icon('book') }} />
-        <Tabs.Screen
-          name="test"
-          options={{ title: uk.tabs.test, tabBarIcon: icon('checkmark.circle') }}
-        />
-        <Tabs.Screen
-          name="progress"
-          options={{ title: uk.tabs.progress, tabBarIcon: icon('chart.bar') }}
-        />
-        <Tabs.Screen
-          name="profile"
-          options={{ title: uk.tabs.profile, tabBarIcon: icon('person.crop.circle') }}
-        />
-      </Tabs>
+      <PagerTabs tabs={TABS} settled={settled} tick={tick} />
       {/* New achievements found on start or return: above every tab, below the modals. */}
       <AchievementToast />
     </View>

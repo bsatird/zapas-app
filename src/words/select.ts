@@ -27,17 +27,23 @@ export function indexWords(words: readonly Word[]): IndexedWord[] {
 
 export const statusOf = (rows: Rows, wordId: number): WordStatus => rows.get(wordId)?.status ?? 'new';
 
-/** Words of one tab. The dictionary keeps the frequency order, the other tabs are newest first. */
+/**
+ * Words of one tab. The dictionary keeps the frequency order, the other tabs are newest first.
+ * With `limit` only the first ones: the dictionary stops reading as soon as they are known.
+ */
 export function selectWords(
   index: readonly IndexedWord[],
   rows: Rows,
   tab: WordStatus,
   { query, levels, pos }: Filters,
+  limit = Infinity,
 ): Word[] {
   const needle = normalize(query);
   const first: Word[] = []; // words starting with the query
   const rest: Word[] = [];
   for (const { word, en, uk } of index) {
+    // Words starting with the query come first, so the next ones cannot change the start.
+    if (tab === 'new' && (first.length >= limit || (!needle && rest.length >= limit))) break;
     if (statusOf(rows, word.id) !== tab) continue;
     if (levels.length > 0 && !levels.includes(word.level)) continue;
     if (pos.length > 0 && !pos.includes(word.pos)) continue;
@@ -54,8 +60,12 @@ export function selectWords(
     first.sort(newest);
     rest.sort(newest);
   }
-  return first.concat(rest);
+  const all = first.concat(rest);
+  return limit < all.length ? all.slice(0, limit) : all;
 }
+
+/** How many rows the copy of a segment shows while the switch is dragged: more than a screen holds. */
+export const COPY_ROWS = 7;
 
 export function countByStatus(index: readonly IndexedWord[], rows: Rows): Record<WordStatus, number> {
   const counts: Record<WordStatus, number> = { new: 0, learning: 0, known: 0 };

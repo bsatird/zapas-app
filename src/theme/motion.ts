@@ -11,6 +11,7 @@ import {
   FadeOutLeft,
   LinearTransition,
   SlideInDown,
+  withSpring,
   ZoomIn,
   type WithSpringConfig,
   type WithTimingConfig,
@@ -37,6 +38,38 @@ export const stableSpring = (name: SpringName): WithSpringConfig => {
   kept.set(key, config);
   return config;
 };
+
+/**
+ * Pages and the tab thumb coming to rest after a drag: never past the target, where the edge of
+ * another page would show. One object until "Reduce Motion" changes, so gestures are not rebuilt.
+ */
+export const pageSpring = (): WithSpringConfig => {
+  const key = `page ${reduceMotionMode()}`;
+  const config = kept.get(key) ?? { ...spring('gentle'), overshootClamping: true };
+  kept.set(key, config);
+  return config;
+};
+
+/**
+ * For a gesture on the UI thread, where the functions above cannot run: take `pageSpring()` while
+ * rendering and pass it in. `velocity` is in pages per second (pageVelocity); `done` is a worklet
+ * called at the end, with false when something else has moved the page meanwhile.
+ */
+export function settlePage(
+  page: number,
+  velocity: number,
+  config: WithSpringConfig,
+  done?: (finished?: boolean) => void,
+) {
+  'worklet';
+  return withSpring(page, { ...config, velocity }, done);
+}
+
+/** The same for any other value of a gesture: the config is taken in JS with stableSpring(). */
+export function springTo(value: number, config: WithSpringConfig) {
+  'worklet';
+  return withSpring(value, config);
+}
 
 export const timing = (duration: number): WithTimingConfig => ({ duration, reduceMotion: reduceMotionMode() });
 

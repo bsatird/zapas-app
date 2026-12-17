@@ -14,6 +14,7 @@ import { fontScale, rounded, sizes, spacing, typography } from '../../theme';
 import { enter } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
 import { AppText } from '../AppText';
+import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
 import { Avatar } from './Avatar';
 
@@ -54,22 +55,24 @@ export function ProfileHeader({ name, known, avatar, onName, onAvatar }: Props) 
       <View style={styles.texts}>
         {editing ? (
           <Animated.View key="field" entering={enter.fade()}>
-            <TextInput
-              keyboardAppearance={scheme}
-              autoFocus
-              selectTextOnFocus
-              defaultValue={name}
-              onChangeText={change}
-              accessibilityLabel={uk.profile.name}
-              placeholder={uk.profile.namePlaceholder}
-              placeholderTextColor={colors.textMuted}
-              maxLength={MAX_NAME_LENGTH}
-              maxFontSizeMultiplier={fontScale.textMax}
-              returnKeyType="done"
-              onSubmitEditing={finish}
-              onBlur={finish}
-              style={styles.input}
-            />
+            <PressZone>
+              <TextInput
+                keyboardAppearance={scheme}
+                autoFocus
+                selectTextOnFocus
+                defaultValue={name}
+                onChangeText={change}
+                accessibilityLabel={uk.profile.name}
+                placeholder={uk.profile.namePlaceholder}
+                placeholderTextColor={colors.textMuted}
+                maxLength={MAX_NAME_LENGTH}
+                maxFontSizeMultiplier={fontScale.textMax}
+                returnKeyType="done"
+                onSubmitEditing={finish}
+                onBlur={finish}
+                style={styles.input}
+              />
+            </PressZone>
           </Animated.View>
         ) : (
           <Animated.View key="shown" entering={edited ? enter.fade() : undefined}>

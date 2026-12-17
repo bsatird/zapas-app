@@ -27,6 +27,7 @@ src/words/           view-model екрана «Слова»: фільтри, п�
 src/training/        view-model навчальної сесії (без RN)
 src/quiz/            view-model вкладки «Тест» і проходження тесту (без RN)
 src/progress/        view-model вкладки «Прогрес», статистика й геометрія сітки (без RN)
+src/navigation/      жести вкладок: позиція сторінок і повзунка (без RN)
 src/feedback/        озвучка, звуки й вібрація сесії
 src/speech/          озвучка: пошук системних голосів
 src/profile/         view-model вкладки «Профіль» (без RN)
@@ -77,9 +78,9 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/02-screens.md](docs/02-screens.md) — екрани та сценарії.
 - [docs/03-learning.md](docs/03-learning.md) — статуси, етапи, інтервальне повторення, тест.
 - [docs/04-word-db.md](docs/04-word-db.md) — пайплайн, схеми БД ([13-word-sources](docs/13-word-sources.md) — джерела й ліцензії).
-- [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md); 116+ — [05-decisions-10b](docs/05-decisions-10b.md)).
+- [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md); 116 — [05-decisions-10b](docs/05-decisions-10b.md); 117+ — [05-decisions-12](docs/05-decisions-12.md)).
 - [docs/07-design-polish.md](docs/07-design-polish.md) — токени вигляду й правила руху.
-- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. Етап 10b завершено, стан і журнал — [docs/14](docs/14-stage-10b.md) і [docs/15](docs/15-stage-10b-log.md); наступний етап — за підтвердженням власника.
+- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. Етап 12 (жести навігації) завершено; наступний — **10c, груба лексика**.
 - [docs/08-open-questions.md](docs/08-open-questions.md) — відкриті питання, ризики, після MVP.
 - [docs/09-performance.md](docs/09-performance.md) — заміри швидкодії, бюджети, ручна перевірка.
 - [docs/10-accessibility.md](docs/10-accessibility.md) — контраст обох тем, VoiceOver, шрифт, рух.
@@ -87,3 +88,4 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/12-publishing.md](docs/12-publishing.md) — як опублікувати репозиторій на GitHub.
 - [docs/14-stage-10b.md](docs/14-stage-10b.md) — етап 10b: стан, транші, що робити далі.
 - [docs/15-stage-10b-log.md](docs/15-stage-10b-log.md) — етап 10b: журнал сесій.
+- [docs/16-stage-12.md](docs/16-stage-12.md) — етап 12: підсумок, правила жестів, обмеження.

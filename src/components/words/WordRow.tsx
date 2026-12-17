@@ -1,4 +1,3 @@
-import { SymbolView } from 'expo-symbols';
 import { memo, useLayoutEffect, useRef } from 'react';
 import { Keyboard, StyleSheet, View } from 'react-native';
 import ReanimatedSwipeable, {
@@ -8,19 +7,15 @@ import ReanimatedSwipeable, {
 
 import type { Word, WordStatus } from '../../db/types';
 import { uk } from '../../i18n/uk';
-import { rounded, sizes, spacing, type ColorName } from '../../theme';
+import { sizes, spacing, type ColorName } from '../../theme';
 import { stableSpring, useReducedMotion } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
 import { actionsFor, type WordAction } from '../../words/model';
 import { AppText } from '../AppText';
 import { PressableScale } from '../PressableScale';
-import { WordText } from '../WordText';
-import { PosTag } from '../PosTag';
-import { RegisterBadge } from '../RegisterBadge';
-import { LevelBadge } from './LevelBadge';
 import { showActions } from './showActions';
 import { SpeakButton } from './SpeakButton';
-import { StageRing } from './StageRing';
+import { useRowStyles, WordRowContent } from './WordRowContent';
 
 type Props = {
   word: Word;
@@ -65,8 +60,7 @@ function SwipeAction({ action }: { action: WordAction }) {
 export const WordRow = memo(function WordRow(props: Props) {
   const { word, status, done, total, sessionOpen, twin, onAction, onOpen } = props;
   const theme = useTheme();
-  const styles = useStyles.sheetOf(theme);
-  const { colors } = theme;
+  const styles = useRowStyles.sheetOf(theme);
   useReducedMotion(); // re-render on a Reduce Motion change: the swipe spring follows it
   const swipe = useRef<SwipeableMethods>(null);
   const actions = actionsFor(status, sessionOpen);
@@ -133,56 +127,15 @@ export const WordRow = memo(function WordRow(props: Props) {
           onLongPress={() => actions.length > 0 && showActions(word.word, actions, run)}
           scale={false}
           style={[styles.main, status === 'new' && styles.mainAlone]}>
-          <WordText variant="wordList" english style={styles.word}>
-            {word.word}
-          </WordText>
-          {twin && <PosTag pos={word.pos} />}
-          <RegisterBadge register={word.register} />
-          {status === 'new' && <LevelBadge level={word.level} />}
-          {status === 'learning' && <StageRing done={done} total={total} />}
-          {status === 'known' && (
-            <View accessible accessibilityLabel={uk.words.knownMark}>
-              <SymbolView name="checkmark.seal.fill" tintColor={colors.success} size={sizes.icon} />
-            </View>
-          )}
+          <WordRowContent word={word} status={status} done={done} total={total} twin={twin} theme={theme} />
         </PressableScale>
       </View>
     </ReanimatedSwipeable>
   );
 });
 
-const useStyles = themed(({ colors }) =>
+const useStyles = themed(() =>
   StyleSheet.create({
-    card: {
-      marginHorizontal: spacing.md,
-      marginBottom: spacing.sm,
-      ...rounded('lg'),
-      overflow: 'hidden',
-    },
-    // No shadow on list rows: thousands of them scroll, and a hairline is enough on the page.
-    row: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      minHeight: sizes.row,
-      paddingLeft: spacing.sm,
-      backgroundColor: colors.surface,
-      borderWidth: sizes.hairline,
-      borderColor: colors.border,
-      ...rounded('lg'),
-    },
-    main: {
-      flex: 1,
-      alignSelf: 'stretch',
-      flexDirection: 'row',
-      alignItems: 'center',
-      gap: spacing.md,
-      paddingVertical: spacing.lg,
-      paddingLeft: spacing.sm,
-      paddingRight: spacing.lg,
-    },
-    // Without the speaker in front the word keeps the card's inner margin.
-    mainAlone: { paddingLeft: spacing.md },
-    word: { flex: 1 },
     action: { width: sizes.swipeAction, alignItems: 'center', justifyContent: 'center', padding: spacing.sm },
     actionText: { textAlign: 'center' },
   }),

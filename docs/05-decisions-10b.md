@@ -1,7 +1,7 @@
-# 05. Рішення 116+ (етап 10b і далі)
+# 05. Рішення 116 (етап 10b)
 
 Початок — [05-decisions-early](05-decisions-early.md), [05-decisions-mvp](05-decisions-mvp.md) і
-[05-decisions](05-decisions.md) (там 104–115 і ліміт 150 рядків на файл, тому нові рішення — тут).
+[05-decisions](05-decisions.md) (там 104–115 і ліміт 150 рядків на файл). Рішення 117+ — [05-decisions-12](05-decisions-12.md).
 
 ## Етап 10b (2026-12-16)
 

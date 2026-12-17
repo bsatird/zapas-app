@@ -3,7 +3,7 @@
 Формат: дата — рішення — чому. Нові рішення додавати знизу.
 
 Рішення 1–46 (старт проєкту та етапи 1–5) — [05-decisions-early](05-decisions-early.md),
-47–74 (етапи 6–10a) — [05-decisions-mvp](05-decisions-mvp.md); 116+ — [05-decisions-10b](05-decisions-10b.md).
+47–74 (етапи 6–10a) — [05-decisions-mvp](05-decisions-mvp.md); 116 — [05-decisions-10b](05-decisions-10b.md); 117+ — [05-decisions-12](05-decisions-12.md).
 
 ## Етап 11a (2026-12-14)
 

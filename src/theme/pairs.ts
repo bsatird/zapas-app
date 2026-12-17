@@ -37,7 +37,7 @@ export const PAIRS: readonly Pair[] = [
   // Icons, lines, fills, control edges
   pair('primary', 'surface', 'ui', 'icons, goal ring, chart line, known squares, switch'),
   pair('primary', 'bg', 'ui', 'filter button, tab bar icon'),
-  pair('primary', 'primarySoft', 'ui', 'icon tiles, replay and speak buttons'),
+  pair('primary', 'primarySoft', 'ui', 'icon tiles, replay and speak buttons, icon of the open tab on its pill'),
   pair('primary', 'surfaceSunken', 'ui', 'session progress fill'),
   pair('onPrimary', 'primary', 'ui', 'checkmark of a streak day, active filter icon'),
   pair('textMuted', 'surface', 'ui', 'chevrons, inactive tab bar icons'),

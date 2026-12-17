@@ -1,11 +1,12 @@
 // The "Progress" tab: streak and daily goal, then the statistics or the achievements.
-import { useFocusEffect, useRouter } from 'expo-router';
-import { useCallback, useEffect, useState } from 'react';
+import { useRouter } from 'expo-router';
+import { useEffect, useState } from 'react';
 import { ActivityIndicator, AppState, StyleSheet, View } from 'react-native';
 import { useStore } from 'zustand';
 
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
+import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
 import { AchievementsList } from '../../src/components/progress/AchievementsList';
 import { GoalCard } from '../../src/components/progress/GoalCard';
 import { LevelCard } from '../../src/components/progress/LevelCard';
@@ -38,11 +39,7 @@ export default function ProgressScreen() {
   const { load, setTab } = model.getState();
 
   // Progress and "today" may have changed while the screen was away.
-  useFocusEffect(
-    useCallback(() => {
-      load();
-    }, [load]),
-  );
+  useReadOnShow(load);
   useEffect(() => {
     const listener = AppState.addEventListener('change', (state) => {
       if (state === 'active') load();

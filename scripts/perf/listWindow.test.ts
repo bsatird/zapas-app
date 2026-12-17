@@ -9,6 +9,7 @@ import { act, createElement } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { createRoot, type Root, type TestInstance } from 'test-renderer'; // comes with jest-expo
 
+import { SegmentCopy } from '../../src/components/words/SegmentCopy';
 import { WordRow } from '../../src/components/words/WordRow';
 import type { Word } from '../../src/db/types';
 import { sizes, spacing } from '../../src/theme';
@@ -230,6 +231,23 @@ test.each([1000, 5104])('%i words: a recycled row does no gesture or animation w
   expect(pass.gestureConfigs).toBeLessThanOrEqual(mount.gestureConfigs * added);
   expect(pass.uiWrites).toBeLessThanOrEqual(mount.uiWrites * added);
 }, 300_000);
+
+// The copy of a segment beside the list while the switch is dragged (docs/16-stage-12.md, step 5).
+test.each(['new', 'learning', 'known'] as const)('a copy of «%s» has no gesture and no animation', (status) => {
+  const root = createRoot();
+  const before = { ...mockCalls, pans: mockPans.length };
+  const rows = words.slice(0, 7).map((word) => ({ word, status, done: 1, total: 4, twin: false }));
+  const copy = createElement(SegmentCopy, { style: null, header: null, rows, empty: null });
+  act(() => root.render(createElement(GestureHandlerRootView, null, copy)));
+  const made = {
+    pans: mockPans.length - before.pans,
+    gestureConfigs: mockCalls.gestureConfigs - before.gestureConfigs,
+    uiWrites: mockCalls.uiWrites - before.uiWrites,
+  };
+  lines.push(`copy of «${status}», 7 rows: ${JSON.stringify(made)}`);
+  act(() => root.unmount());
+  expect(made).toEqual({ pans: 0, gestureConfigs: 0, uiWrites: 0 });
+});
 
 test('the swipe spring is one object until "Reduce Motion" changes', () => {
   act(() => reducedMotion.setState({ reduced: false }));

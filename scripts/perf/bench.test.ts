@@ -20,12 +20,22 @@ import { createLearningService, type LearningService } from '../../src/learning/
 import { synonymsOf } from '../../src/learning/synonyms';
 import { correctAnswer } from '../../src/learning/testing/answers';
 import { createProgressModel } from '../../src/progress/model';
+import { createQuizHomeModel } from '../../src/quiz/home';
 import { createWordsModel } from '../../src/words/model';
 import { gridCell, gridLayout } from '../../src/progress/grid';
 import { progressStats } from '../../src/progress/stats';
 import { createRng } from '../../src/srs/random';
 import { simple5 } from '../../src/srs/simple5';
-import { countByStatus, indexWords, listView, type Filters, type IndexedWord, type Rows } from '../../src/words/select';
+import {
+  COPY_ROWS,
+  countByStatus,
+  indexWords,
+  listView,
+  selectWords,
+  type Filters,
+  type IndexedWord,
+  type Rows,
+} from '../../src/words/select';
 import { sizes } from '../../src/theme';
 import { collectFacts } from '../../src/achievements/facts';
 import { shareWordList } from '../../src/db/openData';
@@ -218,6 +228,17 @@ describe('words screen', () => {
     withinBudget(await measure('tab: Learning (newest first)', TAP, view('learning', {}), 50));
     withinBudget(await measure('tab: Known (newest first)', TAP, view('known', {}), 50));
   });
+
+  // The pill of the switch is taken: the start of the two other segments, for their copies (stage 12).
+  test('copies of the two other segments', async () => {
+    const copies = (tabs: readonly ('new' | 'learning' | 'known')[], filters: Partial<Filters>) => () =>
+      tabs.map((tab) => selectWords(index, rowMap, tab, { ...none, ...filters }, COPY_ROWS));
+    withinBudget(await measure('switch copies: Learning + Known', TAP, copies(['learning', 'known'], {}), 50));
+    withinBudget(await measure('switch copies: Dictionary + Known', TAP, copies(['new', 'known'], {}), 50));
+    withinBudget(
+      await measure('switch copies: Dictionary + Known, search "a"', TAP, copies(['new', 'known'], { query: 'a' }), 50),
+    );
+  });
 });
 
 describe('learning', () => {
@@ -288,6 +309,18 @@ describe('achievements', () => {
     const shared = { ...repos(), content: shareWordList(createContentRepo(contentDb)) };
     withinBudget(await measure('achievements: facts', ONCE, () => collectFacts(shared), 15));
   });
+});
+
+// Since stage 12 the «Тест» tab is mounted ahead of time, right after «Слова» shows its list: this
+// is what it reads then. That it waits for the list is checked in PagerTabs.test.ts; how long the
+// first screen really takes is seen only on the phone (docs/16-stage-12.md).
+test('the neighbour of the first tab reads its data', async () => {
+  withinBudget(
+    await measure('Test: read ahead, after the first list', ONCE, () => {
+      const model = createQuizHomeModel({ ...repos(), learning: service });
+      return model.getState().load();
+    }, 15),
+  );
 });
 
 describe('progress tab', () => {

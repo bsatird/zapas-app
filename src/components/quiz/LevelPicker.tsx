@@ -1,11 +1,12 @@
 // «Усі · A1 … C1»: one choice. With large Dynamic Type the chips wrap instead of shrinking.
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet } from 'react-native';
 
 import { LEVELS, type LevelFilter } from '../../db/types';
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { themed } from '../../theme/useTheme';
 import { AppText } from '../AppText';
+import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
 
 const CHOICES: readonly LevelFilter[] = ['all', ...LEVELS];
@@ -15,7 +16,7 @@ export const levelName = (level: LevelFilter) => (level === 'all' ? uk.quiz.all 
 export function LevelPicker({ level, onSelect }: { level: LevelFilter; onSelect: (level: LevelFilter) => void }) {
   const styles = useStyles();
   return (
-    <View style={styles.track} accessibilityRole="tablist">
+    <PressZone style={styles.track} accessibilityRole="tablist">
       {CHOICES.map((choice) => {
         const selected = choice === level;
         return (
@@ -32,7 +33,7 @@ export function LevelPicker({ level, onSelect }: { level: LevelFilter; onSelect:
           </PressableScale>
         );
       })}
-    </View>
+    </PressZone>
   );
 }
 

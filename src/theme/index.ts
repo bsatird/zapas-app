@@ -119,10 +119,15 @@ export const sizes = {
   tile: 52,
   button: 52,
   tabIcon: 24,
+  tabBar: 49, // the bottom bar without its safe area, as iOS draws it
+  tabPill: 56, // width of the pill behind the icon of the open tab
   icon: 22,
   row: 96, // a word row: one large word with room around it
   swipeAction: 128,
   swipeStart: 20, // horizontal travel before a swipe wins over scrolling
+  /** «Слова»: the strip at the right edge that drags the whole screen. No wider than the margin of
+   * the word rows, which have swipes of their own; 0 leaves only the pill of the bar there. */
+  edgeDrag: spacing.md,
   ring: 32,
   ringStroke: 4,
   border: 2,
@@ -168,9 +173,13 @@ export const motion = {
   },
   pressScale: 0.97,
   pulse: 1.04,
+  /** The pill of the bottom bar while a finger holds it. Its lower edge stays, so labels are clear. */
+  lift: 1.12,
   shake: 8,
   /** Pause between the summary parts appearing. */
   stagger: 90,
+  /** A drag let go faster than this, pt per second, turns the page whatever the distance. */
+  fling: 500,
 } as const;
 
 export const opacity = { pressedSoft: 0.85, disabled: 0.45 } as const;
