@@ -70,6 +70,26 @@ describe('palette', () => {
   });
 });
 
+describe('speech', () => {
+  it.each([
+    ['a voice of another device is kept: speaking falls back by itself', 'id.Gone', 'id.Gone'],
+    ['a broken voice becomes auto', 42, 'auto'],
+    ['an endless voice becomes auto', 'x'.repeat(300), 'auto'],
+  ])('%s', (_, stored, expected) => {
+    const value = file();
+    value.data.settings.speechVoice = stored;
+    const result = parse(value);
+    expect(result.ok && result.backup.data.settings.speechVoice).toBe(expected);
+  });
+
+  it('an unknown speed becomes the normal one and the file is still taken', () => {
+    const value = file();
+    value.data.settings.speechRate = 9;
+    const result = parse(value);
+    expect(result.ok && result.backup.data.settings.speechRate).toBe(1);
+  });
+});
+
 it('leaves out a setting the file does not have', () => {
   const value = file();
   delete value.data.settings.sounds;

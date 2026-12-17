@@ -9,9 +9,9 @@ import type { Settings, UserDataRepo } from './types';
 
 const TABLES = ['word_progress', 'daily_activity', 'test_attempts', 'achievements'];
 
-/** Settings that belong to the device's look, not to progress: a reset keeps them, and so does a
+/** Settings that belong to the device (its look and voice), not to progress: a reset keeps them, and so does a
  * backup that does not hold them (a file from before they existed). */
-export const KEPT_SETTINGS: readonly (keyof Settings)[] = ['palette'];
+export const KEPT_SETTINGS: readonly (keyof Settings)[] = ['palette', 'speechVoice'];
 
 async function clear(tx: SqlExecutor, keep: readonly string[]) {
   for (const table of TABLES) await tx.run(`DELETE FROM ${table}`);

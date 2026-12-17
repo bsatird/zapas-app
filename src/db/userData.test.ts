@@ -125,6 +125,18 @@ describe('the palette is the look, not progress', () => {
   });
 });
 
+describe('the voice belongs to the device', () => {
+  it('a wipe keeps it, and so does a backup from before voices', async () => {
+    const { settings, userData } = await filled();
+    await settings.set('speechVoice', 'id.Ava');
+    const { speechVoice: _, ...older } = (await userData.read()).settings;
+    await userData.replace({ ...(await userData.read()), settings: older });
+    expect(await settings.get('speechVoice')).toBe('id.Ava');
+    await userData.wipe();
+    expect(await settings.get('speechVoice')).toBe('id.Ava');
+  });
+});
+
 it('counts every replace and wipe from the moment it is asked for', async () => {
   const { userData } = await open();
   const data = await userData.read();

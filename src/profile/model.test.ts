@@ -25,6 +25,7 @@ async function setup(options: { voice?: boolean; pick?: string | null; access?: 
   await progressRepo.save(progress(2));
   await progressRepo.save(progress(99, KNOWN)); // a word that left words.db
   const log: string[] = [];
+  const speech: string[] = [];
   const shared: { name: string; text: string }[] = [];
   const files = {
     share: jest.fn(async (name: string, text: string) => void shared.push({ name, text })),
@@ -54,10 +55,11 @@ async function setup(options: { voice?: boolean; pick?: string | null; access?: 
     applyAudioMode: (on) => log.push(`audio ${on}`),
     applyTheme: (choice) => log.push(`theme ${choice}`),
     applyPalette: (id) => log.push(`palette ${id}`),
+    applySpeech: (s) => speech.push(`${s.speechVoice} ${s.speechRate}`),
     onDataChanged: async (what) => void log.push(`data ${what}`),
   });
   await model.getState().load();
-  return { model, settings, userData, progress: progressRepo, stats: createStatsRepo(db), files, shared, log, ios, notifications, earned };
+  return { speech, model, settings, userData, progress: progressRepo, stats: createStatsRepo(db), files, shared, log, ios, notifications, earned };
 }
 
 const s = (model: ProfileModel) => model.getState();
@@ -85,6 +87,22 @@ async function backupText(userName: string, palette: unknown = 'sea') {
 afterEach(() => jest.restoreAllMocks());
 
 describe('loading and settings', () => {
+  it('applies a chosen speed at once and keeps it', async () => {
+    const { model, settings, speech } = await setup();
+    await s(model).set('speechRate', 0.75);
+    expect(speech).toEqual(['auto 0.75']);
+    expect(await settings.get('speechRate')).toBe(0.75);
+  });
+
+  it('a voice from a backup of another device is applied, never a failure', async () => {
+    const data = JSON.parse(await backupText('Інна'));
+    data.data.settings.speechVoice = 'com.apple.voice.enhanced.en-US.Elsewhere';
+    const { model, speech } = await setup({ pick: JSON.stringify(data) });
+    await s(model).importData(answer('replace'));
+    expect(s(model).notice).toBe('imported');
+    expect(speech).toEqual(['com.apple.voice.enhanced.en-US.Elsewhere 1']);
+  });
+
   it('applies a chosen theme at once and keeps it', async () => {
     const { model, settings, log } = await setup();
     expect(s(model).settings?.theme).toBe('system');

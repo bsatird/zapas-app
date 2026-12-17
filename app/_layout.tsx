@@ -8,7 +8,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useEffect, useMemo, useState } from 'react';
-import { StyleSheet } from 'react-native';
+import { AppState, StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { DataError } from '../src/components/DataError';
@@ -16,6 +16,7 @@ import { MotivationProvider } from '../src/components/MotivationProvider';
 import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
+import { applySpeech, loadVoices } from '../src/speech/speak';
 import { applyPalette, applyThemeChoice } from '../src/theme/appearance';
 import { useTheme, type Theme } from '../src/theme/useTheme';
 
@@ -59,6 +60,18 @@ export default function RootLayout() {
     ]).finally(() => setThemeRead(true));
   }, [data]);
 
+  // The voices are read at launch and again on return: one may be downloaded or removed in iOS
+  // Settings meanwhile.
+  useEffect(() => {
+    if (!data) return;
+    data.settings.getAll().then(applySpeech).catch(console.warn);
+    loadVoices();
+    const listener = AppState.addEventListener('change', (state) => {
+      if (state === 'active') loadVoices();
+    });
+    return () => listener.remove();
+  }, [data]);
+
   // A failed font load must not block the app: its text falls back to the system font.
   const ready = (loaded || error !== null) && (state.status === 'error' || themeRead);
 
@@ -86,6 +99,7 @@ export default function RootLayout() {
                 <Stack screenOptions={{ headerShown: false }}>
                   <Stack.Screen name="word/[id]" options={{ presentation: 'modal' }} />
                   <Stack.Screen name="avatar" options={{ presentation: 'modal' }} />
+                  <Stack.Screen name="voice" options={{ presentation: 'modal' }} />
                   {/* Leaving goes through the close button, which may ask first. */}
                   <Stack.Screen name="learn/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
                   <Stack.Screen name="test-run/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />

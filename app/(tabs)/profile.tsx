@@ -24,7 +24,8 @@ import { useData } from '../../src/db/DataProvider';
 import { applyAudioMode } from '../../src/feedback/audioMode';
 import { uk } from '../../src/i18n/uk';
 import { createProfileModel, DAILY_OPTIONS, remindersBlocked, remindersOn, shownAvatar, THEME_OPTIONS } from '../../src/profile/model';
-import { voicesForLanguage } from '../../src/speech/voices';
+import { applySpeech } from '../../src/speech/speak';
+import { SPEECH_RATES, voicesForLanguage } from '../../src/speech/voices';
 
 import manifest from '../../assets/db/words.manifest.json';
 import { applyPalette, applyThemeChoice } from '../../src/theme/appearance';
@@ -32,6 +33,7 @@ import { useTheme } from '../../src/theme/useTheme';
 import { useAnnounce } from '../../src/components/useAnnounce';
 
 const DAILY = DAILY_OPTIONS.map((n) => ({ value: n, label: String(n) }));
+const RATES = SPEECH_RATES.map((rate) => ({ value: rate, label: uk.profile.speechRates[rate] }));
 const THEMES = THEME_OPTIONS.map((theme) => ({ value: theme, label: uk.profile.themes[theme] }));
 
 export default function ProfileScreen() {
@@ -56,6 +58,7 @@ export default function ProfileScreen() {
       applyAudioMode,
       applyTheme: applyThemeChoice,
       applyPalette,
+      applySpeech,
       onDataChanged: async () => {
         // Reminders and achievements follow the new data even if the word lists fail to refresh.
         try {
@@ -126,6 +129,14 @@ export default function ProfileScreen() {
               value={hasVoice && stored.speakTranslation}
               disabled={!hasVoice}
               onChange={(v) => set('speakTranslation', v)}
+            />
+            <ActionRow icon="waveform" title={uk.voice.title} onPress={() => router.push('/voice')} />
+            <ChoiceRow<number>
+              icon="speedometer"
+              title={text.speechRate}
+              options={RATES}
+              value={stored.speechRate}
+              onChange={(v) => set('speechRate', v)}
             />
             <SwitchRow icon="iphone.radiowaves.left.and.right" title={text.haptics} value={stored.haptics} onChange={(v) => set('haptics', v)} />
             <SwitchRow

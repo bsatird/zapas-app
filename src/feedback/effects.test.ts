@@ -5,12 +5,12 @@ const played: string[] = [];
 const mockDone: (() => void)[] = [];
 jest.mock('../speech/speak', () => ({
   speakEnglish: (text: string) => spoken.push(text),
+  stopSpeaking: () => spoken.push('stop'),
   speakUkrainian: (text: string, onDone?: () => void) => {
     spoken.push(`uk ${text}`);
     if (onDone) mockDone.push(onDone);
   },
 }));
-jest.mock('expo-speech', () => ({ stop: jest.fn(() => void spoken.push('stop')) }));
 jest.mock('expo-haptics', () => ({
   notificationAsync: jest.fn(async (type: string) => void played.push(type)),
   selectionAsync: jest.fn(async () => void played.push('selection')),

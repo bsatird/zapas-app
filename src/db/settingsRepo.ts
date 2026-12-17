@@ -1,4 +1,5 @@
 import { DEFAULT_AVATAR, isAvatar } from '../avatars/catalog';
+import { AUTO_VOICE, SPEECH_RATES } from '../speech/voices';
 import { DEFAULT_PALETTE, isPaletteId } from '../theme/paletteIds';
 import type { SqlExecutor } from './database';
 import type { Settings, SettingsRepo } from './types';
@@ -14,6 +15,8 @@ export const DEFAULT_SETTINGS: Settings = {
   playInSilentMode: false,
   theme: 'system',
   palette: DEFAULT_PALETTE,
+  speechVoice: AUTO_VOICE,
+  speechRate: 1,
   reminders: false,
   reminderTime: 19 * 60,
   avatar: DEFAULT_AVATAR,
@@ -22,12 +25,15 @@ export const DEFAULT_SETTINGS: Settings = {
 
 const THEMES: readonly unknown[] = ['system', 'light', 'dark'];
 
+export const isSpeechRate = (v: unknown): boolean => (SPEECH_RATES as readonly unknown[]).includes(v);
+
 export const isMinuteOfDay = (v: unknown): boolean => Number.isInteger(v) && (v as number) >= 0 && (v as number) < 24 * 60;
 
 const CHECKS: Partial<Record<keyof Settings, (value: unknown) => boolean>> = {
   theme: (v) => THEMES.includes(v),
   palette: isPaletteId, // an unknown one (a later app) is the default
   reminderTime: isMinuteOfDay,
+  speechRate: isSpeechRate,
   avatar: isAvatar,
 };
 

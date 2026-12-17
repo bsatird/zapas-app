@@ -29,7 +29,7 @@ src/quiz/            view-model вкладки «Тест» і проходже�
 src/progress/        view-model вкладки «Прогрес», статистика й геометрія сітки (без RN)
 src/navigation/      жести вкладок: позиція сторінок і повзунка (без RN)
 src/feedback/        озвучка, звуки й вібрація сесії
-src/speech/          озвучка: пошук системних голосів
+src/speech/          озвучка: вибір голосу і читання (docs/17-speech.md)
 src/profile/         view-model вкладки «Профіль» (без RN)
 src/backup/          файл резервної копії: формат, перевірка, «Поділитися» і вибір файлу
 src/reminders/       локальні нагадування: план тижня (чистий TS), черга, expo-notifications
@@ -90,3 +90,4 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/14-stage-10b.md](docs/14-stage-10b.md) — етап 10b: стан, транші, що робити далі.
 - [docs/15-stage-10b-log.md](docs/15-stage-10b-log.md) — етап 10b: журнал сесій.
 - [docs/16-stage-12.md](docs/16-stage-12.md) — етап 12: підсумок, правила жестів, обмеження.
+- [docs/17-speech.md](docs/17-speech.md) — озвучка: вибір голосу й швидкості, відкат, особливості iOS.

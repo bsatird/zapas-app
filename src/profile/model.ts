@@ -35,6 +35,7 @@ export type ProfileDeps = {
   applyAudioMode: (playsInSilentMode: boolean) => void;
   applyTheme: (choice: Settings['theme']) => void;
   applyPalette: (id: Settings['palette']) => void;
+  applySpeech: (settings: Settings) => void;
   onDataChanged: (what: 'imported' | 'wiped') => Promise<void>; // the rest of the app re-reads
   notifications: { access(): Promise<NotificationAccess>; request(): Promise<NotificationAccess> };
   onRemindersChanged: () => Promise<void>; // plan the reminders again
@@ -137,6 +138,7 @@ export function createProfileModel(deps: ProfileDeps) {
         deps.applyAudioMode(await settings.get('playInSilentMode'));
         deps.applyTheme(await settings.get('theme'));
         deps.applyPalette(await settings.get('palette'));
+        deps.applySpeech(await settings.getAll());
         await read();
       } catch (error) {
         console.error(error);
@@ -182,6 +184,7 @@ export function createProfileModel(deps: ProfileDeps) {
         if (key === 'playInSilentMode') deps.applyAudioMode(value as boolean);
         if (key === 'theme') deps.applyTheme(value as Settings['theme']);
         if (key === 'palette') deps.applyPalette(value as Settings['palette']);
+        if (key === 'speechRate') deps.applySpeech(get().settings!);
         if (REMINDER_KEYS.includes(key)) await replan();
       },
 

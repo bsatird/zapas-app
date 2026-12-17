@@ -2,9 +2,8 @@
 // session model; here is only how each one is done on the phone.
 import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import * as Haptics from 'expo-haptics';
-import * as Speech from 'expo-speech';
 
-import { speakEnglish, speakUkrainian } from '../speech/speak';
+import { speakEnglish, speakUkrainian, stopSpeaking } from '../speech/speak';
 import type { Effects, HapticKind, SoundKind } from '../training/model';
 
 const AFTER_SOUND_MS = 350;
@@ -43,13 +42,13 @@ export function createEffects(): Effects {
     },
     speakTranslation(translation, options) {
       say(options?.afterSound, () => {
-        Speech.stop();
+        stopSpeaking();
         speakUkrainian(translation, options?.onDone);
       });
     },
     stopSpeech() {
       clearTimeout(waiting);
-      Speech.stop();
+      stopSpeaking();
     },
     haptic(kind) {
       VIBRATIONS[kind]().catch(console.warn);

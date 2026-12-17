@@ -4,7 +4,8 @@ import { ACHIEVEMENT_IDS } from '../achievements/catalog';
 import { isAvatar } from '../avatars/catalog';
 import { legacyKnownVia } from '../db/knownVia';
 import { LEVELS, type EarnedAchievement, type Settings, type UserData, type WordProgress } from '../db/types';
-import { isMinuteOfDay } from '../db/settingsRepo';
+import { isMinuteOfDay, isSpeechRate } from '../db/settingsRepo';
+import { AUTO_VOICE } from '../speech/voices';
 import { getScheduler } from '../srs/registry';
 import { DEFAULT_PALETTE, isPaletteId } from '../theme/paletteIds';
 
@@ -91,6 +92,9 @@ const SETTINGS: Record<keyof Omit<Settings, 'checkCounter'>, Check> = {
   theme: (v) => THEMES.includes(v),
   // Anything: one this app does not know (a later app, a broken value) becomes the default below.
   palette: () => true,
+  // Anything, like the palette. A voice of another device stays: speaking falls back by itself.
+  speechVoice: () => true,
+  speechRate: () => true,
   reminders: isBoolean,
   reminderTime: isMinuteOfDay,
   // A text here; one this catalog does not know (a later app) is left out below, not refused.
@@ -138,6 +142,15 @@ function knownPalette(settings: UserData['settings']): UserData['settings'] {
   return { ...settings, palette: DEFAULT_PALETTE };
 }
 
+/** A broken voice or an unknown speed become the defaults, the file is still taken. */
+function knownSpeech(settings: UserData['settings']): UserData['settings'] {
+  const result = { ...settings };
+  const voice: unknown = result.speechVoice;
+  if ('speechVoice' in result && !(typeof voice === 'string' && voice.length <= 200)) result.speechVoice = AUTO_VOICE;
+  if ('speechRate' in result && !isSpeechRate(result.speechRate)) result.speechRate = 1;
+  return result;
+}
+
 function readData(value: unknown): UserData {
   if (!isObject(value) || !isObject(value.settings)) throw new Invalid();
   const stored = value.settings;
@@ -151,7 +164,7 @@ function readData(value: unknown): UserData {
       perfectSessions: day.perfectSessions ?? 0,
     })),
     testAttempts: list<UserData['testAttempts'][number]>(value.testAttempts, ATTEMPT),
-    settings: knownPalette(knownAvatar(pick<UserData['settings']>(stored, present))),
+    settings: knownSpeech(knownPalette(knownAvatar(pick<UserData['settings']>(stored, present)))),
     // Ids this app does not know (a later catalog) are left out rather than refused.
     achievements:
       value.achievements === undefined
