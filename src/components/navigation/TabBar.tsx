@@ -1,5 +1,5 @@
 // The bottom bar: four tabs and a pill behind the icon of the open one (docs/16-stage-12.md). The
-// pill may be dragged along the bar (./useTabDrag.ts). It stays off the labels: `primary` text
+// pill may be dragged along the bar (./usePillDrag.ts). It stays off the labels: `primary` text
 // needs the plain surface for its contrast.
 import { GlassView } from 'expo-glass-effect';
 import { SymbolView, type SymbolViewProps } from 'expo-symbols';
@@ -12,7 +12,7 @@ import { tabWeight, thumbScale } from '../../navigation/pager';
 import { fontScale, motion, rounded, sizes, spacing, typography } from '../../theme';
 import { useGlass } from '../../theme/glass';
 import { themed, useTheme } from '../../theme/useTheme';
-import type { Pill } from './useTabDrag';
+import type { Pill } from './usePillDrag';
 
 export type TabItem = {
   name: string; // of the route

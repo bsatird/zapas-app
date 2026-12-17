@@ -13,6 +13,7 @@ import { motion, sizes, spacing } from '../../theme';
 import { PagerTabs } from './PagerTabs';
 import { PressZone } from './PressZone';
 import type { TabItem } from './TabBar';
+import { useDrags } from './usePillDrag';
 import { useReadOnShow } from './useReadOnShow';
 
 jest.mock('react-native-reanimated', () => {
@@ -97,6 +98,7 @@ const screen = (name: string) =>
       return () => void log.push(`unmount ${name}`);
     }, []);
     useReadOnShow(read[name]);
+    inner[name] = useDrags();
     const withZone = useStore(start, (s) => s.zones);
     return createElement(
       Fragment,
@@ -106,6 +108,8 @@ const screen = (name: string) =>
     );
   };
 const tick = { grab: () => void log.push('grab'), cross: () => void log.push('cross') };
+/** What a drag inside each page (the switch of «Слова») is given. */
+const inner: Record<string, ReturnType<typeof useDrags>> = {};
 const start = createStore(() => ({ settled: false, zones: true }));
 const settle = (settled: boolean) => start.setState({ settled });
 function Layout() {
@@ -538,6 +542,33 @@ describe('a drag of the screen', () => {
       expect(drag(3)).toEqual([]);
       expect(release(3)).toEqual([]);
       expect(letGo(-0.6)).toEqual(['read progress']);
+    });
+  });
+
+  describe('with a finger on a pill inside the page (the switch of «Слова»)', () => {
+    test('every page has the lock and the tap of the tabs', () => {
+      freeMoment();
+      expect(inner.words.tick).toBe(tick);
+      expect(inner.test.lock).toBe(inner.words.lock);
+    });
+
+    test('the screen and the pill of the bar do not begin while it holds the lock', () => {
+      inner.words.lock.set(true);
+      expect(touch(100, 100)).toBe(false);
+      expect(take()).toEqual([]);
+      expect(grab(1)).toEqual([]);
+      expect(release(1)).toEqual([]);
+      inner.words.lock.set(false);
+      expect(grab(1)).toContain('grab');
+    });
+
+    test('a drag of the screen holds the lock, so that pill does not begin', () => {
+      take();
+      expect(inner.words.lock.get()).toBe(true);
+      letGo(0);
+      expect(inner.words.lock.get()).toBe(false);
+      grab(1);
+      expect(inner.words.lock.get()).toBe(true);
     });
   });
 

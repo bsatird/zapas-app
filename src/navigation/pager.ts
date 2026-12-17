@@ -58,13 +58,19 @@ export function releasePage({ position, active, velocity, fling, count }: PageRe
   return clampPosition(position > active ? active : active - 1, count);
 }
 
+/** From one tab to the next along a track, pt: the pill's step, and the measure of its speed. */
+export function thumbStep(width: number, count: number, pad = 0): number {
+  'worklet';
+  return count > 0 ? (width - pad) / count : 0;
+}
+
 /**
  * The position that puts the middle of the thumb under a finger at `x`. `pad` is the padding of the
  * track and the gap between its tabs, which are equal in SlidingTabs; the bottom bar has none.
  */
 export function thumbPosition(x: number, width: number, count: number, pad = 0): number {
   'worklet';
-  const step = (width - pad) / count; // from one tab to the next
+  const step = thumbStep(width, count, pad);
   if (!(step > 0)) return 0;
   return clampPosition((x - pad / 2) / step - 0.5, count);
 }
@@ -75,6 +81,7 @@ export type ThumbRelease = {
   width: number; // of the bar, pt
   fling: number;
   count: number;
+  pad?: number; // as in thumbPosition
 };
 
 /**
@@ -82,9 +89,9 @@ export type ThumbRelease = {
  * differences: the pill goes with the finger and not against it, and one drag passes any number of
  * tabs, so the rule counts from the tab that is nearest now and not from the open one.
  */
-export function releaseThumb({ x, velocity, width, fling, count }: ThumbRelease): number {
+export function releaseThumb({ x, velocity, width, fling, count, pad = 0 }: ThumbRelease): number {
   'worklet';
-  const position = thumbPosition(x, width, count);
+  const position = thumbPosition(x, width, count, pad);
   return releasePage({ position, active: nearestPage(position, count), velocity: 0 - velocity, fling, count });
 }
 

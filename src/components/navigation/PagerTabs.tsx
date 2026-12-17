@@ -21,10 +21,10 @@ import {
   unstable_useReconcileTabHistory as useReconcileTabHistory,
   type NavigatorContentProps,
 } from 'expo-router';
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { GestureDetector } from 'react-native-gesture-handler';
-import Animated, { useAnimatedRef, useAnimatedStyle } from 'react-native-reanimated';
+import Animated, { useAnimatedRef, useAnimatedStyle, useSharedValue } from 'react-native-reanimated';
 import { Screen, ScreenContainer } from 'react-native-screens';
 
 import type { TabTick } from '../../feedback/tabTick';
@@ -32,6 +32,7 @@ import { focusedPage, mountedPages, nextToMount, pageState } from '../../navigat
 import { themed } from '../../theme/useTheme';
 import { PageZonesProvider, usePressZones } from './PressZone';
 import { TabBar, type TabItem } from './TabBar';
+import { DragsProvider } from './usePillDrag';
 import { useTabDrag } from './useTabDrag';
 
 type Props = {
@@ -77,7 +78,19 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
   const rowView = useAnimatedRef<View>();
   const { zones, registers } = usePressZones(count, rowView);
   const edgeOnly = tabs.find((tab) => tab.name === routeNames[active])?.dragFromEdge ?? false;
-  const { pill, screen, moving, shown } = useTabDrag({ active, count, width, tick, edgeOnly, zones, onOpen: open });
+  // One drag at a time: the pill of the bar, the screen, or a pill inside a page («Слова»).
+  const lock = useSharedValue(false);
+  const drags = useMemo(() => ({ lock, tick }), [lock, tick]);
+  const { pill, screen, moving, shown } = useTabDrag({
+    active,
+    count,
+    width,
+    tick,
+    lock,
+    edgeOnly,
+    zones,
+    onOpen: open,
+  });
   const { position } = pill;
   const row = useAnimatedStyle(() => ({ transform: [{ translateX: -position.value * width }] }));
 
@@ -100,26 +113,30 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
       <GestureDetector gesture={screen}>
         <View collapsable={false} style={styles.window}>
           <Animated.View ref={rowView} style={[styles.row, { width: width * count }, row]}>
-            {routeNames.map((name, page) => {
-              const route = state.routes.find((item) => item.name === name);
-              if (!route) return null;
-              const kind = pageState(page, active, shown, moving);
-              const isOpen = kind === 'open';
-              return (
-                <View
-                  key={name}
-                  collapsable={false}
-                  aria-hidden={!isOpen}
-                  pointerEvents={isOpen ? 'auto' : 'none'}
-                  style={[styles.page, { left: page * width, width }]}>
-                  <ScreenContainer style={styles.root}>
-                    <Screen activityState={ACTIVITY[kind]} freezeOnBlur={false} style={StyleSheet.absoluteFill}>
-                      <PageZonesProvider value={registers[page]}>{descriptors[route.key].render()}</PageZonesProvider>
-                    </Screen>
-                  </ScreenContainer>
-                </View>
-              );
-            })}
+            <DragsProvider value={drags}>
+              {routeNames.map((name, page) => {
+                const route = state.routes.find((item) => item.name === name);
+                if (!route) return null;
+                const kind = pageState(page, active, shown, moving);
+                const isOpen = kind === 'open';
+                return (
+                  <View
+                    key={name}
+                    collapsable={false}
+                    aria-hidden={!isOpen}
+                    pointerEvents={isOpen ? 'auto' : 'none'}
+                    style={[styles.page, { left: page * width, width }]}>
+                    <ScreenContainer style={styles.root}>
+                      <Screen activityState={ACTIVITY[kind]} freezeOnBlur={false} style={StyleSheet.absoluteFill}>
+                        <PageZonesProvider value={registers[page]}>
+                          {descriptors[route.key].render()}
+                        </PageZonesProvider>
+                      </Screen>
+                    </ScreenContainer>
+                  </View>
+                );
+              })}
+            </DragsProvider>
           </Animated.View>
         </View>
       </GestureDetector>

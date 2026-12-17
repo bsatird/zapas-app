@@ -15,6 +15,7 @@ import {
   tabWeight,
   thumbPosition,
   thumbScale,
+  thumbStep,
 } from './pager';
 
 const TABS = ['words', 'test', 'progress', 'profile'];
@@ -292,6 +293,45 @@ describe('releaseThumb', () => {
   test('a finger outside the bar leaves the pill at its end', () => {
     expect(release(-50, -motion.fling)).toBe(0);
     expect(release(WIDTH + 50, motion.fling)).toBe(3);
+  });
+});
+
+// «Словник / Вивчаю / Знаю»: the track of SlidingTabs, 358 pt with its padding and gaps.
+describe('the pill of the words switch', () => {
+  const pad = spacing.xs;
+  const width = 358;
+  const tab = (width - pad * 2 - pad * 2) / 3; // the tab width in SlidingTabs.tsx
+  const border = (index: number) => pad + index * (tab + pad) - pad / 2; // the middle of a gap
+  const release = (x: number, velocity = 0) =>
+    releaseThumb({ x, velocity, width, fling: motion.fling, count: 3, pad });
+
+  test('a step is a tab and the gap after it', () => {
+    expect(thumbStep(width, 3, pad)).toBeCloseTo(tab + pad);
+    expect(thumbStep(WIDTH, COUNT)).toBe(100);
+  });
+
+  test('the borders between the tabs are the middles of the gaps', () => {
+    expect(thumbPosition(border(1), width, 3, pad) + 0.5).toBeCloseTo(1);
+    expect(thumbPosition(border(2), width, 3, pad) + 0.5).toBeCloseTo(2);
+  });
+
+  test('a slow release stops at the tab under the finger, counted with the padding', () => {
+    expect(release(border(1) - 1)).toBe(0);
+    expect(release(border(1) + 1)).toBe(1);
+    expect(release(border(2) + 1)).toBe(2);
+  });
+
+  test('a fling goes on to the next tab and stops at the ends', () => {
+    expect(release(border(1) - 20, motion.fling)).toBe(1);
+    expect(release(border(2) + 20, -motion.fling)).toBe(1);
+    expect(release(width + 30, motion.fling)).toBe(2);
+    expect(release(-30, -motion.fling)).toBe(0);
+  });
+
+  test('a border is felt a little past it, as on the bottom bar', () => {
+    const at = (x: number) => thumbPosition(x, width, 3, pad);
+    expect(crossedPage(0, at(border(1) + 1), 3)).toBe(0);
+    expect(crossedPage(0, at(border(1) + 10), 3)).toBe(1);
   });
 });
 

@@ -10,7 +10,7 @@ import { FilterNotice } from '../../src/components/words/FilterNotice';
 import { FilterSheet } from '../../src/components/words/FilterSheet';
 import { LearningHeader } from '../../src/components/words/LearningHeader';
 import { SearchBar } from '../../src/components/words/SearchBar';
-import { SegmentedTabs } from '../../src/components/words/SegmentedTabs';
+import { SegmentedTabs, useSegmentDrag } from '../../src/components/words/SegmentedTabs';
 import { UndoToast } from '../../src/components/words/UndoToast';
 import { WordRow } from '../../src/components/words/WordRow';
 import { useWords, useWordsState } from '../../src/components/words/WordsProvider';
@@ -38,6 +38,8 @@ export default function WordsScreen() {
   const { load, refresh, setTab, setQuery, toggleLevel, togglePos, resetFilters, act } = model.getState();
   const [filtersOpen, setFiltersOpen] = useState(false);
   const list = useRef<FlashListRef<Word>>(null);
+  // Under a finger the switch keeps the list as it is: the segment opens when the finger lets go.
+  const { drag } = useSegmentDrag(tab, setTab);
 
   // Progress and "today" may have changed while the screen was away.
   useFocusEffect(
@@ -116,7 +118,7 @@ export default function WordsScreen() {
   return (
     <SafeAreaView edges={['top']} style={styles.safe}>
       <View style={styles.top}>
-        <SegmentedTabs active={tab} counts={counts} onSelect={setTab} />
+        <SegmentedTabs active={tab} counts={counts} onSelect={setTab} drag={drag} />
         <SearchBar query={query} filtered={filtered} onQuery={setQuery} onFilters={() => setFiltersOpen(true)} />
         <AppText variant="caption" color="textMuted" numberOfLines={1}>
           {filterSummary}
