@@ -125,6 +125,9 @@ export const sizes = {
   row: 96, // a word row: one large word with room around it
   swipeAction: 128,
   swipeStart: 20, // horizontal travel before a swipe wins over scrolling
+  /** «Слова»: the strip at the right edge that drags the whole screen. No wider than the margin of
+   * the word rows, which have swipes of their own; 0 leaves only the pill of the bar there. */
+  edgeDrag: spacing.md,
   ring: 32,
   ringStroke: 4,
   border: 2,

@@ -11,7 +11,7 @@ import { createTabTick } from '../../src/feedback/tabTick';
 import { uk } from '../../src/i18n/uk';
 
 const TABS: readonly TabItem[] = [
-  { name: 'words', label: uk.tabs.words, icon: 'book' },
+  { name: 'words', label: uk.tabs.words, icon: 'book', dragFromEdge: true },
   { name: 'test', label: uk.tabs.test, icon: 'checkmark.circle' },
   { name: 'progress', label: uk.tabs.progress, icon: 'chart.bar' },
   { name: 'profile', label: uk.tabs.profile, icon: 'person.crop.circle' },

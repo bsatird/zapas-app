@@ -1,9 +1,9 @@
-// The light tap felt when the pill of the bottom bar passes from one tab to the next. The setting
+// The light tap felt when the pill or the screen is dragged from one tab to the next. The setting
 // «Вібрація» is read at the start of every drag: it may have just been changed in the profile.
 export type TabTick = {
-  /** The finger has taken the pill. */
+  /** A drag has begun. */
   grab(): void;
-  /** The pill has passed a border between two tabs. */
+  /** It has passed a border between two tabs. */
   cross(): void;
 };
 

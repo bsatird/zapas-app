@@ -23,12 +23,14 @@ import {
 } from 'expo-router';
 import { useEffect } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
-import Animated, { useAnimatedStyle } from 'react-native-reanimated';
+import { GestureDetector } from 'react-native-gesture-handler';
+import Animated, { useAnimatedRef, useAnimatedStyle } from 'react-native-reanimated';
 import { Screen, ScreenContainer } from 'react-native-screens';
 
 import type { TabTick } from '../../feedback/tabTick';
 import { focusedPage, mountedPages, nextToMount, pageState } from '../../navigation/pager';
 import { themed } from '../../theme/useTheme';
+import { PageZonesProvider, usePressZones } from './PressZone';
 import { TabBar, type TabItem } from './TabBar';
 import { useTabDrag } from './useTabDrag';
 
@@ -36,7 +38,7 @@ type Props = {
   tabs: readonly TabItem[];
   /** The first screen is drawn: from now on the neighbours may be mounted ahead of time. */
   settled: boolean;
-  /** Told when the pill is taken and when it passes from tab to tab. Keeps its identity. */
+  /** Told when a drag begins and when it passes from tab to tab. Keeps its identity. */
   tick: TabTick;
 };
 
@@ -71,7 +73,11 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
   const open = (page: number) => actions.navigate(routeNames[page]);
 
   // A press moves the row of pages at once; under a finger it goes together with the pill.
-  const { pill, moving, shown } = useTabDrag({ active, count: routeNames.length, width, tick, onOpen: open });
+  const count = routeNames.length;
+  const rowView = useAnimatedRef<View>();
+  const { zones, registers } = usePressZones(count, rowView);
+  const edgeOnly = tabs.find((tab) => tab.name === routeNames[active])?.dragFromEdge ?? false;
+  const { pill, screen, moving, shown } = useTabDrag({ active, count, width, tick, edgeOnly, zones, onOpen: open });
   const { position } = pill;
   const row = useAnimatedStyle(() => ({ transform: [{ translateX: -position.value * width }] }));
 
@@ -79,7 +85,7 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
   // A pill under a finger may go to any tab, so then the others come too.
   const next =
     settled || moving
-      ? nextToMount(active, mountedPages(routeNames, state.routes), routeNames.length, moving)
+      ? nextToMount(active, mountedPages(routeNames, state.routes), count, moving)
       : null;
   useEffect(() => {
     if (next === null) return;
@@ -90,30 +96,33 @@ function PagerContent({ state, descriptors, actions, routeNames, preload, tabs, 
 
   return (
     <View style={styles.root}>
-      <View style={styles.window}>
-        <Animated.View style={[styles.row, { width: width * routeNames.length }, row]}>
-          {routeNames.map((name, page) => {
-            const route = state.routes.find((item) => item.name === name);
-            if (!route) return null;
-            const kind = pageState(page, active, shown, moving);
-            const isOpen = kind === 'open';
-            return (
-              <View
-                key={name}
-                collapsable={false}
-                aria-hidden={!isOpen}
-                pointerEvents={isOpen ? 'auto' : 'none'}
-                style={[styles.page, { left: page * width, width }]}>
-                <ScreenContainer style={styles.root}>
-                  <Screen activityState={ACTIVITY[kind]} freezeOnBlur={false} style={StyleSheet.absoluteFill}>
-                    {descriptors[route.key].render()}
-                  </Screen>
-                </ScreenContainer>
-              </View>
-            );
-          })}
-        </Animated.View>
-      </View>
+      {/* The window stands still while the row moves, and ends above the bar and its safe area. */}
+      <GestureDetector gesture={screen}>
+        <View collapsable={false} style={styles.window}>
+          <Animated.View ref={rowView} style={[styles.row, { width: width * count }, row]}>
+            {routeNames.map((name, page) => {
+              const route = state.routes.find((item) => item.name === name);
+              if (!route) return null;
+              const kind = pageState(page, active, shown, moving);
+              const isOpen = kind === 'open';
+              return (
+                <View
+                  key={name}
+                  collapsable={false}
+                  aria-hidden={!isOpen}
+                  pointerEvents={isOpen ? 'auto' : 'none'}
+                  style={[styles.page, { left: page * width, width }]}>
+                  <ScreenContainer style={styles.root}>
+                    <Screen activityState={ACTIVITY[kind]} freezeOnBlur={false} style={StyleSheet.absoluteFill}>
+                      <PageZonesProvider value={registers[page]}>{descriptors[route.key].render()}</PageZonesProvider>
+                    </Screen>
+                  </ScreenContainer>
+                </View>
+              );
+            })}
+          </Animated.View>
+        </View>
+      </GestureDetector>
       <TabBar tabs={tabs} active={active} pill={pill} onSelect={open} />
     </View>
   );

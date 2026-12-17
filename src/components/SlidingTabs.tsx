@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
 
 import { rounded, sizes, spacing } from '../theme';
 import { spring } from '../theme/motion';
 import { themed } from '../theme/useTheme';
+import { PressZone } from './navigation/PressZone';
 
 const PAD = spacing.xs;
 
@@ -36,7 +37,7 @@ export function SlidingTabs<T extends string>({ tabs, active, onSelect, label, r
   const thumb = useAnimatedStyle(() => ({ width: tabWidth, transform: [{ translateX: offset.value }] }));
 
   return (
-    <View
+    <PressZone
       style={styles.track}
       accessibilityRole="tablist"
       onLayout={(event) => setWidth(event.nativeEvent.layout.width)}>
@@ -52,7 +53,7 @@ export function SlidingTabs<T extends string>({ tabs, active, onSelect, label, r
           {renderTab(tab, tab === active)}
         </Pressable>
       ))}
-    </View>
+    </PressZone>
   );
 }
 

@@ -18,6 +18,8 @@ export type TabItem = {
   name: string; // of the route
   label: string;
   icon: SymbolViewProps['name'];
+  /** The page has swipes of its own: it is dragged only by the strip at its right edge. */
+  dragFromEdge?: boolean;
 };
 
 type Props = {

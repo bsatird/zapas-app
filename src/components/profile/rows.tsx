@@ -7,6 +7,7 @@ import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
 import { AppText } from '../AppText';
+import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
 
 type Icon = SymbolViewProps['name'];
@@ -49,15 +50,17 @@ export function SwitchRow({ icon, title, hint, value, disabled, onChange }: Swit
       <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={styles.hidden}>
         <Label icon={icon} title={title} hint={hint} />
       </View>
-      <Switch
-        accessibilityLabel={title}
-        accessibilityHint={hint}
-        value={value}
-        disabled={disabled}
-        onValueChange={onChange}
-        trackColor={{ true: colors.primary, false: colors.borderStrong }}
-        ios_backgroundColor={colors.borderStrong}
-      />
+      <PressZone>
+        <Switch
+          accessibilityLabel={title}
+          accessibilityHint={hint}
+          value={value}
+          disabled={disabled}
+          onValueChange={onChange}
+          trackColor={{ true: colors.primary, false: colors.borderStrong }}
+          ios_backgroundColor={colors.borderStrong}
+        />
+      </PressZone>
     </View>
   );
 }
@@ -77,7 +80,7 @@ export function ChoiceRow<T extends string | number>({ icon, title, options, val
   return (
     <View style={styles.choice}>
       <Label icon={icon} title={title} />
-      <View style={styles.track}>
+      <PressZone style={styles.track}>
         {options.map((option) => (
           <PressableScale
             key={option.value}
@@ -91,7 +94,7 @@ export function ChoiceRow<T extends string | number>({ icon, title, options, val
             </AppText>
           </PressableScale>
         ))}
-      </View>
+      </PressZone>
     </View>
   );
 }
@@ -109,16 +112,18 @@ export function TimeRow({ icon, title, minutes, onChange }: TimeProps) {
       <View style={styles.hidden}>
         <Label icon={icon} title={title} />
       </View>
-      <DateTimePicker
-        mode="time"
-        display="compact"
-        locale="uk-UA"
-        value={value}
-        themeVariant={scheme}
-        accentColor={colors.primary}
-        accessibilityLabel={title}
-        onValueChange={(_, date) => onChange(date.getHours() * 60 + date.getMinutes())}
-      />
+      <PressZone>
+        <DateTimePicker
+          mode="time"
+          display="compact"
+          locale="uk-UA"
+          value={value}
+          themeVariant={scheme}
+          accentColor={colors.primary}
+          accessibilityLabel={title}
+          onValueChange={(_, date) => onChange(date.getHours() * 60 + date.getMinutes())}
+        />
+      </PressZone>
     </View>
   );
 }
