@@ -1,0 +1,91 @@
+// Where the pages and the thumb of a tab bar stand while a finger moves them, and where they stop
+// (docs/16-stage-12.md). A position is a page number with a fraction: 0.5 is half way between the
+// first page and the second. Pure, without React Native; `'worklet'` lets a gesture call these on
+// the UI thread and means nothing anywhere else.
+
+/** Keeps a position between the first page and the last one. */
+export function clampPosition(position: number, count: number): number {
+  'worklet';
+  return Math.min(Math.max(position, 0), Math.max(count - 1, 0));
+}
+
+/** The page nearest to a position: the tab that is lit, and where a released thumb stops. */
+export function nearestPage(position: number, count: number): number {
+  'worklet';
+  return Math.round(clampPosition(position, count));
+}
+
+export type PageDrag = {
+  from: number; // the position when the drag began: a fraction if the pages were still moving
+  active: number; // the open page: one drag goes to its neighbours and no further
+  translation: number; // how far the finger went, pt; to the left is negative
+  width: number; // of a page, pt
+  count: number;
+};
+
+/** The position of pages that follow a finger: the finger goes left, the next page comes in. */
+export function dragPosition({ from, active, translation, width, count }: PageDrag): number {
+  'worklet';
+  if (width <= 0) return clampPosition(from, count);
+  const moved = from - translation / width;
+  return clampPosition(Math.min(Math.max(moved, active - 1), active + 1), count);
+}
+
+/** The speed of pages under a finger, in pages per second, from its speed in pt per second. */
+export function pageVelocity(fingerVelocity: number, width: number): number {
+  'worklet';
+  return width > 0 ? 0 - fingerVelocity / width : 0;
+}
+
+export type PageRelease = {
+  position: number;
+  active: number;
+  velocity: number; // of the finger, pt per second; to the left is negative
+  fling: number; // the speed that turns the page whatever the distance (motion.fling)
+  count: number;
+};
+
+/**
+ * The page that opens when the finger lets go: a fling decides by its direction, a slow release by
+ * the nearer page. A fling back towards the open page returns to it and does not pass it.
+ */
+export function releasePage({ position, active, velocity, fling, count }: PageRelease): number {
+  'worklet';
+  if (Math.abs(velocity) < fling) {
+    return nearestPage(Math.min(Math.max(position, active - 1), active + 1), count);
+  }
+  if (velocity < 0) return clampPosition(position < active ? active : active + 1, count);
+  return clampPosition(position > active ? active : active - 1, count);
+}
+
+/**
+ * The position that puts the middle of the thumb under a finger at `x`. `pad` is the padding of the
+ * track and the gap between its tabs, which are equal in SlidingTabs; the bottom bar has none.
+ */
+export function thumbPosition(x: number, width: number, count: number, pad = 0): number {
+  'worklet';
+  const step = (width - pad) / count; // from one tab to the next
+  if (!(step > 0)) return 0;
+  return clampPosition((x - pad / 2) / step - 0.5, count);
+}
+
+/** The page of the focused route. The router keeps visited routes only, in the order of visits. */
+export function focusedPage(
+  pages: readonly string[],
+  state: { index: number; routes: readonly { name: string }[] },
+): number {
+  return Math.max(0, pages.indexOf(state.routes[state.index]?.name ?? ''));
+}
+
+/** Pages that stay attached to the screen: the open one and its neighbours. */
+export function isNearby(page: number, active: number): boolean {
+  return Math.abs(page - active) <= 1;
+}
+
+/** The neighbour to mount next, one at a time, the following page first; null when both are there. */
+export function nextToMount(active: number, mounted: readonly number[], count: number): number | null {
+  const missing = [active + 1, active - 1].find(
+    (page) => page >= 0 && page < count && !mounted.includes(page),
+  );
+  return missing ?? null;
+}

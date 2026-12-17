@@ -27,6 +27,7 @@ src/words/           view-model екрана «Слова»: фільтри, п�
 src/training/        view-model навчальної сесії (без RN)
 src/quiz/            view-model вкладки «Тест» і проходження тесту (без RN)
 src/progress/        view-model вкладки «Прогрес», статистика й геометрія сітки (без RN)
+src/navigation/      жести вкладок: позиція сторінок і повзунка (без RN)
 src/feedback/        озвучка, звуки й вібрація сесії
 src/speech/          озвучка: пошук системних голосів
 src/profile/         view-model вкладки «Профіль» (без RN)

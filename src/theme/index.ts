@@ -119,6 +119,7 @@ export const sizes = {
   tile: 52,
   button: 52,
   tabIcon: 24,
+  tabBar: 49, // the bottom bar without its safe area, as iOS draws it
   icon: 22,
   row: 96, // a word row: one large word with room around it
   swipeAction: 128,
@@ -171,6 +172,8 @@ export const motion = {
   shake: 8,
   /** Pause between the summary parts appearing. */
   stagger: 90,
+  /** A drag let go faster than this, pt per second, turns the page whatever the distance. */
+  fling: 500,
 } as const;
 
 export const opacity = { pressedSoft: 0.85, disabled: 0.45 } as const;
