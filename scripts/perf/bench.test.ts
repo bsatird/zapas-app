@@ -26,7 +26,16 @@ import { gridCell, gridLayout } from '../../src/progress/grid';
 import { progressStats } from '../../src/progress/stats';
 import { createRng } from '../../src/srs/random';
 import { simple5 } from '../../src/srs/simple5';
-import { countByStatus, indexWords, listView, type Filters, type IndexedWord, type Rows } from '../../src/words/select';
+import {
+  COPY_ROWS,
+  countByStatus,
+  indexWords,
+  listView,
+  selectWords,
+  type Filters,
+  type IndexedWord,
+  type Rows,
+} from '../../src/words/select';
 import { sizes } from '../../src/theme';
 import { collectFacts } from '../../src/achievements/facts';
 import { shareWordList } from '../../src/db/openData';
@@ -218,6 +227,17 @@ describe('words screen', () => {
     withinBudget(await measure('tab counters', TAP, () => countByStatus(index, rowMap), 50));
     withinBudget(await measure('tab: Learning (newest first)', TAP, view('learning', {}), 50));
     withinBudget(await measure('tab: Known (newest first)', TAP, view('known', {}), 50));
+  });
+
+  // The pill of the switch is taken: the start of the two other segments, for their copies (stage 12).
+  test('copies of the two other segments', async () => {
+    const copies = (tabs: readonly ('new' | 'learning' | 'known')[], filters: Partial<Filters>) => () =>
+      tabs.map((tab) => selectWords(index, rowMap, tab, { ...none, ...filters }, COPY_ROWS));
+    withinBudget(await measure('switch copies: Learning + Known', TAP, copies(['learning', 'known'], {}), 50));
+    withinBudget(await measure('switch copies: Dictionary + Known', TAP, copies(['new', 'known'], {}), 50));
+    withinBudget(
+      await measure('switch copies: Dictionary + Known, search "a"', TAP, copies(['new', 'known'], { query: 'a' }), 50),
+    );
   });
 });
 

@@ -3,6 +3,7 @@
 // never be two (a second list of 5104 words is what threw the app out of memory in 10b).
 import { act, createElement, Profiler } from 'react';
 import { StyleSheet } from 'react-native';
+import { Dimensions } from 'react-native';
 import { createRoot, type Root, type TestInstance } from 'test-renderer'; // comes with jest-expo
 
 import WordsScreen from '../../../app/(tabs)/words';
@@ -10,13 +11,14 @@ import type { Word, WordStatus } from '../../db/types';
 import { createMemoryRepos } from '../../db/testing/memoryRepos';
 import { uk } from '../../i18n/uk';
 import { createLearningService } from '../../learning/LearningService';
-import { testWords } from '../../learning/testing/words';
+import { spelling, testWords } from '../../learning/testing/words';
 import { zonedCalendar } from '../../learning/testing/zonedCalendar';
 import { createRng } from '../../srs/random';
 import { simple5 } from '../../srs/simple5';
 import { motion, sizes, spacing } from '../../theme';
 import { reducedMotion } from '../../theme/reducedMotion';
 import { createWordsModel } from '../../words/model';
+import { COPY_ROWS } from '../../words/select';
 import { PageZonesProvider } from '../navigation/PressZone';
 import { DragsProvider, type DragLock } from '../navigation/usePillDrag';
 
@@ -62,7 +64,7 @@ jest.mock('react-native-gesture-handler/ReanimatedSwipeable', () => {
   const { View } = jest.requireActual('react-native');
   return {
     __esModule: true,
-    default: ({ children }: { children: unknown }) => create(View, null, children),
+    default: ({ children }: { children: unknown }) => create(View, { testID: 'swipe' }, children),
     SwipeDirection: { LEFT: 'left', RIGHT: 'right' },
   };
 });
@@ -208,6 +210,30 @@ afterEach(() => {
   act(() => root.unmount());
   jest.useRealTimers();
 });
+
+const WIDTH = Dimensions.get('window').width;
+const SPELLINGS = new Map(Array.from({ length: 20 }, (_, i) => [spelling(i + 1), i + 1]));
+const left = (node: TestInstance) => StyleSheet.flatten(node.props.style).left as number;
+/** The copies of segments beside the list: their slot, and the words or the text they show. */
+const copies = () =>
+  find((props) => props.importantForAccessibility === 'no-hide-descendants').map((copy) => {
+    const shown = find(() => true, copy).flatMap((node) => node.children.filter((child) => typeof child === 'string'));
+    return {
+      slot: left(copy) / WIDTH,
+      words: shown.filter((text) => SPELLINGS.has(text)).map((text) => SPELLINGS.get(text)!),
+      texts: shown,
+      swipes: find((props) => props.testID === 'swipe', copy).length,
+    };
+  });
+/** The slot of the one real list, and where the row of slots stands, in segments. */
+const listSlot = () => left(find((props) => props.testID === 'list')[0].parent!) / WIDTH;
+const rowAt = () => {
+  const [moved] = find((props) => StyleSheet.flatten(props.style)?.width === WIDTH * 3);
+  return -(StyleSheet.flatten(moved.props.style).transform[0].translateX as number) / WIDTH;
+};
+/** Renders the screen again: the styles of this mock are computed when React renders. */
+const rerender = () => act(() => state().setSessionOpen(!state().sessionOpen));
+const frame = () => act(() => void jest.advanceTimersByTime(20));
 
 const ids = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
 
@@ -393,4 +419,114 @@ test('«Слова» never has two lists: a drag over every segment and back', a
     expect(mockLists.mounted).toBe(1);
   }
   expect(mockLists.most).toBe(1);
+});
+
+describe('the copies of the other segments (5b)', () => {
+  test('come with the touch of the pill, beside the list, and nothing renders while the finger moves', async () => {
+    await open();
+    expect(copies()).toEqual([]);
+    grab(0);
+    const before = renders;
+    drag(0.5);
+    drag(1.7);
+    expect(renders).toBe(before);
+    expect(copies().map(({ slot }) => slot)).toEqual([1, 2]);
+    expect(listSlot()).toBe(0);
+    expect(mockLists.mounted).toBe(1);
+  });
+
+  test('the row of the list and the copies stands where the pill is', async () => {
+    await open();
+    grab(0);
+    drag(0.5);
+    rerender();
+    expect(rowAt()).toBeCloseTo(0.5);
+    drag(1.25);
+    rerender();
+    expect(rowAt()).toBeCloseTo(1.25);
+  });
+
+  test('show the start of each list: plain rows, no more than COPY_ROWS, no swipe', async () => {
+    await open({ known: 3 });
+    const [, learning] = find((props) => props.accessibilityRole === 'tab');
+    act(() => learning.props.onClick({ nativeEvent: {} }));
+    frame();
+    act(() => mockLists.load());
+    grab(1);
+    const [dictionary, known] = copies();
+    expect(dictionary.words).toEqual(ids(4, 4 + COPY_ROWS - 1));
+    expect(known.words.sort()).toEqual([1, 2, 3]);
+    expect([dictionary.swipes, known.swipes]).toEqual([0, 0]);
+    expect(find((props) => props.testID === 'swipe').length).toBe(6); // the rows of the real list only
+  });
+
+  test('an empty segment is shown as empty', async () => {
+    await open();
+    grab(0);
+    const [, known] = copies();
+    expect(known.words).toEqual([]);
+    expect(known.texts).toContain(uk.words.empty.known);
+  });
+
+  test('the search goes into the copies too', async () => {
+    const model = await open({ known: 3 });
+    act(() => model.getState().setQuery('переклад1'));
+    grab(0);
+    const [learning, known] = copies();
+    expect(learning.words.sort((a, b) => a - b)).toEqual(ids(15, 19));
+    expect(known.words).toEqual([1]);
+  });
+
+  test('after the release the opened segment keeps its copy until its list has drawn', async () => {
+    await open();
+    grab(0);
+    drag(1);
+    release(1);
+    expect(listSlot()).toBe(1);
+    expect(copies().map(({ slot }) => slot)).toEqual([0, 1, 2]);
+    frame(); // a spring takes longer than a frame
+    rest();
+    expect(copies().map(({ slot }) => slot)).toEqual([1]);
+    act(() => mockLists.load());
+    expect(copies()).toEqual([]);
+    expect(mockLists.most).toBe(1);
+  });
+
+  test('a list that draws before the row is at rest leaves only the copies of the others', async () => {
+    await open();
+    grab(0);
+    drag(1);
+    release(1);
+    act(() => mockLists.load());
+    expect(copies().map(({ slot }) => slot)).toEqual([0, 2]);
+    rest();
+    frame();
+    expect(copies()).toEqual([]);
+  });
+
+  test('an empty segment opened by a drag needs no copy: FlashList draws it at once', async () => {
+    await open();
+    grab(0);
+    drag(2);
+    release(2);
+    rest();
+    frame();
+    expect(copies()).toEqual([]);
+    expect(texts()).toContain(uk.words.empty.known);
+  });
+
+  test('a press: the new list at once, and for a frame its copy where the row still stands', async () => {
+    await open({ known: 3 });
+    const [, , known] = find((props) => props.accessibilityRole === 'tab');
+    act(() => known.props.onClick({ nativeEvent: {} }));
+    expect(listSlot()).toBe(2);
+    expect(copies().map(({ slot, words }) => [slot, words.sort()])).toEqual([
+      [0, [1, 2, 3]],
+      [2, [1, 2, 3]],
+    ]);
+    frame();
+    act(() => mockLists.load());
+    expect(copies()).toEqual([]);
+    expect(mockLists.most).toBe(1);
+  });
 });

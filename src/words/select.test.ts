@@ -106,3 +106,37 @@ describe('tabs', () => {
     expect(countByStatus(index, rows)).toEqual({ new: 1, learning: 2, known: 2 });
   });
 });
+
+// The copy of a neighbouring segment (docs/16-stage-12.md, step 5) shows the start of its list.
+describe('the first words of a tab', () => {
+  const many = Array.from({ length: 60 }, (_, i) =>
+    testWord(i + 1, {
+      word: `${['book', 'run', 'note'][i % 3]}${i}`,
+      translation: i % 4 === 0 ? `книга${i}` : `слово${i}`,
+      level: (['A1', 'A2', 'B1'] as const)[i % 3],
+    }),
+  );
+  const bigIndex = indexWords(many);
+  const stamp = (i: number) => `2026-12-${String((i % 28) + 1).padStart(2, '0')}T00:00:00.000Z`;
+  const bigRows = rowsOf(
+    ...many.filter((_, i) => i % 5 === 1).map((w, i) => row(w.id, 'learning', stamp(i * 7))),
+    ...many.filter((_, i) => i % 5 === 2).map((w, i) => row(w.id, 'known', stamp(i * 3))),
+  );
+
+  const cases: [string, Partial<Filters>][] = [
+    ['no search', {}],
+    ['a search', { query: 'book' }],
+    ['a search that starts some words and is inside others', { query: 'ok' }],
+    ['a Ukrainian search', { query: 'книга' }],
+    ['a level', { levels: ['A2'] }],
+    ['no match', { query: 'zzz' }],
+  ];
+  describe.each(['new', 'learning', 'known'] as const)('%s', (tab) => {
+    test.each(cases)('%s: the same start as the whole list', (_, filters) => {
+      const whole = selectWords(bigIndex, bigRows, tab, { ...none, ...filters });
+      for (const limit of [0, 1, 7, 100]) {
+        expect(selectWords(bigIndex, bigRows, tab, { ...none, ...filters }, limit)).toEqual(whole.slice(0, limit));
+      }
+    });
+  });
+});
