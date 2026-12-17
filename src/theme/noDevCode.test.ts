@@ -25,3 +25,11 @@ test('no development-only code in src/ and app/', () => {
   expect(existsSync(join(root, 'src/components/dev'))).toBe(false);
   expect(Object.keys(uk)).not.toContain('dev');
 });
+
+test('no leftovers of the palette experiment', () => {
+  const found = [...sources(join(root, 'src')), ...sources(join(root, 'app'))]
+    .filter((path) => /ТИМЧАСОВО|тимчасово|ENABLE_PALETTE_PICKER|paletteExperiment|palette-experiment/i.test(readFileSync(path, 'utf-8')))
+    .map((path) => relative(root, path));
+  expect(found).toEqual([]);
+  expect(Object.keys(uk)).not.toContain('paletteExperiment');
+});

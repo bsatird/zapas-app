@@ -91,6 +91,40 @@ it('wipes all user data and keeps the schema', async () => {
   expect(await db.all('SELECT version FROM schema_migrations')).toEqual([{ version: 1 }, { version: 2 }]);
 });
 
+describe('the palette is the look, not progress', () => {
+  it('a backup holds it', async () => {
+    const { settings, userData } = await filled();
+    await settings.set('palette', 'graphite');
+    expect((await userData.read()).settings.palette).toBe('graphite');
+  });
+
+  it('a wipe keeps it and clears every other setting', async () => {
+    const { db, settings, userData } = await filled();
+    await settings.set('palette', 'forest');
+    await settings.set('theme', 'dark');
+    await userData.wipe();
+    expect((await userData.read()).settings).toEqual({ ...EMPTY_DEFAULTS, palette: 'forest' });
+    expect(await db.all('SELECT key FROM settings')).toEqual([{ key: 'palette' }]);
+  });
+
+  it('a backup that holds one replaces it', async () => {
+    const { settings, userData } = await filled();
+    await settings.set('palette', 'forest');
+    const data = await userData.read();
+    await userData.replace({ ...data, settings: { ...data.settings, palette: 'sea' } });
+    expect(await settings.get('palette')).toBe('sea');
+  });
+
+  it('a backup from before palettes keeps the current one', async () => {
+    const { settings, userData } = await filled();
+    const data = await userData.read();
+    const { palette: _, ...older } = data.settings;
+    await settings.set('palette', 'violet');
+    await userData.replace({ ...data, settings: older });
+    expect(await settings.get('palette')).toBe('violet');
+  });
+});
+
 it('counts every replace and wipe from the moment it is asked for', async () => {
   const { userData } = await open();
   const data = await userData.read();

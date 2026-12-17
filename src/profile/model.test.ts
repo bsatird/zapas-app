@@ -53,6 +53,7 @@ async function setup(options: { voice?: boolean; pick?: string | null; access?: 
     ukrainianVoice: async () => options.voice ?? true,
     applyAudioMode: (on) => log.push(`audio ${on}`),
     applyTheme: (choice) => log.push(`theme ${choice}`),
+    applyPalette: (id) => log.push(`palette ${id}`),
     onDataChanged: async (what) => void log.push(`data ${what}`),
   });
   await model.getState().load();
@@ -63,14 +64,18 @@ const s = (model: ProfileModel) => model.getState();
 const quiet = () => jest.spyOn(console, 'error').mockImplementation(() => undefined);
 const answer = (...answers: ImportAnswer[]) => jest.fn(async () => answers.shift() ?? 'cancel');
 
-async function backupText(userName: string) {
+/** A backup with palette 'sea'; `palette: 'absent'` drops it, as in a file from before palettes. */
+async function backupText(userName: string, palette: unknown = 'sea') {
   const env = await setup();
   await env.userData.wipe();
   await env.progress.save(progress(3, KNOWN));
   await env.settings.set('userName', userName);
   await env.settings.set('playInSilentMode', true);
   await env.settings.set('theme', 'dark');
-  return serializeBackup(await env.userData.read(), {
+  const data = await env.userData.read();
+  const { palette: _, ...older } = data.settings;
+  const settings = palette === 'absent' ? older : { ...data.settings, palette };
+  return serializeBackup({ ...data, settings } as typeof data, {
     schemaVersion: 1,
     contentVersion: 'v1',
     exportedAt: '2026-12-01T00:00:00.000Z',
@@ -87,6 +92,15 @@ describe('loading and settings', () => {
     expect(log).toEqual(['theme dark']);
     expect(await settings.get('theme')).toBe('dark');
     expect(s(model).settings?.theme).toBe('dark');
+  });
+
+  it('applies a chosen palette at once and keeps it', async () => {
+    const { model, settings, log } = await setup();
+    expect(s(model).settings?.palette).toBe('mint');
+    await s(model).set('palette', 'violet');
+    expect(log).toEqual(['palette violet']);
+    expect(await settings.get('palette')).toBe('violet');
+    expect(s(model).settings?.palette).toBe('violet');
   });
 
   it('does not apply a theme that was not saved', async () => {
@@ -213,7 +227,7 @@ describe('import', () => {
     await s(model).importData(answer('replace'));
     expect((await userData.read()).wordProgress.map((row) => row.wordId)).toEqual([3]);
     expect(s(model)).toMatchObject({ notice: 'imported', known: 1, settings: { userName: 'З файлу' } });
-    expect(log).toEqual(['audio true', 'theme dark', 'data imported']);
+    expect(log).toEqual(['audio true', 'theme dark', 'palette sea', 'data imported']);
   });
 
   it('can save a copy of the current data first, then asks again', async () => {
@@ -224,6 +238,20 @@ describe('import', () => {
     const copy = parseBackup(shared[0].text, 1);
     expect(copy.ok && copy.backup.data.wordProgress).toHaveLength(3);
     expect(s(model).notice).toBe('imported');
+  });
+
+  it.each([
+    ['a palette the file holds is applied', 'sea', 'sea'],
+    ['a file from before palettes keeps the current one', 'absent', 'forest'],
+    ['an unknown palette (a later app) becomes the default', 'neon', 'mint'],
+    ['a broken palette becomes the default', 42, 'mint'],
+  ])('%s', async (_, inFile, expected) => {
+    const { model, settings, log } = await setup({ pick: await backupText('З файлу', inFile) });
+    await settings.set('palette', 'forest');
+    await s(model).importData(answer('replace'));
+    expect(s(model)).toMatchObject({ notice: 'imported', settings: { palette: expected } });
+    expect(await settings.get('palette')).toBe(expected);
+    expect(log).toContain(`palette ${expected}`);
   });
 
   it('keeps the data when writing fails', async () => {
@@ -254,7 +282,17 @@ describe('reset', () => {
     expect(steps).toEqual([1, 2]);
     expect((await userData.read()).wordProgress).toEqual([]);
     expect(s(model)).toMatchObject({ notice: 'wiped', known: 0, settings: { userName: '' } });
-    expect(log).toEqual(['audio false', 'theme system', 'data wiped']);
+    expect(log).toEqual(['audio false', 'theme system', 'palette mint', 'data wiped']);
+  });
+
+  it('keeps the chosen palette: it is the look, not progress', async () => {
+    const { model, settings, log } = await setup();
+    await s(model).set('palette', 'clay');
+    await settings.set('theme', 'dark');
+    await s(model).reset(async () => true);
+    expect(s(model)).toMatchObject({ notice: 'wiped', settings: { palette: 'clay', theme: 'system' } });
+    expect(await settings.get('palette')).toBe('clay');
+    expect(log).toEqual(['palette clay', 'audio false', 'theme system', 'palette clay', 'data wiped']);
   });
 
   it('the rest of the app follows the wiped data even when this screen cannot show it', async () => {

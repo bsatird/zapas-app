@@ -79,7 +79,9 @@ test('no colours outside the theme tokens in src/ and app/', () => {
   expect(found).toEqual([]);
 });
 
-test('the splash screen takes the page colour of each theme', () => {
+// The splash is native and drawn before any setting is read: it takes the default palette's page
+// colour; with another palette it shows for a moment in the default's (docs/07-palettes.md).
+test('the splash screen takes the page colour of each theme of the default palette', () => {
   const splash = appJson.expo.plugins.find((p) => Array.isArray(p) && p[0] === 'expo-splash-screen') as [
     string,
     { backgroundColor: string; dark: { backgroundColor: string } },

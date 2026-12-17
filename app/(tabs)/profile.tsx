@@ -10,6 +10,7 @@ import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
 import { ProfileHeader } from '../../src/components/profile/ProfileHeader';
+import { PalettePicker } from '../../src/components/profile/PalettePicker';
 import { askImport, askReset } from '../../src/components/profile/questions';
 import { ActionRow, ChoiceRow, SwitchRow, ValueRow } from '../../src/components/profile/rows';
 import { Section } from '../../src/components/profile/Section';
@@ -26,7 +27,7 @@ import { createProfileModel, DAILY_OPTIONS, remindersBlocked, remindersOn, shown
 import { voicesForLanguage } from '../../src/speech/voices';
 
 import manifest from '../../assets/db/words.manifest.json';
-import { applyThemeChoice } from '../../src/theme/appearance';
+import { applyPalette, applyThemeChoice } from '../../src/theme/appearance';
 import { useTheme } from '../../src/theme/useTheme';
 import { useAnnounce } from '../../src/components/useAnnounce';
 
@@ -54,6 +55,7 @@ export default function ProfileScreen() {
       ukrainianVoice: async () => voicesForLanguage(await Speech.getAvailableVoicesAsync(), 'uk').length > 0,
       applyAudioMode,
       applyTheme: applyThemeChoice,
+      applyPalette,
       onDataChanged: async () => {
         // Reminders and achievements follow the new data even if the word lists fail to refresh.
         try {
@@ -154,6 +156,7 @@ export default function ProfileScreen() {
               value={stored.theme}
               onChange={(v) => set('theme', v)}
             />
+            <PalettePicker value={stored.palette} onChange={(id) => set('palette', id)} />
             <ValueRow icon="globe" title={text.language} value={text.languageUk} />
           </Section>
 

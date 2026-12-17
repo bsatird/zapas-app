@@ -36,7 +36,7 @@ src/reminders/       локальні нагадування: план тижн�
 src/achievements/    досягнення: каталог, обчислення з історії, синхронізація (без RN)
 src/entitlements/    доступ до функцій/слів (зараз усе відкрито) — точка для монетизації
 src/i18n/uk.ts       УСІ тексти інтерфейсу
-src/theme/           токени (light/dark), useTheme/themed, рух, контраст, «Зменшити рух»
+src/theme/           токени (6 палітр × light/dark), useTheme/themed, рух, контраст, «Зменшити рух»
 src/components/      спільні UI-компоненти
 scripts/wordlist/    генерація бази слів
 scripts/perf/        заміри швидкодії на тимчасовій базі 5000 слів (npm run bench)
@@ -80,6 +80,7 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/04-word-db.md](docs/04-word-db.md) — пайплайн, схеми БД ([13-word-sources](docs/13-word-sources.md) — джерела й ліцензії).
 - [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md); 116 — [05-decisions-10b](docs/05-decisions-10b.md); 117+ — [05-decisions-12](docs/05-decisions-12.md)).
 - [docs/07-design-polish.md](docs/07-design-polish.md) — токени вигляду й правила руху.
+- [docs/07-palettes.md](docs/07-palettes.md) — 6 палітр на вибір, збереження, правило нової палітри.
 - [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. Етап 12 (жести навігації) завершено, 10c скасовано; далі — за планом.
 - [docs/08-open-questions.md](docs/08-open-questions.md) — відкриті питання, ризики, після MVP.
 - [docs/09-performance.md](docs/09-performance.md) — заміри швидкодії, бюджети, ручна перевірка.

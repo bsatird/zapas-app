@@ -32,7 +32,7 @@ iPhone through [Expo Go](https://expo.dev/go), which loads it from your computer
 | Rewards | 25 achievements; avatar icons and colours that unlock with them |
 | Reminders | Optional daily local notification |
 | Backup | Export progress to a file and import it back |
-| Look and access | Light and dark themes, VoiceOver, large text, Reduce Motion |
+| Look and access | Light and dark themes, six colour palettes to choose from, VoiceOver, large text, Reduce Motion |
 
 ## How it works
 

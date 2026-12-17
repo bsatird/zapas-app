@@ -350,6 +350,15 @@ export const uk = {
       done: 'Готово',
     },
   },
+  // Names of the palettes in «Профіль» (src/theme/paletteIds.ts); the first is the default.
+  palettes: {
+    mint: 'М’ята і корал',
+    sea: 'Спокійне море',
+    clay: 'Тепла глина',
+    graphite: 'Графіт',
+    forest: 'Лісова',
+    violet: 'Вечірня фіалка',
+  },
   profile: {
     loading: 'Відкриваємо профіль…',
     name: 'Ім’я',
@@ -369,6 +378,7 @@ export const uk = {
     choice: (label: string, option: string) => `${label}: ${option}`,
     theme: 'Оформлення',
     themes: { system: 'Як у системі', light: 'Світла', dark: 'Темна' },
+    palette: 'Палітра',
     language: 'Мова інтерфейсу',
     languageUk: 'Українська',
     dataTitle: 'Дані',

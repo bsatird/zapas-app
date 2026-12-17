@@ -7,10 +7,15 @@ import { createSettingsRepo } from './settingsRepo';
 import { createStatsRepo } from './statsRepo';
 import type { Settings, UserDataRepo } from './types';
 
-const TABLES = ['word_progress', 'daily_activity', 'test_attempts', 'settings', 'achievements'];
+const TABLES = ['word_progress', 'daily_activity', 'test_attempts', 'achievements'];
 
-async function clear(tx: SqlExecutor) {
+/** Settings that belong to the device's look, not to progress: a reset keeps them, and so does a
+ * backup that does not hold them (a file from before they existed). */
+export const KEPT_SETTINGS: readonly (keyof Settings)[] = ['palette'];
+
+async function clear(tx: SqlExecutor, keep: readonly string[]) {
   for (const table of TABLES) await tx.run(`DELETE FROM ${table}`);
+  await tx.run(`DELETE FROM settings WHERE key NOT IN (${keep.map(() => '?').join(', ')})`, [...keep]);
 }
 
 export function createUserDataRepo(db: Database): UserDataRepo {
@@ -35,7 +40,7 @@ export function createUserDataRepo(db: Database): UserDataRepo {
     replace: (data) => {
       generation += 1;
       return db.transaction(async (tx) => {
-        await clear(tx);
+        await clear(tx, KEPT_SETTINGS.filter((key) => !(key in data.settings)));
         const progress = createProgressRepo(tx);
         const stats = createStatsRepo(tx);
         const settings = createSettingsRepo(tx);
@@ -52,7 +57,7 @@ export function createUserDataRepo(db: Database): UserDataRepo {
 
     wipe: () => {
       generation += 1;
-      return db.transaction(clear);
+      return db.transaction((tx) => clear(tx, KEPT_SETTINGS));
     },
   };
 }

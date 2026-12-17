@@ -163,6 +163,7 @@ describe.each([
         speakTranslation: false,
         playInSilentMode: false,
         theme: 'system',
+        palette: 'mint',
         reminders: false,
         reminderTime: 1140,
         avatar: 'letter.mintSoft',
@@ -182,12 +183,13 @@ test('a corrupt or unknown stored setting falls back to the default', async () =
   await migrate(db, '2026-12-13T00:00:00.000Z');
   await db.exec(`INSERT INTO settings VALUES
     ('dailyGoal', 'not json'), ('sounds', '"yes"'), ('theme', '"neon"'), ('legacy', '1'),
-    ('reminderTime', '1440'), ('avatar', '"dragon.mint"')`);
+    ('reminderTime', '1440'), ('avatar', '"dragon.mint"'), ('palette', '"neon"')`);
   expect(await createSettingsRepo(db).getAll()).toMatchObject({
     dailyGoal: 10,
     sounds: true,
     theme: 'system',
     reminderTime: 1140,
     avatar: 'letter.mintSoft',
+    palette: 'mint',
   });
 });

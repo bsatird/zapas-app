@@ -1,4 +1,5 @@
 import { DEFAULT_AVATAR, isAvatar } from '../avatars/catalog';
+import { DEFAULT_PALETTE, isPaletteId } from '../theme/paletteIds';
 import type { SqlExecutor } from './database';
 import type { Settings, SettingsRepo } from './types';
 
@@ -12,6 +13,7 @@ export const DEFAULT_SETTINGS: Settings = {
   speakTranslation: false,
   playInSilentMode: false,
   theme: 'system',
+  palette: DEFAULT_PALETTE,
   reminders: false,
   reminderTime: 19 * 60,
   avatar: DEFAULT_AVATAR,
@@ -24,6 +26,7 @@ export const isMinuteOfDay = (v: unknown): boolean => Number.isInteger(v) && (v 
 
 const CHECKS: Partial<Record<keyof Settings, (value: unknown) => boolean>> = {
   theme: (v) => THEMES.includes(v),
+  palette: isPaletteId, // an unknown one (a later app) is the default
   reminderTime: isMinuteOfDay,
   avatar: isAvatar,
 };
