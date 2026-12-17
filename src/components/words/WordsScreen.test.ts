@@ -2,8 +2,7 @@
 // model of in-memory repos. FlashList is a stand-in that counts how many of it are mounted: there must
 // never be two (a second list of 5104 words is what threw the app out of memory in 10b).
 import { act, createElement, Profiler } from 'react';
-import { StyleSheet } from 'react-native';
-import { Dimensions } from 'react-native';
+import { Dimensions, StyleSheet } from 'react-native';
 import { createRoot, type Root, type TestInstance } from 'test-renderer'; // comes with jest-expo
 
 import WordsScreen from '../../../app/(tabs)/words';
