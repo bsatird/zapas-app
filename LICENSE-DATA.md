@@ -13,7 +13,9 @@ it is licensed under
 - `scripts/wordlist/curated/`: screening results, levels, generated batches, corrections
   and word ids;
 - `wordlist.csv` (English words and frequency ranks), which the pipeline writes to
-  `scripts/wordlist/out/`.
+  `scripts/wordlist/out/`;
+- `public/words/`: the recorded words of the web version, read by a speech model from the IPA of
+  the database (see «Recorded words» below).
 
 If you share this data or anything derived from it, credit the sources below, say what you
 changed, and use the same licence.
@@ -44,6 +46,16 @@ The English data of wordfreq draws on:
 **Translations, examples, IPA, parts of speech and levels** were generated with a large language
 model (Claude, by Anthropic) following `scripts/wordlist/PROMPT.md`, and partly checked and
 corrected by hand. The levels are this project's own estimate, not an official CEFR scale.
+
+## Recorded words
+
+The recordings in `public/words/` were made with
+[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache License 2.0), voices
+`af_heart`, `af_bella`, `am_michael` and `am_fenrir`, from the IPA of this database; the words were
+cut out, trimmed and brought to one loudness. They are synthetic: no person said these words.
+Neither the model nor its code is included in this repository. According to its model card, its
+training data includes [Koniwa](https://github.com/koniwa/koniwa) `tnc` (CC BY 3.0) and
+[SIWIS](https://datashare.ed.ac.uk/handle/10283/2353) (CC BY 4.0).
 
 ## Tools used to build the data
 

@@ -3,6 +3,8 @@
 // find one fault and goes away with it. Turned off, it changes nothing and writes nothing.
 import { createStore } from 'zustand/vanilla';
 
+import { clipChoice } from './clipChoice.web';
+
 /** What can be taken away, one at a time, to see whether the fault goes with it. */
 export const SUSPECTS = ['sounds', 'cancel', 'pause', 'fallback', 'unlock', 'voice'] as const;
 export type Suspect = (typeof SUSPECTS)[number];
@@ -144,6 +146,7 @@ export function logText(): string {
     navigator.userAgent,
     `home screen=${(navigator as { standalone?: boolean }).standalone} audio session=${audioSession()?.type}/${audioSession()?.state}`,
     `voices=${voices.length} en-US=${voices.filter((voice) => voice.lang.replace('_', '-') === 'en-US').map((voice) => voice.name)}`,
+    `words from: ${clipChoice.getState().source} (${clipChoice.getState().voice})`,
     `removed now: ${removed.join(', ') || 'nothing'}`,
     ...lines,
   ].join('\n');

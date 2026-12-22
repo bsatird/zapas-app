@@ -1,5 +1,5 @@
 // The training session: lifecycle only, the state lives in src/training.
-import { useRouter } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { ActivityIndicator, AppState, KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
@@ -25,6 +25,7 @@ import { uk } from '../../src/i18n/uk';
 import { spacing } from '../../src/theme';
 import { enter, exit } from '../../src/theme/motion';
 import { themed, useTheme } from '../../src/theme/useTheme';
+import { createClipPractice } from '../../src/speech/clipPractice';
 import { createTrainingModel } from '../../src/training/model';
 
 export default function LearnScreen() {
@@ -32,17 +33,20 @@ export default function LearnScreen() {
   const { colors } = useTheme();
   const router = useRouter();
   const { model: words, learning } = useWords();
-  const { settings } = useData();
+  const { content, settings } = useData();
+  // ?clips=1, web only: recorded words, and nothing of it is saved (docs/19-pwa-speech.md).
+  const { clips } = useLocalSearchParams<{ clips?: string }>();
   const motivation = useMotivation();
-  const [model] = useState(() =>
-    createTrainingModel({
-      learning,
+  const [model] = useState(() => {
+    const practice = clips ? createClipPractice({ content, settings }, Date.now()) : null;
+    return createTrainingModel({
+      learning: practice ?? learning,
       settings,
-      afterSession: motivation.afterSession,
+      afterSession: practice ? undefined : motivation.afterSession,
       effects: createEffects(),
       screenReader: isScreenReaderOn,
-    }),
-  );
+    });
+  });
   const phase = useTraining(model, (s) => s.phase);
   const reason = useTraining(model, (s) => s.reason);
   const exercise = useTraining(model, (s) => s.exercise);

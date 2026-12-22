@@ -1,0 +1,18 @@
+# Recording of words with Kokoro-82M (docs/19-pwa-speech.md). Apart from the app and from
+# scripts/wordlist. Python 3.12: kokoro 0.9.4 does not install on 3.13 and later. From scripts/tts:
+#   uv venv --python 3.12 .venv      (or python3.12 -m venv .venv)
+#   uv pip install --python .venv --torch-backend cpu -r requirements.txt
+#   .venv/Scripts/python -m pytest tests
+#   .venv/Scripts/python make_clips.py           words.txt -> public/words, src/speech/clips.json
+#   .venv/Scripts/python check_ipa.py            our IPA against the dictionary of Kokoro, all words
+#   .venv/Scripts/python check_clips.py          what a recogniser hears in the files
+# HF_HOME=data/hf keeps the models (5 GB with the recognisers) in this folder. Set PYTHONUTF8=1.
+# torch 2.8: later ones have no torch.jit.script, which a dependency of misaki needs.
+kokoro==0.9.4
+misaki[en]==0.9.4
+torch==2.8.0
+transformers==4.57.6
+soundfile==0.14.0
+pyloudnorm==0.1.1
+scipy==1.16.3
+pytest==9.2.0

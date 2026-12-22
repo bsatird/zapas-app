@@ -1,21 +1,51 @@
 // The journal of speech on the screen: two small buttons over the app and a panel with the lines
 // and the switches (src/speech/speechLog.web.ts, docs/19-pwa-speech.md).
+import { usePathname, useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Modal, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
 import { uk } from '../i18n/uk';
-import { clearLog, logText, markHeard, remove, speechLog, SUSPECTS, turnLog } from '../speech/speechLog.web';
+import { chooseClips, CLIP_SOURCES, clipChoice } from '../speech/clipChoice.web';
+import { clearLog, log, logText, markHeard, remove, speechLog, SUSPECTS, turnLog } from '../speech/speechLog.web';
 import { rounded, sizes, spacing } from '../theme';
 import { themed } from '../theme/useTheme';
 import { AppText } from './AppText';
 import { Button } from './Button';
 import { PressableScale } from './PressableScale';
 import { Section } from './profile/Section';
-import { SwitchRow } from './profile/rows';
+import { ActionRow, ChoiceRow, SwitchRow } from './profile/rows';
 
 const text = uk.speechLog;
+const SOURCES = CLIP_SOURCES.map((source) => ({ value: source, label: text.sources[source] }));
+const VOICES = Object.entries(text.clipVoices).map(([value, label]) => ({ value, label }));
+
+function Clips({ onClose }: { onClose: () => void }) {
+  const router = useRouter();
+  const busy = ['/learn', '/test-run'].includes(usePathname());
+  const { source, voice } = useStore(clipChoice);
+  const choose = (choice: Parameters<typeof chooseClips>[0]) => {
+    chooseClips(choice);
+    log('CHOICE', Object.values(choice).join(' '));
+  };
+  const practise = () => {
+    onClose();
+    router.push('/learn?clips=1');
+  };
+  return (
+    <>
+      <Section title={text.clipsTitle}>
+        <ChoiceRow icon="speaker.wave.2.fill" title={text.source} options={SOURCES} value={source} onChange={(value) => choose({ source: value })} />
+        <ChoiceRow icon="waveform" title={text.clipVoice} options={VOICES} value={voice} onChange={(value) => choose({ voice: value })} />
+        <ActionRow icon="target" title={text.practice} hint={busy ? text.practiceBusy : text.practiceHint} disabled={busy} onPress={practise} />
+      </Section>
+      <AppText variant="caption" color="textMuted">
+        {text.clipsHint}
+      </AppText>
+    </>
+  );
+}
 
 /** On its own: every tap adds a line, and a switch drawn anew in the middle of its tap loses it. */
 function Lines() {
@@ -47,6 +77,7 @@ function Panel({ onClose }: { onClose: () => void }) {
         <Button label={text.copy} variant="primary" onPress={copy} />
         {copied !== null && <AppText color={copied ? 'successText' : 'errorText'}>{copied ? text.copied : text.copyFailed}</AppText>}
         <Button label={text.close} onPress={onClose} />
+        <Clips onClose={onClose} />
         <Section title={text.switchesTitle}>
           {SUSPECTS.map((suspect) => (
             <SwitchRow

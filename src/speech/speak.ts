@@ -67,6 +67,11 @@ export function speakEnglish(text: string, choice: string = saved): void {
   });
 }
 
+/** The word is about to be read: on the web its recording is loaded. */
+export function prepareEnglish(text: string): void {
+  Speech.prepare(text);
+}
+
 /** Queues Ukrainian text after whatever is being read. `onDone` also comes after a failure. */
 export function speakUkrainian(text: string, onDone?: () => void): void {
   Speech.speak(text, {

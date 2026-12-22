@@ -82,6 +82,8 @@ export function createQuizModel(deps: QuizDeps) {
       set({ phase: 'question', question, number, chosen: null, manual: false });
       // Automatic reading would talk over VoiceOver; the speaker button stays.
       if (options.speech && !reader && !closed) effects.speak(question.word.word);
+      const following = questions[number];
+      if (options.speech && following) effects.prepare(following.word.word);
     }
 
     // Reads the translation and, after a right answer, moves on: after 0.8 s, but not before

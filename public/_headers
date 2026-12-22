@@ -2,3 +2,5 @@
   Cross-Origin-Embedder-Policy: credentialless
   Cross-Origin-Opener-Policy: same-origin
   X-Robots-Tag: noindex
+/words/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -39,6 +39,7 @@ src/i18n/uk.ts       УСІ тексти інтерфейсу
 src/theme/           токени (6 палітр × light/dark), useTheme/themed, рух, контраст, «Зменшити рух»
 src/components/      спільні UI-компоненти
 scripts/wordlist/    генерація бази слів
+scripts/tts/         записи слів для веб-версії (Kokoro, Python 3.12, окреме середовище)
 scripts/perf/        заміри швидкодії на тимчасовій базі 5000 слів (npm run bench)
 docs/                специфікація
 ```
@@ -71,6 +72,7 @@ npx expo install <пакет>  # додавати залежності тіль�
 node scripts/web/build.js # веб-збірка в dist/ з перевіркою перед публікацією (docs/18-pwa.md)
 scripts/wordlist/.venv/Scripts/python scripts/wordlist/build_all.py    # база слів з нуля
 scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тести пайплайну
+scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи слів (docs/19-pwa-speech.md)
 ```
 
 ## Документація
@@ -93,4 +95,4 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/16-stage-12.md](docs/16-stage-12.md) — етап 12: підсумок, правила жестів, обмеження.
 - [docs/17-speech.md](docs/17-speech.md) — озвучка: вибір голосу й швидкості, відкат, особливості iOS.
 - [docs/18-pwa.md](docs/18-pwa.md) — PWA: перевірка здійсненності (гілка `pwa-research`), план і питання.
-- [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: збій озвучки в тесті на iPhone, журнал озвучки, запасний варіант.
+- [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: озвучка записаними словами (прототип), журнал озвучки, оцінка для всіх слів.

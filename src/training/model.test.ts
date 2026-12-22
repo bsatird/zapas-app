@@ -45,7 +45,9 @@ async function setup(options: SetupOptions = {}) {
     englishVoiceAvailable: async () => true,
   });
   const log: string[] = [];
+  const prepared: string[] = [];
   const effects = {
+    prepare: (text: string) => prepared.push(text),
     speak: (text: string, o?: { translation?: string }) =>
       log.push(o?.translation ? `speak ${text} + ${o.translation}` : `speak ${text}`),
     speakTranslation: (text: string) => log.push(`translation ${text}`),
@@ -63,7 +65,7 @@ async function setup(options: SetupOptions = {}) {
       return ACHIEVEMENTS.filter((a) => a.id === 'sessions_1');
     },
   });
-  return { ...repos, learning, model, log };
+  return { ...repos, learning, model, log, prepared };
 }
 
 const s = (model: TrainingModel) => model.getState();
@@ -89,6 +91,26 @@ async function runToSummary(model: TrainingModel) {
     s(model).next();
   }
 }
+
+describe('recordings are asked for ahead', () => {
+  it('of the word on screen, and of the next one as soon as an answer is saved', async () => {
+    const { model, prepared } = await setup({ stage: 2 });
+    await s(model).start();
+    const first = word(model).word;
+    expect(prepared).toEqual([first]); // read after the answer
+    await answer(model, true);
+    s(model).next();
+    const second = word(model).word;
+    expect(prepared).toEqual([first, second, second]);
+  });
+
+  it('not at all with speech turned off', async () => {
+    const { model, prepared } = await setup({ settings: { speech: false } });
+    await s(model).start();
+    await answer(model, true);
+    expect(prepared).toEqual([]);
+  });
+});
 
 describe('start', () => {
   it('shows the first exercise with empty input and no progress', async () => {
