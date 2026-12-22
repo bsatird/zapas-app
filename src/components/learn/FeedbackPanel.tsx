@@ -29,7 +29,7 @@ export function FeedbackPanel({ model }: { model: TrainingModel }) {
 
   // VoiceOver goes to the verdict and reads it together with the right answer.
   useEffect(() => {
-    if (title.current) AccessibilityInfo.sendAccessibilityEvent(title.current, 'focus');
+    if (title.current) AccessibilityInfo.sendAccessibilityEvent?.(title.current, 'focus');
   }, []);
 
   return (

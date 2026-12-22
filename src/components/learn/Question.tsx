@@ -9,7 +9,7 @@ export function Question({ prompt, children }: { prompt: string; children: React
   const caption = useRef<React.ComponentRef<typeof Text>>(null);
 
   useEffect(() => {
-    if (caption.current) AccessibilityInfo.sendAccessibilityEvent(caption.current, 'focus');
+    if (caption.current) AccessibilityInfo.sendAccessibilityEvent?.(caption.current, 'focus');
   }, []);
 
   return (
