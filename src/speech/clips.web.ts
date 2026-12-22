@@ -2,6 +2,7 @@
 import { clipChoice } from './clipChoice.web';
 import { createClipPlayer } from './clipPlayer.web';
 import clips from './clips.json';
+import { safariHoldsMs } from './safariVoice.web';
 import { log } from './speechLog.web';
 
 const ids = new Map(Object.entries(clips.words).map(([word, id]) => [word.toLowerCase(), id]));
@@ -24,5 +25,6 @@ export const clipPlayer = createClipPlayer({
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.arrayBuffer();
   },
+  heldFor: safariHoldsMs,
   log,
 });

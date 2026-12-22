@@ -7,6 +7,12 @@
 // page cannot notice (276687). So no context outlives a stay in the background: the page closes it when
 // hidden, and the first tap after the return makes a new one. And a sound counts only once currentTime
 // moves.
+//
+// The voice of Safari takes the sound away too: iOS interrupts the context 0.75 s after it begins to read.
+// So an interruption stops nothing by itself. While Safari reads, the context is neither made nor woken:
+// that is done before the next file, by the tap, or without one by the file itself.
+
+import { SETTLE_MS } from './safariVoice.web';
 
 /** Cut off at once, a sound clicks; faded over this time it does not. */
 export const FADE_S = 0.015;
@@ -40,6 +46,8 @@ export type ClipPlayer = ReturnType<typeof createClipPlayer>;
 type Deps = {
   createContext: () => AudioContext;
   fetchBytes: (url: string) => Promise<ArrayBuffer>;
+  /** How long to leave Web Audio alone, in ms. Infinity: another voice is reading. */
+  heldFor?: () => number;
   log?: (what: string, detail: string) => void;
 };
 
@@ -61,16 +69,16 @@ function drop({ source, volume }: Sound): void {
   volume.disconnect();
 }
 
-export function createClipPlayer({ createContext, fetchBytes, log = () => undefined }: Deps) {
+export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0, log = () => undefined }: Deps) {
   let context: AudioContext | undefined;
   let clock = { time: 0, since: 0 }; // what the context showed, and since when (Date.now())
   const files = new Map<string, Promise<ArrayBuffer>>(); // the one used longest ago comes first
   let clips = new Map<string, Promise<Clip>>(); // decoded by this context, as the next one
   let decoded = new Map<string, Clip>();
-  let interrupted = () => {};
   let turn = 0; // of the word asked for last: an older one's events are ignored
   let timer: ReturnType<typeof setTimeout> | undefined; // of that word
-  let playing: (Sound & { heard: boolean }) | undefined;
+  let later: ReturnType<typeof setTimeout> | undefined; // a tap that came while Web Audio was held
+  let playing: (Sound & { heard: boolean; fail: (reason: string) => void }) | undefined;
   let silentAt = 0; // when the word cut off last has faded out
 
   const about = () => (context ? `${context.state} t=${context.currentTime.toFixed(3)}` : 'no context');
@@ -86,7 +94,7 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
     created.addEventListener('statechange', () => {
       if (created !== context) return;
       log('context', about());
-      if ((created.state as string) === 'interrupted') interrupted();
+      if ((created.state as string) === 'interrupted' && playing?.heard) playing.fail('interrupted');
     });
     log('context created', about());
     const urls = [...files.keys()];
@@ -104,8 +112,14 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
   function close(why: string): void {
     turn += 1;
     clearTimeout(timer);
+    clearTimeout(later);
     if (playing) drop(playing);
     playing = undefined;
+    discard(why);
+  }
+
+  /** Only the context: a word that waits or loads goes on in the next one. */
+  function discard(why: string): void {
     if (!context) return;
     log('context closed', `(${why}) ${about()}`);
     const old = context;
@@ -189,6 +203,27 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
     sound.source.stop(silentAt);
   }
 
+  /** Inside a tap, or in a timer it has set: Safari lets that one begin a sound too. */
+  function wake(): void {
+    if (context) {
+      const stopped = context.state !== 'running' && context.currentTime > 0 && !playing;
+      const still = stillFor(context);
+      if (stopped || still >= STILL_MS) {
+        playing?.fail('the context stands still');
+        discard(`${context.state}, still for ${still} ms`);
+      }
+    }
+    const fresh = !context;
+    const on = context ?? open();
+    if (on.state === 'running') return;
+    resume(on);
+    if (!fresh) return;
+    const source = on.createBufferSource();
+    source.buffer = on.createBuffer(1, 1, on.sampleRate || 48000);
+    source.connect(on.destination);
+    source.start();
+  }
+
   function start(on: AudioContext, { buffer, from }: Clip, at: number): Sound {
     stillFor(on);
     const source = on.createBufferSource();
@@ -200,6 +235,59 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
     return { source, volume, context: on, at };
   }
 
+  /** The word asked for by turn `mine`, now that Web Audio may be used. */
+  function begin(url: string, mine: number, { onStart, onEnd, onFail }: ClipEvents): void {
+    const on = context;
+    if (!on) return onFail('no context until a tap');
+    if ((on.state as string) === 'interrupted') resume(on);
+    const fail = (reason: string) => {
+      if (mine !== turn) return;
+      turn += 1;
+      clearTimeout(timer);
+      if (playing) drop(playing);
+      playing = undefined;
+      onFail(`${reason}, ${about()}`);
+    };
+    timer = setTimeout(() => fail('not loaded'), LOAD_LIMIT_MS);
+    decode(url).then(
+      (clip) => {
+        if (mine !== turn) return;
+        clearTimeout(timer);
+        if (on !== context) return begin(url, mine, { onStart, onEnd, onFail }); // a tap has made a new one
+        const now = { ...start(on, clip, Math.max(on.currentTime, silentAt)), heard: false, fail };
+        const asked = Date.now();
+        const patience = now.context.currentTime > 0 ? START_LIMIT_MS : COLD_START_LIMIT_MS;
+        const length = clip.buffer.duration - clip.from;
+        playing = now;
+        const heard = () => {
+          now.heard = true;
+          onStart();
+        };
+        const finish = () => {
+          if (playing !== now) return;
+          clearTimeout(timer);
+          playing = undefined;
+          if (!now.heard) heard();
+          onEnd();
+        };
+        now.source.onended = finish;
+        const look = () => {
+          if (now.context.currentTime > now.at) {
+            // The clock may stop in the middle of a word too, and then nothing tells of its end.
+            timer = setTimeout(
+              () => (now.context.currentTime >= now.at + length ? finish() : fail('stopped in the middle')),
+              length * 1000 + END_LIMIT_MS,
+            );
+            heard();
+          } else if (Date.now() - asked >= patience) fail('the clock stands still');
+          else timer = setTimeout(look, LOOK_MS);
+        };
+        look();
+      },
+      (error: Error) => fail(error.message || error.name),
+    );
+  }
+
   return {
     load,
     stop,
@@ -207,79 +295,28 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
     about,
 
     close,
-    /** `run` is called when iOS takes the sound away while the page is still seen: a call, for one. */
-    onInterrupted(run: () => void): void {
-      interrupted = run;
-    },
 
     /** Call it inside every tap: Safari lets sound begin only there. Makes the context if there is none,
-     * and a new one instead of one that has stopped; the old one is not woken up. */
+     * and a new one instead of one that has stopped; the old one is not woken up. While another voice
+     * reads, only looks a moment later whether this very tap has cut it off. */
     unlock(): void {
-      if (context) {
-        const stopped = context.state !== 'running' && context.currentTime > 0 && !playing;
-        if (stopped || stillFor(context) >= STILL_MS) close(`still for ${stillFor(context)} ms`);
-      }
-      const fresh = !context;
-      const on = context ?? open();
-      if (on.state === 'running') return;
-      resume(on);
-      if (!fresh) return;
-      const source = on.createBufferSource();
-      source.buffer = on.createBuffer(1, 1, on.sampleRate || 48000);
-      source.connect(on.destination);
-      source.start();
+      const held = heldFor();
+      if (held === 0) return wake();
+      clearTimeout(later);
+      later = setTimeout(() => {
+        if (heldFor() !== Infinity) wake();
+      }, Math.min(held, SETTLE_MS));
     },
 
-    play(url: string, { onStart, onEnd, onFail }: ClipEvents): void {
+    play(url: string, events: ClipEvents): void {
       stop();
-      const on = context;
-      if (!on) return onFail('no context until a tap');
       const mine = turn;
-      const fail = (reason: string) => {
-        if (mine !== turn) return;
-        turn += 1;
-        clearTimeout(timer);
-        if (playing) drop(playing);
-        playing = undefined;
-        onFail(`${reason}, ${about()}`);
-      };
-      timer = setTimeout(() => fail('not loaded'), LOAD_LIMIT_MS);
-      decode(url).then(
-        (clip) => {
-          if (mine !== turn) return;
-          clearTimeout(timer);
-          const now = { ...start(on, clip, Math.max(on.currentTime, silentAt)), heard: false };
-          const asked = Date.now();
-          const patience = now.context.currentTime > 0 ? START_LIMIT_MS : COLD_START_LIMIT_MS;
-          const length = clip.buffer.duration - clip.from;
-          playing = now;
-          const begin = () => {
-            now.heard = true;
-            onStart();
-          };
-          const finish = () => {
-            if (playing !== now) return;
-            clearTimeout(timer);
-            playing = undefined;
-            if (!now.heard) begin();
-            onEnd();
-          };
-          now.source.onended = finish;
-          const look = () => {
-            if (now.context.currentTime > now.at) {
-              // The clock may stop in the middle of a word too, and then nothing tells of its end.
-              timer = setTimeout(
-                () => (now.context.currentTime >= now.at + length ? finish() : fail('stopped in the middle')),
-                length * 1000 + END_LIMIT_MS,
-              );
-              begin();
-            } else if (Date.now() - asked >= patience) fail('the clock stands still');
-            else timer = setTimeout(look, LOOK_MS);
-          };
-          look();
-        },
-        (error: Error) => fail(error.message || error.name),
-      );
+      const held = heldFor();
+      if (held === Infinity) return events.onFail('another voice is reading');
+      if (held > 0) {
+        load(url).catch(() => undefined); // asked for again below
+        timer = setTimeout(() => begin(url, mine, events), held);
+      } else begin(url, mine, events);
     },
 
     /** Plays a loaded sound now, over a word if need be. False: it cannot, or not yet, as in the tap

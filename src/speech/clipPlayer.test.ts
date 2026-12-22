@@ -314,6 +314,20 @@ describe('a context that does not sound', () => {
     expect(log).toEqual(['start cat', 'fail cat']);
   });
 
+  it('a tap that replaces the context does not lose a word still loading', async () => {
+    const { context, contexts, player, slow, log, handle } = setup();
+    player.unlock();
+    context.pass(1);
+    context.become('suspended');
+    player.play('slow-cat', handle('cat'));
+    player.unlock();
+    slow.get('slow-cat')!(bytesOf('slow-cat'));
+    await settle();
+    contexts[1].pass(1.1);
+    expect(log).toEqual(['start cat', 'end cat']);
+    expect(context.sources.map((source) => source.buffer!.name)).toEqual(['silence']);
+  });
+
   it('a new context does not wait for a moment by the clock of the old one', async () => {
     const { context, contexts, player, handle } = setup();
     player.unlock();
@@ -417,18 +431,18 @@ describe('a context that is closed when the page is hidden', () => {
   });
 });
 
-it('tells of an interruption of the present context only', () => {
-  const { contexts, player } = setup();
-  const interrupted = jest.fn();
-  player.onInterrupted(interrupted);
+it('a word interrupted in the middle fails at once; one of an old context does not matter', async () => {
+  const { contexts, player, log, handle } = setup();
   player.unlock();
-  contexts[0].become('interrupted');
-  expect(interrupted).toHaveBeenCalledTimes(1);
-  player.close('interrupted');
+  player.close('page hidden');
   player.unlock();
-  contexts[0].become('running');
+  player.play('cat', handle('cat'));
+  await settle();
+  contexts[1].pass(0.2);
   contexts[0].become('interrupted');
-  expect(interrupted).toHaveBeenCalledTimes(1);
+  expect(log).toEqual(['start cat']);
+  contexts[1].become('interrupted');
+  expect(log).toEqual(['start cat', 'fail cat']);
 });
 
 it('writes down what resume() answers, and that it does not', async () => {

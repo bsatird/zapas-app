@@ -6,6 +6,7 @@ import { getAvailableVoicesAsync, type SpeechOptions } from 'expo-speech';
 
 import { clipChoice } from './clipChoice.web';
 import { clipPlayer, clipUrl } from './clips.web';
+import { safariWentQuiet } from './safariVoice.web';
 import { isRemoved, log, logged, loggedSpeak } from './speechLog.web';
 
 export { getAvailableVoicesAsync };
@@ -51,6 +52,7 @@ export function stop(): void {
   if (!synth.speaking && !synth.pending) return log('stop: nothing is read');
   if (isRemoved('cancel')) return log('stop: cancel left out');
   logged('cancel', () => synth.cancel());
+  safariWentQuiet();
   clearTimeout(pause);
   pause = undefined;
   if (isRemoved('pause')) return;
@@ -69,8 +71,12 @@ export function speak(text: string, { language, voice, rate, onStart, onDone, on
   const chosen = voice && !isRemoved('voice') && window.speechSynthesis.getVoices().find((item) => item.voiceURI === voice);
   if (chosen) utterance.voice = chosen;
   utterance.onstart = () => void onStart?.();
-  utterance.onend = () => void onDone?.();
+  utterance.onend = () => {
+    safariWentQuiet();
+    void onDone?.();
+  };
   utterance.onerror = ({ error }) => {
+    safariWentQuiet();
     if (error !== 'interrupted' && error !== 'canceled') void onError?.(new Error(error));
   };
   const url = language === 'en-US' ? clipUrl(text) : undefined;

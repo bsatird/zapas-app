@@ -5,6 +5,7 @@ import { clipUrl } from './clips.web';
 import { prepare, speak, stop } from './engine.web';
 import { loadVoices, speakEnglish, START_TIMEOUT_MS } from './speak';
 import { LOAD_LIMIT_MS, RING_LIMIT_MS, START_LIMIT_MS } from './clipPlayer.web';
+import { SETTLE_MS } from './safariVoice.web';
 import { CHECK_PAUSE_MS, checkSound, WAY_LIMIT_MS } from './soundCheck.web';
 import { clearLog, remove, resetChecks, speechLog, turnLog } from './speechLog.web';
 import { bytesOf, FakeAudioContext, settle } from './testing/audioContext';
@@ -17,6 +18,7 @@ jest.mock('./engine', () => jest.requireActual('./engine.web'));
 const { getAvailableVoicesAsync } = jest.requireMock('expo-speech') as { getAvailableVoicesAsync: jest.Mock };
 
 class Utterance extends EventTarget {
+  onstart?: () => void;
   onend?: () => void;
   constructor(public text: string) {
     super();
@@ -26,6 +28,7 @@ class Utterance extends EventTarget {
 let context: FakeAudioContext; // the last one made
 const contexts: FakeAudioContext[] = [];
 const spoken: string[] = []; // by Safari
+let utterance: Utterance; // the last one it was given
 const fetched: string[] = [];
 const clicks: (() => void)[] = [];
 const pageChanges: (() => void)[] = [];
@@ -52,7 +55,10 @@ const synth = {
   speaking: false,
   pending: false,
   getVoices: () => [],
-  speak: ({ text }: Utterance) => void spoken.push(text),
+  speak: (asked: Utterance) => {
+    utterance = asked;
+    spoken.push(asked.text);
+  },
   cancel: () => {
     synth.speaking = false;
     spoken.push('cancel');
@@ -100,8 +106,9 @@ const say = (text: string, options = {}) => speak(text, { language: 'en-US', ...
 
 unlockSpeechOnFirstTouch();
 
+let hour = Date.now(); // every test an hour later: what was heard in the one before is long over
 beforeEach(() => {
-  jest.useFakeTimers();
+  jest.useFakeTimers({ now: (hour += 3_600_000) });
   contexts.length = 0;
   page('visible');
   tap(); // the user has touched the screen
@@ -341,20 +348,126 @@ describe('the page is hidden and seen again', () => {
     expect(spoken).toEqual(['like']);
   });
 
-  it('a call over a page that is still seen: the same silence, and the next tap starts afresh', async () => {
-    const old = context;
+  // A call, or the voice of Safari: the player cannot tell which (docs/19-pwa-speech.md).
+  it('only a hidden page silences everything: a file interrupted on a page still seen is read by Safari', async () => {
     say('like');
     await settle();
-    old.pass(0.2);
-    old.become('interrupted');
-    expect(old.state).toBe('closed');
-    jest.advanceTimersByTime(5000);
-    expect(spoken).toEqual([]);
+    context.pass(0.2);
+    context.become('interrupted');
+    expect(context.heardAt(context.currentTime)).toEqual([]);
+    expect(spoken).toEqual(['like']);
+    synth.speaking = true;
+    page('hidden');
+    expect(spoken).toEqual(['like', 'cancel']);
+    expect(context.state).toBe('closed');
+  });
+});
+
+// The journal of 2026-12-22: 0.75 s after Safari begins to read, iOS interrupts the AudioContext of the
+// page. That is the doing of the voice itself, and must not cut it off.
+describe('Safari reads and interrupts the context', () => {
+  const read = async (text = 'when') => {
+    say(text, { onDone: () => void done.push(text) });
+    synth.speaking = true;
+    utterance.onstart?.();
+    context.pass(0.75);
+    context.become('interrupted');
+    await settle();
+  };
+  const finish = () => {
+    synth.speaking = false;
+    utterance.onend?.();
+  };
+  const done: string[] = [];
+  const resumes = () => contexts.reduce((sum, one) => sum + one.resumes, 0);
+  beforeEach(() => {
+    page('hidden');
+    page('visible');
+    tap();
+    context.pass(0.1);
+    done.length = 0;
+  });
+  afterEach(() => void (synth.speaking = false));
+
+  it('after a return, word by word: each is read to its end', async () => {
+    for (const text of ['when', 'what', 'out']) {
+      tap();
+      await read(text);
+      expect(context.state).toBe('interrupted');
+      jest.advanceTimersByTime(700);
+      finish();
+      jest.advanceTimersByTime(1000);
+    }
+    expect(spoken).toEqual(['when', 'what', 'out']); // no cancel, nothing read twice
+    expect(done).toEqual(['when', 'what', 'out']);
+  });
+
+  it('while it reads, no context is made or woken, whatever is tapped', async () => {
+    await read();
+    const before = [contexts.length, resumes()];
+    tap();
+    tap();
+    jest.advanceTimersByTime(2000);
+    expect([contexts.length, resumes()]).toEqual(before);
+    expect(spoken).toEqual(['when']);
+  });
+
+  it('the next tap, when it has ended, makes a new context for the file', async () => {
+    await read();
+    finish();
+    jest.advanceTimersByTime(SETTLE_MS);
+    const old = context;
     tap();
     say('like');
     await settle();
+    expect(old.state).toBe('closed');
+    expect(context.heardAt(0)).toEqual([url('like')]);
+    context.pass(1.1);
+    expect(spoken).toEqual(['when']);
+  });
+
+  it('a tap that cuts it off for a recorded word: the file waits until the voice has let go', async () => {
+    say('when');
+    synth.speaking = true;
+    context.pass(0.3);
+    const old = context;
+    tap();
+    stop(); // as speakEnglish does
+    say('like');
+    await settle();
+    expect(old.heardAt(old.currentTime)).toEqual([]);
+    old.pass(0.1);
+    old.become('interrupted'); // 17…180 ms after the cut in the journal
+    old.pass((SETTLE_MS - 100) / 1000);
+    await settle();
     expect(context).not.toBe(old);
-    expect(context.heardAt(0)).toEqual([like]);
+    expect(context.heardAt(0)).toEqual([url('like')]);
+    context.pass(1.1);
+    expect(spoken.filter((text) => text === 'like')).toEqual([]);
+  });
+
+  it('without a tap, as when a test goes on by itself, the same context is woken for the file', async () => {
+    await read();
+    finish();
+    const [old, before] = [context, contexts.length];
+    say('like');
+    old.pass(SETTLE_MS / 1000);
+    await settle();
+    expect(contexts).toHaveLength(before);
+    expect(old.state).toBe('running');
+    expect(old.heardAt(old.currentTime)).toEqual([url('like')]);
+    old.pass(1.1);
+    expect(spoken).toEqual(['when']);
+  });
+
+  it('a tap during it makes no context once the page is hidden', async () => {
+    await read();
+    tap();
+    synth.speaking = false;
+    page('hidden');
+    const before = contexts.length;
+    jest.advanceTimersByTime(SETTLE_MS * 2);
+    expect(contexts).toHaveLength(before);
   });
 });
 
