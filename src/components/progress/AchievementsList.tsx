@@ -1,7 +1,6 @@
 // The «Досягнення» tab of «Прогрес»: all of them by group, the earned first in their group's order,
 // the rest with how far they are. One VoiceOver element per achievement.
 import { useFocusEffect } from 'expo-router';
-import { SymbolView } from 'expo-symbols';
 import { useCallback, useState } from 'react';
 import { ActivityIndicator, StyleSheet, View } from 'react-native';
 
@@ -10,6 +9,7 @@ import type { AchievementView } from '../../achievements/service';
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Button } from '../Button';
 import { useMotivation } from '../MotivationProvider';
@@ -30,7 +30,7 @@ function Item({ view }: { view: AchievementView }) {
       accessibilityLabel={text.label(name, condition, earned, shown, measurable ? target : 0)}
       style={styles.item}>
       <View style={[styles.medal, earned ? styles.earned : styles.locked]}>
-        <SymbolView
+        <AppIcon
           name={earned ? 'medal.fill' : 'medal'}
           tintColor={earned ? colors.primary : colors.textMuted}
           size={sizes.icon}

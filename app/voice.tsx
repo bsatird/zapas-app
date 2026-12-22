@@ -1,17 +1,18 @@
 // «Голос озвучки», opened from «Профіль»: «Авто» and the device's en-US voices, each with a
 // sample. A choice is saved at once. The list follows voices downloaded in iOS Settings.
 import { useRouter } from 'expo-router';
-import { SymbolView } from 'expo-symbols';
 import { useEffect, useState } from 'react';
 import { AppState, ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { AppIcon } from '../src/components/AppIcon';
 import { AppText } from '../src/components/AppText';
 import { Button } from '../src/components/Button';
 import { PressableScale } from '../src/components/PressableScale';
 import { Section } from '../src/components/profile/Section';
 import { SpeakButton } from '../src/components/words/SpeakButton';
 import { useData } from '../src/db/DataProvider';
+import { hasVoiceDownloads } from '../src/feedback/support';
 import { uk } from '../src/i18n/uk';
 import { applySpeech, loadVoices, stopSpeaking } from '../src/speech/speak';
 import { AUTO_VOICE, isBetterQuality, VOICE_SAMPLE, type VoiceInfo } from '../src/speech/voices';
@@ -81,7 +82,7 @@ export default function VoiceScreen() {
                 onPress={() => choose(id)}
                 style={styles.option}>
                 <View style={styles.check}>
-                  {id === checked && <SymbolView name="checkmark" tintColor={colors.primary} size={sizes.icon} weight="bold" />}
+                  {id === checked && <AppIcon name="checkmark" tintColor={colors.primary} size={sizes.icon} weight="bold" />}
                 </View>
                 <View style={styles.texts}>
                   <AppText>{name}</AppText>
@@ -96,9 +97,11 @@ export default function VoiceScreen() {
             </View>
           ))}
         </Section>
-        <AppText variant="caption" color="textMuted">
-          {text.hint}
-        </AppText>
+        {hasVoiceDownloads && (
+          <AppText variant="caption" color="textMuted">
+            {text.hint}
+          </AppText>
+        )}
       </ScrollView>
       <View style={styles.bottom}>
         <Button label={text.done} variant="primary" onPress={() => router.back()} />

@@ -1,6 +1,5 @@
 // The result: score against the record, then the words answered right that are not in
 // «Знаю» yet. Nothing changes until the button is pressed.
-import { SymbolView } from 'expo-symbols';
 import { ActivityIndicator, ScrollView, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { useStore } from 'zustand';
@@ -11,6 +10,7 @@ import type { QuizModel } from '../../quiz/run';
 import { motion, rounded, sizes, spacing } from '../../theme';
 import { enter } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Button } from '../Button';
 import { EarnedCard } from '../EarnedCard';
@@ -65,7 +65,7 @@ function Candidates({ model }: { model: QuizModel }) {
             disabled={settled}
             onPress={() => toggle(word.id)}
             style={styles.word}>
-            <SymbolView
+            <AppIcon
               name={ticked ? 'checkmark.circle.fill' : 'circle'}
               tintColor={ticked ? colors.primary : colors.textMuted}
               size={sizes.feedbackIcon}
@@ -110,7 +110,7 @@ export function QuizResult({ model, onDone }: { model: QuizModel; onDone: () => 
       <ScrollView contentContainerStyle={styles.content}>
         <View style={styles.hero}>
           <Animated.View entering={enter.pop()} style={styles.medal}>
-            <SymbolView name="checkmark.seal.fill" tintColor={colors.primary} size={sizes.badgeIcon} />
+            <AppIcon name="checkmark.seal.fill" tintColor={colors.primary} size={sizes.badgeIcon} />
           </Animated.View>
           <AppText variant="heading" color="textMuted" accessibilityRole="header">
             {uk.quiz.result.title}

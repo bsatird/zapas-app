@@ -18,10 +18,12 @@ import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
 import { applySpeech, loadVoices } from '../src/speech/speak';
+import { unlockSpeechOnFirstTouch } from '../src/speech/unlock';
 import { applyPalette, applyThemeChoice } from '../src/theme/appearance';
 import { useTheme, type Theme } from '../src/theme/useTheme';
 
 SplashScreen.preventAutoHideAsync();
+unlockSpeechOnFirstTouch();
 
 // The navigation's own colours (screen and modal backgrounds, headers) from the tokens.
 function navigationTheme({ scheme, colors }: Theme): NavigationTheme {
@@ -109,7 +111,7 @@ export default function RootLayout() {
             </WordsProvider>
           </DataProvider>
         ) : (
-          <DataError onRetry={retry} />
+          <DataError otherTab={state.status === 'error' && state.otherTab} onRetry={retry} />
         )}
         <AlertHost />
       </ThemeProvider>

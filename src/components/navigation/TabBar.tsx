@@ -2,7 +2,6 @@
 // pill may be dragged along the bar (./usePillDrag.ts). It stays off the labels: `primary` text
 // needs the plain surface for its contrast.
 import { GlassView } from 'expo-glass-effect';
-import { SymbolView, type SymbolViewProps } from 'expo-symbols';
 import { Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { GestureDetector } from 'react-native-gesture-handler';
 import Animated, { useAnimatedStyle } from 'react-native-reanimated';
@@ -12,12 +11,13 @@ import { tabWeight, thumbScale } from '../../navigation/pager';
 import { fontScale, motion, rounded, sizes, spacing, typography } from '../../theme';
 import { useGlass } from '../../theme/glass';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon, type IconName } from '../AppIcon';
 import type { Pill } from './usePillDrag';
 
 export type TabItem = {
   name: string; // of the route
   label: string;
-  icon: SymbolViewProps['name'];
+  icon: IconName;
   /** The page has swipes of its own: it is dragged only by the strip at its right edge. */
   dragFromEdge?: boolean;
 };
@@ -76,7 +76,7 @@ function Face({ tab: { label, icon }, page, count, lit, on }: FaceProps) {
   return (
     <Animated.View style={[styles.face, on && StyleSheet.absoluteFill, visible]}>
       <View style={styles.icon}>
-        <SymbolView name={icon} tintColor={color} size={sizes.tabIcon} />
+        <AppIcon name={icon} tintColor={color} size={sizes.tabIcon} />
       </View>
       {/* Labels grow with Dynamic Type, but only so far (not switched off). */}
       <Text style={[typography.tab, { color }]} maxFontSizeMultiplier={fontScale.compactMax} numberOfLines={1}>

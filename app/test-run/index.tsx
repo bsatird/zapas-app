@@ -17,6 +17,7 @@ import { useMotivation } from '../../src/components/MotivationProvider';
 import { useData } from '../../src/db/DataProvider';
 import { LEVELS } from '../../src/db/types';
 import { createEffects } from '../../src/feedback/effects';
+import { isScreenReaderOn } from '../../src/feedback/support';
 import { uk } from '../../src/i18n/uk';
 import { createQuizModel } from '../../src/quiz/run';
 import { sizes, spacing } from '../../src/theme';
@@ -38,7 +39,7 @@ export default function TestRunScreen() {
       learning,
       settings,
       effects: createEffects(),
-      screenReader: () => AccessibilityInfo.isScreenReaderEnabled(),
+      screenReader: isScreenReaderOn,
       later: (ms, run) => {
         const timer = setTimeout(run, ms);
         return () => clearTimeout(timer);

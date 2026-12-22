@@ -15,6 +15,7 @@ import { AppText } from '../AppText';
 import { PressableScale } from '../PressableScale';
 import { showActions } from './showActions';
 import { SpeakButton } from './SpeakButton';
+import { SwipeReveal } from './SwipeReveal';
 import { useRowStyles, WordRowContent } from './WordRowContent';
 
 type Props = {
@@ -98,8 +99,22 @@ export const WordRow = memo(function WordRow(props: Props) {
       animationOptions={stableSpring('gentle')}
       // The card shape: the swipe action shows through the same rounded corners.
       containerStyle={styles.card}
-      renderLeftActions={right && (() => <SwipeAction action={right} />)}
-      renderRightActions={left && (() => <SwipeAction action={left} />)}
+      renderLeftActions={
+        right &&
+        ((_, translation) => (
+          <SwipeReveal translation={translation} side="left">
+            <SwipeAction action={right} />
+          </SwipeReveal>
+        ))
+      }
+      renderRightActions={
+        left &&
+        ((_, translation) => (
+          <SwipeReveal translation={translation} side="right">
+            <SwipeAction action={left} />
+          </SwipeReveal>
+        ))
+      }
       onSwipeableOpenStartDrag={() => {
         swiped.current = true;
       }}

@@ -1,4 +1,3 @@
-import { SymbolView } from 'expo-symbols';
 import { useEffect, useRef } from 'react';
 import { AccessibilityInfo, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
@@ -9,6 +8,7 @@ import { motion, roundedTop, sizes, spacing } from '../../theme';
 import { enter, exit } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
 import type { TrainingModel } from '../../training/model';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Button } from '../Button';
 import { RegisterBadge } from '../RegisterBadge';
@@ -45,7 +45,7 @@ export function FeedbackPanel({ model }: { model: TrainingModel }) {
         accessibilityLabel={`${verdict} ${uk.learn.answerIs(word.word, word.translation)}`}
         style={styles.row}>
         <Animated.View entering={result.correct ? enter.pop(motion.stagger) : undefined}>
-          <SymbolView
+          <AppIcon
             name={result.correct ? 'checkmark.circle.fill' : 'xmark.circle.fill'}
             tintColor={result.correct ? colors.success : colors.error}
             size={sizes.feedbackIcon}

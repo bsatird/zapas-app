@@ -1,6 +1,5 @@
-import * as Speech from 'expo-speech';
-
 import type { Settings } from '../db/types';
+import * as Speech from './engine';
 import { AUTO_VOICE, englishUsVoices, pickVoice, type VoiceInfo } from './voices';
 
 /** How long a chosen voice may stay silent before it is given up. */

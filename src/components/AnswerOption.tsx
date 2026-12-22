@@ -2,7 +2,6 @@
 // After the answer the right one is marked, a wrong pick too, and the others step back.
 // The card (background, border, shadow) is a layer under the text: only it sinks, swells and
 // shakes, so the text is never scaled and stays sharp.
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
 
@@ -10,6 +9,7 @@ import { uk } from '../i18n/uk';
 import { rounded, sizes, spacing } from '../theme';
 import { enter } from '../theme/motion';
 import { themed, useTheme } from '../theme/useTheme';
+import { AppIcon } from './AppIcon';
 import { AppText } from './AppText';
 import { Reaction } from './learn/Reaction';
 import { PressableScale } from './PressableScale';
@@ -64,7 +64,7 @@ export function AnswerOption({ text, english, answered, right, chosen, onPress }
       )}
       {(right || wrong) && (
         <Animated.View entering={right ? enter.pop() : enter.fade()}>
-          <SymbolView
+          <AppIcon
             name={right ? 'checkmark.circle.fill' : 'xmark.circle.fill'}
             tintColor={right ? colors.success : colors.error}
             size={sizes.icon}

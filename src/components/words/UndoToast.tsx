@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { AccessibilityInfo, StyleSheet } from 'react-native';
 import Animated from 'react-native-reanimated';
 
+import { isScreenReaderOn } from '../../feedback/support';
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { enter, exit } from '../../theme/motion';
@@ -29,7 +30,7 @@ export function UndoToast({ announce = true }: { announce?: boolean }) {
     let cancelled = false;
     if (announce) AccessibilityInfo.announceForAccessibility(uk.words.undone[undo.kind](undo.word));
     // With VoiceOver the button stays until the next action: 4 s is too short to reach it.
-    AccessibilityInfo.isScreenReaderEnabled().then((reader) => {
+    isScreenReaderOn().then((reader) => {
       if (!cancelled && !reader) timer = setTimeout(dismissUndo, SHOWN_MS);
     });
     return () => {

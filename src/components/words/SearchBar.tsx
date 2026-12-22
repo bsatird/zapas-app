@@ -1,9 +1,9 @@
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, TextInput, View } from 'react-native';
 
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing, typography } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { PressableScale } from '../PressableScale';
 
 type Props = {
@@ -19,7 +19,7 @@ export function SearchBar({ query, filtered, onQuery, onFilters }: Props) {
   return (
     <View style={styles.bar}>
       <View style={styles.field}>
-        <SymbolView name="magnifyingglass" tintColor={colors.textMuted} size={sizes.icon} />
+        <AppIcon name="magnifyingglass" tintColor={colors.textMuted} size={sizes.icon} />
         <TextInput
           keyboardAppearance={scheme}
           accessibilityLabel={uk.words.search}
@@ -38,7 +38,7 @@ export function SearchBar({ query, filtered, onQuery, onFilters }: Props) {
             accessibilityLabel={uk.words.clearSearch}
             onPress={() => onQuery('')}
             style={styles.clear}>
-            <SymbolView name="xmark.circle.fill" tintColor={colors.textMuted} size={sizes.icon} />
+            <AppIcon name="xmark.circle.fill" tintColor={colors.textMuted} size={sizes.icon} />
           </PressableScale>
         )}
       </View>
@@ -48,7 +48,7 @@ export function SearchBar({ query, filtered, onQuery, onFilters }: Props) {
         accessibilityState={{ selected: filtered }}
         onPress={onFilters}
         style={[styles.filters, filtered && styles.filtersOn]}>
-        <SymbolView
+        <AppIcon
           name="line.3.horizontal.decrease"
           tintColor={filtered ? colors.onPrimary : colors.primary}
           size={sizes.icon}

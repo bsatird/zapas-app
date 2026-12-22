@@ -1,16 +1,16 @@
 // Rows of the profile: a switch, a choice of a few options, a time, a fixed value, an action.
 import DateTimePicker from '@react-native-community/datetimepicker';
-import { SymbolView, type SymbolViewProps } from 'expo-symbols';
 import { StyleSheet, Switch, View } from 'react-native';
 
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon, type IconName } from '../AppIcon';
 import { AppText } from '../AppText';
 import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
 
-type Icon = SymbolViewProps['name'];
+type Icon = IconName;
 
 export function Label({ icon, title, hint, danger }: { icon: Icon; title: string; hint?: string; danger?: boolean }) {
   const styles = useStyles();
@@ -18,7 +18,7 @@ export function Label({ icon, title, hint, danger }: { icon: Icon; title: string
   return (
     <View style={styles.label}>
       <View style={[styles.tile, danger && styles.dangerTile]}>
-        <SymbolView name={icon} tintColor={danger ? colors.error : colors.primary} size={sizes.icon} />
+        <AppIcon name={icon} tintColor={danger ? colors.error : colors.primary} size={sizes.icon} />
       </View>
       <View style={styles.texts}>
         <AppText color={danger ? 'errorText' : 'text'}>{title}</AppText>
@@ -162,7 +162,7 @@ export function ActionRow({ icon, title, hint, danger, disabled, onPress }: Acti
       onPress={onPress}
       style={styles.row}>
       <Label icon={icon} title={title} hint={hint} danger={danger} />
-      <SymbolView name="chevron.right" tintColor={colors.textMuted} size={sizes.legendDot} />
+      <AppIcon name="chevron.right" tintColor={colors.textMuted} size={sizes.legendDot} />
     </PressableScale>
   );
 }

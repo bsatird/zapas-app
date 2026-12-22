@@ -1,6 +1,5 @@
 // The avatar (a touch opens the choice), the optional name and how many words are in «Знаю». The
 // name is plain text with a pencil; a touch turns it into a field until ✓ or a touch outside.
-import { SymbolView } from 'expo-symbols';
 import { useState } from 'react';
 import { AccessibilityInfo, StyleSheet, TextInput, View } from 'react-native';
 import Animated from 'react-native-reanimated';
@@ -13,6 +12,7 @@ import { createNameEditor } from '../../profile/nameEditor';
 import { fontScale, rounded, sizes, spacing, typography } from '../../theme';
 import { enter } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
@@ -86,7 +86,7 @@ export function ProfileHeader({ name, known, avatar, onName, onAvatar }: Props) 
               <AppText variant="title" color={name ? 'text' : 'textMuted'} numberOfLines={1} style={styles.name}>
                 {name || uk.profile.namePlaceholder}
               </AppText>
-              <SymbolView name="pencil" tintColor={colors.primary} size={sizes.icon} />
+              <AppIcon name="pencil" tintColor={colors.primary} size={sizes.icon} />
             </PressableScale>
           </Animated.View>
         )}

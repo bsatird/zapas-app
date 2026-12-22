@@ -22,6 +22,7 @@ import { notifier } from '../../src/reminders/notifier';
 import { backupFiles } from '../../src/backup/files';
 import { useData } from '../../src/db/DataProvider';
 import { applyAudioMode } from '../../src/feedback/audioMode';
+import { canVibrate } from '../../src/feedback/support';
 import { uk } from '../../src/i18n/uk';
 import { createProfileModel, DAILY_OPTIONS, remindersBlocked, remindersOn, shownAvatar, THEME_OPTIONS } from '../../src/profile/model';
 import { applySpeech } from '../../src/speech/speak';
@@ -138,7 +139,9 @@ export default function ProfileScreen() {
               value={stored.speechRate}
               onChange={(v) => set('speechRate', v)}
             />
-            <SwitchRow icon="iphone.radiowaves.left.and.right" title={text.haptics} value={stored.haptics} onChange={(v) => set('haptics', v)} />
+            {canVibrate && (
+              <SwitchRow icon="iphone.radiowaves.left.and.right" title={text.haptics} value={stored.haptics} onChange={(v) => set('haptics', v)} />
+            )}
             <SwitchRow
               icon="bell.slash.fill"
               title={text.silent}

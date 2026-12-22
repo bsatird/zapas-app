@@ -1,12 +1,12 @@
 // The palette choice in «Профіль», under the theme. Each row: four circles of that palette in the
 // current scheme (page, card, main colour, accent), its name and a check on the chosen one.
 // VoiceOver reads each row as a radio button, "Палітра: <name>", selected or not.
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 
 import { uk } from '../../i18n/uk';
 import { PALETTE_IDS, palettes, rounded, sizes, spacing, type ColorName, type PaletteId } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { PressZone } from '../navigation/PressZone';
 import { PressableScale } from '../PressableScale';
@@ -44,7 +44,7 @@ export function PalettePicker({ value, onChange }: Props) {
               </View>
               <AppText style={styles.name}>{name}</AppText>
               <View style={styles.mark}>
-                {selected && <SymbolView name="checkmark" tintColor={theme.colors.primary} size={sizes.icon} weight="bold" />}
+                {selected && <AppIcon name="checkmark" tintColor={theme.colors.primary} size={sizes.icon} weight="bold" />}
               </View>
             </PressableScale>
           );

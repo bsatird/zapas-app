@@ -1,7 +1,6 @@
 // What a session or a test earned, on its summary: one card, however many achievements. The
 // medal pops like the summary's (07-design-polish: a moment of achievement); with «Зменшити рух»
 // it simply stands there. VoiceOver hears it once.
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 
@@ -11,6 +10,7 @@ import { uk } from '../i18n/uk';
 import { rounded, sizes, spacing } from '../theme';
 import { enter } from '../theme/motion';
 import { themed, useTheme } from '../theme/useTheme';
+import { AppIcon } from './AppIcon';
 import { AppText } from './AppText';
 import { useAnnounce } from './useAnnounce';
 
@@ -24,7 +24,7 @@ export function EarnedCard({ earned, delay = 0 }: { earned: readonly Achievement
   return (
     <Animated.View entering={enter.rise(delay)} style={styles.card} accessible accessibilityLabel={uk.achievements.announce(title, names)}>
       <Animated.View entering={enter.pop(delay)} style={styles.medal}>
-        <SymbolView name="medal.fill" tintColor={colors.primary} size={sizes.feedbackIcon} />
+        <AppIcon name="medal.fill" tintColor={colors.primary} size={sizes.feedbackIcon} />
       </Animated.View>
       <View style={styles.texts}>
         <AppText variant="heading">{title}</AppText>

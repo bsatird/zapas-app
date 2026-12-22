@@ -1,4 +1,3 @@
-import { SymbolView } from 'expo-symbols';
 import { useEffect } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withDelay, withSpring } from 'react-native-reanimated';
@@ -8,6 +7,7 @@ import { motion, rounded, sizes, spacing } from '../../theme';
 import { enter, spring } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
 import type { TrainingModel } from '../../training/model';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { EarnedCard } from '../EarnedCard';
 import { Button } from '../Button';
@@ -63,7 +63,7 @@ export function Summary({ model, onDone }: { model: TrainingModel; onDone: () =>
       <ScrollView contentContainerStyle={styles.content}>
         <View style={styles.hero}>
           <Animated.View entering={enter.pop()} style={styles.medal}>
-            <SymbolView name="checkmark.seal.fill" tintColor={colors.primary} size={sizes.badgeIcon} />
+            <AppIcon name="checkmark.seal.fill" tintColor={colors.primary} size={sizes.badgeIcon} />
           </Animated.View>
           <Animated.View entering={enter.rise(at(1))}>
             <AppText variant="title" accessibilityRole="header" style={styles.centered}>
@@ -86,7 +86,7 @@ export function Summary({ model, onDone }: { model: TrainingModel; onDone: () =>
             <View style={styles.row}>
               {goal.reached && (
                 <Animated.View entering={enter.pop(at(6))}>
-                  <SymbolView name="checkmark.circle.fill" tintColor={colors.success} size={sizes.feedbackIcon} />
+                  <AppIcon name="checkmark.circle.fill" tintColor={colors.success} size={sizes.feedbackIcon} />
                 </Animated.View>
               )}
               <AppText variant="heading" accessibilityLabel={uk.learn.summary.goal(goal.done, goal.goal)}>

@@ -1,13 +1,13 @@
 // What a word row shows, without its gestures and presses (docs/16-stage-12.md, step 5): WordRow puts
 // it into a swipeable card, WordRowCopy into a plain one for the copy of a neighbouring segment. Both
 // take their card from here, so the copy lies exactly where the real rows will be.
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 
 import type { Word, WordStatus } from '../../db/types';
 import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { themed, useTheme, type Theme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { PosTag } from '../PosTag';
 import { RegisterBadge } from '../RegisterBadge';
 import { WordText } from '../WordText';
@@ -41,7 +41,7 @@ export function WordRowContent({ word, status, done, total, twin, theme }: RowLo
       {status === 'learning' && <StageRing done={done} total={total} />}
       {status === 'known' && (
         <View accessible accessibilityLabel={uk.words.knownMark}>
-          <SymbolView name="checkmark.seal.fill" tintColor={colors.success} size={sizes.icon} />
+          <AppIcon name="checkmark.seal.fill" tintColor={colors.success} size={sizes.icon} />
         </View>
       )}
     </>

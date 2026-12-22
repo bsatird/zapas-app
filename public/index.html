@@ -2,7 +2,7 @@
 <html lang="uk">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
     <title>%WEB_TITLE%</title>
     <!-- The style reset of the Expo template. -->
     <style id="expo-reset">
@@ -36,9 +36,49 @@
         visibility: hidden !important;
       }
     </style>
+    <style id="zapas-look">
+      /* The page colour of the default palette until the app sets the chosen one on body. */
+      body {
+        background-color: #f7f8f6;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background-color: #0e1412;
+        }
+      }
+      /* No browser frame around a field: its own edge and the caret show where one types. */
+      input,
+      textarea {
+        outline: none;
+      }
+      /* iOS 26 and later blur the top of an app on the Home Screen, down over its first controls,
+         unless a fixed, opaque, full-width box there gives the status bar its colour. */
+      #zapas-top {
+        display: none;
+      }
+      .ios-app #zapas-top {
+        display: block;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 12px;
+        background-color: inherit;
+        pointer-events: none;
+        z-index: 2147483647;
+      }
+      .ios-app #root {
+        box-sizing: border-box;
+        padding-top: 12px;
+      }
+    </style>
+    <script>
+      if (navigator.standalone) document.documentElement.classList.add('ios-app');
+    </script>
   </head>
   <body>
     <noscript>Увімкніть JavaScript, щоб відкрити застосунок.</noscript>
+    <div id="zapas-top" aria-hidden="true"></div>
     <div id="root"></div>
   </body>
 </html>

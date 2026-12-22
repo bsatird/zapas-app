@@ -1,17 +1,18 @@
 // New achievements found on the tabs (on start, on return to the app, after import): one toast at
 // the top, gone by a touch or after a while. With VoiceOver it is announced and stays until closed,
 // like the undo toast: 5 s is too short to reach it.
-import { SymbolView } from 'expo-symbols';
 import { useEffect } from 'react';
 import { AccessibilityInfo, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
+import { isScreenReaderOn } from '../feedback/support';
 import { uk } from '../i18n/uk';
 import { rounded, sizes, spacing } from '../theme';
 import { enter, exit } from '../theme/motion';
 import { themed, useTheme } from '../theme/useTheme';
+import { AppIcon } from './AppIcon';
 import { AppText } from './AppText';
 import { useMotivation } from './MotivationProvider';
 import { PressableScale } from './PressableScale';
@@ -33,7 +34,7 @@ export function AchievementToast() {
       if (store.getState().toast?.key === toast.key) store.setState({ toast: null });
     };
     AccessibilityInfo.announceForAccessibility(`${toast.title}. ${toast.body}`);
-    AccessibilityInfo.isScreenReaderEnabled().then((reader) => {
+    isScreenReaderOn().then((reader) => {
       if (!cancelled && !reader) timer = setTimeout(close, SHOWN_MS);
     });
     return () => {
@@ -53,7 +54,7 @@ export function AchievementToast() {
           onPress={() => store.setState({ toast: null })}
           style={styles.toast}>
           <View style={styles.medal}>
-            <SymbolView name="medal.fill" tintColor={colors.primary} size={sizes.icon} />
+            <AppIcon name="medal.fill" tintColor={colors.primary} size={sizes.icon} />
           </View>
           <View style={styles.texts}>
             <AppText variant="button">{toast.title}</AppText>

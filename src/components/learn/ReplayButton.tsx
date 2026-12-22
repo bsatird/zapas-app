@@ -1,9 +1,9 @@
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet } from 'react-native';
 
 import { uk } from '../../i18n/uk';
 import { rounded, sizes } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { PressableScale } from '../PressableScale';
 
 export function ReplayButton({ onPress, big }: { onPress: () => void; big?: boolean }) {
@@ -15,7 +15,7 @@ export function ReplayButton({ onPress, big }: { onPress: () => void; big?: bool
       accessibilityLabel={uk.learn.replay}
       onPress={onPress}
       style={[styles.button, big && styles.big]}>
-      <SymbolView
+      <AppIcon
         name="speaker.wave.2.fill"
         tintColor={big ? colors.onPrimary : colors.primary}
         size={big ? sizes.speakerIcon : sizes.icon}
