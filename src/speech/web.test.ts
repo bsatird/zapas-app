@@ -1,8 +1,11 @@
 // The web versions of ./engine.ts and ./unlock.ts (docs/18-pwa.md).
-import { speak } from './engine.web';
+import { CUT_PAUSE_MS, speak, stop } from './engine.web';
+import { speakEnglish, speakUkrainian, stopSpeaking } from './speak';
 import { unlockSpeechOnFirstTouch } from './unlock.web';
 
 jest.mock('expo-speech', () => ({ getAvailableVoicesAsync: jest.fn(), stop: jest.fn() }));
+// speak.ts as the web build has it: with the web engine.
+jest.mock('./engine', () => jest.requireActual('./engine.web'));
 
 class Utterance {
   lang = '';
@@ -17,11 +20,20 @@ class Utterance {
 
 function browser() {
   const spoken: Utterance[] = [];
+  const calls: string[] = [];
   const synth = {
     speaking: false,
     pending: false,
     getVoices: () => [{ voiceURI: 'samantha' }, { voiceURI: 'lesya' }],
-    speak: (utterance: Utterance) => void spoken.push(utterance),
+    speak: (utterance: Utterance) => {
+      calls.push(`speak ${utterance.text}`);
+      spoken.push(utterance);
+      synth.speaking = true;
+    },
+    cancel: () => {
+      calls.push('cancel');
+      synth.speaking = false;
+    },
   };
   const listeners: { type: string; run: () => void; options: unknown }[] = [];
   const window = {
@@ -29,7 +41,7 @@ function browser() {
     addEventListener: (type: string, run: () => void, options: unknown) => void listeners.push({ type, run, options }),
   };
   Object.assign(globalThis, { window, SpeechSynthesisUtterance: Utterance });
-  return { spoken, synth, listeners };
+  return { spoken, synth, calls, listeners };
 }
 
 describe('speech in the browser', () => {
@@ -67,5 +79,48 @@ describe('speech in the browser', () => {
     listeners[0].run();
     expect(spoken).toHaveLength(1);
     expect(spoken[0].volume).toBe(0);
+  });
+});
+
+describe('the order of calls when one word gives way to the next', () => {
+  beforeEach(() => jest.useFakeTimers());
+  afterEach(() => {
+    jest.runOnlyPendingTimers();
+    jest.useRealTimers();
+  });
+
+  // A test goes on: `next` stops the speech, then the new word stops it again and speaks.
+  const goOn = () => {
+    stopSpeaking();
+    speakEnglish('dog');
+  };
+
+  it('after a word that was read to the end: one speak, at once, and no cancel', () => {
+    const { calls, synth } = browser();
+    speakEnglish('cat');
+    synth.speaking = false;
+    goOn();
+    expect(calls).toEqual(['speak cat', 'speak dog']);
+  });
+
+  it('while a word is being read: one cancel, and the new texts only after a pause', () => {
+    const { calls } = browser();
+    speakEnglish('cat');
+    goOn();
+    speakUkrainian('пес');
+    expect(calls).toEqual(['speak cat', 'cancel']);
+    jest.advanceTimersByTime(CUT_PAUSE_MS);
+    expect(calls).toEqual(['speak cat', 'cancel', 'speak dog', 'speak пес']);
+  });
+
+  it('a text still waiting out the pause is dropped by a newer one', () => {
+    const { calls } = browser();
+    speak('cat');
+    stop();
+    speak('dog');
+    stop();
+    speak('cow');
+    jest.advanceTimersByTime(CUT_PAUSE_MS);
+    expect(calls).toEqual(['speak cat', 'cancel', 'speak cow']);
   });
 });
