@@ -1,11 +1,12 @@
 // A test being taken: lifecycle only, the state lives in src/quiz.
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, Alert, AppState, ScrollView, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, ActivityIndicator, AppState, ScrollView, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
+import { showAlert } from '../../src/components/alert';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { SessionHeader } from '../../src/components/learn/SessionHeader';
@@ -83,7 +84,7 @@ export default function TestRunScreen() {
       router.back();
       return;
     }
-    Alert.alert(uk.quiz.exit.title, uk.quiz.exit.message, [
+    showAlert(uk.quiz.exit.title, uk.quiz.exit.message, [
       { text: uk.quiz.exit.stay, style: 'cancel' },
       { text: uk.quiz.exit.leave, style: 'destructive', onPress: () => router.back() },
     ]);

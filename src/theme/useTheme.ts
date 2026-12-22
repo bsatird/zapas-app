@@ -1,10 +1,10 @@
 // The colours of the current theme: the palette chosen in the profile, in its light or dark
 // scheme. The scheme is the user's choice, or the system's appearance when the choice is
 // "system"; a change of either re-renders without a restart.
-import { useColorScheme } from 'react-native';
 import { useStore } from 'zustand';
 import { createStore } from 'zustand/vanilla';
 
+import { useColorScheme } from './colorScheme';
 import { DEFAULT_PALETTE, PALETTE_IDS, palettes, shadows, type Elevation, type Palette, type PaletteId, type Scheme } from './index';
 
 export type ThemeChoice = 'system' | 'light' | 'dark';

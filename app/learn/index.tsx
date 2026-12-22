@@ -1,10 +1,11 @@
 // The training session: lifecycle only, the state lives in src/training.
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, Alert, AppState, KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, ActivityIndicator, AppState, KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { showAlert } from '../../src/components/alert';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { ActionBar } from '../../src/components/learn/ActionBar';
@@ -75,7 +76,7 @@ export default function LearnScreen() {
       router.back();
       return;
     }
-    Alert.alert(uk.learn.exit.title, uk.learn.exit.message, [
+    showAlert(uk.learn.exit.title, uk.learn.exit.message, [
       { text: uk.learn.exit.stay, style: 'cancel' },
       { text: uk.learn.exit.leave, style: 'destructive', onPress: () => router.back() },
     ]);

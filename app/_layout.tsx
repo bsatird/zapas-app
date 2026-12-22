@@ -11,6 +11,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { AppState, StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
+import { AlertHost } from '../src/components/AlertHost';
 import { DataError } from '../src/components/DataError';
 import { MotivationProvider } from '../src/components/MotivationProvider';
 import { WordsProvider } from '../src/components/words/WordsProvider';
@@ -110,6 +111,7 @@ export default function RootLayout() {
         ) : (
           <DataError onRetry={retry} />
         )}
+        <AlertHost />
       </ThemeProvider>
     </GestureHandlerRootView>
   );

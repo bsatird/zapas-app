@@ -68,6 +68,7 @@ npx tsc --noEmit          # перевірка типів
 npm run lint
 npx expo-doctor           # залежності та конфігурація
 npx expo install <пакет>  # додавати залежності тільки так
+node scripts/web/build.js # веб-збірка в dist/ з перевіркою перед публікацією (docs/18-pwa.md)
 scripts/wordlist/.venv/Scripts/python scripts/wordlist/build_all.py    # база слів з нуля
 scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тести пайплайну
 ```
