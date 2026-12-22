@@ -1,10 +1,11 @@
 // The web version of ./unlock.ts. Safari on iOS drops speech that is not started by a tap, until one
 // text has been: the automatic reading of an exercise comes after a database read, and was dropped.
 // A silent text inside the first tap lifts that for as long as the page lives. The same tap starts
-// Web Audio for the recorded words, and every later one wakes it up if iOS has put it to sleep, or
-// starts a new one; a return to the page is the other moment when it may need help.
+// Web Audio for the recorded words. When the page is hidden (another app, the lock screen) or iOS takes
+// the sound away (a call), everything is silenced and closed; the next tap starts afresh.
 import { restoreClipChoice } from './clipChoice.web';
 import { clipPlayer } from './clips.web';
+import { stopSpeaking } from './speak';
 import { isRemoved, log, loggedSpeak, restoreLog } from './speechLog.web';
 
 export function unlockSpeechOnFirstTouch(): void {
@@ -13,8 +14,13 @@ export function unlockSpeechOnFirstTouch(): void {
   restoreClipChoice();
   if (window.AudioContext) {
     window.addEventListener('click', () => clipPlayer.unlock(), { capture: true });
+    const silence = (why: string) => {
+      stopSpeaking();
+      clipPlayer.close(why);
+    };
+    clipPlayer.onInterrupted(() => silence('interrupted'));
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') clipPlayer.returned();
+      if (document.visibilityState === 'hidden') silence('page hidden');
     });
   }
   window.addEventListener(

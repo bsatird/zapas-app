@@ -5,7 +5,6 @@ import {
   END_LIMIT_MS,
   FADE_S,
   LOAD_LIMIT_MS,
-  RETURN_LOOK_MS,
   RING_LIMIT_MS,
   START_LIMIT_MS,
   STILL_MS,
@@ -50,15 +49,16 @@ it('the first tap makes the context and starts it with a silent sound', () => {
   expect(context.sources.map((source) => source.buffer!.name)).toEqual(['silence']);
 });
 
-it('a later tap wakes a context that iOS has put to sleep, and leaves a running one alone', () => {
-  const { context, player } = setup();
+it('a later tap leaves a running context alone, and puts a new one in place of one that has stopped', () => {
+  const { context, contexts, player } = setup();
   player.unlock();
   player.unlock();
   expect(context.resumes).toBe(1);
   context.pass(1);
-  context.become('interrupted');
+  context.become('suspended');
   player.unlock();
-  expect(context.state).toBe('running');
+  expect(contexts.map(({ state }) => state)).toEqual(['closed', 'running']);
+  expect(context.resumes).toBe(1);
 });
 
 it('plays a file and reports its start and end', async () => {
@@ -162,10 +162,11 @@ describe('fails, once, so that Safari can read instead', () => {
   it('a context that Safari does not let start', async () => {
     const { context, player, log, handle } = setup();
     context.stuck = true;
+    player.unlock();
     player.play('cat', handle('cat'));
     await settle();
     expect(log).toEqual([]);
-    jest.advanceTimersByTime(LOAD_LIMIT_MS);
+    context.pass(COLD_START_LIMIT_MS / 1000 + 0.05);
     expect(log).toEqual(['fail cat']);
   });
 });
@@ -198,6 +199,7 @@ describe('answer sounds', () => {
     const { context, player } = setup();
     player.unlock();
     await player.load('correct');
+    context.pass(1);
     context.frozen = true;
     const silent = jest.fn();
     expect(player.ring('correct', silent)).toBe(true);
@@ -330,73 +332,115 @@ describe('a context that does not sound', () => {
   });
 });
 
-describe('a return to the page', () => {
-  const away = async () => {
-    const all = setup();
-    all.player.unlock();
-    all.context.pass(1);
-    return all;
-  };
-
-  it('wakes a sleeping context up, without a tap', async () => {
-    const { context, contexts, player } = await away();
-    context.become('interrupted');
-    player.returned();
-    context.pass(1);
-    expect(context.state).toBe('running');
-    expect(context.suspends).toBe(0);
-    expect(contexts).toHaveLength(1);
-  });
-
-  it('leaves alone one that goes on by itself', async () => {
-    const { context, player } = await away();
-    player.returned();
-    context.pass(1);
-    expect([context.resumes, context.suspends]).toEqual([1, 0]);
-  });
-
-  it('tries suspend() and resume() on one that says «running» and stands still', async () => {
-    const { context, player, log, handle } = await away();
-    Object.assign(context, { frozen: true, curable: true });
-    player.returned();
-    context.pass(RETURN_LOOK_MS / 1000);
-    await settle();
-    expect(context.state).toBe('running');
+describe('a context that is closed when the page is hidden', () => {
+  it('silences the word for good, tells nobody, and leaves no timer behind', async () => {
+    const { context, player, log, handle } = setup();
+    player.unlock();
     player.play('cat', handle('cat'));
     await settle();
-    context.pass(1.1);
+    context.pass(0.3);
+    player.close('page hidden');
+    expect(context.state).toBe('closed');
+    expect(context.heardAt(context.currentTime)).toEqual([]);
+    jest.advanceTimersByTime(60_000);
+    expect(log).toEqual(['start cat']);
+  });
+
+  it.each(['cat', 'slow-cat'])('drops a word that has not begun (%s)', async (url) => {
+    const { contexts, player, slow, log, handle } = setup();
+    player.unlock();
+    player.play(url, handle('cat'));
+    player.close('page hidden');
+    player.unlock(); // back again, before the file has come
+    slow.get(url)?.(bytesOf(url));
+    await settle();
+    for (const context of contexts) context.pass(2);
+    expect(log).toEqual([]);
+    expect(contexts.flatMap((context) => context.heardAt(0))).toEqual([]);
+  });
+
+  it('the first tap makes a new one, with the files decoded again and not fetched', async () => {
+    const { contexts, journal, player, asked, log, handle } = setup();
+    player.unlock();
+    await player.load('cat');
+    await player.load('correct');
+    contexts[0].pass(1);
+    player.close('page hidden');
+    player.unlock();
+    await settle();
+    expect(contexts).toHaveLength(2);
+    expect(contexts[1].decoded).toEqual(['cat', 'correct']);
+    expect(asked).toEqual(['cat', 'correct']);
+    expect(journal.at(-1)).toMatch(/^files decoded anew 2, after/);
+    contexts[1].pass(0.1);
+    expect(player.ring('correct', jest.fn())).toBe(true);
+    player.play('cat', handle('cat'));
+    await settle();
+    contexts[1].pass(1.1);
     expect(log).toEqual(['start cat', 'end cat']);
   });
 
-  it('when that does not help either, leaves the rest to the next tap', async () => {
-    const { context, contexts, player } = await away();
-    context.frozen = true;
-    jest.advanceTimersByTime(53_000); // away
-    player.returned();
+  it('without a tap a word fails at once, and a file is only fetched', async () => {
+    const { contexts, player, asked, log, handle } = setup();
     player.unlock();
-    expect(contexts).toHaveLength(1); // too early to tell
-    context.pass(STILL_MS / 1000);
-    await settle();
-    player.unlock();
-    expect(contexts).toHaveLength(2);
+    player.close('page hidden');
+    player.play('cat', handle('cat'));
+    expect(log).toEqual(['fail cat']);
+    await player.load('dog');
+    expect(asked).toEqual(['dog']);
+    expect(contexts).toHaveLength(1);
   });
 
-  it('does nothing before the first tap', () => {
+  it('can be closed over and over, and taps in between make one context each', () => {
     const { contexts, player } = setup();
-    player.returned();
-    expect(contexts).toHaveLength(0);
+    player.close('page hidden');
+    for (let time = 0; time < 5; time += 1) {
+      player.unlock();
+      player.unlock();
+      player.close('page hidden');
+      player.close('page hidden');
+    }
+    expect(contexts).toHaveLength(5);
+    expect(contexts.every((context) => context.state === 'closed')).toBe(true);
   });
+
+  it('an answer sound cut off by it is not played another way later', async () => {
+    const { context, player } = setup();
+    player.unlock();
+    await player.load('correct');
+    context.pass(1);
+    const silent = jest.fn();
+    player.ring('correct', silent);
+    player.close('page hidden');
+    jest.advanceTimersByTime(RING_LIMIT_MS * 2);
+    expect(silent).not.toHaveBeenCalled();
+  });
+});
+
+it('tells of an interruption of the present context only', () => {
+  const { contexts, player } = setup();
+  const interrupted = jest.fn();
+  player.onInterrupted(interrupted);
+  player.unlock();
+  contexts[0].become('interrupted');
+  expect(interrupted).toHaveBeenCalledTimes(1);
+  player.close('interrupted');
+  player.unlock();
+  contexts[0].become('running');
+  contexts[0].become('interrupted');
+  expect(interrupted).toHaveBeenCalledTimes(1);
 });
 
 it('writes down what resume() answers, and that it does not', async () => {
   const { context, journal, player } = setup();
   player.unlock();
   await settle();
-  expect(journal).toContain('resume() done (tap) after 0 ms, running t=0.000');
-  context.pass(1);
-  context.become('interrupted');
-  context.stuck = true;
-  player.unlock();
-  context.pass(STILL_MS / 1000);
-  expect(journal.at(-1)).toBe('resume() has not answered (tap) interrupted t=1.000');
+  expect(journal).toContain('resume() done after 0 ms, running t=0.000');
+
+  const other = setup();
+  other.context.stuck = true;
+  other.player.unlock();
+  other.context.pass(STILL_MS / 1000);
+  expect(other.journal.at(-1)).toBe('resume() has not answered suspended t=0.000');
+  expect(context.state).toBe('running');
 });

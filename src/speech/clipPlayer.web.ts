@@ -3,7 +3,10 @@
 //
 // The state of the context proves nothing in Safari on iOS: after the page has been away it may say
 // «running», and resume() may succeed, while the clock stands still and nothing sounds; or resume()
-// never answers (WebKit bugs 263627, 276016, 281566). So a sound counts only once currentTime moves.
+// never answers (WebKit bugs 263627, 276016, 281566); or the clock goes on and nothing sounds, which a
+// page cannot notice (276687). So no context outlives a stay in the background: the page closes it when
+// hidden, and the first tap after the return makes a new one. And a sound counts only once currentTime
+// moves.
 
 /** Cut off at once, a sound clicks; faded over this time it does not. */
 export const FADE_S = 0.015;
@@ -19,11 +22,9 @@ export const RING_LIMIT_MS = 150;
 export const END_LIMIT_MS = 500;
 /** A context whose clock has stood still this long is replaced at the next tap. */
 export const STILL_MS = 1500;
-/** How long after a return to the page its clock is looked at. */
-export const RETURN_LOOK_MS = 500;
 
 const LOOK_MS = 20; // between two looks at the clock while a word begins
-const KEPT = 100; // decoded files: about 0.1 MB each
+const KEPT = 40; // files, decoded anew for every context: about 0.1 MB each
 const HEARD = 0.005; // of the peak: quieter samples at the start are the silence the decoder adds
 
 type Clip = { buffer: AudioBuffer; from: number }; // from: where the sound begins, in seconds
@@ -63,8 +64,10 @@ function drop({ source, volume }: Sound): void {
 export function createClipPlayer({ createContext, fetchBytes, log = () => undefined }: Deps) {
   let context: AudioContext | undefined;
   let clock = { time: 0, since: 0 }; // what the context showed, and since when (Date.now())
-  const clips = new Map<string, Promise<Clip>>(); // the one used longest ago comes first
-  const decoded = new Map<string, Clip>();
+  const files = new Map<string, Promise<ArrayBuffer>>(); // the one used longest ago comes first
+  let clips = new Map<string, Promise<Clip>>(); // decoded by this context, as the next one
+  let decoded = new Map<string, Clip>();
+  let interrupted = () => {};
   let turn = 0; // of the word asked for last: an older one's events are ignored
   let timer: ReturnType<typeof setTimeout> | undefined; // of that word
   let playing: (Sound & { heard: boolean }) | undefined;
@@ -72,63 +75,105 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
 
   const about = () => (context ? `${context.state} t=${context.currentTime.toFixed(3)}` : 'no context');
 
-  function audio(): AudioContext {
-    if (context) return context;
+  /** Inside a tap only. What was loaded before is decoded again, so that the next word is ready. */
+  function open(): AudioContext {
     const created = createContext();
     context = created;
     clock = { time: created.currentTime, since: Date.now() };
     silentAt = 0; // by the clock of this context
-    created.addEventListener('statechange', () => log('context', created === context ? about() : `(an old one) ${created.state}`));
+    clips = new Map();
+    decoded = new Map();
+    created.addEventListener('statechange', () => {
+      if (created !== context) return;
+      log('context', about());
+      if ((created.state as string) === 'interrupted') interrupted();
+    });
     log('context created', about());
+    const urls = [...files.keys()];
+    const asked = Date.now();
+    if (urls.length > 0) {
+      Promise.allSettled(urls.map(decode)).then(() => {
+        if (created === context) log('files decoded anew', `${urls.length}, after ${Date.now() - asked} ms`);
+      });
+    }
     return created;
+  }
+
+  /** Silences everything at once and for good. Nothing of it is reported: whoever closes the context
+   * has stopped the word first. */
+  function close(why: string): void {
+    turn += 1;
+    clearTimeout(timer);
+    if (playing) drop(playing);
+    playing = undefined;
+    if (!context) return;
+    log('context closed', `(${why}) ${about()}`);
+    const old = context;
+    context = undefined;
+    old.close().catch(console.warn);
   }
 
   /** For how long the clock is known to have shown the same time. Each call is a look at it: a word
    * that did not sound counts as one too, so the very next tap may replace the context. */
-  function stillFor(): number {
-    const time = audio().currentTime;
+  function stillFor(on: AudioContext): number {
+    const time = on.currentTime;
     if (time !== clock.time) clock = { time, since: Date.now() };
     return Date.now() - clock.since;
   }
 
   /** Never waited for: it may not answer at all. */
-  function resume(why: string): void {
+  function resume(on: AudioContext): void {
     const asked = Date.now();
     const answer = (result: string) => {
       clearTimeout(silence);
-      log(`resume() ${result}`, `(${why}) after ${Date.now() - asked} ms, ${about()}`);
+      if (on === context) log(`resume() ${result}`, `after ${Date.now() - asked} ms, ${about()}`);
     };
-    const silence = setTimeout(() => log('resume() has not answered', `(${why}) ${about()}`), STILL_MS);
-    audio()
-      .resume()
-      .then(
-        () => answer('done'),
-        (error: Error) => answer(`refused: ${error.name}`),
-      );
+    const silence = setTimeout(() => {
+      if (on === context) log('resume() has not answered', about());
+    }, STILL_MS);
+    on.resume().then(
+      () => answer('done'),
+      (error: Error) => answer(`refused: ${error.name}`),
+    );
   }
 
-  function load(url: string): Promise<Clip> {
-    const known = clips.get(url);
-    const clip =
-      known ??
-      fetchBytes(url)
-        .then((bytes) => audio().decodeAudioData(bytes))
-        .then((buffer) => {
-          const loaded = { buffer, from: soundStart(buffer) };
-          if (clips.has(url)) decoded.set(url, loaded);
-          return loaded;
-        });
-    clips.delete(url);
-    clips.set(url, clip);
+  function file(url: string): Promise<ArrayBuffer> {
+    const known = files.get(url);
+    const bytes = known ?? fetchBytes(url);
+    files.delete(url);
+    files.set(url, bytes);
     // A failure is not kept: the file is asked for again the next time.
-    if (!known) clip.catch(() => clips.delete(url));
-    if (clips.size > KEPT) {
-      const oldest = clips.keys().next().value!;
-      clips.delete(oldest);
-      decoded.delete(oldest);
+    if (!known) bytes.catch(() => files.delete(url));
+    if (files.size > KEPT) {
+      const oldest = files.keys().next().value!;
+      for (const kept of [files, clips, decoded]) kept.delete(oldest);
     }
+    return bytes;
+  }
+
+  function decode(url: string): Promise<Clip> {
+    const on = context!;
+    const [mine, ready] = [clips, decoded];
+    const bytes = file(url);
+    const known = mine.get(url);
+    if (known) return known;
+    const clip = bytes
+      .then((data) => on.decodeAudioData(data.slice(0))) // the decoder takes its bytes away for good
+      .then((buffer) => {
+        const loaded = { buffer, from: soundStart(buffer) };
+        if (mine.has(url)) ready.set(url, loaded);
+        return loaded;
+      });
+    mine.set(url, clip);
+    clip.catch(() => {
+      mine.delete(url);
+      if (on === context) files.delete(url);
+    });
     return clip;
   }
+
+  /** Before the first tap, and after a return until a tap, a file is only fetched. */
+  const load = (url: string): Promise<unknown> => (context ? decode(url) : file(url));
 
   function stop(): void {
     turn += 1;
@@ -144,9 +189,8 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
     sound.source.stop(silentAt);
   }
 
-  function start({ buffer, from }: Clip, at: number): Sound {
-    const on = audio();
-    stillFor();
+  function start(on: AudioContext, { buffer, from }: Clip, at: number): Sound {
+    stillFor(on);
     const source = on.createBufferSource();
     const volume = on.createGain();
     source.buffer = buffer;
@@ -162,46 +206,34 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
     /** For the journal: the state of the context and its clock. */
     about,
 
-    /** Call it inside every tap: Safari lets sound begin only there. Wakes the context up after a call
-     * or a while in the background; one that did not wake up is replaced, whatever its state says. */
-    unlock(): void {
-      if (context && stillFor() >= STILL_MS) {
-        log('context replaced', `still for ${stillFor()} ms, ${about()}`);
-        const old = context;
-        context = undefined;
-        old.close().catch(console.warn);
-      }
-      const fresh = !context;
-      if (audio().state === 'running') return;
-      resume('tap');
-      if (!fresh) return;
-      const source = audio().createBufferSource();
-      source.buffer = audio().createBuffer(1, 1, audio().sampleRate || 48000);
-      source.connect(audio().destination);
-      source.start();
+    close,
+    /** `run` is called when iOS takes the sound away while the page is still seen: a call, for one. */
+    onInterrupted(run: () => void): void {
+      interrupted = run;
     },
 
-    /** Call it when the page is seen again. Outside a tap only the old context can be helped: some
-     * wake up by themselves, some after suspend() and resume(). The rest is up to the next tap. */
-    returned(): void {
-      if (!context) return;
-      const old = context;
-      const time = old.currentTime;
-      clock = { time, since: Date.now() }; // it was right to stand still until now
-      log('returned', about());
-      if (old.state !== 'running') resume('return');
-      setTimeout(() => {
-        if (old !== context || old.currentTime !== time) return;
-        log('still after the return: suspend()', about());
-        const again = () => {
-          if (old === context) resume('after suspend');
-        };
-        old.suspend().then(again, again);
-      }, RETURN_LOOK_MS);
+    /** Call it inside every tap: Safari lets sound begin only there. Makes the context if there is none,
+     * and a new one instead of one that has stopped; the old one is not woken up. */
+    unlock(): void {
+      if (context) {
+        const stopped = context.state !== 'running' && context.currentTime > 0 && !playing;
+        if (stopped || stillFor(context) >= STILL_MS) close(`still for ${stillFor(context)} ms`);
+      }
+      const fresh = !context;
+      const on = context ?? open();
+      if (on.state === 'running') return;
+      resume(on);
+      if (!fresh) return;
+      const source = on.createBufferSource();
+      source.buffer = on.createBuffer(1, 1, on.sampleRate || 48000);
+      source.connect(on.destination);
+      source.start();
     },
 
     play(url: string, { onStart, onEnd, onFail }: ClipEvents): void {
       stop();
+      const on = context;
+      if (!on) return onFail('no context until a tap');
       const mine = turn;
       const fail = (reason: string) => {
         if (mine !== turn) return;
@@ -212,12 +244,11 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
         onFail(`${reason}, ${about()}`);
       };
       timer = setTimeout(() => fail('not loaded'), LOAD_LIMIT_MS);
-      if (audio().state !== 'running') resume('word');
-      load(url).then(
+      decode(url).then(
         (clip) => {
           if (mine !== turn) return;
           clearTimeout(timer);
-          const now = { ...start(clip, Math.max(audio().currentTime, silentAt)), heard: false };
+          const now = { ...start(on, clip, Math.max(on.currentTime, silentAt)), heard: false };
           const asked = Date.now();
           const patience = now.context.currentTime > 0 ? START_LIMIT_MS : COLD_START_LIMIT_MS;
           const length = clip.buffer.duration - clip.from;
@@ -251,14 +282,16 @@ export function createClipPlayer({ createContext, fetchBytes, log = () => undefi
       );
     },
 
-    /** Plays a loaded sound now, over a word if need be. False: it cannot. If the clock turns out to
-     * stand still, `onSilent` is called: the sound was not heard and will not be. */
+    /** Plays a loaded sound now, over a word if need be. False: it cannot, or not yet, as in the tap
+     * that has just made the context. If the clock turns out to stand still, `onSilent` is called: the
+     * sound was not heard and will not be. */
     ring(url: string, onSilent: () => void): boolean {
       const clip = decoded.get(url);
-      if (!clip || audio().state !== 'running') return false;
-      const sound = start(clip, audio().currentTime);
+      if (!context || !clip || context.state !== 'running' || context.currentTime === 0) return false;
+      file(url); // used now: not the first to be let go
+      const sound = start(context, clip, context.currentTime);
       setTimeout(() => {
-        if (sound.context.currentTime > sound.at) return;
+        if (sound.context !== context || sound.context.currentTime > sound.at) return;
         drop(sound);
         log('sound not heard', about());
         onSilent();

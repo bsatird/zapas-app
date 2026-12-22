@@ -40,7 +40,7 @@ function browser() {
     speechSynthesis: synth,
     addEventListener: (type: string, run: () => void, options: unknown) => void listeners.push({ type, run, options }),
   };
-  Object.assign(globalThis, { window, SpeechSynthesisUtterance: Utterance });
+  Object.assign(globalThis, { window, document: { visibilityState: 'visible' }, SpeechSynthesisUtterance: Utterance });
   return { spoken, synth, calls, listeners };
 }
 

@@ -61,6 +61,8 @@ export function stop(): void {
 }
 
 export function speak(text: string, { language, voice, rate, onStart, onDone, onError }: SpeechOptions = {}): void {
+  // A timer may ask for a word after the page has gone: it would be heard there, or at the return.
+  if (document.visibilityState === 'hidden') return log('page hidden: not read', `"${text}"`);
   const utterance = new SpeechSynthesisUtterance(text);
   if (language) utterance.lang = language;
   if (rate !== undefined) utterance.rate = rate;

@@ -15,6 +15,11 @@ export const SOURCES: Record<SoundKind, number> = {
 // Loaded on first use and kept for the life of the app.
 const players = new Map<SoundKind, AudioPlayer>();
 
+/** For the web, where a page may be hidden in the middle of a sound. */
+export function stopMedia(): void {
+  for (const player of players.values()) player.pause();
+}
+
 export function playMedia(kind: SoundKind): void {
   try {
     const player = players.get(kind) ?? createAudioPlayer(SOURCES[kind]);

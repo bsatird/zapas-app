@@ -38,13 +38,12 @@ export class FakeAudioContext extends EventTarget {
   destination = {};
   sources: FakeSource[] = [];
   resumes = 0;
-  suspends = 0;
+  /** The files decoded by this context, in the order asked for. */
+  decoded: string[] = [];
   /** What Safari does outside a tap and after the background: resume() neither works nor fails. */
   stuck = false;
   /** WebKit bugs 263627 and 276016: the state may well be «running», but the clock stands still. */
   frozen = false;
-  /** Whether suspend() and then resume() set a frozen clock going, as some of the reports say. */
-  curable = false;
   /** Silence at the start of every decoded file, in seconds. */
   silence = 0;
 
@@ -57,12 +56,6 @@ export class FakeAudioContext extends EventTarget {
     this.resumes += 1;
     if (this.stuck) return new Promise<void>(() => undefined);
     this.become('running');
-    return Promise.resolve();
-  }
-  suspend() {
-    this.suspends += 1;
-    if (this.curable) this.frozen = false;
-    this.become('suspended');
     return Promise.resolve();
   }
   close() {
@@ -89,6 +82,7 @@ export class FakeAudioContext extends EventTarget {
    * Cloudflare Pages sends for a missing file. */
   async decodeAudioData(bytes: ArrayBuffer): Promise<FakeBuffer> {
     const name = String.fromCharCode(...new Uint8Array(bytes));
+    this.decoded.push(name);
     if (name.includes('broken')) throw new Error('EncodingError');
     const samples = new Float32Array(48000).fill(0.5, Math.round(this.silence * 48000));
     return { name, duration: 1, sampleRate: 48000, getChannelData: () => samples };

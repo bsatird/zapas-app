@@ -6,7 +6,7 @@ import { clipChoice } from '../speech/clipChoice.web';
 import { clipPlayer } from '../speech/clips.web';
 import { isRemoved, log } from '../speech/speechLog.web';
 import type { SoundKind } from '../training/model';
-import { AFTER_MEDIA_MS, playMedia, SOURCES } from './mediaSounds';
+import { AFTER_MEDIA_MS, playMedia, SOURCES, stopMedia } from './mediaSounds';
 
 /** When each sound has fallen under -40 dB, measured in the files of assets/sounds. The rest of the
  * file is too quiet to cover even the «th» a word may begin with. */
@@ -17,17 +17,18 @@ const urlOf = (kind: SoundKind) => Asset.fromModule(SOURCES[kind]).uri;
 let clearAt: number | null = null; // of the last sound, by the clock of the page: that of Web Audio may stop
 
 if (typeof window !== 'undefined' && window.AudioContext) {
-  const load = () => {
-    for (const kind of Object.keys(SOURCES) as SoundKind[]) clipPlayer.load(urlOf(kind)).catch(console.warn);
-  };
-  window.addEventListener('click', load, { capture: true, once: true });
+  for (const kind of Object.keys(SOURCES) as SoundKind[]) clipPlayer.load(urlOf(kind)).catch(console.warn);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') stopMedia();
+  });
 }
 
 export function playSound(kind: SoundKind): void {
   clearAt = null;
+  if (document.visibilityState === 'hidden') return;
   if (clipChoice.getState().source === 'safari') return playMedia(kind);
   const left = isRemoved('sounds');
-  // Not loaded yet, or Web Audio is silent: the usual player.
+  // Not ready yet (the tap that made the context, above all), or its clock stands still: <audio>.
   if (!left && !clipPlayer.ring(urlOf(kind), () => playMedia(kind))) return playMedia(kind);
   log(left ? 'sound left out' : 'sound rings', `${kind}, ${clipPlayer.about()}`);
   clearAt = Date.now() + SOUND_CLEAR_S[kind] * 1000;

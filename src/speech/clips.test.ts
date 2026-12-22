@@ -3,13 +3,18 @@ import clips from './clips.json';
 import { chooseClips, clipChoice, restoreClipChoice } from './clipChoice.web';
 import { clipUrl } from './clips.web';
 import { prepare, speak, stop } from './engine.web';
+import { loadVoices, speakEnglish, START_TIMEOUT_MS } from './speak';
 import { LOAD_LIMIT_MS, RING_LIMIT_MS, START_LIMIT_MS } from './clipPlayer.web';
-import { CHECK_PAUSE_MS, checkSound, ELEMENT_LIMIT_MS } from './soundCheck.web';
+import { CHECK_PAUSE_MS, checkSound, WAY_LIMIT_MS } from './soundCheck.web';
 import { clearLog, remove, resetChecks, speechLog, turnLog } from './speechLog.web';
 import { bytesOf, FakeAudioContext, settle } from './testing/audioContext';
 import { unlockSpeechOnFirstTouch } from './unlock.web';
 
 jest.mock('expo-speech', () => ({ getAvailableVoicesAsync: jest.fn() }));
+// speak.ts as the web build has it: with the web engine.
+jest.mock('./engine', () => jest.requireActual('./engine.web'));
+
+const { getAvailableVoicesAsync } = jest.requireMock('expo-speech') as { getAvailableVoicesAsync: jest.Mock };
 
 class Utterance extends EventTarget {
   onend?: () => void;
@@ -18,7 +23,8 @@ class Utterance extends EventTarget {
   }
 }
 
-const context = new FakeAudioContext();
+let context: FakeAudioContext; // the last one made
+const contexts: FakeAudioContext[] = [];
 const spoken: string[] = []; // by Safari
 const fetched: string[] = [];
 const clicks: (() => void)[] = [];
@@ -56,13 +62,19 @@ Object.assign(globalThis, {
   window: {
     speechSynthesis: synth,
     AudioContext: function () {
+      context = new FakeAudioContext();
+      contexts.push(context);
       return context;
     },
-    addEventListener: (type: string, run: () => void) => void (type === 'click' && clicks.push(run)),
+    addEventListener: (type: string, run: () => void, { once = false } = {}) => {
+      let done = false;
+      if (type === 'click') clicks.push(() => (once && done ? undefined : ((done = true), run())));
+    },
   },
   document: {
     visibilityState: 'visible',
     addEventListener: (type: string, run: () => void) => void (type === 'visibilitychange' && pageChanges.push(run)),
+    removeEventListener: (_: string, run: () => void) => void (pageChanges.includes(run) && pageChanges.splice(pageChanges.indexOf(run), 1)),
     querySelector: () => null,
   },
   Audio: FakeAudio,
@@ -79,23 +91,29 @@ Object.assign(globalThis, {
 });
 
 const url = (word: keyof typeof clips.words, voice = 'heart') => `/words/${clips.version}/${voice}/${clips.words[word]}.mp3`;
+const page = (visibilityState: 'hidden' | 'visible') => {
+  Object.assign(document, { visibilityState });
+  for (const run of [...pageChanges]) run();
+};
+const tap = () => clicks.forEach((run) => run());
 const say = (text: string, options = {}) => speak(text, { language: 'en-US', ...options });
 
 unlockSpeechOnFirstTouch();
 
 beforeEach(() => {
   jest.useFakeTimers();
-  for (const click of clicks) click(); // the user has touched the screen
+  contexts.length = 0;
+  page('visible');
+  tap(); // the user has touched the screen
+  context.pass(0.1);
   spoken.length = 0;
   missing = false;
   elements.length = 0;
   chooseClips({ source: 'files', voice: 'heart' });
 });
 afterEach(() => {
-  Object.assign(context, { stuck: false, frozen: false });
-  context.become('running');
   stop();
-  context.pass(10);
+  page('hidden'); // every test begins with a context of its own
   jest.runOnlyPendingTimers();
   jest.useRealTimers();
   spoken.length = 0;
@@ -209,7 +227,6 @@ it('writes files down in the journal: ready, start, end and cut', async () => {
 describe('when Web Audio does not sound', () => {
   it.each([
     ['suspended', { state: 'suspended', stuck: true }],
-    ['interrupted', { state: 'interrupted', stuck: true }],
     ['running in name only', { frozen: true }],
   ])('(%s) Safari reads the word and then its translation, and the journal says so', async (_, how) => {
     turnLog(true);
@@ -226,14 +243,118 @@ describe('when Web Audio does not sound', () => {
     expect(lines).not.toContain('file onstart');
   });
 
-  it('a return to the page wakes it up; leaving the page does not', () => {
-    context.become('interrupted');
-    Object.assign(document, { visibilityState: 'hidden' });
-    pageChanges.forEach((run) => run());
-    expect(context.state).toBe('interrupted');
-    Object.assign(document, { visibilityState: 'visible' });
-    pageChanges.forEach((run) => run());
-    expect(context.state).toBe('running');
+});
+
+// Another app, the lock screen, a call that covers the page: the page is hidden each time.
+describe('the page is hidden and seen again', () => {
+  const away = (ms = 40_000) => {
+    page('hidden');
+    jest.advanceTimersByTime(ms);
+    page('visible');
+  };
+  const like = url('like');
+
+  it('in the middle of a word: neither the file, nor its translation, nor Safari is heard after it', async () => {
+    const old = context;
+    say('like');
+    speak('подобатися', { language: 'uk-UA' });
+    await settle();
+    old.pass(0.2);
+    away();
+    expect(old.state).toBe('closed');
+    tap();
+    await settle();
+    context.pass(5);
+    expect(context).not.toBe(old);
+    expect(context.heardAt(0.05)).toEqual([]);
+    expect(spoken).toEqual([]);
+  });
+
+  it('before a word has begun: it is not read by Safari instead', async () => {
+    Object.assign(context, { frozen: true }); // the fallback would come in a moment
+    say('like');
+    await settle();
+    away();
+    await settle();
+    jest.advanceTimersByTime(5000);
+    expect(spoken).toEqual([]);
+  });
+
+  it('while Safari reads: the text is cut off, and nothing held back follows', () => {
+    say('I like it.');
+    synth.speaking = true;
+    page('hidden');
+    speak('Мені це подобається.', { language: 'uk-UA' }); // a timer of the test, say
+    jest.advanceTimersByTime(5000);
+    page('visible');
+    jest.advanceTimersByTime(5000);
+    expect(spoken).toEqual(['I like it.', 'cancel']);
+  });
+
+  it('a voice of Safari that had not started is not tried again after the return', async () => {
+    getAvailableVoicesAsync.mockResolvedValue([{ identifier: 'x', name: 'Samantha', language: 'en-US', quality: 'Default' }]);
+    await loadVoices();
+    speakEnglish('I like it.');
+    page('hidden');
+    page('visible');
+    jest.advanceTimersByTime(START_TIMEOUT_MS * 2);
+    expect(spoken).toEqual(['I like it.']);
+  });
+
+  it('between words: the first tap makes a new context, and the next word is a file at once', async () => {
+    say('like');
+    await settle();
+    context.pass(1.1);
+    fetched.length = 0;
+    away();
+    const before = contexts.length;
+    tap();
+    say('like');
+    await settle();
+    expect(contexts).toHaveLength(before + 1);
+    expect(context.heardAt(0)).toEqual([like]);
+    context.pass(1.1);
+    expect([fetched, spoken]).toEqual([[], []]);
+  });
+
+  it('several times in a row, with and without taps: one word, once, in the last context', async () => {
+    say('like');
+    away(300);
+    away(300);
+    tap();
+    say('like');
+    away(300);
+    tap();
+    tap();
+    say('like');
+    await settle();
+    context.pass(2);
+    const heard = contexts.flatMap((one) => one.sources.filter((s) => s.buffer!.name === like && !s.volume?.cut));
+    expect(heard).toHaveLength(1);
+    expect(contexts.filter((one) => one.state === 'running')).toEqual([context]);
+    expect(spoken).toEqual([]);
+  });
+
+  it('a word asked for after the return but before any tap is read by Safari, without a wait', () => {
+    away();
+    say('like');
+    expect(spoken).toEqual(['like']);
+  });
+
+  it('a call over a page that is still seen: the same silence, and the next tap starts afresh', async () => {
+    const old = context;
+    say('like');
+    await settle();
+    old.pass(0.2);
+    old.become('interrupted');
+    expect(old.state).toBe('closed');
+    jest.advanceTimersByTime(5000);
+    expect(spoken).toEqual([]);
+    tap();
+    say('like');
+    await settle();
+    expect(context).not.toBe(old);
+    expect(context.heardAt(0)).toEqual([like]);
   });
 });
 
@@ -273,6 +394,20 @@ describe('the sound check', () => {
     expect(spoken).toEqual([]);
   });
 
+  it('ends when the page is hidden, and is not heard after the return', async () => {
+    const { results, done } = check();
+    await settle();
+    context.pass(0.2);
+    page('hidden');
+    await done;
+    page('visible');
+    const play = jest.spyOn(elements[0], 'play');
+    jest.advanceTimersByTime(10_000);
+    await settle();
+    expect(play).not.toHaveBeenCalled();
+    expect(results).toEqual(['webAudio playing']);
+  });
+
   it('does not wait for an <audio> that never ends', async () => {
     const { results, done } = check();
     await settle();
@@ -280,7 +415,7 @@ describe('the sound check', () => {
     await settle();
     context.pass((CHECK_PAUSE_MS + 10) / 1000);
     await settle();
-    context.pass(ELEMENT_LIMIT_MS / 1000);
+    context.pass(WAY_LIMIT_MS / 1000);
     await done;
     expect(results.at(-1)).toBe('element failed');
   });
@@ -303,6 +438,24 @@ describe('answer sounds of the web', () => {
   const { played } = jest.requireMock('../feedback/mediaSounds') as { played: string[] };
   beforeEach(() => void (played.length = 0));
 
+  it('after a return ring in the new context; in the very tap that makes it, through <audio>', async () => {
+    playSound('correct');
+    page('hidden');
+    playSound('done'); // by a timer, with nobody there
+    page('visible');
+    expect(played).toEqual(['stop']);
+    tap();
+    playSound('wrong');
+    expect(played).toEqual(['stop', 'wrong']);
+    await settle();
+    context.pass(0.1);
+    const before = context.sources.length;
+    playSound('correct');
+    expect(context.sources.length).toBe(before + 1);
+    context.pass(1);
+    expect(played).toEqual(['stop', 'wrong']);
+  });
+
   it('ring in Web Audio, and the word waits only until the sound has died away', async () => {
     await settle(); // loaded by the first tap
     playSound('correct');
@@ -315,7 +468,7 @@ describe('answer sounds of the web', () => {
   });
 
   it.each([
-    ['asleep', { state: 'interrupted', stuck: true }],
+    ['asleep', { state: 'suspended', stuck: true }],
     ['running in name only', { frozen: true }],
   ])('are played the old way when Web Audio is %s', async (_, how) => {
     await settle();
@@ -349,6 +502,7 @@ jest.mock('../feedback/mediaSounds', () => {
     played,
     SOURCES: { correct: 1, wrong: 2, done: 3 },
     playMedia: (kind: string) => void played.push(kind),
+    stopMedia: () => void played.push('stop'),
     AFTER_MEDIA_MS: 350,
   };
 });
