@@ -3,7 +3,7 @@
 // find one fault and goes away with it. Turned off, it changes nothing and writes nothing.
 import { createStore } from 'zustand/vanilla';
 
-import { clipChoice } from './clipChoice.web';
+import { chooseClips, clipChoice } from './clipChoice.web';
 
 /** What can be taken away, one at a time, to see whether the fault goes with it. */
 export const SUSPECTS = ['sounds', 'cancel', 'pause', 'fallback', 'unlock', 'voice'] as const;
@@ -27,6 +27,14 @@ const flags = () => {
   return [Number(speaking), Number(pending)];
 };
 
+// Safari 16.4 and later; not in the types of TypeScript.
+type AudioSession = EventTarget & { type: string; state: string };
+const audioSession = () => (navigator as { audioSession?: AudioSession }).audioSession;
+const session = () => {
+  const now = audioSession();
+  return now ? ` session=${now.type}/${now.state}` : '';
+};
+
 let last = 0; // the time of the line before
 
 function add(what: string, detail: string, before = flags()): void {
@@ -35,7 +43,7 @@ function add(what: string, detail: string, before = flags()): void {
   const [speaking, pending] = flags().map((after, i) => (after === before[i] ? `${after}` : `${before[i]}→${after}`));
   const line =
     `${time}.${String(now.getMilliseconds()).padStart(3, '0')} +${last ? now.getTime() - last : 0} ` +
-    `${what}${detail && ` ${detail}`} | speaking=${speaking} pending=${pending}`;
+    `${what}${detail && ` ${detail}`} | speaking=${speaking} pending=${pending}${session()}`;
   last = now.getTime();
   speechLog.setState(({ lines }) => ({ lines: [...lines, line].slice(-LIMIT) }));
 }
@@ -74,10 +82,6 @@ export function loggedSpeak(utterance: SpeechSynthesisUtterance): void {
   logged('speak', run, `${nameOf(utterance)} ${lang} voice=${voice?.name ?? '-'} rate=${rate} volume=${volume}`);
 }
 
-// Safari 16.4 and later; not in the types of TypeScript.
-type AudioSession = EventTarget & { type: string; state: string };
-const audioSession = () => (navigator as { audioSession?: AudioSession }).audioSession;
-
 let listening = false;
 
 /** Taps, answer sounds and the audio session of the page. The sounds are caught where every one of
@@ -94,7 +98,8 @@ function listen(): void {
   HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
     if (!speechLog.getState().on) return play.call(this);
     const name = this.src.split('/').pop()?.split('.')[0] ?? '';
-    if (isRemoved('sounds')) {
+    // The words of the sound check (./soundCheck.web.ts) are not answer sounds.
+    if (isRemoved('sounds') && !this.src.includes('/words/')) {
       log('sound left out', name);
       return Promise.resolve();
     }
@@ -129,6 +134,14 @@ export function remove(suspect: Suspect, removed: boolean): void {
   speechLog.setState({ removed: removed ? [...rest, suspect] : rest });
   save();
   log('SWITCH', `${suspect} ${removed ? 'removed' : 'back'}`);
+}
+
+/** Everything as a new user has it, but for the voice: files, and nothing taken away. */
+export function resetChecks(): void {
+  chooseClips({ source: 'files' });
+  speechLog.setState({ removed: [] });
+  save();
+  log('RESET');
 }
 
 /** The user has just heard the fault. */

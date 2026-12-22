@@ -1,16 +1,20 @@
 // A Web Audio context for tests: time moves by hand, and what is heard is written down.
 type Param = { value: number; ramps: [number, number][] };
+type Volume = { gain: Param; cut: boolean };
 
 class FakeSource {
   buffer: FakeBuffer | null = null;
   onended: (() => void) | null = null;
-  gain: Param | null = null;
+  volume: Volume | null = null;
   startedAt: number | null = null;
   offset = 0;
   stoppedAt: number | null = null;
   constructor(private context: FakeAudioContext) {}
-  connect(node: { gain: Param }) {
-    this.gain = node.gain;
+  get gain() {
+    return this.volume?.gain ?? null;
+  }
+  connect(node: Volume) {
+    this.volume = node;
     return node;
   }
   start(at = 0, offset = 0) {
@@ -28,21 +32,41 @@ class FakeSource {
 
 export type FakeBuffer = { name: string; duration: number; sampleRate: number; getChannelData(): Float32Array };
 
-export class FakeAudioContext {
+export class FakeAudioContext extends EventTarget {
   state = 'suspended';
   currentTime = 0;
   destination = {};
   sources: FakeSource[] = [];
   resumes = 0;
-  /** What Safari does outside a tap: resume() neither works nor fails. */
+  suspends = 0;
+  /** What Safari does outside a tap and after the background: resume() neither works nor fails. */
   stuck = false;
+  /** WebKit bugs 263627 and 276016: the state may well be «running», but the clock stands still. */
+  frozen = false;
+  /** Whether suspend() and then resume() set a frozen clock going, as some of the reports say. */
+  curable = false;
   /** Silence at the start of every decoded file, in seconds. */
   silence = 0;
 
+  become(state: string) {
+    if (state === this.state) return;
+    this.state = state;
+    this.dispatchEvent(new Event('statechange'));
+  }
   resume() {
     this.resumes += 1;
     if (this.stuck) return new Promise<void>(() => undefined);
-    this.state = 'running';
+    this.become('running');
+    return Promise.resolve();
+  }
+  suspend() {
+    this.suspends += 1;
+    if (this.curable) this.frozen = false;
+    this.become('suspended');
+    return Promise.resolve();
+  }
+  close() {
+    this.become('closed');
     return Promise.resolve();
   }
   createBufferSource() {
@@ -58,7 +82,8 @@ export class FakeAudioContext {
       setValueAtTime: () => undefined,
       linearRampToValueAtTime: (value: number, at: number) => void gain.ramps.push([value, at]),
     };
-    return { gain, connect: () => undefined };
+    const node = { gain, cut: false, connect: () => undefined, disconnect: () => void (node.cut = true) };
+    return node;
   }
   /** The bytes are the name of the file; «broken» is not a sound, as the index.html that
    * Cloudflare Pages sends for a missing file. */
@@ -69,20 +94,25 @@ export class FakeAudioContext {
     return { name, duration: 1, sampleRate: 48000, getChannelData: () => samples };
   }
 
-  /** Moves the clock and ends what is over. */
+  /** Moves the clock of the page (the fake timers of Jest) and, unless it stands still, that of the
+   * context, and ends what is over. */
   pass(seconds: number) {
-    this.currentTime += seconds;
-    for (const source of this.sources) {
-      if (source.startedAt === null || source.endsAt > this.currentTime || !source.onended) continue;
-      const ended = source.onended;
-      source.onended = null;
-      ended();
+    for (let step = 0; step < Math.round(seconds * 100); step += 1) {
+      if (this.state === 'running' && !this.frozen) this.currentTime = Math.round(this.currentTime * 1000 + 10) / 1000;
+      for (const source of this.sources) {
+        if (source.startedAt === null || source.endsAt > this.currentTime || !source.onended) continue;
+        const ended = source.onended;
+        source.onended = null;
+        ended();
+      }
+      jest.advanceTimersByTime(10);
     }
   }
   /** The files sounding at a moment. */
   heardAt(time: number) {
     return this.sources
-      .filter((source) => source.buffer!.name !== 'silence' && source.startedAt! <= time && time < source.endsAt)
+      .filter((source) => source.buffer!.name !== 'silence' && !source.volume?.cut)
+      .filter((source) => source.startedAt! <= time && time < source.endsAt)
       .map((source) => source.buffer!.name);
   }
 }

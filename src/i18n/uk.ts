@@ -557,6 +557,12 @@ export const uk = {
     practice: 'Тренування з 40 слів',
     practiceHint: '15 випадкових слів. Ваш прогрес не змінюється.',
     practiceBusy: 'Спершу закрийте тренування або тест.',
+    reset: 'Скинути все: файли, без перевірок',
+    check: 'Перевірити звук',
+    checkHint: 'Те саме слово двічі: через Web Audio, потім через <audio>. Порівняйте, що чути.',
+    checkWays: { webAudio: '1. Web Audio', element: '2. <audio>' },
+    checkResults: { playing: 'грає…', ended: 'програно до кінця', failed: 'не зіграло' },
+    checkResult: (way: string, result: string) => `${way}: ${result}`,
     switchesTitle: 'Перевірки: вмикайте по одній',
     without: {
       sounds: { title: 'Без звуків відповідей', hint: 'Паузи перед озвучкою лишаються.' },

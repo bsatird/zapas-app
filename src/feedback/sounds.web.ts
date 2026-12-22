@@ -14,7 +14,7 @@ export const SOUND_CLEAR_S: Record<SoundKind, number> = { correct: 0.23, wrong: 
 
 const urlOf = (kind: SoundKind) => Asset.fromModule(SOURCES[kind]).uri;
 
-let clearAt: number | null = null; // of the last sound, by the clock of Web Audio
+let clearAt: number | null = null; // of the last sound, by the clock of the page: that of Web Audio may stop
 
 if (typeof window !== 'undefined' && window.AudioContext) {
   const load = () => {
@@ -27,11 +27,11 @@ export function playSound(kind: SoundKind): void {
   clearAt = null;
   if (clipChoice.getState().source === 'safari') return playMedia(kind);
   const left = isRemoved('sounds');
-  const began = left ? clipPlayer.now() : clipPlayer.ring(urlOf(kind));
-  if (began === null) return playMedia(kind); // not loaded yet
-  log(left ? 'sound left out' : 'sound rings', kind);
-  clearAt = began + SOUND_CLEAR_S[kind];
+  // Not loaded yet, or Web Audio is silent: the usual player.
+  if (!left && !clipPlayer.ring(urlOf(kind), () => playMedia(kind))) return playMedia(kind);
+  log(left ? 'sound left out' : 'sound rings', `${kind}, ${clipPlayer.about()}`);
+  clearAt = Date.now() + SOUND_CLEAR_S[kind] * 1000;
 }
 
 export const afterSoundMs = (): number =>
-  clearAt === null ? AFTER_MEDIA_MS : Math.max(0, (clearAt - clipPlayer.now()) * 1000);
+  clearAt === null ? AFTER_MEDIA_MS : Math.max(0, clearAt - Date.now());

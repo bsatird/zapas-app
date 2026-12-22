@@ -42,7 +42,7 @@ export function stop(): void {
   if (held.length > 0) log('dropped in the pause', held.map(({ text }) => `"${text}"`).join(' '));
   held = [];
   if (recorded !== undefined) {
-    log('file cut', recorded);
+    log('file cut', `${recorded}, ${clipPlayer.about()}`);
     recorded = undefined;
     clipPlayer.stop();
   }
@@ -76,14 +76,14 @@ export function speak(text: string, { language, voice, rate, onStart, onDone, on
     const name = nameOf(text);
     const asked = Date.now();
     recorded = name;
-    log('file asked', name);
+    log('file asked', `${name}, ${clipPlayer.about()}`);
     clipPlayer.play(url, {
       onStart: () => {
-        log('file onstart', `${name}, after ${Date.now() - asked} ms`);
+        log('file onstart', `${name}, after ${Date.now() - asked} ms, ${clipPlayer.about()}`);
         void onStart?.();
       },
       onEnd: () => {
-        log('file onend', name);
+        log('file onend', `${name}, ${clipPlayer.about()}`);
         recorded = undefined;
         void onDone?.();
         release();

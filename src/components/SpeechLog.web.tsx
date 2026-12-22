@@ -8,7 +8,8 @@ import { useStore } from 'zustand';
 
 import { uk } from '../i18n/uk';
 import { chooseClips, CLIP_SOURCES, clipChoice } from '../speech/clipChoice.web';
-import { clearLog, log, logText, markHeard, remove, speechLog, SUSPECTS, turnLog } from '../speech/speechLog.web';
+import { checkSound, type CheckResult, type CheckWay } from '../speech/soundCheck.web';
+import { clearLog, log, logText, markHeard, remove, resetChecks, speechLog, SUSPECTS, turnLog } from '../speech/speechLog.web';
 import { rounded, sizes, spacing } from '../theme';
 import { themed } from '../theme/useTheme';
 import { AppText } from './AppText';
@@ -47,6 +48,34 @@ function Clips({ onClose }: { onClose: () => void }) {
   );
 }
 
+/** One word through Web Audio, then through <audio>. */
+function SoundCheck() {
+  const [busy, setBusy] = useState(false);
+  const [results, setResults] = useState<Partial<Record<CheckWay, CheckResult>>>({});
+  const check = () => {
+    setBusy(true);
+    setResults({});
+    checkSound((way, result) => setResults((known) => ({ ...known, [way]: result }))).finally(() => setBusy(false));
+  };
+  return (
+    <>
+      <Section>
+        <ActionRow icon="speaker.wave.2.fill" title={text.check} hint={text.checkHint} disabled={busy} onPress={check} />
+      </Section>
+      {(['webAudio', 'element'] as const).map((way) => {
+        const result = results[way];
+        return (
+          result && (
+            <AppText key={way} color={result === 'failed' ? 'errorText' : 'text'}>
+              {text.checkResult(text.checkWays[way], text.checkResults[result])}
+            </AppText>
+          )
+        );
+      })}
+    </>
+  );
+}
+
 /** On its own: every tap adds a line, and a switch drawn anew in the middle of its tap loses it. */
 function Lines() {
   const lines = useStore(speechLog, (s) => s.lines);
@@ -77,6 +106,8 @@ function Panel({ onClose }: { onClose: () => void }) {
         <Button label={text.copy} variant="primary" onPress={copy} />
         {copied !== null && <AppText color={copied ? 'successText' : 'errorText'}>{copied ? text.copied : text.copyFailed}</AppText>}
         <Button label={text.close} onPress={onClose} />
+        <Button label={text.reset} onPress={resetChecks} />
+        <SoundCheck />
         <Clips onClose={onClose} />
         <Section title={text.switchesTitle}>
           {SUSPECTS.map((suspect) => (
