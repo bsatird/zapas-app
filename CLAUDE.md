@@ -93,3 +93,4 @@ scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тес
 - [docs/16-stage-12.md](docs/16-stage-12.md) — етап 12: підсумок, правила жестів, обмеження.
 - [docs/17-speech.md](docs/17-speech.md) — озвучка: вибір голосу й швидкості, відкат, особливості iOS.
 - [docs/18-pwa.md](docs/18-pwa.md) — PWA: перевірка здійсненності (гілка `pwa-research`), план і питання.
+- [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: збій озвучки в тесті на iPhone, журнал озвучки, запасний варіант.

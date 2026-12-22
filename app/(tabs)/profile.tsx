@@ -15,6 +15,7 @@ import { askImport, askReset } from '../../src/components/profile/questions';
 import { ActionRow, ChoiceRow, SwitchRow, ValueRow } from '../../src/components/profile/rows';
 import { Section } from '../../src/components/profile/Section';
 import { Screen } from '../../src/components/Screen';
+import { SpeechLogSection } from '../../src/components/SpeechLog';
 import { useWords } from '../../src/components/words/WordsProvider';
 import { useMotivation } from '../../src/components/MotivationProvider';
 import { ReminderRows } from '../../src/components/profile/ReminderRows';
@@ -195,6 +196,8 @@ export default function ProfileScreen() {
               {text.notice[notice]}
             </AppText>
           )}
+
+          <SpeechLogSection />
 
           <Section>
             <ActionRow icon="info.circle.fill" title={text.about} onPress={() => router.push('/about')} />
