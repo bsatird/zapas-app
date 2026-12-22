@@ -3,7 +3,7 @@ import clips from './clips.json';
 import { chooseClips, clipChoice, restoreClipChoice } from './clipChoice.web';
 import { clipUrl } from './clips.web';
 import { prepare, speak, stop } from './engine.web';
-import { loadVoices, speakEnglish, START_TIMEOUT_MS } from './speak';
+import { applySpeech, loadVoices, speakEnglish, START_TIMEOUT_MS } from './speak';
 import { LOAD_LIMIT_MS, RING_LIMIT_MS, START_LIMIT_MS } from './clipPlayer.web';
 import { SETTLE_MS } from './safariVoice.web';
 import { CHECK_PAUSE_MS, checkSound, WAY_LIMIT_MS } from './soundCheck.web';
@@ -51,6 +51,7 @@ class FakeAudio {
 }
 const stored = new Map<string, string>();
 let missing = false;
+let stale = false; // the browser keeps a page in place of a file
 const synth = {
   speaking: false,
   pending: false,
@@ -90,13 +91,19 @@ Object.assign(globalThis, {
   HTMLMediaElement: class extends EventTarget {
     play() {}
   },
-  fetch: async (url: string) => {
-    fetched.push(url);
-    return { ok: !missing, status: missing ? 404 : 200, arrayBuffer: async () => bytesOf(url) };
+  fetch: async (url: string, { cache = '' } = {}) => {
+    fetched.push(cache ? `${url} ${cache}` : url);
+    const type = stale && !cache ? 'text/html; charset=utf-8' : 'audio/mpeg';
+    return {
+      ok: !missing,
+      status: missing ? 404 : 200,
+      headers: { get: () => type },
+      arrayBuffer: async () => bytesOf(type === 'audio/mpeg' ? url : 'broken'),
+    };
   },
 });
 
-const url = (word: keyof typeof clips.words, voice = 'heart') => `/words/${clips.version}/${voice}/${clips.words[word]}.mp3`;
+const url = (word: keyof typeof clips.words) => `/words/${clips.version}/${clips.words[word]}.mp3`;
 const page = (visibilityState: 'hidden' | 'visible') => {
   Object.assign(document, { visibilityState });
   for (const run of [...pageChanges]) run();
@@ -116,7 +123,7 @@ beforeEach(() => {
   spoken.length = 0;
   missing = false;
   elements.length = 0;
-  chooseClips({ source: 'files', voice: 'heart' });
+  chooseClips({ source: 'files' });
 });
 afterEach(() => {
   stop();
@@ -129,12 +136,10 @@ afterEach(() => {
   clearLog();
 });
 
-it('has a file for a recorded word only, however it is capitalised, in the chosen voice', () => {
+it('has a file for a recorded word only, however it is capitalised', () => {
   expect(clipUrl('like')).toBe(url('like'));
   expect(clipUrl('January')).toBe(url('January'));
   expect(clipUrl('january')).toBe(url('January'));
-  chooseClips({ voice: 'michael' });
-  expect(clipUrl('like')).toBe(url('like', 'michael'));
   expect(clipUrl('record')).toBeUndefined(); // a homograph
   expect(clipUrl('constructor')).toBeUndefined();
   expect(clipUrl('I like it.')).toBeUndefined();
@@ -151,6 +156,14 @@ it('reads a recorded word from its file, without Safari', async () => {
   context.pass(1);
   expect(log).toEqual(['start', 'done']);
   expect(spoken).toEqual([]);
+});
+
+it('reads a recorded word at the chosen speed', async () => {
+  applySpeech({ speechVoice: 'auto', speechRate: 0.75 });
+  speakEnglish('like');
+  await settle();
+  expect(context.sources.at(-1)!.buffer!.duration).toBeCloseTo(1 / 0.75, 2);
+  applySpeech({ speechVoice: 'auto', speechRate: 1 });
 });
 
 it('reads the translation with Safari, after the file has ended', async () => {
@@ -187,6 +200,18 @@ it('without a file Safari reads the word, and before its translation', async () 
   expect(spoken).toEqual(['sheep', 'вівця']);
 });
 
+it('a page that came instead of a file, and was cached, is asked for again past the cache', async () => {
+  fetched.length = 0;
+  stale = true;
+  say('year');
+  await settle();
+  stale = false;
+  context.pass(1.1);
+  expect(fetched).toEqual([url('year'), `${url('year')} reload`]);
+  expect(context.sources.at(-1)!.buffer!.name).toBe(url('year'));
+  expect(spoken).toEqual([]);
+});
+
 it('loads the next word ahead, once', async () => {
   fetched.length = 0;
   prepare('water');
@@ -198,13 +223,13 @@ it('loads the next word ahead, once', async () => {
 });
 
 it('remembers the choice, and takes a damaged one for the usual', () => {
-  chooseClips({ source: 'safari', voice: 'fenrir' });
-  clipChoice.setState({ source: 'files', voice: 'heart' });
+  chooseClips({ source: 'safari' });
+  clipChoice.setState({ source: 'files' });
   restoreClipChoice();
-  expect(clipChoice.getState()).toEqual({ source: 'safari', voice: 'fenrir' });
-  stored.set('zapas.clips', '{"source":"tape","voice":7}');
+  expect(clipChoice.getState()).toEqual({ source: 'safari' });
+  stored.set('zapas.clips', '{"source":"tape","voice":"bella"}');
   restoreClipChoice();
-  expect(clipChoice.getState()).toEqual({ source: 'files', voice: 'heart' });
+  expect(clipChoice.getState()).toEqual({ source: 'files' });
 });
 
 it('writes files down in the journal: ready, start, end and cut', async () => {
@@ -220,13 +245,13 @@ it('writes files down in the journal: ready, start, end and cut', async () => {
   stop();
   const lines = speechLog.getState().lines.map((line) => line.replace(/^\S+ \+\d+ | \|.*|\d+ ms|t=\S+/g, ''));
   expect(lines).toEqual([
-    'file ready "girl" heart, ',
-    'file asked "girl" heart, running ',
-    'file onstart "girl" heart, after , running ',
-    'file onend "girl" heart, running ',
-    'file asked "girl" heart, running ',
-    'file onstart "girl" heart, after , running ',
-    'file cut "girl" heart, running ',
+    'file ready "girl", ',
+    'file asked "girl", running ',
+    'file onstart "girl", after , running ',
+    'file onend "girl", running ',
+    'file asked "girl", running ',
+    'file onstart "girl", after , running ',
+    'file cut "girl", running ',
     'stop: nothing is read',
   ]);
 });
@@ -246,7 +271,7 @@ describe('when Web Audio does not sound', () => {
     expect(started).not.toHaveBeenCalled();
     expect(spoken).toEqual(['like', 'подобатися']);
     const lines = speechLog.getState().lines.join('\n');
-    expect(lines).toMatch(/file failed, Safari reads "like" heart the clock stands still, \w+ t=\d/);
+    expect(lines).toMatch(/file failed, Safari reads "like" the clock stands still, \w+ t=\d/);
     expect(lines).not.toContain('file onstart');
   });
 
@@ -366,7 +391,7 @@ describe('the page is hidden and seen again', () => {
 // The journal of 2026-12-22: 0.75 s after Safari begins to read, iOS interrupts the AudioContext of the
 // page. That is the doing of the voice itself, and must not cut it off.
 describe('Safari reads and interrupts the context', () => {
-  const read = async (text = 'when') => {
+  const read = async (text = 'record') => {
     say(text, { onDone: () => void done.push(text) });
     synth.speaking = true;
     utterance.onstart?.();
@@ -390,7 +415,7 @@ describe('Safari reads and interrupts the context', () => {
   afterEach(() => void (synth.speaking = false));
 
   it('after a return, word by word: each is read to its end', async () => {
-    for (const text of ['when', 'what', 'out']) {
+    for (const text of ['record', 'live', 'use']) {
       tap();
       await read(text);
       expect(context.state).toBe('interrupted');
@@ -398,8 +423,8 @@ describe('Safari reads and interrupts the context', () => {
       finish();
       jest.advanceTimersByTime(1000);
     }
-    expect(spoken).toEqual(['when', 'what', 'out']); // no cancel, nothing read twice
-    expect(done).toEqual(['when', 'what', 'out']);
+    expect(spoken).toEqual(['record', 'live', 'use']); // no cancel, nothing read twice
+    expect(done).toEqual(['record', 'live', 'use']);
   });
 
   it('while it reads, no context is made or woken, whatever is tapped', async () => {
@@ -409,7 +434,7 @@ describe('Safari reads and interrupts the context', () => {
     tap();
     jest.advanceTimersByTime(2000);
     expect([contexts.length, resumes()]).toEqual(before);
-    expect(spoken).toEqual(['when']);
+    expect(spoken).toEqual(['record']);
   });
 
   it('the next tap, when it has ended, makes a new context for the file', async () => {
@@ -423,11 +448,11 @@ describe('Safari reads and interrupts the context', () => {
     expect(old.state).toBe('closed');
     expect(context.heardAt(0)).toEqual([url('like')]);
     context.pass(1.1);
-    expect(spoken).toEqual(['when']);
+    expect(spoken).toEqual(['record']);
   });
 
   it('a tap that cuts it off for a recorded word: the file waits until the voice has let go', async () => {
-    say('when');
+    say('record');
     synth.speaking = true;
     context.pass(0.3);
     const old = context;
@@ -457,7 +482,7 @@ describe('Safari reads and interrupts the context', () => {
     expect(old.state).toBe('running');
     expect(old.heardAt(old.currentTime)).toEqual([url('like')]);
     old.pass(1.1);
-    expect(spoken).toEqual(['when']);
+    expect(spoken).toEqual(['record']);
   });
 
   it('a tap during it makes no context once the page is hidden', async () => {
@@ -534,14 +559,14 @@ describe('the sound check', () => {
   });
 });
 
-it('«Скинути все» brings back the files and every suspect, and keeps the voice', () => {
+it('«Скинути все» brings back the files and every suspect', () => {
   turnLog(true);
-  chooseClips({ source: 'safari', voice: 'michael' });
+  chooseClips({ source: 'safari' });
   remove('cancel', true);
   remove('sounds', true);
   resetChecks();
   expect(speechLog.getState().removed).toEqual([]);
-  expect(clipChoice.getState()).toEqual({ source: 'files', voice: 'michael' });
+  expect(clipChoice.getState()).toEqual({ source: 'files' });
   expect(JSON.parse(stored.get('zapas.speechlog')!)).toEqual({ on: true, removed: [] });
 });
 

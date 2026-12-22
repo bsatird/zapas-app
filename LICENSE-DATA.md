@@ -50,8 +50,8 @@ corrected by hand. The levels are this project's own estimate, not an official C
 ## Recorded words
 
 The recordings in `public/words/` were made with
-[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache License 2.0), voices
-`af_heart`, `af_bella`, `am_michael` and `am_fenrir`, from the IPA of this database; the words were
+[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) by hexgrad (Apache License 2.0), voice
+`af_heart`, from the IPA of this database; the words were
 cut out, trimmed and brought to one loudness. They are synthetic: no person said these words.
 Neither the model nor its code is included in this repository. According to its model card, its
 training data includes [Koniwa](https://github.com/koniwa/koniwa) `tnc` (CC BY 3.0) and

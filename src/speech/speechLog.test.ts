@@ -1,4 +1,5 @@
 // The journal of speech in the browser and its switches (docs/19-pwa-speech.md).
+import { clipChoice } from './clipChoice.web';
 import { CUT_PAUSE_MS, speak, stop } from './engine.web';
 import { applySpeech, loadVoices, speakEnglish, START_TIMEOUT_MS, stopSpeaking } from './speak';
 import { clearLog, isRemoved, logText, markHeard, remove, restoreLog, speechLog, SUSPECTS, turnLog } from './speechLog.web';
@@ -8,6 +9,8 @@ jest.mock('expo-speech', () => ({
   getAvailableVoicesAsync: async () => [{ identifier: 'samantha', name: 'Samantha', language: 'en-US', quality: 'Default' }],
 }));
 jest.mock('./engine', () => jest.requireActual('./engine.web'));
+
+clipChoice.setState({ source: 'safari' }); // the voice of Safari is what is tested here, not the files
 
 class Utterance extends EventTarget {
   lang = '';

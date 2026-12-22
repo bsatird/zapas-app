@@ -40,9 +40,20 @@ def loudness(audio: np.ndarray) -> float:
     return pyloudnorm.Meter(RATE, block_size=0.1).integrated_loudness(audio)
 
 
+def limit(audio: np.ndarray, peak: float = PEAK) -> np.ndarray:
+    """Turns the sound down for a few milliseconds around every peak that is too high. The model begins
+    some words («exit», «uncle») with a click three times as loud as the rest."""
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+
+    size = int(RATE * 0.004)
+    gain = np.minimum(1.0, peak / np.maximum(np.abs(audio), 1e-9))
+    return audio * uniform_filter1d(minimum_filter1d(gain, size * 2 + 1), size, mode="nearest")
+
+
 def louder_to(audio: np.ndarray, target: float = LOUDNESS) -> np.ndarray:
-    out = audio * 10 ** ((target - loudness(audio)) / 20)
-    return out * min(1.0, PEAK / np.abs(out).max())
+    for _ in range(4):  # limiting takes some of the loudness away
+        audio = limit(audio * 10 ** ((target - loudness(audio)) / 20))
+    return audio
 
 
 def save(path, audio: np.ndarray, kbps: int) -> None:

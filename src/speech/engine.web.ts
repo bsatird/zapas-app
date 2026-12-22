@@ -4,7 +4,6 @@
 // A recorded English word is played from its file instead (./clips.web.ts, docs/19-pwa-speech.md).
 import { getAvailableVoicesAsync, type SpeechOptions } from 'expo-speech';
 
-import { clipChoice } from './clipChoice.web';
 import { clipPlayer, clipUrl } from './clips.web';
 import { safariWentQuiet } from './safariVoice.web';
 import { isRemoved, log, logged, loggedSpeak } from './speechLog.web';
@@ -19,7 +18,7 @@ let held: SpeechSynthesisUtterance[] = []; // asked for during the pause or a re
 let pause: ReturnType<typeof setTimeout> | undefined;
 let recorded: string | undefined; // the recorded word that is loading or sounding, for the journal
 
-const nameOf = (text: string) => `"${text}" ${clipChoice.getState().voice}`;
+const nameOf = (text: string) => `"${text}"`;
 
 /** Reads what was held back, once nothing stands in the way. */
 function release(): void {
@@ -85,7 +84,7 @@ export function speak(text: string, { language, voice, rate, onStart, onDone, on
     const asked = Date.now();
     recorded = name;
     log('file asked', `${name}, ${clipPlayer.about()}`);
-    clipPlayer.play(url, {
+    const events = {
       onStart: () => {
         log('file onstart', `${name}, after ${Date.now() - asked} ms, ${clipPlayer.about()}`);
         void onStart?.();
@@ -96,14 +95,14 @@ export function speak(text: string, { language, voice, rate, onStart, onDone, on
         void onDone?.();
         release();
       },
-      onFail: (reason) => {
+      onFail: (reason: string) => {
         log('file failed, Safari reads', `${name} ${reason}`);
         recorded = undefined;
         held.unshift(utterance);
         release();
       },
-    });
-    return;
+    };
+    return clipPlayer.play(url, events, rate);
   }
   // Reported as started at once, a voice is never given up as silent (START_TIMEOUT_MS).
   if (isRemoved('fallback')) void onStart?.();

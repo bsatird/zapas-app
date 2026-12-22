@@ -72,7 +72,7 @@ npx expo install <пакет>  # додавати залежності тіль�
 node scripts/web/build.js # веб-збірка в dist/ з перевіркою перед публікацією (docs/18-pwa.md)
 scripts/wordlist/.venv/Scripts/python scripts/wordlist/build_all.py    # база слів з нуля
 scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тести пайплайну
-scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи слів (docs/19-pwa-speech.md)
+scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи слів, у git їх немає (docs/19-pwa-speech.md)
 ```
 
 ## Документація
@@ -95,4 +95,4 @@ scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи с�
 - [docs/16-stage-12.md](docs/16-stage-12.md) — етап 12: підсумок, правила жестів, обмеження.
 - [docs/17-speech.md](docs/17-speech.md) — озвучка: вибір голосу й швидкості, відкат, особливості iOS.
 - [docs/18-pwa.md](docs/18-pwa.md) — PWA: перевірка здійсненності (гілка `pwa-research`), план і питання.
-- [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: озвучка записаними словами (прототип), журнал озвучки, оцінка для всіх слів.
+- [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: озвучка записаними словами (Kokoro), перевірка записів, програвач, журнал озвучки.

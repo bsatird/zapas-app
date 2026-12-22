@@ -136,7 +136,7 @@ export function remove(suspect: Suspect, removed: boolean): void {
   log('SWITCH', `${suspect} ${removed ? 'removed' : 'back'}`);
 }
 
-/** Everything as a new user has it, but for the voice: files, and nothing taken away. */
+/** Everything as a new user has it: files, and nothing taken away. */
 export function resetChecks(): void {
   chooseClips({ source: 'files' });
   speechLog.setState({ removed: [] });
@@ -159,7 +159,7 @@ export function logText(): string {
     navigator.userAgent,
     `home screen=${(navigator as { standalone?: boolean }).standalone} audio session=${audioSession()?.type}/${audioSession()?.state}`,
     `voices=${voices.length} en-US=${voices.filter((voice) => voice.lang.replace('_', '-') === 'en-US').map((voice) => voice.name)}`,
-    `words from: ${clipChoice.getState().source} (${clipChoice.getState().voice})`,
+    `words from: ${clipChoice.getState().source}`,
     `removed now: ${removed.join(', ') || 'nothing'}`,
     ...lines,
   ].join('\n');

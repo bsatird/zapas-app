@@ -1,4 +1,5 @@
 // The web versions of ./engine.ts and ./unlock.ts (docs/18-pwa.md).
+import { clipChoice } from './clipChoice.web';
 import { CUT_PAUSE_MS, speak, stop } from './engine.web';
 import { speakEnglish, speakUkrainian, stopSpeaking } from './speak';
 import { unlockSpeechOnFirstTouch } from './unlock.web';
@@ -6,6 +7,8 @@ import { unlockSpeechOnFirstTouch } from './unlock.web';
 jest.mock('expo-speech', () => ({ getAvailableVoicesAsync: jest.fn(), stop: jest.fn() }));
 // speak.ts as the web build has it: with the web engine.
 jest.mock('./engine', () => jest.requireActual('./engine.web'));
+
+clipChoice.setState({ source: 'safari' }); // the voice of Safari is what is tested here, not the files
 
 class Utterance {
   lang = '';

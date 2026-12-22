@@ -13,6 +13,7 @@
 // that is done before the next file, by the tap, or without one by the file itself.
 
 import { SETTLE_MS } from './safariVoice.web';
+import { stretch } from './stretch';
 
 /** Cut off at once, a sound clicks; faded over this time it does not. */
 export const FADE_S = 0.015;
@@ -235,8 +236,18 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
     return { source, volume, context: on, at };
   }
 
+  /** The same sound slower or faster, at the same pitch. The silence of the decoder is left out. */
+  function atRate(on: AudioContext, clip: Clip, rate: number): Clip {
+    if (rate === 1) return clip;
+    const { sampleRate } = clip.buffer;
+    const samples = stretch(clip.buffer.getChannelData(0).subarray(Math.floor(clip.from * sampleRate)), sampleRate, rate);
+    const buffer = on.createBuffer(1, samples.length, sampleRate);
+    buffer.copyToChannel(samples, 0);
+    return { buffer, from: 0 };
+  }
+
   /** The word asked for by turn `mine`, now that Web Audio may be used. */
-  function begin(url: string, mine: number, { onStart, onEnd, onFail }: ClipEvents): void {
+  function begin(url: string, mine: number, rate: number, { onStart, onEnd, onFail }: ClipEvents): void {
     const on = context;
     if (!on) return onFail('no context until a tap');
     if ((on.state as string) === 'interrupted') resume(on);
@@ -250,10 +261,11 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
     };
     timer = setTimeout(() => fail('not loaded'), LOAD_LIMIT_MS);
     decode(url).then(
-      (clip) => {
+      (loaded) => {
         if (mine !== turn) return;
         clearTimeout(timer);
-        if (on !== context) return begin(url, mine, { onStart, onEnd, onFail }); // a tap has made a new one
+        if (on !== context) return begin(url, mine, rate, { onStart, onEnd, onFail }); // a tap has made a new one
+        const clip = atRate(on, loaded, rate);
         const now = { ...start(on, clip, Math.max(on.currentTime, silentAt)), heard: false, fail };
         const asked = Date.now();
         const patience = now.context.currentTime > 0 ? START_LIMIT_MS : COLD_START_LIMIT_MS;
@@ -308,15 +320,15 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
       }, Math.min(held, SETTLE_MS));
     },
 
-    play(url: string, events: ClipEvents): void {
+    play(url: string, events: ClipEvents, rate = 1): void {
       stop();
       const mine = turn;
       const held = heldFor();
       if (held === Infinity) return events.onFail('another voice is reading');
       if (held > 0) {
         load(url).catch(() => undefined); // asked for again below
-        timer = setTimeout(() => begin(url, mine, events), held);
-      } else begin(url, mine, events);
+        timer = setTimeout(() => begin(url, mine, rate, events), held);
+      } else begin(url, mine, rate, events);
     },
 
     /** Plays a loaded sound now, over a word if need be. False: it cannot, or not yet, as in the tap

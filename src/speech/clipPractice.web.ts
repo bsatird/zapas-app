@@ -8,6 +8,7 @@ import { createRng, shuffle } from '../srs/random';
 import { DEFAULT_SCHEDULER as scheduler } from '../srs/registry';
 import clips from './clips.json';
 
+const WORDS = 40; // drawn anew every time: a session takes 15 of them
 const NEW_WORDS = 5; // go through every exercise; the rest are due reviews, one exercise each
 const LONG_AGO_MS = 60 * 24 * 60 * 60 * 1000;
 
@@ -20,7 +21,7 @@ export function createClipPractice(
   const before = momentAt(deviceCalendar, new Date(Date.now() - LONG_AGO_MS));
 
   const filled = Promise.all(
-    shuffle(rng, Object.values(clips.words)).map((wordId, place) => {
+    shuffle(rng, Object.values(clips.words)).slice(0, WORDS).map((wordId, place) => {
       let card = scheduler.init(before);
       while (place >= NEW_WORDS && scheduler.queue(card, before.today) === 'acquisition') {
         card = scheduler.onAnswer(card, { correct: true, exerciseType: 'spell' }, before).card;

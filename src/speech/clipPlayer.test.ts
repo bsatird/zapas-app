@@ -80,6 +80,22 @@ it('skips the silence that the decoder leaves at the start of an MP3', async () 
   expect(context.sources.at(-1)!.offset).toBeCloseTo(0.05, 2);
 });
 
+it('at another speed plays a sound made anew, without the silence, and not a faster or slower playback', async () => {
+  const { context, player, log, handle } = setup();
+  context.silence = 0.1;
+  player.unlock();
+  player.play('cat', handle('cat'), 0.75);
+  await settle();
+  const source = context.sources.at(-1)!;
+  expect(source.buffer!.name).toBe('made');
+  expect(source.buffer!.duration).toBeCloseTo(0.9 / 0.75, 2);
+  expect(source.offset).toBe(0);
+  context.pass(1.1);
+  expect(log).toEqual(['start cat']);
+  context.pass(0.2);
+  expect(log).toEqual(['start cat', 'end cat']);
+});
+
 it('a new word fades the old one out, and only then sounds: never two at once', async () => {
   const { context, player, log, handle } = setup();
   player.unlock();

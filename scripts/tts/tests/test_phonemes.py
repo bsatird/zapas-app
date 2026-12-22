@@ -6,7 +6,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from phonemes import SYMBOL_SET, differences, stress, to_kokoro  # noqa: E402
-from sound import RATE, last_silence, louder_to, trim  # noqa: E402
+from sound import LOUDNESS, RATE, last_silence, loudness, louder_to, trim  # noqa: E402
 
 
 @pytest.mark.parametrize("ipa, expected", [
@@ -53,6 +53,16 @@ def test_quiet_and_loud_recordings_end_up_equally_loud_without_clipping():
     a, b = (louder_to(tone(0.4, level)) for level in (0.02, 0.9))
     assert np.sqrt(np.mean(a**2)) == pytest.approx(np.sqrt(np.mean(b**2)), rel=0.05)
     assert max(abs(a).max(), abs(b).max()) <= 0.9
+
+
+def test_a_click_at_the_start_does_not_make_the_word_quiet():
+    plain = tone(0.5, 0.2)
+    click = plain.copy()
+    click[200:210] = 0.95
+    out = louder_to(click)
+    assert np.abs(out).max() <= 0.9
+    assert loudness(out) == pytest.approx(LOUDNESS, abs=0.5)
+    assert np.allclose(out[2000:] / louder_to(plain)[2000:].max(), louder_to(plain)[2000:] / louder_to(plain)[2000:].max(), atol=0.05)
 
 
 PAUSE = np.zeros(int(RATE * 0.06))

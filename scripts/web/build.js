@@ -12,6 +12,9 @@ const root = path.join(__dirname, '../..');
 const dist = path.join(root, 'dist');
 const FROM = 'assets/node_modules/';
 const TO = 'assets/vendor/';
+// Cloudflare Pages, the free plan (docs/18-pwa.md).
+const MOST_FILES = 20000;
+const MOST_BYTES = 25 * 1024 * 1024;
 
 const filesOf = (dir) =>
   fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -49,8 +52,17 @@ for (const file of files) {
     if (found) problems.push(`${name}: ${what}: …${text.slice(Math.max(0, found.index - 30), found.index + 50)}…`);
   }
 }
+if (files.length > MOST_FILES) problems.push(`${files.length} files: Cloudflare Pages takes ${MOST_FILES}`);
+for (const file of files.filter((name) => fs.statSync(name).size > MOST_BYTES)) problems.push(`${path.relative(dist, file)}: over 25 MiB`);
+
+// The recordings are not in git: without them the app works, and Safari reads every word.
+const clips = JSON.parse(fs.readFileSync(path.join(root, 'src/speech/clips.json'), 'utf8'));
+const ids = Object.values(clips.words);
+const recorded = ids.filter((id) => fs.existsSync(path.join(dist, 'words', clips.version, `${id}.mp3`))).length;
+if (recorded < ids.length) console.warn(`WARNING: recordings of ${ids.length - recorded} of ${ids.length} words are missing (scripts/tts)`);
+
 const bytes = files.reduce((sum, file) => sum + fs.statSync(file).size, 0);
-console.log(`dist: ${files.length} files, ${(bytes / 1e6).toFixed(1)} MB`);
+console.log(`dist: ${files.length} files of ${MOST_FILES} allowed, ${(bytes / 1e6).toFixed(1)} MB, ${recorded} recorded words`);
 if (problems.length > 0) {
   console.error(`NOT FOR PUBLISHING\n${problems.join('\n')}`);
   process.exit(1);

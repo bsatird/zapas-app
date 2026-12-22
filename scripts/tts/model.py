@@ -22,6 +22,7 @@ END = "."
 # The phrase, and how many times longer the pause at its end (the mark and the space) is made: the
 # next one if there is no silence to cut at. The male voices say «is ship» in one breath; in a very
 # long pause the model adds a syllable of its own, so the shortest come first.
+LEADS = {"is": IS, "now": NOW}
 TRIES = ((IS, 1), (NOW, 1), (NOW, 2), (NOW, 3))
 EARLY_S = 0.3  # a word may start this long before the model says so: «th» does by 0.2 s
 
@@ -31,7 +32,7 @@ def fetch(name: str) -> str:
 
 
 class Voice:
-    def __init__(self, name: str, speed: float = 1.0):
+    def __init__(self, name: str):
         from kokoro import KModel
 
         weights = fetch("kokoro-v1_0.pth")
@@ -40,17 +41,16 @@ class Voice:
                 raise ValueError("these are not the weights of the model card")
         self.model = KModel(repo_id=REPO, config=fetch("config.json"), model=weights).eval()
         self.pack = torch.load(fetch(f"voices/{name}.pt"), weights_only=True)
-        self.speed = speed
         self.tries = Counter()  # how many words took how many tries
 
-    def say(self, phonemes: str) -> np.ndarray:
-        """The word with some of the silence around it."""
-        for lead, longer in TRIES:
+    def say(self, phonemes: str, speed: float, first: str = "is") -> np.ndarray:
+        """The word with some of the silence around it. `first`: which phrase to try first."""
+        for lead, longer in sorted(TRIES, key=lambda one: one[0] != LEADS[first]):
             text = lead + phonemes + END
             pause = len(lead) - 1  # its place in the durations: one step comes before the text
-            speed = torch.full((1, len(text) + 2), self.speed)
-            speed[0, pause : pause + 2] /= longer
-            out = self.model(text, self.pack[len(text) - 1], speed, return_output=True)
+            pace = torch.full((1, len(text) + 2), speed)
+            pace[0, pause : pause + 2] /= longer
+            out = self.model(text, self.pack[len(text) - 1], pace, return_output=True)
             durations = out.pred_dur.numpy()
             if len(durations) != len(text) + 2:
                 raise ValueError(f"the model skipped a symbol of {phonemes}")

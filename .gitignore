@@ -69,3 +69,6 @@ scripts/perf/last-run.md
 scripts/tts/.python/
 scripts/tts/.venv/
 scripts/tts/data/
+
+# The recordings themselves, until the voice is accepted (docs/19-pwa-speech.md)
+public/words/

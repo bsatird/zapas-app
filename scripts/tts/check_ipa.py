@@ -1,19 +1,15 @@
 """Compares the IPA of words.db with the American dictionary of Kokoro (misaki): every entry but
 homographs. Lists the entries whose sounds or main stress differ, the farthest first."""
 import collections
-import sqlite3
 import sys
 
 from misaki import en
 
-from make_clips import ROOT
+from make_clips import words
 from phonemes import SYMBOL_SET, differences, stress, to_kokoro
 
 sys.stdout.reconfigure(encoding="utf8")
-db = sqlite3.connect(f"file:{(ROOT / 'assets/db/words.db').as_posix()}?mode=ro", uri=True)
-rows = db.execute("SELECT word, ipa FROM words ORDER BY freq_rank, id").fetchall()
-spellings = collections.Counter(word.lower() for word, _ in rows)
-rows = [row for row in rows if spellings[row[0].lower()] == 1]
+rows = [(word, ipa) for _, word, ipa in words()]
 lexicon = en.Lexicon(british=False)
 unknown, odd, found = [], [], []
 for word, ipa in rows:

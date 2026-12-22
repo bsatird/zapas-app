@@ -1,68 +1,114 @@
-"""Records words with Kokoro-82M for the web version (docs/19-pwa-speech.md).
+"""Records every word with Kokoro-82M for the web version (docs/19-pwa-speech.md).
 
-words.txt + words.db -> public/words/<version>/<voice>/<word id>.mp3 and src/speech/clips.json.
-The pronunciation is our own IPA, the one on the word card. Every voice has a process of its own.
+words.db -> public/words/<version>/<word id>.mp3 and src/speech/clips.json.
+The pronunciation is our own IPA, the one on the word card. A file that is there is not made again, so a
+run that was stopped goes on from where it was: `make_clips.py [processes]`.
 """
+import collections
 import json
-import shutil
+import os
 import sqlite3
 import sys
 import time
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from phonemes import SYMBOL_SET, to_kokoro
-from sound import RATE, louder_to, save, trim
+from sound import louder_to, save, trim
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-VERSION = "1"  # in the address: files are cached for good, so new recordings need a new one
+VERSION = "2"  # in the address: files are cached for good, so new recordings need a new one
 OUT = ROOT / "public/words" / VERSION
-VOICES = {"heart": "af_heart", "bella": "af_bella", "michael": "am_michael", "fenrir": "am_fenrir"}
+VOICE = "af_heart"
 SPEED = 0.9  # a little slower than running speech: these are words to learn
 KBPS = 48
+BATCH = 20
+RETAKES = HERE / "retakes.json"  # word id -> [phrase, speed]: words that came out better another way (fix_clips.py)
 
 
 def words() -> list[tuple[int, str, str]]:
-    """(id, word, ipa) of words.txt. A homograph has no single pronunciation and stays silent."""
+    """(id, word, ipa), the most frequent first. A homograph has no single pronunciation and is left out."""
     db = sqlite3.connect(f"file:{(ROOT / 'assets/db/words.db').as_posix()}?mode=ro", uri=True)
-    found = []
-    for word in (HERE / "words.txt").read_text("utf8").split():
-        rows = db.execute("SELECT id, word, ipa FROM words WHERE lower(word) = lower(?)", (word,)).fetchall()
-        if len(rows) != 1:
-            sys.exit(f"{word}: {len(rows)} entries in words.db, one is needed")
-        if odd := set(to_kokoro(rows[0][2])) - SYMBOL_SET:
+    rows = db.execute("SELECT id, word, ipa FROM words ORDER BY freq_rank, id").fetchall()
+    spellings = collections.Counter(word.lower() for _, word, _ in rows)
+    found = [row for row in rows if spellings[row[1].lower()] == 1]
+    for _, word, ipa in found:
+        if odd := set(to_kokoro(ipa)) - SYMBOL_SET:
             sys.exit(f"{word}: {odd} is unknown to the model")
-        found.append(rows[0])
     return found
 
 
-def record(name: str) -> tuple[str, float, float, int, dict]:
+def path_of(word_id: int) -> Path:
+    return OUT / f"{word_id}.mp3"
+
+
+def store(word_id: int, audio) -> None:
+    """Under another name first: a run stopped in the middle leaves no half of a file."""
+    part = OUT.parent / f"{word_id}.{os.getpid()}.part"
+    save(part, audio, KBPS)
+    os.replace(part, path_of(word_id))
+
+
+voice = None  # of a process
+
+
+def start(threads: int) -> None:
+    global voice
     import torch
 
     from model import Voice
 
-    torch.set_num_threads(3)
-    voice = Voice(VOICES[name], SPEED)
-    started, seconds, size = time.time(), 0.0, 0  # the time without loading the model
-    for word_id, _, ipa in words():
-        audio = louder_to(trim(voice.say(to_kokoro(ipa))))
-        path = OUT / name / f"{word_id}.mp3"
-        save(path, audio, KBPS)
-        seconds += len(audio) / RATE
-        size += path.stat().st_size
-    return name, time.time() - started, seconds, size, dict(voice.tries)
+    torch.set_num_threads(threads)
+    voice = Voice(VOICE)
+
+
+def take(ipa: str, phrase: str = "is", speed: float = SPEED):
+    return louder_to(trim(voice.say(to_kokoro(ipa), speed, phrase)))
+
+
+def retakes() -> dict[str, list]:
+    return json.loads(RETAKES.read_text("utf8")) if RETAKES.exists() else {}
+
+
+def record(rows: list[tuple[int, str, str]]) -> list[str]:
+    failed, other = [], retakes()
+    for word_id, word, ipa in rows:
+        try:
+            store(word_id, take(ipa, *other.get(str(word_id), [])))
+        except ValueError as error:
+            failed.append(f"{word_id} {word}: {error}")
+    return failed
+
+
+def write_list(rows: list[tuple[int, str, str]]) -> None:
+    clips = {"version": VERSION, "words": {word: word_id for word_id, word, _ in sorted(rows)}}
+    text = json.dumps(clips, ensure_ascii=False, indent=0).replace("\n}\n}", "\n}}") + "\n"
+    (ROOT / "src/speech/clips.json").write_text(text, "utf8", newline="\n")
 
 
 def main() -> None:
-    shutil.rmtree(OUT, ignore_errors=True)  # only what this script has written
-    count = len(words())
-    with ProcessPoolExecutor(len(VOICES)) as pool:
-        for name, took, seconds, size, tries in pool.map(record, VOICES):
-            print(f"{name}: {count} words, {took:.0f} s, {seconds / count:.2f} s and {size / count:.0f} bytes a word, tries {tries}")
-    clips = {"version": VERSION, "voices": list(VOICES), "words": {word: i for i, word, _ in words()}}
-    text = json.dumps(clips, ensure_ascii=False, indent=2) + "\n"
-    (ROOT / "src/speech/clips.json").write_text(text, "utf8", newline="\n")
+    sys.stdout.reconfigure(encoding="utf8", line_buffering=True)
+    processes = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+    OUT.mkdir(parents=True, exist_ok=True)
+    for part in OUT.parent.glob("*.part"):
+        part.unlink()
+    rows = words()
+    left = [row for row in rows if not path_of(row[0]).exists()]
+    print(f"{len(rows)} words, {len(left)} to record")
+    failed, done, started = [], 0, time.time()
+    batches = [left[i : i + BATCH] for i in range(0, len(left), BATCH)]
+    if batches:
+        with ProcessPoolExecutor(processes, initializer=start, initargs=(max(1, os.cpu_count() // processes),)) as pool:
+            for job in as_completed([pool.submit(record, batch) for batch in batches]):
+                failed += job.result()
+                done += BATCH
+                if done % 200 == 0:
+                    print(f"{done} in {time.time() - started:.0f} s")
+    size = sum(path_of(row[0]).stat().st_size for row in rows if path_of(row[0]).exists())
+    print(f"{len(rows) - len(failed)} files, {size / 1e6:.1f} MB, {time.time() - started:.0f} s")
+    print("NOT RECORDED:", *failed or ["none"], sep="\n")
+    write_list(rows)
 
 
 if __name__ == "__main__":

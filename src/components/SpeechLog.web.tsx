@@ -7,7 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
 import { uk } from '../i18n/uk';
-import { chooseClips, CLIP_SOURCES, clipChoice } from '../speech/clipChoice.web';
+import { chooseClips, CLIP_SOURCES, clipChoice, type ClipSource } from '../speech/clipChoice.web';
 import { checkSound, type CheckResult, type CheckWay } from '../speech/soundCheck.web';
 import { clearLog, log, logText, markHeard, remove, resetChecks, speechLog, SUSPECTS, turnLog } from '../speech/speechLog.web';
 import { rounded, sizes, spacing } from '../theme';
@@ -20,15 +20,14 @@ import { ActionRow, ChoiceRow, SwitchRow } from './profile/rows';
 
 const text = uk.speechLog;
 const SOURCES = CLIP_SOURCES.map((source) => ({ value: source, label: text.sources[source] }));
-const VOICES = Object.entries(text.clipVoices).map(([value, label]) => ({ value, label }));
 
 function Clips({ onClose }: { onClose: () => void }) {
   const router = useRouter();
   const busy = ['/learn', '/test-run'].includes(usePathname());
-  const { source, voice } = useStore(clipChoice);
-  const choose = (choice: Parameters<typeof chooseClips>[0]) => {
-    chooseClips(choice);
-    log('CHOICE', Object.values(choice).join(' '));
+  const { source } = useStore(clipChoice);
+  const choose = (value: ClipSource) => {
+    chooseClips({ source: value });
+    log('CHOICE', value);
   };
   const practise = () => {
     onClose();
@@ -37,8 +36,7 @@ function Clips({ onClose }: { onClose: () => void }) {
   return (
     <>
       <Section title={text.clipsTitle}>
-        <ChoiceRow icon="speaker.wave.2.fill" title={text.source} options={SOURCES} value={source} onChange={(value) => choose({ source: value })} />
-        <ChoiceRow icon="waveform" title={text.clipVoice} options={VOICES} value={voice} onChange={(value) => choose({ voice: value })} />
+        <ChoiceRow icon="speaker.wave.2.fill" title={text.source} options={SOURCES} value={source} onChange={choose} />
         <ActionRow icon="target" title={text.practice} hint={busy ? text.practiceBusy : text.practiceHint} disabled={busy} onPress={practise} />
       </Section>
       <AppText variant="caption" color="textMuted">

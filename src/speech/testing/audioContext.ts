@@ -30,7 +30,13 @@ class FakeSource {
   }
 }
 
-export type FakeBuffer = { name: string; duration: number; sampleRate: number; getChannelData(): Float32Array };
+export type FakeBuffer = {
+  name: string;
+  duration: number;
+  sampleRate: number;
+  getChannelData(): Float32Array;
+  copyToChannel?(samples: Float32Array): void;
+};
 
 export class FakeAudioContext extends EventTarget {
   state = 'suspended';
@@ -65,8 +71,11 @@ export class FakeAudioContext extends EventTarget {
   createBufferSource() {
     return new FakeSource(this);
   }
-  createBuffer() {
-    return { name: 'silence', duration: 0, sampleRate: 48000, getChannelData: () => new Float32Array(1) };
+  /** One sample is the silence of the first tap; anything longer was made out of a file. */
+  createBuffer(_: number, length: number, sampleRate: number): FakeBuffer {
+    const samples = new Float32Array(length);
+    const [name, duration] = length === 1 ? ['silence', 0] : ['made', length / sampleRate];
+    return { name, duration, sampleRate, getChannelData: () => samples, copyToChannel: (from) => samples.set(from) };
   }
   createGain() {
     const gain: Param & Record<string, unknown> = {

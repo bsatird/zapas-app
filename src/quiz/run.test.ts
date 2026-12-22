@@ -6,7 +6,7 @@ import { testWords } from '../learning/testing/words';
 import { zonedCalendar } from '../learning/testing/zonedCalendar';
 import { createRng } from '../srs/random';
 import { simple5 } from '../srs/simple5';
-import { ADVANCE_MS, SPEECH_WAIT_MS, createQuizModel, type QuizModel } from './run';
+import { ADVANCE_MS, PREPARE_AHEAD, SPEECH_WAIT_MS, createQuizModel, type QuizModel } from './run';
 
 async function setup(options: { words?: number; settings?: Partial<Settings>; screenReader?: boolean } = {}) {
   const repos = createMemoryRepos(testWords(options.words ?? 40));
@@ -88,15 +88,15 @@ describe('questions', () => {
     expect(env.log).toContain(`speak ${question(env.model).word.word}`);
   });
 
-  it('asks for the recording of the next word while the current one is on screen', async () => {
+  it('asks for the recordings of the next words while the current one is on screen', async () => {
     const env = await setup();
     await s(env.model).start();
-    expect(env.prepared).toHaveLength(1);
+    expect(env.prepared).toHaveLength(PREPARE_AHEAD);
     await s(env.model).choose(right(env.model));
     fire(env);
     expect(question(env.model).word.word).toBe(env.prepared[0]);
     await pass(env);
-    expect(env.prepared).toHaveLength(19); // nothing after the last question
+    expect(new Set(env.prepared).size).toBe(19); // all but the first, and nothing after the last
   });
 
   it('moves on by itself 0.8 s after a right answer', async () => {
