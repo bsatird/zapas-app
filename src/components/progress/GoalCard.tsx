@@ -9,6 +9,7 @@ import { fontScale, sizes, spacing } from '../../theme';
 import { spring } from '../../theme/motion';
 import { useTheme } from '../../theme/useTheme';
 import { AppText } from '../AppText';
+import { LineText } from '../LineText';
 import { useCardStyle } from './shared';
 
 const RADIUS = (sizes.goalRing - sizes.goalStroke) / 2;
@@ -59,9 +60,9 @@ export function GoalCard({ goal: { done, goal, reached } }: { goal: GoalProgress
         </Svg>
         <View style={styles.center}>
           {/* The ring has a fixed size: the number grows a little and shrinks to fit inside it. */}
-          <AppText variant="title" maxFontSizeMultiplier={fontScale.compactMax} numberOfLines={1} adjustsFontSizeToFit>
+          <LineText variant="title" maxFontSizeMultiplier={fontScale.compactMax}>
             {uk.progress.goal.count(done, goal)}
-          </AppText>
+          </LineText>
         </View>
       </View>
       <View style={styles.text}>

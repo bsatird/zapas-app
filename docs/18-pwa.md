@@ -40,7 +40,7 @@
 - **«У беззвучному режимі»** — лише де є `navigator.audioSession` і дотик (Safari на iPhone й iPad): на Android
   і комп'ютері перемикач нічого не робив би. Так само підказка «Не чути?» у вправі «Слухай».
 - **Довгі слова й переклади зменшуються** (`src/components/fit.ts`), бо react-native-web не має
-  `adjustsFontSizeToFit`. Слово не розривається; межа — 0,4 розміру. На iOS `FitText` — той самий `AppText`.
+  `adjustsFontSizeToFit`. Слово не розривається; межа — 0,4 розміру. На iOS `FitText` — той самий `AppText`. Число в кільці «Ціль дня» й відсотки графіка тесту — `LineText` (на iOS — `adjustsFontSizeToFit`).
 - **Перевірено:** усі 5104 записи × 320, 375 і 430 pt × 12 місць у Chrome і WebKit 27.2 під Windows; найдовші — ще й
   у зібраній версії (Chrome). Найменше — `appropriate` у «Вивчаю» на 320: 15 pt. Шрифт iPhone трохи інший.
 

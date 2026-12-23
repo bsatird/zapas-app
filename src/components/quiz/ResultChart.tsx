@@ -9,6 +9,7 @@ import { formatMoment, uk } from '../../i18n/uk';
 import { fontScale, sizes, spacing } from '../../theme';
 import { useTheme } from '../../theme/useTheme';
 import { AppText } from '../AppText';
+import { LineText } from '../LineText';
 
 const GRID = [1, 0.5, 0];
 const INSET = sizes.chartDot + sizes.chartLine; // keeps the end markers inside the plot
@@ -35,15 +36,9 @@ export function ResultChart({ series, best }: { series: TestAttempt[]; best: Tes
       <View style={styles.row}>
         <View style={styles.axis}>
           {GRID.map((share) => (
-            <AppText
-              key={share}
-              variant="caption"
-              color="textMuted"
-              maxFontSizeMultiplier={fontScale.compactMax}
-              numberOfLines={1}
-              adjustsFontSizeToFit>
+            <LineText key={share} variant="caption" color="textMuted" maxFontSizeMultiplier={fontScale.compactMax}>
               {uk.quiz.percent(share * 100)}
-            </AppText>
+            </LineText>
           ))}
         </View>
         <View style={styles.plot} onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>
