@@ -55,7 +55,7 @@ for (const file of files) {
 if (files.length > MOST_FILES) problems.push(`${files.length} files: Cloudflare Pages takes ${MOST_FILES}`);
 for (const file of files.filter((name) => fs.statSync(name).size > MOST_BYTES)) problems.push(`${path.relative(dist, file)}: over 25 MiB`);
 
-// The recordings are not in git: without them the app works, and Safari reads every word.
+// A word without its recording still sounds, read by Safari: so a missing one is easy to overlook.
 const clips = JSON.parse(fs.readFileSync(path.join(root, 'src/speech/clips.json'), 'utf8'));
 const ids = Object.values(clips.words);
 const recorded = ids.filter((id) => fs.existsSync(path.join(dist, 'words', clips.version, `${id}.mp3`))).length;
