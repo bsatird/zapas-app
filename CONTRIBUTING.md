@@ -20,7 +20,7 @@ change,level,A1
   June);
 - `value` — нове значення; якщо в ньому є кома, візьміть його в лапки.
 
-Потім зберіть базу (`build_all.py`, [README](README.uk.md#як-зібрати-базу-слів)) і додайте в
+Потім зберіть базу (`build_all.py`, [docs/22-development.md](docs/22-development.md#build-the-word-database)) і додайте в
 pull request `overrides.csv` разом з `assets/db/`. Файл `curated/ids.csv` лише доповнюється: id
 слова не змінюються, бо на них тримається прогрес користувачів.
 

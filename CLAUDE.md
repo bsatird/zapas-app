@@ -99,3 +99,4 @@ scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи с�
 - [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: озвучка записаними словами (Kokoro), як перегенерувати слово, перевірка записів, програвач.
 - [docs/20-pwa-offline.md](docs/20-pwa-offline.md) — PWA: service worker, оновлення версій, кеш озвучки, іконка, встановлення.
 - [docs/21-pwa-release.md](docs/21-pwa-release.md) — PWA: постійна адреса, як випустити оновлення, тестова адреса.
+- [docs/22-development.md](docs/22-development.md) — для розробників, англійською: Expo Go, збірка бази, структура, тести. README — для звичайних людей: `README.md` українською, `README.en.md` англійською.
