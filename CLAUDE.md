@@ -33,7 +33,7 @@ src/speech/          озвучка: вибір голосу і читання (
 src/profile/         view-model вкладки «Профіль» (без RN)
 src/backup/          файл резервної копії: формат, перевірка, «Поділитися» і вибір файлу
 src/reminders/       локальні нагадування: план тижня (чистий TS), черга, expo-notifications
-src/offline/         веб: оновлення версій, озвучка офлайн, підказка встановлення (docs/20-pwa-offline.md)
+src/offline/         веб: оновлення версій, озвучка офлайн, підказка встановлення, помітка на тестовій адресі (docs/20-pwa-offline.md)
 src/achievements/    досягнення: каталог, обчислення з історії, синхронізація (без RN)
 src/entitlements/    доступ до функцій/слів (зараз усе відкрито) — точка для монетизації
 src/i18n/uk.ts       УСІ тексти інтерфейсу
@@ -70,7 +70,7 @@ npx tsc --noEmit          # перевірка типів
 npm run lint
 npx expo-doctor           # залежності та конфігурація
 npx expo install <пакет>  # додавати залежності тільки так
-node scripts/web/build.js # веб-збірка в dist/ з перевіркою перед публікацією (docs/18-pwa.md)
+node scripts/web/build.js # веб-збірка в dist/ з перевіркою перед публікацією (docs/21-pwa-release.md)
 scripts/wordlist/.venv/Scripts/python scripts/wordlist/build_all.py    # база слів з нуля
 scripts/wordlist/.venv/Scripts/python -m pytest scripts/wordlist/tests  # тести пайплайну
 scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи слів, яких бракує (docs/19-pwa-speech.md)
@@ -85,7 +85,7 @@ scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи с�
 - [docs/05-decisions.md](docs/05-decisions.md) — рішення (ранні — [05-decisions-early](docs/05-decisions-early.md); 116 — [05-decisions-10b](docs/05-decisions-10b.md); 117+ — [05-decisions-12](docs/05-decisions-12.md)).
 - [docs/07-design-polish.md](docs/07-design-polish.md) — токени вигляду й правила руху.
 - [docs/07-palettes.md](docs/07-palettes.md) — 6 палітр на вибір, збереження, правило нової палітри.
-- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. Етап 12 (жести навігації) завершено, 10c скасовано; далі — за планом.
+- [docs/06-roadmap.md](docs/06-roadmap.md) — етапи та їхні результати. Етап 13 (PWA) завершено; далі — Android (етап 14).
 - [docs/08-open-questions.md](docs/08-open-questions.md) — відкриті питання, ризики, після MVP.
 - [docs/09-performance.md](docs/09-performance.md) — заміри швидкодії, бюджети, ручна перевірка.
 - [docs/10-accessibility.md](docs/10-accessibility.md) — контраст обох тем, VoiceOver, шрифт, рух.
@@ -95,6 +95,7 @@ scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи с�
 - [docs/15-stage-10b-log.md](docs/15-stage-10b-log.md) — етап 10b: журнал сесій.
 - [docs/16-stage-12.md](docs/16-stage-12.md) — етап 12: підсумок, правила жестів, обмеження.
 - [docs/17-speech.md](docs/17-speech.md) — озвучка: вибір голосу й швидкості, відкат, особливості iOS.
-- [docs/18-pwa.md](docs/18-pwa.md) — PWA: перевірка здійсненності (гілка `pwa-research`), план і питання.
+- [docs/18-pwa.md](docs/18-pwa.md) — PWA: перебіг, відмінності від iOS, обходи, хостинг.
 - [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: озвучка записаними словами (Kokoro), як перегенерувати слово, перевірка записів, програвач.
 - [docs/20-pwa-offline.md](docs/20-pwa-offline.md) — PWA: service worker, оновлення версій, кеш озвучки, іконка, встановлення.
+- [docs/21-pwa-release.md](docs/21-pwa-release.md) — PWA: постійна адреса, як випустити оновлення, тестова адреса.

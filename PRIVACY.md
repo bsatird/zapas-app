@@ -30,7 +30,7 @@
 лежать копія застосунку для роботи без інтернету й завантажена озвучка. На хостинг прогрес не
 надсилається. Cookie й лічильників відвідувань застосунок не має.
 
-**Що бачить хостинг.** Сайт розміщено на Cloudflare Pages. Як і будь-який хостинг, під час
+**Що бачить хостинг.** Сайт <https://zapas-app.pages.dev> розміщено на Cloudflare Pages. Як і будь-який хостинг, під час
 завантаження він отримує вашу IP-адресу, час, назву браузера й адреси файлів. Кожне озвучене слово —
 окремий файл, тож за запитами видно, які слова завантажено, зокрема слова з «Вивчаю», бо їх
 озвучка завантажується сама. Відповідей, статистики й імені там немає. Завантажене слово
@@ -78,7 +78,7 @@ the browser keeps your data.
 next to a copy of the app for offline use and the downloaded recordings. Progress is not sent to
 the host. The app sets no cookies and has no visit counters.
 
-**What the host sees.** The site is on Cloudflare Pages. Like any host, it receives your IP address,
+**What the host sees.** The site, <https://zapas-app.pages.dev>, is on Cloudflare Pages. Like any host, it receives your IP address,
 the time, the name of your browser and the addresses of the files you load. Every spoken word is a
 file of its own, so the requests show which words were downloaded, including the words in
 «Вивчаю» (Learning), whose recordings download by themselves. Your answers, statistics and name are

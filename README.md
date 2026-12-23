@@ -77,8 +77,8 @@ Your progress stays on your device. What the host of the web version sees is in 
 
 ## Web version (iPhone and Android)
 
-**Test address: <https://zapas-pwa-test.pages.dev>.** It is temporary: it will change later, and
-progress will not move to the new address by itself, only with a backup file.
+**Address: <https://zapas-app.pages.dev>.** It is permanent. If you used the test address, progress
+will not move from there by itself: export it there and import it here.
 
 **iPhone:**
 

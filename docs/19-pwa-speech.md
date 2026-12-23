@@ -40,7 +40,7 @@
    відсутнє й оновить версію в `clips.json` (≈ 1 хв).
 5. Прослухати файл. `check_clips.py` перевіряє нові файли; без `data/heard.json` — усі (≈ 25 хв).
    `fix_clips.py` сам підбирає інший варіант сумнівним.
-6. `npm test`, `node scripts/web/build.js`, коміт і публікація ([18-pwa](18-pwa.md)).
+6. `npm test`, `node scripts/web/build.js`, коміт і публікація ([21-pwa-release](21-pwa-release.md)).
 
 Зміна `id` чи нові слова в базі — ті самі кроки 3–6 без видалення файлів.
 

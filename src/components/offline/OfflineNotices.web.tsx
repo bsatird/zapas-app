@@ -1,5 +1,5 @@
-// Above the tab bar, one at a time: a new version is ready, or how to install the app. Also downloads the
-// recordings of the words in «Вивчаю» quietly.
+// Above the tab bar, one at a time: a new version is ready, the address has changed, or how to install the
+// app. Also downloads the recordings of the words in «Вивчаю» quietly.
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
@@ -7,6 +7,7 @@ import { useStore } from 'zustand';
 
 import { uk } from '../../i18n/uk';
 import { closeHint, currentHint } from '../../offline/hints.web';
+import { movedTo } from '../../offline/moved';
 import { updates, voice } from '../../offline/start.web';
 import type { Updates } from '../../offline/updates';
 import { rounded, sizes, spacing } from '../../theme';
@@ -81,6 +82,21 @@ function InstallNotice() {
   return <Notice title={title} body={body} closeLabel={close} onClose={onClose} />;
 }
 
+const newAddress = typeof window === 'undefined' ? null : movedTo(window.location.hostname);
+let movedClosed = false; // until the app is opened again: here is the only place that tells
+
+function HomeNotice() {
+  const [closed, setClosed] = useState(movedClosed);
+  if (!newAddress) return <InstallNotice />;
+  if (closed) return null;
+  const onClose = () => {
+    movedClosed = true;
+    setClosed(true);
+  };
+  const { title, body, close } = uk.moved;
+  return <Notice title={title} body={body(newAddress)} closeLabel={close} onClose={onClose} />;
+}
+
 function useLearningWordsKept() {
   const rows = useWordsState((s) => s.rows);
   useEffect(() => {
@@ -103,12 +119,12 @@ export function OfflineNotices() {
   // The «Скасувати» of the words tab is in the same place and gone in a moment.
   const toast = useWordsState((s) => s.undo !== null || s.actionFailed);
   if (toast) return null;
-  return updates ? <WithUpdates updates={updates} /> : <InstallNotice />;
+  return updates ? <WithUpdates updates={updates} /> : <HomeNotice />;
 }
 
 function WithUpdates({ updates }: { updates: Updates }) {
   const available = useStore(updates.store, (s) => s.available);
-  return available ? <UpdateNotice updates={updates} /> : <InstallNotice />;
+  return available ? <UpdateNotice updates={updates} /> : <HomeNotice />;
 }
 
 const useStyles = themed(({ colors, elevation }) =>
