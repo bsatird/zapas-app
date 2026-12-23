@@ -14,7 +14,6 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { AlertHost } from '../src/components/AlertHost';
 import { DataError } from '../src/components/DataError';
 import { MotivationProvider } from '../src/components/MotivationProvider';
-import { SpeechLogHost } from '../src/components/SpeechLog';
 import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
@@ -114,7 +113,6 @@ export default function RootLayout() {
         ) : (
           <DataError otherTab={state.status === 'error' && state.otherTab} onRetry={retry} />
         )}
-        <SpeechLogHost />
         <AlertHost />
       </ThemeProvider>
     </GestureHandlerRootView>

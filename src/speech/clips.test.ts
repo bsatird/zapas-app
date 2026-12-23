@@ -1,13 +1,10 @@
 // Which word is read from a file and how it takes turns with the voice of Safari.
 import clips from './clips.json';
-import { chooseClips, clipChoice, restoreClipChoice } from './clipChoice.web';
 import { clipUrl } from './clips.web';
 import { prepare, speak, stop } from './engine.web';
 import { applySpeech, loadVoices, speakEnglish, START_TIMEOUT_MS } from './speak';
 import { LOAD_LIMIT_MS, RING_LIMIT_MS, START_LIMIT_MS } from './clipPlayer.web';
 import { SETTLE_MS } from './safariVoice.web';
-import { CHECK_PAUSE_MS, checkSound, WAY_LIMIT_MS } from './soundCheck.web';
-import { clearLog, remove, resetChecks, speechLog, turnLog } from './speechLog.web';
 import { bytesOf, FakeAudioContext, settle } from './testing/audioContext';
 import { unlockSpeechOnFirstTouch } from './unlock.web';
 
@@ -32,24 +29,6 @@ let utterance: Utterance; // the last one it was given
 const fetched: string[] = [];
 const clicks: (() => void)[] = [];
 const pageChanges: (() => void)[] = [];
-const elements: FakeAudio[] = [];
-class FakeAudio {
-  currentTime = 0;
-  onended: (() => void) | null = null;
-  loaded = 0;
-  refused = false;
-  constructor(public src: string) {
-    elements.push(this);
-  }
-  load() {
-    this.loaded += 1;
-  }
-  pause() {}
-  play() {
-    return this.refused ? Promise.reject(Object.assign(new Error(), { name: 'NotAllowedError' })) : Promise.resolve();
-  }
-}
-const stored = new Map<string, string>();
 let missing = false;
 let stale = false; // the browser keeps a page in place of a file
 const synth = {
@@ -81,16 +60,8 @@ Object.assign(globalThis, {
   document: {
     visibilityState: 'visible',
     addEventListener: (type: string, run: () => void) => void (type === 'visibilitychange' && pageChanges.push(run)),
-    removeEventListener: (_: string, run: () => void) => void (pageChanges.includes(run) && pageChanges.splice(pageChanges.indexOf(run), 1)),
-    querySelector: () => null,
   },
-  Audio: FakeAudio,
-  location: { search: '' },
-  localStorage: { getItem: (key: string) => stored.get(key) ?? null, setItem: (key: string, value: string) => void stored.set(key, value) },
   SpeechSynthesisUtterance: Utterance,
-  HTMLMediaElement: class extends EventTarget {
-    play() {}
-  },
   fetch: async (url: string, { cache = '' } = {}) => {
     fetched.push(cache ? `${url} ${cache}` : url);
     const type = stale && !cache ? 'text/html; charset=utf-8' : 'audio/mpeg';
@@ -122,8 +93,6 @@ beforeEach(() => {
   context.pass(0.1);
   spoken.length = 0;
   missing = false;
-  elements.length = 0;
-  chooseClips({ source: 'files' });
 });
 afterEach(() => {
   stop();
@@ -131,9 +100,6 @@ afterEach(() => {
   jest.runOnlyPendingTimers();
   jest.useRealTimers();
   spoken.length = 0;
-  remove('sounds', false);
-  turnLog(false);
-  clearLog();
 });
 
 it('has a file for a recorded word only, however it is capitalised', () => {
@@ -143,8 +109,6 @@ it('has a file for a recorded word only, however it is capitalised', () => {
   expect(clipUrl('record')).toBeUndefined(); // a homograph
   expect(clipUrl('constructor')).toBeUndefined();
   expect(clipUrl('I like it.')).toBeUndefined();
-  chooseClips({ source: 'safari' });
-  expect(clipUrl('like')).toBeUndefined();
 });
 
 it('reads a recorded word from its file, without Safari', async () => {
@@ -184,11 +148,10 @@ it('a stop silences the file and drops the translation after it', async () => {
   expect(spoken).toEqual([]);
 });
 
-it('any other text, and every text with the source «Safari», is read as before', () => {
+it('any other text, a homograph too, is read by Safari', () => {
   say('I like it.');
-  chooseClips({ source: 'safari' });
-  say('like');
-  expect(spoken).toEqual(['I like it.', 'like']);
+  say('record');
+  expect(spoken).toEqual(['I like it.', 'record']);
 });
 
 it('without a file Safari reads the word, and before its translation', async () => {
@@ -222,46 +185,11 @@ it('loads the next word ahead, once', async () => {
   expect(fetched).toEqual([url('water')]);
 });
 
-it('remembers the choice, and takes a damaged one for the usual', () => {
-  chooseClips({ source: 'safari' });
-  clipChoice.setState({ source: 'files' });
-  restoreClipChoice();
-  expect(clipChoice.getState()).toEqual({ source: 'safari' });
-  stored.set('zapas.clips', '{"source":"tape","voice":"bella"}');
-  restoreClipChoice();
-  expect(clipChoice.getState()).toEqual({ source: 'files' });
-});
-
-it('writes files down in the journal: ready, start, end and cut', async () => {
-  turnLog(true);
-  prepare('girl');
-  await settle();
-  say('girl');
-  await settle();
-  context.pass(1);
-  say('girl');
-  await settle();
-  context.pass(0.1);
-  stop();
-  const lines = speechLog.getState().lines.map((line) => line.replace(/^\S+ \+\d+ | \|.*|\d+ ms|t=\S+/g, ''));
-  expect(lines).toEqual([
-    'file ready "girl", ',
-    'file asked "girl", running ',
-    'file onstart "girl", after , running ',
-    'file onend "girl", running ',
-    'file asked "girl", running ',
-    'file onstart "girl", after , running ',
-    'file cut "girl", running ',
-    'stop: nothing is read',
-  ]);
-});
-
 describe('when Web Audio does not sound', () => {
   it.each([
     ['suspended', { state: 'suspended', stuck: true }],
     ['running in name only', { frozen: true }],
-  ])('(%s) Safari reads the word and then its translation, and the journal says so', async (_, how) => {
-    turnLog(true);
+  ])('(%s) Safari reads the word and then its translation', async (_, how) => {
     Object.assign(context, how);
     const started = jest.fn();
     say('like', { onStart: started });
@@ -270,11 +198,7 @@ describe('when Web Audio does not sound', () => {
     context.pass(START_LIMIT_MS / 1000 + 0.05);
     expect(started).not.toHaveBeenCalled();
     expect(spoken).toEqual(['like', 'подобатися']);
-    const lines = speechLog.getState().lines.join('\n');
-    expect(lines).toMatch(/file failed, Safari reads "like" the clock stands still, \w+ t=\d/);
-    expect(lines).not.toContain('file onstart');
   });
-
 });
 
 // Another app, the lock screen, a call that covers the page: the page is hidden each time.
@@ -496,80 +420,6 @@ describe('Safari reads and interrupts the context', () => {
   });
 });
 
-describe('the sound check', () => {
-  const check = () => {
-    const results: string[] = [];
-    const done = checkSound((way, result) => void results.push(`${way} ${result}`));
-    return { results, done };
-  };
-
-  it('plays one word through Web Audio, then through <audio>, whatever the source', async () => {
-    chooseClips({ source: 'safari' });
-    const { results, done } = check();
-    expect(elements[0]).toMatchObject({ src: url('water'), loaded: 1 }); // inside the tap
-    await settle();
-    context.pass(1.1);
-    await settle();
-    expect(results).toEqual(['webAudio playing', 'webAudio ended']);
-    context.pass(CHECK_PAUSE_MS / 1000);
-    await settle();
-    elements[0].onended!();
-    await done;
-    expect(results.slice(2)).toEqual(['element playing', 'element ended']);
-    expect(spoken).toEqual([]);
-  });
-
-  it('goes on to <audio> when Web Audio is silent, and tells of a refusal', async () => {
-    context.frozen = true;
-    const { results, done } = check();
-    elements[0].refused = true;
-    await settle();
-    context.pass(START_LIMIT_MS / 1000 + 0.05);
-    await settle();
-    context.pass(CHECK_PAUSE_MS / 1000);
-    await done;
-    expect(results).toEqual(['webAudio playing', 'webAudio failed', 'element playing', 'element failed']);
-    expect(spoken).toEqual([]);
-  });
-
-  it('ends when the page is hidden, and is not heard after the return', async () => {
-    const { results, done } = check();
-    await settle();
-    context.pass(0.2);
-    page('hidden');
-    await done;
-    page('visible');
-    const play = jest.spyOn(elements[0], 'play');
-    jest.advanceTimersByTime(10_000);
-    await settle();
-    expect(play).not.toHaveBeenCalled();
-    expect(results).toEqual(['webAudio playing']);
-  });
-
-  it('does not wait for an <audio> that never ends', async () => {
-    const { results, done } = check();
-    await settle();
-    context.pass(1.1);
-    await settle();
-    context.pass((CHECK_PAUSE_MS + 10) / 1000);
-    await settle();
-    context.pass(WAY_LIMIT_MS / 1000);
-    await done;
-    expect(results.at(-1)).toBe('element failed');
-  });
-});
-
-it('«Скинути все» brings back the files and every suspect', () => {
-  turnLog(true);
-  chooseClips({ source: 'safari' });
-  remove('cancel', true);
-  remove('sounds', true);
-  resetChecks();
-  expect(speechLog.getState().removed).toEqual([]);
-  expect(clipChoice.getState()).toEqual({ source: 'files' });
-  expect(JSON.parse(stored.get('zapas.speechlog')!)).toEqual({ on: true, removed: [] });
-});
-
 describe('answer sounds of the web', () => {
   // eslint-disable-next-line @typescript-eslint/no-require-imports -- after the globals above
   const { afterSoundMs, playSound, SOUND_CLEAR_S } = require('../feedback/sounds.web') as typeof import('../feedback/sounds.web');
@@ -585,6 +435,7 @@ describe('answer sounds of the web', () => {
     tap();
     playSound('wrong');
     expect(played).toEqual(['stop', 'wrong']);
+    expect(afterSoundMs()).toBe(350); // played the old way, with the old pause
     await settle();
     context.pass(0.1);
     const before = context.sources.length;
@@ -616,22 +467,6 @@ describe('answer sounds of the web', () => {
     expect(played).toEqual(['correct']);
   });
 
-  it('with the source «Safari» go the old way, with the old pause', () => {
-    chooseClips({ source: 'safari' });
-    playSound('wrong');
-    expect(played).toEqual(['wrong']);
-    expect(afterSoundMs()).toBe(350);
-  });
-
-  it('are left out by the switch of the journal, while the pause stays', () => {
-    turnLog(true);
-    remove('sounds', true);
-    const before = context.sources.length;
-    playSound('correct');
-    expect(context.sources.length).toBe(before);
-    expect(played).toEqual([]);
-    expect(afterSoundMs()).toBeCloseTo(SOUND_CLEAR_S.correct * 1000);
-  });
 });
 
 jest.mock('../feedback/mediaSounds', () => {

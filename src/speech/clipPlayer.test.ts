@@ -14,7 +14,6 @@ import { bytesOf, FakeAudioContext, settle } from './testing/audioContext';
 function setup() {
   const context = new FakeAudioContext();
   const contexts: FakeAudioContext[] = []; // in the order they were made: `context`, then new ones
-  const journal: string[] = [];
   const asked: string[] = [];
   const slow = new Map<string, (bytes: ArrayBuffer) => void>(); // files that arrive by hand
   const player = createClipPlayer({
@@ -22,7 +21,6 @@ function setup() {
       contexts.push(contexts.length === 0 ? context : new FakeAudioContext());
       return contexts.at(-1) as unknown as AudioContext;
     },
-    log: (what, detail) => void journal.push(`${what} ${detail}`),
     fetchBytes: (url) => {
       asked.push(url);
       if (url.startsWith('slow')) return new Promise((resolve) => slow.set(url, resolve));
@@ -36,7 +34,7 @@ function setup() {
     onEnd: () => void log.push(`end ${name}`),
     onFail: () => void log.push(`fail ${name}`),
   });
-  return { context, contexts, journal, player, asked, slow, log, handle };
+  return { context, contexts, player, asked, slow, log, handle };
 }
 
 beforeEach(() => jest.useFakeTimers());
@@ -369,7 +367,7 @@ describe('a context that is closed when the page is hidden', () => {
     player.play('cat', handle('cat'));
     await settle();
     context.pass(0.3);
-    player.close('page hidden');
+    player.close();
     expect(context.state).toBe('closed');
     expect(context.heardAt(context.currentTime)).toEqual([]);
     jest.advanceTimersByTime(60_000);
@@ -380,7 +378,7 @@ describe('a context that is closed when the page is hidden', () => {
     const { contexts, player, slow, log, handle } = setup();
     player.unlock();
     player.play(url, handle('cat'));
-    player.close('page hidden');
+    player.close();
     player.unlock(); // back again, before the file has come
     slow.get(url)?.(bytesOf(url));
     await settle();
@@ -390,18 +388,17 @@ describe('a context that is closed when the page is hidden', () => {
   });
 
   it('the first tap makes a new one, with the files decoded again and not fetched', async () => {
-    const { contexts, journal, player, asked, log, handle } = setup();
+    const { contexts, player, asked, log, handle } = setup();
     player.unlock();
     await player.load('cat');
     await player.load('correct');
     contexts[0].pass(1);
-    player.close('page hidden');
+    player.close();
     player.unlock();
     await settle();
     expect(contexts).toHaveLength(2);
     expect(contexts[1].decoded).toEqual(['cat', 'correct']);
     expect(asked).toEqual(['cat', 'correct']);
-    expect(journal.at(-1)).toMatch(/^files decoded anew 2, after/);
     contexts[1].pass(0.1);
     expect(player.ring('correct', jest.fn())).toBe(true);
     player.play('cat', handle('cat'));
@@ -413,7 +410,7 @@ describe('a context that is closed when the page is hidden', () => {
   it('without a tap a word fails at once, and a file is only fetched', async () => {
     const { contexts, player, asked, log, handle } = setup();
     player.unlock();
-    player.close('page hidden');
+    player.close();
     player.play('cat', handle('cat'));
     expect(log).toEqual(['fail cat']);
     await player.load('dog');
@@ -423,12 +420,12 @@ describe('a context that is closed when the page is hidden', () => {
 
   it('can be closed over and over, and taps in between make one context each', () => {
     const { contexts, player } = setup();
-    player.close('page hidden');
+    player.close();
     for (let time = 0; time < 5; time += 1) {
       player.unlock();
       player.unlock();
-      player.close('page hidden');
-      player.close('page hidden');
+      player.close();
+      player.close();
     }
     expect(contexts).toHaveLength(5);
     expect(contexts.every((context) => context.state === 'closed')).toBe(true);
@@ -441,7 +438,7 @@ describe('a context that is closed when the page is hidden', () => {
     context.pass(1);
     const silent = jest.fn();
     player.ring('correct', silent);
-    player.close('page hidden');
+    player.close();
     jest.advanceTimersByTime(RING_LIMIT_MS * 2);
     expect(silent).not.toHaveBeenCalled();
   });
@@ -450,7 +447,7 @@ describe('a context that is closed when the page is hidden', () => {
 it('a word interrupted in the middle fails at once; one of an old context does not matter', async () => {
   const { contexts, player, log, handle } = setup();
   player.unlock();
-  player.close('page hidden');
+  player.close();
   player.unlock();
   player.play('cat', handle('cat'));
   await settle();
@@ -459,18 +456,4 @@ it('a word interrupted in the middle fails at once; one of an old context does n
   expect(log).toEqual(['start cat']);
   contexts[1].become('interrupted');
   expect(log).toEqual(['start cat', 'fail cat']);
-});
-
-it('writes down what resume() answers, and that it does not', async () => {
-  const { context, journal, player } = setup();
-  player.unlock();
-  await settle();
-  expect(journal).toContain('resume() done after 0 ms, running t=0.000');
-
-  const other = setup();
-  other.context.stuck = true;
-  other.player.unlock();
-  other.context.pass(STILL_MS / 1000);
-  expect(other.journal.at(-1)).toBe('resume() has not answered suspended t=0.000');
-  expect(context.state).toBe('running');
 });

@@ -39,7 +39,7 @@ type Clip = { buffer: AudioBuffer; from: number }; // from: where the sound begi
 export type ClipEvents = {
   onStart(): void; // the clock of the context has moved past the beginning of the word
   onEnd(): void; // played to the end; not called for a word that was cut off
-  onFail(reason: string): void; // the word was not heard, or not to the end, and will not be
+  onFail(): void; // the word was not heard, or not to the end, and will not be
 };
 
 export type ClipPlayer = ReturnType<typeof createClipPlayer>;
@@ -49,7 +49,6 @@ type Deps = {
   fetchBytes: (url: string) => Promise<ArrayBuffer>;
   /** How long to leave Web Audio alone, in ms. Infinity: another voice is reading. */
   heldFor?: () => number;
-  log?: (what: string, detail: string) => void;
 };
 
 type Sound = { source: AudioBufferSourceNode; volume: GainNode; context: AudioContext; at: number };
@@ -70,7 +69,7 @@ function drop({ source, volume }: Sound): void {
   volume.disconnect();
 }
 
-export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0, log = () => undefined }: Deps) {
+export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0 }: Deps) {
   let context: AudioContext | undefined;
   let clock = { time: 0, since: 0 }; // what the context showed, and since when (Date.now())
   const files = new Map<string, Promise<ArrayBuffer>>(); // the one used longest ago comes first
@@ -79,10 +78,8 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
   let turn = 0; // of the word asked for last: an older one's events are ignored
   let timer: ReturnType<typeof setTimeout> | undefined; // of that word
   let later: ReturnType<typeof setTimeout> | undefined; // a tap that came while Web Audio was held
-  let playing: (Sound & { heard: boolean; fail: (reason: string) => void }) | undefined;
+  let playing: (Sound & { heard: boolean; fail: () => void }) | undefined;
   let silentAt = 0; // when the word cut off last has faded out
-
-  const about = () => (context ? `${context.state} t=${context.currentTime.toFixed(3)}` : 'no context');
 
   /** Inside a tap only. What was loaded before is decoded again, so that the next word is ready. */
   function open(): AudioContext {
@@ -93,36 +90,26 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
     clips = new Map();
     decoded = new Map();
     created.addEventListener('statechange', () => {
-      if (created !== context) return;
-      log('context', about());
-      if ((created.state as string) === 'interrupted' && playing?.heard) playing.fail('interrupted');
+      if (created === context && (created.state as string) === 'interrupted' && playing?.heard) playing.fail();
     });
-    log('context created', about());
-    const urls = [...files.keys()];
-    const asked = Date.now();
-    if (urls.length > 0) {
-      Promise.allSettled(urls.map(decode)).then(() => {
-        if (created === context) log('files decoded anew', `${urls.length}, after ${Date.now() - asked} ms`);
-      });
-    }
+    [...files.keys()].forEach(decode); // a copy: decode() moves each to the end
     return created;
   }
 
   /** Silences everything at once and for good. Nothing of it is reported: whoever closes the context
    * has stopped the word first. */
-  function close(why: string): void {
+  function close(): void {
     turn += 1;
     clearTimeout(timer);
     clearTimeout(later);
     if (playing) drop(playing);
     playing = undefined;
-    discard(why);
+    discard();
   }
 
   /** Only the context: a word that waits or loads goes on in the next one. */
-  function discard(why: string): void {
+  function discard(): void {
     if (!context) return;
-    log('context closed', `(${why}) ${about()}`);
     const old = context;
     context = undefined;
     old.close().catch(console.warn);
@@ -137,20 +124,7 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
   }
 
   /** Never waited for: it may not answer at all. */
-  function resume(on: AudioContext): void {
-    const asked = Date.now();
-    const answer = (result: string) => {
-      clearTimeout(silence);
-      if (on === context) log(`resume() ${result}`, `after ${Date.now() - asked} ms, ${about()}`);
-    };
-    const silence = setTimeout(() => {
-      if (on === context) log('resume() has not answered', about());
-    }, STILL_MS);
-    on.resume().then(
-      () => answer('done'),
-      (error: Error) => answer(`refused: ${error.name}`),
-    );
-  }
+  const resume = (on: AudioContext) => void on.resume().catch(() => undefined);
 
   function file(url: string): Promise<ArrayBuffer> {
     const known = files.get(url);
@@ -210,8 +184,8 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
       const stopped = context.state !== 'running' && context.currentTime > 0 && !playing;
       const still = stillFor(context);
       if (stopped || still >= STILL_MS) {
-        playing?.fail('the context stands still');
-        discard(`${context.state}, still for ${still} ms`);
+        playing?.fail();
+        discard();
       }
     }
     const fresh = !context;
@@ -249,17 +223,17 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
   /** The word asked for by turn `mine`, now that Web Audio may be used. */
   function begin(url: string, mine: number, rate: number, { onStart, onEnd, onFail }: ClipEvents): void {
     const on = context;
-    if (!on) return onFail('no context until a tap');
+    if (!on) return onFail(); // no context until a tap
     if ((on.state as string) === 'interrupted') resume(on);
-    const fail = (reason: string) => {
+    const fail = () => {
       if (mine !== turn) return;
       turn += 1;
       clearTimeout(timer);
       if (playing) drop(playing);
       playing = undefined;
-      onFail(`${reason}, ${about()}`);
+      onFail();
     };
-    timer = setTimeout(() => fail('not loaded'), LOAD_LIMIT_MS);
+    timer = setTimeout(fail, LOAD_LIMIT_MS); // not loaded
     decode(url).then(
       (loaded) => {
         if (mine !== turn) return;
@@ -287,25 +261,22 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
           if (now.context.currentTime > now.at) {
             // The clock may stop in the middle of a word too, and then nothing tells of its end.
             timer = setTimeout(
-              () => (now.context.currentTime >= now.at + length ? finish() : fail('stopped in the middle')),
+              () => (now.context.currentTime >= now.at + length ? finish() : fail()),
               length * 1000 + END_LIMIT_MS,
             );
             heard();
-          } else if (Date.now() - asked >= patience) fail('the clock stands still');
+          } else if (Date.now() - asked >= patience) fail();
           else timer = setTimeout(look, LOOK_MS);
         };
         look();
       },
-      (error: Error) => fail(error.message || error.name),
+      fail,
     );
   }
 
   return {
     load,
     stop,
-    /** For the journal: the state of the context and its clock. */
-    about,
-
     close,
 
     /** Call it inside every tap: Safari lets sound begin only there. Makes the context if there is none,
@@ -324,7 +295,7 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
       stop();
       const mine = turn;
       const held = heldFor();
-      if (held === Infinity) return events.onFail('another voice is reading');
+      if (held === Infinity) return events.onFail(); // another voice is reading
       if (held > 0) {
         load(url).catch(() => undefined); // asked for again below
         timer = setTimeout(() => begin(url, mine, rate, events), held);
@@ -342,7 +313,6 @@ export function createClipPlayer({ createContext, fetchBytes, heldFor = () => 0,
       setTimeout(() => {
         if (sound.context !== context || sound.context.currentTime > sound.at) return;
         drop(sound);
-        log('sound not heard', about());
         onSilent();
       }, RING_LIMIT_MS);
       return true;

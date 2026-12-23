@@ -6,7 +6,6 @@ import { getAvailableVoicesAsync, type SpeechOptions } from 'expo-speech';
 
 import { clipPlayer, clipUrl } from './clips.web';
 import { safariWentQuiet } from './safariVoice.web';
-import { isRemoved, log, logged, loggedSpeak } from './speechLog.web';
 
 export { getAvailableVoicesAsync };
 
@@ -16,45 +15,32 @@ export const CUT_PAUSE_MS = 100;
 
 let held: SpeechSynthesisUtterance[] = []; // asked for during the pause or a recorded word
 let pause: ReturnType<typeof setTimeout> | undefined;
-let recorded: string | undefined; // the recorded word that is loading or sounding, for the journal
-
-const nameOf = (text: string) => `"${text}"`;
+let fileOn = false; // a recorded word is loading or sounding
 
 /** Reads what was held back, once nothing stands in the way. */
 function release(): void {
-  if (pause !== undefined || recorded !== undefined) return;
-  for (const utterance of held.splice(0)) loggedSpeak(utterance);
+  if (pause !== undefined || fileOn) return;
+  for (const utterance of held.splice(0)) window.speechSynthesis.speak(utterance);
 }
 
 /** Loads the file of a word that will be read soon. */
 export function prepare(text: string): void {
   const url = clipUrl(text);
-  if (!url) return;
-  const asked = Date.now();
-  const name = nameOf(text);
-  clipPlayer.load(url).then(
-    () => log('file ready', `${name}, ${Date.now() - asked} ms`),
-    (error: Error) => log('file not loaded', `${name} ${error.message}`),
-  );
+  if (url) clipPlayer.load(url).catch(() => undefined); // asked for again when the word is read
 }
 
 export function stop(): void {
-  if (held.length > 0) log('dropped in the pause', held.map(({ text }) => `"${text}"`).join(' '));
   held = [];
-  if (recorded !== undefined) {
-    log('file cut', `${recorded}, ${clipPlayer.about()}`);
-    recorded = undefined;
+  if (fileOn) {
+    fileOn = false;
     clipPlayer.stop();
   }
   const synth = window.speechSynthesis;
   // Nothing to cut off: no cancel, and the next text is not made to wait.
-  if (!synth.speaking && !synth.pending) return log('stop: nothing is read');
-  if (isRemoved('cancel')) return log('stop: cancel left out');
-  logged('cancel', () => synth.cancel());
+  if (!synth.speaking && !synth.pending) return;
+  synth.cancel();
   safariWentQuiet();
   clearTimeout(pause);
-  pause = undefined;
-  if (isRemoved('pause')) return;
   pause = setTimeout(() => {
     pause = undefined;
     release();
@@ -63,11 +49,11 @@ export function stop(): void {
 
 export function speak(text: string, { language, voice, rate, onStart, onDone, onError }: SpeechOptions = {}): void {
   // A timer may ask for a word after the page has gone: it would be heard there, or at the return.
-  if (document.visibilityState === 'hidden') return log('page hidden: not read', `"${text}"`);
+  if (document.visibilityState === 'hidden') return;
   const utterance = new SpeechSynthesisUtterance(text);
   if (language) utterance.lang = language;
   if (rate !== undefined) utterance.rate = rate;
-  const chosen = voice && !isRemoved('voice') && window.speechSynthesis.getVoices().find((item) => item.voiceURI === voice);
+  const chosen = voice && window.speechSynthesis.getVoices().find((item) => item.voiceURI === voice);
   if (chosen) utterance.voice = chosen;
   utterance.onstart = () => void onStart?.();
   utterance.onend = () => {
@@ -80,34 +66,23 @@ export function speak(text: string, { language, voice, rate, onStart, onDone, on
   };
   const url = language === 'en-US' ? clipUrl(text) : undefined;
   if (url) {
-    const name = nameOf(text);
-    const asked = Date.now();
-    recorded = name;
-    log('file asked', `${name}, ${clipPlayer.about()}`);
+    fileOn = true;
     const events = {
-      onStart: () => {
-        log('file onstart', `${name}, after ${Date.now() - asked} ms, ${clipPlayer.about()}`);
-        void onStart?.();
-      },
+      onStart: () => void onStart?.(),
       onEnd: () => {
-        log('file onend', `${name}, ${clipPlayer.about()}`);
-        recorded = undefined;
+        fileOn = false;
         void onDone?.();
         release();
       },
-      onFail: (reason: string) => {
-        log('file failed, Safari reads', `${name} ${reason}`);
-        recorded = undefined;
+      // Safari reads the word instead, before whatever waited for it.
+      onFail: () => {
+        fileOn = false;
         held.unshift(utterance);
         release();
       },
     };
     return clipPlayer.play(url, events, rate);
   }
-  // Reported as started at once, a voice is never given up as silent (START_TIMEOUT_MS).
-  if (isRemoved('fallback')) void onStart?.();
   held.push(utterance);
-  if (recorded !== undefined) log('waits for the file', `"${text}"`);
-  else if (pause !== undefined) log('waits out the pause', `"${text}"`);
   release();
 }

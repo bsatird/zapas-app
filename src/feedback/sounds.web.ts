@@ -2,9 +2,7 @@
 // context, so the moment a sound has died away is known, and the word begins right there.
 import { Asset } from 'expo-asset';
 
-import { clipChoice } from '../speech/clipChoice.web';
 import { clipPlayer } from '../speech/clips.web';
-import { isRemoved, log } from '../speech/speechLog.web';
 import type { SoundKind } from '../training/model';
 import { AFTER_MEDIA_MS, playMedia, SOURCES, stopMedia } from './mediaSounds';
 
@@ -26,11 +24,8 @@ if (typeof window !== 'undefined' && window.AudioContext) {
 export function playSound(kind: SoundKind): void {
   clearAt = null;
   if (document.visibilityState === 'hidden') return;
-  if (clipChoice.getState().source === 'safari') return playMedia(kind);
-  const left = isRemoved('sounds');
   // Not ready yet (the tap that made the context, above all), or its clock stands still: <audio>.
-  if (!left && !clipPlayer.ring(urlOf(kind), () => playMedia(kind))) return playMedia(kind);
-  log(left ? 'sound left out' : 'sound rings', `${kind}, ${clipPlayer.about()}`);
+  if (!clipPlayer.ring(urlOf(kind), () => playMedia(kind))) return playMedia(kind);
   clearAt = Date.now() + SOUND_CLEAR_S[kind] * 1000;
 }
 

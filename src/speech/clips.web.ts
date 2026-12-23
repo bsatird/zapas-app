@@ -1,21 +1,15 @@
 // The recorded words of the web version: public/words, made by scripts/tts (docs/19-pwa-speech.md).
-import { clipChoice } from './clipChoice.web';
 import { createClipPlayer } from './clipPlayer.web';
 import clips from './clips.json';
 import { safariHoldsMs } from './safariVoice.web';
-import { log } from './speechLog.web';
 
 const ids = new Map(Object.entries(clips.words).map(([word, id]) => [word.toLowerCase(), id]));
 
 /** The file of a recorded word, named after its stable id. None for a homograph: it was not recorded. */
-export function clipFile(text: string): string | undefined {
+export function clipUrl(text: string): string | undefined {
   const id = ids.get(text.toLowerCase());
   return id === undefined ? undefined : `/words/${clips.version}/${id}.mp3`;
 }
-
-/** The same, unless Safari is chosen to read everything. */
-export const clipUrl = (text: string): string | undefined =>
-  clipChoice.getState().source === 'files' ? clipFile(text) : undefined;
 
 const isPage = (response: Response) => !!response.headers.get('content-type')?.includes('text/html');
 
@@ -30,5 +24,4 @@ export const clipPlayer = createClipPlayer({
     return response.arrayBuffer();
   },
   heldFor: safariHoldsMs,
-  log,
 });
