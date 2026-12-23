@@ -20,6 +20,7 @@ import { useMotivation } from '../../src/components/MotivationProvider';
 import { ReminderRows } from '../../src/components/profile/ReminderRows';
 import { notifier } from '../../src/reminders/notifier';
 import { backupFiles } from '../../src/backup/files';
+import { copyMarks } from '../../src/backup/marks';
 import { useData } from '../../src/db/DataProvider';
 import { applyAudioMode } from '../../src/feedback/audioMode';
 import { canVibrate } from '../../src/feedback/support';
@@ -60,7 +61,8 @@ export default function ProfileScreen() {
       applyTheme: applyThemeChoice,
       applyPalette,
       applySpeech,
-      onDataChanged: async () => {
+      onDataChanged: async (what) => {
+        copyMarks.dataReplaced(what, new Date());
         // Reminders and achievements follow the new data even if the word lists fail to refresh.
         try {
           await words.getState().dataReplaced();

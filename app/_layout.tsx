@@ -18,6 +18,7 @@ import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
 import { applySpeech, loadVoices } from '../src/speech/speak';
+import { keepStorage } from '../src/db/persist';
 import { unlockSpeechOnFirstTouch } from '../src/speech/unlock';
 import { applyPalette, applyThemeChoice } from '../src/theme/appearance';
 import { useTheme, type Theme } from '../src/theme/useTheme';
@@ -54,6 +55,7 @@ export default function RootLayout() {
   const [themeRead, setThemeRead] = useState(false);
   useEffect(() => {
     if (!data) return;
+    keepStorage(); // never rejects; the answer changes nothing on screen
     data.settings.get('playInSilentMode').then(applyAudioMode).catch(console.warn);
     // The saved theme and palette are applied behind the splash screen (its own colour is the default
     // palette's, app.json): no flash of another theme once the app draws.

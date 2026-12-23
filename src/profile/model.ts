@@ -2,7 +2,8 @@
 // The screen only asks the questions; what happens after each answer is decided here.
 import { createStore } from 'zustand/vanilla';
 
-import { backupFileName, MAX_NAME_LENGTH, parseBackup, serializeBackup, type BackupError } from '../backup/format';
+import { exportBackup } from '../backup/export';
+import { MAX_NAME_LENGTH, parseBackup, type BackupError } from '../backup/format';
 import type { Settings, SettingsRepo, UserData, UserDataRepo } from '../db/types';
 import type { Vocabulary } from '../db/vocabulary';
 import { avatarOf, type Avatar } from '../avatars/catalog';
@@ -121,15 +122,7 @@ export function createProfileModel(deps: ProfileDeps) {
       }
     }
 
-    async function share() {
-      const at = deps.now();
-      const text = serializeBackup(await userData.read(), {
-        schemaVersion: deps.schemaVersion,
-        contentVersion: deps.contentVersion,
-        exportedAt: at.toISOString(),
-      });
-      await files.share(backupFileName(at), text);
-    }
+    const share = () => exportBackup(deps);
 
     // The stored data is already new: a failure from here on is only in showing it. The rest of
     // the app (words, reminders, achievements) follows the new data even if this screen fails.
