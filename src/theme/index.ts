@@ -352,9 +352,9 @@ export const sizes = {
   tabBar: 49, // the bottom bar without its safe area, as iOS draws it
   tabPill: 56, // width of the pill behind the icon of the open tab
   /** Web only, where there is a safe area (docs/18-pwa.md): under the labels, on top of it… */
-  tabBarGap: 12,
+  tabBarGap: 4,
   /** …and above the icons, more for a finger to take the pill by. */
-  tabGrab: 12,
+  tabGrab: 8,
   icon: 22,
   row: 96, // a word row: one large word with room around it
   swipeAction: 128,

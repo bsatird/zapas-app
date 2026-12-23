@@ -1,10 +1,10 @@
 import { barSpace } from './barSpace';
 
-const web = { gap: 12, grab: 12 };
+const web = { gap: 4, grab: 8 };
 const native = { gap: 0, grab: 0 };
 
 test('under the labels lies the whole safe area and the gap, above the icons the room to take the pill', () => {
-  expect(barSpace(34, 49, web)).toEqual({ above: 12, below: 46, track: 61, height: 107 });
+  expect(barSpace(34, 49, web)).toEqual({ above: 8, below: 38, track: 57, height: 95 });
 });
 
 test('without a safe area the bar is only its row of tabs', () => {
