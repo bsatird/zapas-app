@@ -55,6 +55,10 @@
       textarea {
         outline: none;
       }
+      /* A hint longer than its field ends with dots, not in the middle of a letter. */
+      input:placeholder-shown {
+        text-overflow: ellipsis;
+      }
       /* iOS 26 and later blur the top of an app on the Home Screen, down over its first controls,
          unless a fixed, opaque, full-width box there gives the status bar its colour. */
       #zapas-top {

@@ -12,7 +12,7 @@ import { PressableScale } from '../src/components/PressableScale';
 import { Section } from '../src/components/profile/Section';
 import { SpeakButton } from '../src/components/words/SpeakButton';
 import { useData } from '../src/db/DataProvider';
-import { hasVoiceDownloads } from '../src/feedback/support';
+import { hasRecordedWords, hasVoiceDownloads } from '../src/feedback/support';
 import { uk } from '../src/i18n/uk';
 import { applySpeech, loadVoices, stopSpeaking } from '../src/speech/speak';
 import { AUTO_VOICE, isBetterQuality, VOICE_SAMPLE, type VoiceInfo } from '../src/speech/voices';
@@ -97,6 +97,11 @@ export default function VoiceScreen() {
             </View>
           ))}
         </Section>
+        {hasRecordedWords && (
+          <AppText variant="caption" color="textMuted">
+            {text.recorded}
+          </AppText>
+        )}
         {hasVoiceDownloads && (
           <AppText variant="caption" color="textMuted">
             {text.hint}

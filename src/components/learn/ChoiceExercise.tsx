@@ -1,6 +1,7 @@
 // Types 1–3: choose the translation, choose the word, listen.
 import { StyleSheet, View } from 'react-native';
 
+import { hasSilentMode } from '../../feedback/support';
 import { uk } from '../../i18n/uk';
 import type { Exercise } from '../../learning/exercises';
 import { spacing } from '../../theme';
@@ -30,7 +31,7 @@ export function ChoiceExercise({ model, exercise }: { model: TrainingModel; exer
         {exercise.type === 'listen' ? (
           <>
             <ReplayButton big onPress={replay} />
-            {silentHint && (
+            {silentHint && hasSilentMode && (
               <AppText variant="caption" color="textMuted" style={styles.centered}>
                 {uk.learn.silentHint}
               </AppText>

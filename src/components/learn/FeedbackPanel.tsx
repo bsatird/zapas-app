@@ -11,6 +11,7 @@ import type { TrainingModel } from '../../training/model';
 import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Button } from '../Button';
+import { FitText } from '../FitText';
 import { RegisterBadge } from '../RegisterBadge';
 import { WordText } from '../WordText';
 import { ReplayButton } from './ReplayButton';
@@ -60,9 +61,9 @@ export function FeedbackPanel({ model }: { model: TrainingModel }) {
           </WordText>
           <AppText color="textMuted">{word.ipa}</AppText>
           <View style={styles.translation}>
-            <AppText variant="lead" style={styles.shrink}>
+            <FitText variant="lead" style={styles.shrink}>
               {word.translation}
-            </AppText>
+            </FitText>
             <RegisterBadge register={word.register} />
           </View>
         </View>

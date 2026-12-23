@@ -24,7 +24,7 @@ import { backupFiles } from '../../src/backup/files';
 import { copyMarks } from '../../src/backup/marks';
 import { useData } from '../../src/db/DataProvider';
 import { applyAudioMode } from '../../src/feedback/audioMode';
-import { canVibrate } from '../../src/feedback/support';
+import { canVibrate, hasReminders, hasSilentMode } from '../../src/feedback/support';
 import { uk } from '../../src/i18n/uk';
 import { createProfileModel, DAILY_OPTIONS, remindersBlocked, remindersOn, shownAvatar, THEME_OPTIONS } from '../../src/profile/model';
 import { applySpeech } from '../../src/speech/speak';
@@ -145,13 +145,15 @@ export default function ProfileScreen() {
             {canVibrate && (
               <SwitchRow icon="iphone.radiowaves.left.and.right" title={text.haptics} value={stored.haptics} onChange={(v) => set('haptics', v)} />
             )}
-            <SwitchRow
-              icon="bell.slash.fill"
-              title={text.silent}
-              hint={text.silentHint}
-              value={stored.playInSilentMode}
-              onChange={(v) => set('playInSilentMode', v)}
-            />
+            {hasSilentMode && (
+              <SwitchRow
+                icon="bell.slash.fill"
+                title={text.silent}
+                hint={text.silentHint}
+                value={stored.playInSilentMode}
+                onChange={(v) => set('playInSilentMode', v)}
+              />
+            )}
             <ChoiceRow
               icon="plus.circle.fill"
               title={text.newPerDay}
@@ -179,15 +181,17 @@ export default function ProfileScreen() {
 
           <VoiceDownload />
 
-          <Section title={text.remindersTitle}>
-            <ReminderRows
-              on={reminders}
-              blocked={blocked}
-              time={stored.reminderTime}
-              onSwitch={setReminders}
-              onTime={(minutes) => set('reminderTime', minutes)}
-            />
-          </Section>
+          {hasReminders && (
+            <Section title={text.remindersTitle}>
+              <ReminderRows
+                on={reminders}
+                blocked={blocked}
+                time={stored.reminderTime}
+                onSwitch={setReminders}
+                onTime={(minutes) => set('reminderTime', minutes)}
+              />
+            </Section>
+          )}
 
           <Section title={text.dataTitle}>
             <ActionRow icon="square.and.arrow.up" title={text.export} disabled={busy} onPress={exportData} />

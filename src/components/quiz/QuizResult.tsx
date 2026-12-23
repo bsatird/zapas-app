@@ -14,6 +14,7 @@ import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Button } from '../Button';
 import { EarnedCard } from '../EarnedCard';
+import { FitText } from '../FitText';
 import { useCountUp } from '../learn/useCountUp';
 import { PressableScale } from '../PressableScale';
 import { useAnnounce } from '../useAnnounce';
@@ -72,7 +73,7 @@ function Candidates({ model }: { model: QuizModel }) {
             />
             <View style={styles.grow}>
               <WordText variant="wordSmall">{word.word}</WordText>
-              <AppText color="textMuted">{word.translation}</AppText>
+              <FitText color="textMuted">{word.translation}</FitText>
             </View>
           </PressableScale>
         );

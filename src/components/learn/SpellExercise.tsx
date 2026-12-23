@@ -15,6 +15,7 @@ import { RegisterBadge } from '../RegisterBadge';
 import { WordText } from '../WordText';
 import { Question } from './Question';
 import { Reaction } from './Reaction';
+import { useFitInput } from './useFitInput';
 import { useTraining } from './useTraining';
 
 type Spell = Extract<Exercise, { type: 'spell' }>;
@@ -29,6 +30,7 @@ export function SpellExercise({ model, exercise }: { model: TrainingModel; exerc
   const result = useTraining(model, (s) => s.result);
   const { setText, check } = model.getState();
   const [focused, setFocused] = useState(false);
+  const field = useFitInput(text);
 
   // Another word with this translation: ask for this one, starting with its first letter.
   const synonymHint = synonym && uk.learn.synonym(synonym, exercise.prompt, [...exercise.word.word][0]);
@@ -80,6 +82,7 @@ export function SpellExercise({ model, exercise }: { model: TrainingModel; exerc
       <Reaction kind={result ? (result.correct ? 'right' : 'wrong') : hint ? 'wrong' : null} again={nudge}>
         <Animated.View style={[styles.frame, framed]}>
           <TextInput
+            ref={field}
             keyboardAppearance={scheme}
             value={text}
             onChangeText={setText}

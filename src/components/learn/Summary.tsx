@@ -11,6 +11,7 @@ import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { EarnedCard } from '../EarnedCard';
 import { Button } from '../Button';
+import { FitText } from '../FitText';
 import { WordText } from '../WordText';
 import { useCountUp } from './useCountUp';
 import { useTraining } from './useTraining';
@@ -112,7 +113,7 @@ export function Summary({ model, onDone }: { model: TrainingModel; onDone: () =>
                   <WordText variant="wordSmall" english>
                     {word.word}
                   </WordText>
-                  <AppText color="textMuted">{word.translation}</AppText>
+                  <FitText color="textMuted">{word.translation}</FitText>
                 </View>
                 {deferred.has(word.id) && (
                   <AppText variant="caption" color="textMuted">

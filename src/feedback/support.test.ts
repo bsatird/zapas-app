@@ -17,6 +17,26 @@ describe('what the device can do', () => {
     expect(native.hasVoiceDownloads).toBe(true);
   });
 
+  it('has reminders and the silent mode on iOS, and no recorded words', () => {
+    expect(native.hasReminders).toBe(true);
+    expect(native.hasSilentMode).toBe(true);
+    expect(native.hasRecordedWords).toBe(false);
+  });
+
+  it('has no reminders in a browser', () => {
+    browser({});
+    expect(web().hasReminders).toBe(false);
+  });
+
+  it('offers «У беззвучному режимі» only where a page can choose and there is such a mode', () => {
+    browser({ audioSession: {}, maxTouchPoints: 5 }); // Safari on an iPhone
+    expect(web().hasSilentMode).toBe(true);
+    browser({ audioSession: {}, maxTouchPoints: 0 }); // Safari on a Mac
+    expect(web().hasSilentMode).toBe(false);
+    browser({ maxTouchPoints: 5 }); // Chrome on Android
+    expect(web().hasSilentMode).toBe(false);
+  });
+
   it('has no vibration in Safari on an iPhone, but has it where navigator.vibrate exists', () => {
     browser({});
     expect(web().canVibrate).toBe(false);

@@ -10,7 +10,7 @@ import { rounded, sizes, spacing } from '../theme';
 import { enter } from '../theme/motion';
 import { themed, useTheme } from '../theme/useTheme';
 import { AppIcon } from './AppIcon';
-import { AppText } from './AppText';
+import { FitText } from './FitText';
 import { Reaction } from './learn/Reaction';
 import { PressableScale } from './PressableScale';
 import { WordText } from './WordText';
@@ -58,9 +58,9 @@ export function AnswerOption({ text, english, answered, right, chosen, onPress }
           {text}
         </WordText>
       ) : (
-        <AppText variant="lead" style={styles.text}>
+        <FitText variant="lead" style={styles.text}>
           {text}
-        </AppText>
+        </FitText>
       )}
       {(right || wrong) && (
         <Animated.View entering={right ? enter.pop() : enter.fade()}>

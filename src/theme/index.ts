@@ -463,6 +463,8 @@ export const fontScale = {
   /** Words start large: they grow at most this much. */
   wordMax: 1.4,
   minFit: 0.5,
+  /** The web goes lower, or "appropriate" and its marks would be cut off on a 320 pt screen. */
+  minFitWeb: 0.4,
   /** Text in a fixed shape: seven calendar columns, the number in the goal ring. */
   compactMax: 1.3,
   /** Every other text grows up to 200% (WCAG 1.4.4); past that the layouts would break. */
