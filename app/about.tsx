@@ -9,7 +9,8 @@ import { ActionRow } from '../src/components/profile/rows';
 import { Section } from '../src/components/profile/Section';
 import { CC_BY_SA_URL, PRIVACY_URL, REPO_URL, WORDFREQ_URL } from '../src/config';
 import { useData } from '../src/db/DataProvider';
-import { uk } from '../src/i18n/uk';
+import { formatMoment, uk } from '../src/i18n/uk';
+import { builtAt } from '../src/offline/build';
 import { loadVersions, type Versions } from '../src/profile/versions';
 import { spacing } from '../src/theme';
 import { themed, useTheme } from '../src/theme/useTheme';
@@ -44,6 +45,7 @@ export default function AboutScreen() {
         {versions && (
           <View style={styles.versions}>
             <AppText color="textMuted">{about.appVersion(versions.app)}</AppText>
+            {builtAt && <AppText color="textMuted">{about.builtAt(formatMoment(builtAt))}</AppText>}
             <AppText color="textMuted" selectable>
               {about.contentVersion(versions.content)}
             </AppText>

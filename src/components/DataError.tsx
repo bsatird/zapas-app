@@ -5,6 +5,7 @@ import { spacing } from '../theme';
 import { themed } from '../theme/useTheme';
 import { AppText } from './AppText';
 import { Button } from './Button';
+import { OpenInSafari } from './offline/OpenInSafari';
 
 export function DataError({ otherTab, onRetry }: { otherTab: boolean; onRetry: () => void }) {
   const styles = useStyles();
@@ -12,6 +13,7 @@ export function DataError({ otherTab, onRetry }: { otherTab: boolean; onRetry: (
     <View style={styles.root}>
       <AppText color="errorText">{otherTab ? uk.data.otherTab : uk.data.openError}</AppText>
       <Button label={uk.data.retry} onPress={onRetry} />
+      <OpenInSafari />
     </View>
   );
 }

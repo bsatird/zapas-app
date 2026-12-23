@@ -9,6 +9,7 @@ import { useShallow } from 'zustand/react/shallow';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
+import { VoiceDownload } from '../../src/components/offline/VoiceDownload';
 import { ProfileHeader } from '../../src/components/profile/ProfileHeader';
 import { PalettePicker } from '../../src/components/profile/PalettePicker';
 import { askImport, askReset } from '../../src/components/profile/questions';
@@ -175,6 +176,8 @@ export default function ProfileScreen() {
             <PalettePicker value={stored.palette} onChange={(id) => set('palette', id)} />
             <ValueRow icon="globe" title={text.language} value={text.languageUk} />
           </Section>
+
+          <VoiceDownload />
 
           <Section title={text.remindersTitle}>
             <ReminderRows

@@ -4,6 +4,7 @@ import { StyleSheet, View } from 'react-native';
 import { AchievementToast } from '../../src/components/AchievementToast';
 import { PagerTabs } from '../../src/components/navigation/PagerTabs';
 import type { TabItem } from '../../src/components/navigation/TabBar';
+import { OfflineNotices } from '../../src/components/offline/OfflineNotices';
 import { useWordsState } from '../../src/components/words/WordsProvider';
 import { useData } from '../../src/db/DataProvider';
 import { createEffects } from '../../src/feedback/effects';
@@ -28,6 +29,8 @@ export default function TabsLayout() {
   return (
     <View style={styles.root}>
       <PagerTabs tabs={TABS} settled={settled} tick={tick} />
+      {/* Web only. Here, and so under every session and test: they are never interrupted. */}
+      {settled && <OfflineNotices />}
       {/* New achievements found on start or return: above every tab, below the modals. */}
       <AchievementToast />
     </View>

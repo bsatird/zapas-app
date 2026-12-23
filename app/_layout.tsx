@@ -17,14 +17,16 @@ import { MotivationProvider } from '../src/components/MotivationProvider';
 import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
-import { applySpeech, loadVoices } from '../src/speech/speak';
 import { keepStorage } from '../src/db/persist';
+import { startOffline } from '../src/offline/start';
+import { applySpeech, loadVoices } from '../src/speech/speak';
 import { unlockSpeechOnFirstTouch } from '../src/speech/unlock';
 import { applyPalette, applyThemeChoice } from '../src/theme/appearance';
 import { useTheme, type Theme } from '../src/theme/useTheme';
 
 SplashScreen.preventAutoHideAsync();
 unlockSpeechOnFirstTouch();
+startOffline();
 
 // The navigation's own colours (screen and modal backgrounds, headers) from the tokens.
 function navigationTheme({ scheme, colors }: Theme): NavigationTheme {

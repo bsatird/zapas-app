@@ -82,7 +82,8 @@ def record(rows: list[tuple[int, str, str]]) -> list[str]:
 
 
 def write_list(rows: list[tuple[int, str, str]]) -> None:
-    clips = {"version": VERSION, "words": {word: word_id for word_id, word, _ in sorted(rows)}}
+    size = sum(path.stat().st_size for path in OUT.glob("*.mp3"))
+    clips = {"version": VERSION, "bytes": size, "words": {word: word_id for word_id, word, _ in sorted(rows)}}
     text = json.dumps(clips, ensure_ascii=False, indent=0).replace("\n}\n}", "\n}}") + "\n"
     (ROOT / "src/speech/clips.json").write_text(text, "utf8", newline="\n")
 

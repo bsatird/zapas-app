@@ -33,6 +33,7 @@ src/speech/          озвучка: вибір голосу і читання (
 src/profile/         view-model вкладки «Профіль» (без RN)
 src/backup/          файл резервної копії: формат, перевірка, «Поділитися» і вибір файлу
 src/reminders/       локальні нагадування: план тижня (чистий TS), черга, expo-notifications
+src/offline/         веб: оновлення версій, озвучка офлайн, підказка встановлення (docs/20-pwa-offline.md)
 src/achievements/    досягнення: каталог, обчислення з історії, синхронізація (без RN)
 src/entitlements/    доступ до функцій/слів (зараз усе відкрито) — точка для монетизації
 src/i18n/uk.ts       УСІ тексти інтерфейсу
@@ -96,3 +97,4 @@ scripts/tts/.venv/Scripts/python scripts/tts/make_clips.py    # записи с�
 - [docs/17-speech.md](docs/17-speech.md) — озвучка: вибір голосу й швидкості, відкат, особливості iOS.
 - [docs/18-pwa.md](docs/18-pwa.md) — PWA: перевірка здійсненності (гілка `pwa-research`), план і питання.
 - [docs/19-pwa-speech.md](docs/19-pwa-speech.md) — PWA: озвучка записаними словами (Kokoro), як перегенерувати слово, перевірка записів, програвач.
+- [docs/20-pwa-offline.md](docs/20-pwa-offline.md) — PWA: service worker, оновлення версій, кеш озвучки, іконка, встановлення.
