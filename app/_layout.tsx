@@ -12,6 +12,7 @@ import { AppState, StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { AlertHost } from '../src/components/AlertHost';
+import { BottomSafeArea } from '../src/components/BottomSafeArea';
 import { DataError } from '../src/components/DataError';
 import { MotivationProvider } from '../src/components/MotivationProvider';
 import { WordsProvider } from '../src/components/words/WordsProvider';
@@ -97,28 +98,30 @@ export default function RootLayout() {
 
   return (
     <GestureHandlerRootView style={[styles.root, { backgroundColor: theme.colors.bg }]}>
-      <ThemeProvider value={navigation}>
-        <StatusBar style={theme.scheme === 'dark' ? 'light' : 'dark'} />
-        {state.status === 'ready' ? (
-          <DataProvider value={state.data}>
-            <WordsProvider>
-              <MotivationProvider>
-                <Stack screenOptions={{ headerShown: false }}>
-                  <Stack.Screen name="word/[id]" options={{ presentation: 'modal' }} />
-                  <Stack.Screen name="avatar" options={{ presentation: 'modal' }} />
-                  <Stack.Screen name="voice" options={{ presentation: 'modal' }} />
-                  {/* Leaving goes through the close button, which may ask first. */}
-                  <Stack.Screen name="learn/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
-                  <Stack.Screen name="test-run/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
-                </Stack>
-              </MotivationProvider>
-            </WordsProvider>
-          </DataProvider>
-        ) : (
-          <DataError otherTab={state.status === 'error' && state.otherTab} onRetry={retry} />
-        )}
-        <AlertHost />
-      </ThemeProvider>
+      <BottomSafeArea>
+        <ThemeProvider value={navigation}>
+          <StatusBar style={theme.scheme === 'dark' ? 'light' : 'dark'} />
+          {state.status === 'ready' ? (
+            <DataProvider value={state.data}>
+              <WordsProvider>
+                <MotivationProvider>
+                  <Stack screenOptions={{ headerShown: false }}>
+                    <Stack.Screen name="word/[id]" options={{ presentation: 'modal' }} />
+                    <Stack.Screen name="avatar" options={{ presentation: 'modal' }} />
+                    <Stack.Screen name="voice" options={{ presentation: 'modal' }} />
+                    {/* Leaving goes through the close button, which may ask first. */}
+                    <Stack.Screen name="learn/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
+                    <Stack.Screen name="test-run/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
+                  </Stack>
+                </MotivationProvider>
+              </WordsProvider>
+            </DataProvider>
+          ) : (
+            <DataError otherTab={state.status === 'error' && state.otherTab} onRetry={retry} />
+          )}
+          <AlertHost />
+        </ThemeProvider>
+      </BottomSafeArea>
     </GestureHandlerRootView>
   );
 }

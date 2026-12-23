@@ -5,13 +5,13 @@ import { GlassView } from 'expo-glass-effect';
 import { Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { GestureDetector } from 'react-native-gesture-handler';
 import Animated, { useAnimatedStyle } from 'react-native-reanimated';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { tabWeight, thumbScale } from '../../navigation/pager';
 import { fontScale, motion, rounded, sizes, spacing, typography } from '../../theme';
 import { useGlass } from '../../theme/glass';
 import { themed, useTheme } from '../../theme/useTheme';
 import { AppIcon, type IconName } from '../AppIcon';
+import { useBarSpace } from './useBarSpace';
 import type { Pill } from './usePillDrag';
 
 export type TabItem = {
@@ -30,7 +30,7 @@ type Props = {
 };
 
 /** The background only: icons and labels lie above it and are never scaled, so they stay sharp. */
-function PillView({ pill: { position, slide, held, reduced }, tabWidth }: { pill: Pill; tabWidth: number }) {
+function PillView({ pill: { position, slide, held, reduced }, tabWidth, top }: { pill: Pill; tabWidth: number; top: number }) {
   const styles = useStyles();
   const { scheme, colors } = useTheme();
   const glass = useGlass();
@@ -41,7 +41,7 @@ function PillView({ pill: { position, slide, held, reduced }, tabWidth }: { pill
   // The shadow is a view of its own: glass must not be inside anything transparent.
   const shadow = useAnimatedStyle(() => ({ opacity: held.value }));
   return (
-    <Animated.View pointerEvents="none" style={[styles.slot, { width: tabWidth }, place]}>
+    <Animated.View pointerEvents="none" style={[styles.slot, { top, width: tabWidth }, place]}>
       <Animated.View style={[styles.pill, size]}>
         <Animated.View style={[styles.fill, styles.shadow, shadow]} />
         {glass ? (
@@ -59,13 +59,13 @@ function PillView({ pill: { position, slide, held, reduced }, tabWidth }: { pill
   );
 }
 
-type FaceProps = { tab: TabItem; page: number; count: number; lit: Pill['lit']; on: boolean };
+type FaceProps = { tab: TabItem; page: number; count: number; lit: Pill['lit']; on: boolean; top: number };
 
 /**
  * An icon and a label in one colour. Every tab has two, lit and not, and shows one of them: the
  * change is made on the UI thread, under the finger, and never half way.
  */
-function Face({ tab: { label, icon }, page, count, lit, on }: FaceProps) {
+function Face({ tab: { label, icon }, page, count, lit, on, top }: FaceProps) {
   const styles = useStyles();
   const { colors } = useTheme();
   const color = on ? colors.primary : colors.textMuted;
@@ -74,7 +74,7 @@ function Face({ tab: { label, icon }, page, count, lit, on }: FaceProps) {
     return { opacity: on ? weight : 1 - weight };
   });
   return (
-    <Animated.View style={[styles.face, on && StyleSheet.absoluteFill, visible]}>
+    <Animated.View style={[styles.face, { paddingTop: top }, on && StyleSheet.absoluteFill, visible]}>
       <View style={styles.icon}>
         <AppIcon name={icon} tintColor={color} size={sizes.tabIcon} />
       </View>
@@ -88,18 +88,19 @@ function Face({ tab: { label, icon }, page, count, lit, on }: FaceProps) {
 
 export function TabBar({ tabs, active, pill, onSelect }: Props) {
   const styles = useStyles();
-  const { bottom } = useSafeAreaInsets();
+  const { above, below, track } = useBarSpace();
   const { width } = useWindowDimensions();
+  const top = spacing.xxs + above; // of the icon and the pill
 
   return (
-    <View accessibilityRole="tablist" style={[styles.bar, { paddingBottom: bottom }]}>
+    <View accessibilityRole="tablist" style={[styles.bar, { paddingBottom: below }]}>
       {/* The gesture ends above the safe area: there a swipe switches between apps. */}
       <GestureDetector gesture={pill.gesture}>
-        <View collapsable={false} style={styles.track}>
-          <PillView pill={pill} tabWidth={width / tabs.length} />
+        <View collapsable={false} style={[styles.track, { height: track }]}>
+          <PillView pill={pill} tabWidth={width / tabs.length} top={top} />
           {tabs.map((tab, page) => {
             const selected = page === active;
-            const face = { tab, page, count: tabs.length, lit: pill.lit };
+            const face = { tab, page, count: tabs.length, lit: pill.lit, top };
             return (
               <Pressable
                 key={tab.name}
@@ -133,12 +134,12 @@ const useStyles = themed(({ colors, elevation }) =>
       borderTopWidth: StyleSheet.hairlineWidth,
       borderTopColor: colors.border,
     },
-    track: { flexDirection: 'row', height: sizes.tabBar },
+    track: { flexDirection: 'row' },
     tab: { flex: 1 },
-    face: { alignItems: 'center', paddingTop: spacing.xxs },
+    face: { alignItems: 'center' },
     icon: { height: spacing.xl, justifyContent: 'center' },
     // As wide as a tab, with the pill in its middle, level with the icons.
-    slot: { position: 'absolute', left: 0, top: spacing.xxs, alignItems: 'center' },
+    slot: { position: 'absolute', left: 0, alignItems: 'center' },
     // It grows upwards: the lower edge, next to the label, stays.
     pill: { width: sizes.tabPill, height: spacing.xl, transformOrigin: 'bottom' },
     fill: { ...StyleSheet.absoluteFill, ...rounded('pill') },

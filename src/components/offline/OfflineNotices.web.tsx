@@ -3,7 +3,6 @@
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
 import { uk } from '../../i18n/uk';
@@ -16,6 +15,7 @@ import { themed, useTheme } from '../../theme/useTheme';
 import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { Button } from '../Button';
+import { useBarSpace } from '../navigation/useBarSpace';
 import { PressableScale } from '../PressableScale';
 import { useAnnounce } from '../useAnnounce';
 import { useWordsState } from '../words/WordsProvider';
@@ -31,13 +31,13 @@ type NoticeProps = {
 function Notice({ title, body, closeLabel, onClose, action }: NoticeProps) {
   const styles = useStyles();
   const { colors } = useTheme();
-  const insets = useSafeAreaInsets();
+  const bar = useBarSpace();
   useAnnounce(title);
   return (
     <Animated.View
       entering={enter.rise()}
       exiting={exit.fade()}
-      style={[styles.card, { bottom: insets.bottom + sizes.tabBar + spacing.md }]}>
+      style={[styles.card, { bottom: bar.height + spacing.md }]}>
       <View style={styles.head}>
         <AppText variant="heading" style={styles.title}>
           {title}
