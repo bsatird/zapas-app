@@ -1,4 +1,3 @@
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 
@@ -7,6 +6,7 @@ import type { WeekDay } from '../../learning/progress';
 import { fontScale, rounded, sizes, spacing } from '../../theme';
 import { enter } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { dayShapes } from './dayShapes';
 import { useCardStyle } from './shared';
@@ -18,7 +18,7 @@ export function StreakCard({ streak, week }: { streak: number; week: WeekDay[] }
   return (
     <View style={card}>
       <View style={styles.count} accessible accessibilityLabel={`${streak} ${uk.progress.streak.days(streak)}`}>
-        <SymbolView
+        <AppIcon
           name="flame.fill"
           tintColor={streak > 0 ? colors.accentStrong : colors.textMuted}
           size={sizes.feedbackIcon}
@@ -58,7 +58,7 @@ function Day({ day: { done, when }, index }: { day: WeekDay; index: number }) {
         ]}>
         {done && (
           <Animated.View entering={today ? enter.pop() : undefined}>
-            <SymbolView name="checkmark" tintColor={colors.onPrimary} size={sizes.weekDayIcon} weight="bold" />
+            <AppIcon name="checkmark" tintColor={colors.onPrimary} size={sizes.weekDayIcon} weight="bold" />
           </Animated.View>
         )}
       </View>

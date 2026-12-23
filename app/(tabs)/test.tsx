@@ -1,10 +1,11 @@
 // The "Test" tab: level, its record and chart, the start button and every past attempt.
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
-import { ActivityIndicator, Alert, FlatList, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, FlatList, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
+import { showAlert } from '../../src/components/alert';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
@@ -60,7 +61,7 @@ export default function TestScreen() {
         </AppText>
         <Button
           label={uk.quiz.howTitle}
-          onPress={() => Alert.alert(uk.quiz.howTitle, uk.quiz.how(QUIZ_SIZE), [{ text: uk.quiz.understood }])}
+          onPress={() => showAlert(uk.quiz.howTitle, uk.quiz.how(QUIZ_SIZE), [{ text: uk.quiz.understood }])}
         />
       </View>
       <LevelPicker level={level} onSelect={setLevel} />

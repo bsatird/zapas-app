@@ -1,6 +1,7 @@
 // Avatars instead of a photo (docs/11-motivation.md): a circle colour and a letter or an icon. No
 // files, no permissions: one setting, "<icon>.<colour>". The colours are open from the start, as
 // are the letter and six icons; ten more come with achievements. Without React Native.
+import type { IconName } from '../components/webIcons';
 import type { ColorName } from '../theme';
 
 export const AVATAR_COLORS = {
@@ -14,11 +15,11 @@ export const AVATAR_COLORS = {
 
 export type AvatarColor = keyof typeof AVATAR_COLORS;
 
-/** `symbol`: an SF Symbol name; the letter has none. `unlockedBy`: an achievement id. */
-export type AvatarIcon = { id: string; symbol: string | null; unlockedBy: string | null };
+/** `symbol`: an icon of the app; the letter has none. `unlockedBy`: an achievement id. */
+export type AvatarIcon = { id: string; symbol: IconName | null; unlockedBy: string | null };
 
-const open = (id: string, symbol: string | null): AvatarIcon => ({ id, symbol, unlockedBy: null });
-const earned = (id: string, symbol: string, unlockedBy: string): AvatarIcon => ({ id, symbol, unlockedBy });
+const open = (id: string, symbol: IconName | null): AvatarIcon => ({ id, symbol, unlockedBy: null });
+const earned = (id: string, symbol: IconName, unlockedBy: string): AvatarIcon => ({ id, symbol, unlockedBy });
 
 export const AVATAR_ICONS: readonly AvatarIcon[] = [
   open('letter', null),

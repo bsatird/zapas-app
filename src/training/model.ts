@@ -15,6 +15,7 @@ export type HapticKind = 'success' | 'error' | 'warning' | 'tap';
 export type SoundKind = 'correct' | 'wrong' | 'done';
 
 export type Effects = {
+  prepare(english: string): void; // the word will be read soon: its recording, if any, is loaded
   speak(english: string, options?: { afterSound?: boolean; translation?: string }): void;
   speakTranslation(translation: string, options?: { afterSound?: boolean; onDone?: () => void }): void;
   stopSpeech(): void;
@@ -92,6 +93,9 @@ export function createTrainingModel(deps: TrainingDeps) {
   const speak = (text: string) => {
     if (!closed && options.speech) effects.speak(text);
   };
+  const prepare = (exercise: Exercise | null) => {
+    if (exercise && options.speech) effects.prepare(exercise.word.word);
+  };
   // Automatic reading would talk over VoiceOver; the speaker button stays.
   const autoSpeak = (text: string) => {
     if (!reader) speak(text);
@@ -125,6 +129,7 @@ export function createTrainingModel(deps: TrainingDeps) {
         synonym: null,
         result: null,
       }));
+      prepare(exercise);
       // Only where the English word is the question: elsewhere it is the answer.
       if (exercise.type === 'chooseTranslation' || exercise.type === 'listen') autoSpeak(exercise.word.word);
       // And the translation only where it is the question.
@@ -211,6 +216,7 @@ export function createTrainingModel(deps: TrainingDeps) {
         haptic(correct ? 'success' : 'error');
         sound(correct ? 'correct' : 'wrong');
         readAnswer(exercise.word);
+        prepare(session!.current());
         if (!session!.current()) await finish();
       } catch (error) {
         console.error(error);

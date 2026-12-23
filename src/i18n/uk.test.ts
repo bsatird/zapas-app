@@ -155,3 +155,12 @@ describe('achievement texts', () => {
     expect(uk.achievements.label('Чисто', 'Сесія без жодної помилки', true, 1, 1)).toBe('Чисто, отримано. Сесія без жодної помилки');
   });
 });
+
+describe('offline texts', () => {
+  it('writes the size of the recordings with a comma', () => {
+    const { size, partly, loading } = uk.voiceDownload;
+    expect(size(20_567_952)).toContain('20,6 МБ');
+    expect(partly(1240, 5020, 15_490_000)).toBe('Є 1240 з 5020 слів, лишилося 15,5 МБ.');
+    expect(loading(5, 5020, 20_000, 20_567_952)).toContain('5 з 5020 слів, 0,0 МБ з 20,6 МБ');
+  });
+});

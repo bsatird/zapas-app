@@ -5,6 +5,7 @@ import { ActivityIndicator, AppState, StyleSheet, View } from 'react-native';
 import { useStore } from 'zustand';
 
 import { AppText } from '../../src/components/AppText';
+import { BackupReminder } from '../../src/components/backup/BackupReminder';
 import { Button } from '../../src/components/Button';
 import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
 import { AchievementsList } from '../../src/components/progress/AchievementsList';
@@ -70,6 +71,7 @@ export default function ProgressScreen() {
 
   return (
     <Screen title={uk.tabs.progress}>
+      <BackupReminder />
       <StreakCard streak={day.streak} week={day.week} />
       <GoalCard goal={day.goal} />
       <SlidingTabs

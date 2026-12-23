@@ -4,6 +4,7 @@ import { ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
+import { FitText } from '../../src/components/FitText';
 import { RegisterBadge } from '../../src/components/RegisterBadge';
 import { WordText } from '../../src/components/WordText';
 import { LevelBadge } from '../../src/components/words/LevelBadge';
@@ -55,15 +56,15 @@ export default function WordCard() {
 
             <View style={styles.block}>
               <View style={styles.translation}>
-                <AppText variant="title" style={styles.shrink}>
+                <FitText variant="title" style={styles.shrink}>
                   {word.translation}
-                </AppText>
+                </FitText>
                 <RegisterBadge register={word.register} />
               </View>
               {word.translationAlt && (
-                <AppText variant="lead" color="textMuted">
+                <FitText variant="lead" color="textMuted">
                   {word.translationAlt}
-                </AppText>
+                </FitText>
               )}
             </View>
 

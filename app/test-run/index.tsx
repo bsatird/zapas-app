@@ -1,11 +1,12 @@
 // A test being taken: lifecycle only, the state lives in src/quiz.
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, Alert, AppState, ScrollView, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, ActivityIndicator, AppState, ScrollView, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from 'zustand';
 
+import { showAlert } from '../../src/components/alert';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { SessionHeader } from '../../src/components/learn/SessionHeader';
@@ -16,6 +17,7 @@ import { useMotivation } from '../../src/components/MotivationProvider';
 import { useData } from '../../src/db/DataProvider';
 import { LEVELS } from '../../src/db/types';
 import { createEffects } from '../../src/feedback/effects';
+import { isScreenReaderOn } from '../../src/feedback/support';
 import { uk } from '../../src/i18n/uk';
 import { createQuizModel } from '../../src/quiz/run';
 import { sizes, spacing } from '../../src/theme';
@@ -37,7 +39,7 @@ export default function TestRunScreen() {
       learning,
       settings,
       effects: createEffects(),
-      screenReader: () => AccessibilityInfo.isScreenReaderEnabled(),
+      screenReader: isScreenReaderOn,
       later: (ms, run) => {
         const timer = setTimeout(run, ms);
         return () => clearTimeout(timer);
@@ -83,7 +85,7 @@ export default function TestRunScreen() {
       router.back();
       return;
     }
-    Alert.alert(uk.quiz.exit.title, uk.quiz.exit.message, [
+    showAlert(uk.quiz.exit.title, uk.quiz.exit.message, [
       { text: uk.quiz.exit.stay, style: 'cancel' },
       { text: uk.quiz.exit.leave, style: 'destructive', onPress: () => router.back() },
     ]);

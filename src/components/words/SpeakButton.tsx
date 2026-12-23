@@ -1,9 +1,9 @@
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 
 import { speakEnglish } from '../../speech/speak';
 import { rounded, sizes } from '../../theme';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { PressableScale } from '../PressableScale';
 
 /** `voice` is for the voice choice only: elsewhere the saved one reads. */
@@ -16,7 +16,7 @@ export function SpeakButton({ text, label, voice }: { text: string; label: strin
       accessibilityLabel={label}
       onPress={() => speakEnglish(text, voice)}
       style={styles.button}>
-      <SymbolView name="speaker.wave.2.fill" tintColor={colors.primary} size={sizes.icon} />
+      <AppIcon name="speaker.wave.2.fill" tintColor={colors.primary} size={sizes.icon} />
     </PressableScale>
   );
 }
@@ -27,7 +27,7 @@ export function SpeakIcon() {
   const { colors } = useTheme();
   return (
     <View style={styles.button}>
-      <SymbolView name="speaker.wave.2.fill" tintColor={colors.primary} size={sizes.icon} />
+      <AppIcon name="speaker.wave.2.fill" tintColor={colors.primary} size={sizes.icon} />
     </View>
   );
 }

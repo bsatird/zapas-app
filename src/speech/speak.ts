@@ -1,6 +1,5 @@
-import * as Speech from 'expo-speech';
-
 import type { Settings } from '../db/types';
+import * as Speech from './engine';
 import { AUTO_VOICE, englishUsVoices, pickVoice, type VoiceInfo } from './voices';
 
 /** How long a chosen voice may stay silent before it is given up. */
@@ -66,6 +65,11 @@ export function speakEnglish(text: string, choice: string = saved): void {
       giveUp();
     },
   });
+}
+
+/** The word is about to be read: on the web its recording is loaded. */
+export function prepareEnglish(text: string): void {
+  Speech.prepare(text);
 }
 
 /** Queues Ukrainian text after whatever is being read. `onDone` also comes after a failure. */

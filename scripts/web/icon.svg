@@ -1,0 +1,13 @@
+<!-- The icon of the web app: a jar («запас» is also what a pantry keeps) with words in it, in the colours of
+the default palette (src/theme/index.ts). scripts/web/icons.js makes public/icons/ from it. Everything that
+matters is inside the middle 80 %, which Android may cut to a circle; iOS rounds the corners itself. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0E7C6B"/>
+  <rect x="138" y="102" width="236" height="56" rx="20" fill="#FF6B57"/>
+  <path d="M158 172h196c6 14 18 20 30 30 12 10 18 24 18 40v112c0 34-26 60-60 60H170c-34 0-60-26-60-60V242c0-16 6-30 18-40 12-10 24-16 30-30z" fill="#F7F8F6"/>
+  <rect x="146" y="236" width="128" height="40" rx="20" fill="#0E7C6B"/>
+  <rect x="290" y="236" width="76" height="40" rx="20" fill="#FF6B57"/>
+  <rect x="146" y="290" width="84" height="40" rx="20" fill="#D7F0EA"/>
+  <rect x="246" y="290" width="120" height="40" rx="20" fill="#0E7C6B"/>
+  <rect x="146" y="344" width="168" height="40" rx="20" fill="#0E7C6B"/>
+</svg>

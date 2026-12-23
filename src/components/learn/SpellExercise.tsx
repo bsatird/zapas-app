@@ -1,5 +1,4 @@
 // Type 5: type the English word. No autocorrect and no suggestions: they would answer for you.
-import { SymbolView } from 'expo-symbols';
 import { useEffect, useState } from 'react';
 import { AccessibilityInfo, Keyboard, StyleSheet, TextInput, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -10,11 +9,13 @@ import { fontScale, motion, rounded, sizes, spacing, typography } from '../../th
 import { timing } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
 import type { TrainingModel } from '../../training/model';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { RegisterBadge } from '../RegisterBadge';
 import { WordText } from '../WordText';
 import { Question } from './Question';
 import { Reaction } from './Reaction';
+import { useFitInput } from './useFitInput';
 import { useTraining } from './useTraining';
 
 type Spell = Extract<Exercise, { type: 'spell' }>;
@@ -29,6 +30,7 @@ export function SpellExercise({ model, exercise }: { model: TrainingModel; exerc
   const result = useTraining(model, (s) => s.result);
   const { setText, check } = model.getState();
   const [focused, setFocused] = useState(false);
+  const field = useFitInput(text);
 
   // Another word with this translation: ask for this one, starting with its first letter.
   const synonymHint = synonym && uk.learn.synonym(synonym, exercise.prompt, [...exercise.word.word][0]);
@@ -70,7 +72,7 @@ export function SpellExercise({ model, exercise }: { model: TrainingModel; exerc
 
       {hint && (
         <View style={styles.hint}>
-          <SymbolView name="exclamationmark.triangle.fill" tintColor={colors.warning} size={sizes.icon} />
+          <AppIcon name="exclamationmark.triangle.fill" tintColor={colors.warning} size={sizes.icon} />
           <AppText color="warning" style={styles.hintText}>
             {hint}
           </AppText>
@@ -80,6 +82,7 @@ export function SpellExercise({ model, exercise }: { model: TrainingModel; exerc
       <Reaction kind={result ? (result.correct ? 'right' : 'wrong') : hint ? 'wrong' : null} again={nudge}>
         <Animated.View style={[styles.frame, framed]}>
           <TextInput
+            ref={field}
             keyboardAppearance={scheme}
             value={text}
             onChangeText={setText}

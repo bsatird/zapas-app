@@ -13,6 +13,9 @@ export function plural(n: number, one: string, few: string, many: string): strin
 
 const wordsOf = (n: number) => `${n} ${plural(n, 'слово', 'слова', 'слів')}`;
 
+/** «20,6 МБ» */
+const megabytes = (bytes: number) => `${(bytes / 1e6).toFixed(1).replace('.', ',')} МБ`;
+
 const MONTHS = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
 const twoDigits = (n: number) => String(n).padStart(2, '0');
 
@@ -25,6 +28,7 @@ export const uk = {
   tabs: { words: 'Слова', test: 'Тест', progress: 'Прогрес', profile: 'Профіль' },
   data: {
     openError: 'Не вдалося відкрити базу слів.',
+    otherTab: 'Застосунок уже відкритий в іншій вкладці. Закрийте її й спробуйте ще раз.',
     retry: 'Спробувати ще раз',
     readError: 'Не вдалося прочитати або записати дані.',
   },
@@ -366,6 +370,8 @@ export const uk = {
     enhanced: 'Покращений',
     sample: (name: string) => `Прослухати зразок: ${name}`,
     hint: 'Для кращого звучання завантажте голос у Налаштуваннях iPhone: Універсальний доступ → Промовлений вміст → Голоси → English (US)',
+    // The web version only (docs/19-pwa-speech.md).
+    recorded: 'Цей голос читає приклади речень і частину слів. Решту слів записано заздалегідь.',
     done: 'Готово',
   },
   profile: {
@@ -441,6 +447,50 @@ export const uk = {
       },
     },
   },
+  backupReminder: {
+    title: 'Збережіть копію прогресу',
+    body: 'Браузер може видалити дані сайту. З файлу копії прогрес можна відновити.',
+    save: 'Зберегти копію',
+    close: 'Закрити нагадування',
+  },
+  // The web version only (docs/20-pwa-offline.md).
+  update: {
+    title: 'Є нова версія',
+    body: 'Прогрес і завантажена озвучка збережуться.',
+    apply: 'Оновити',
+    applying: 'Оновлюємо…',
+    close: 'Закрити сповіщення про нову версію',
+  },
+  install: {
+    title: 'Встановіть «Запас» на iPhone',
+    body: 'Натисніть «Поділитися» (якщо кнопки не видно — спершу «…») і виберіть «На екран “Початковий”». Перший раз відкрийте застосунок з інтернетом, далі він працюватиме й без нього.',
+    progress: 'Прогрес із Safari туди не перейде: спершу експортуйте його в «Профілі», а у встановленому застосунку імпортуйте.',
+    close: 'Закрити підказку про встановлення',
+  },
+  openInSafari: {
+    title: 'Відкрийте в Safari',
+    body: 'Це вікно не дає встановити застосунок і вчити слова без інтернету. У меню цього вікна («…» або значок Safari) виберіть «Відкрити в Safari» чи «Відкрити в браузері».',
+    close: 'Закрити пораду відкрити в Safari',
+  },
+  // Only at the old test address of the web version (docs/21-pwa-release.md).
+  moved: {
+    title: '«Запас» має нову адресу',
+    body: (address: string) =>
+      `Ця адреса тестова. Постійна:\n${address}\n\nПрогрес туди сам не перейде: спершу експортуйте його тут, у «Профілі», а за новою адресою імпортуйте.`,
+    close: 'Закрити повідомлення про нову адресу',
+  },
+  voiceDownload: {
+    title: 'Озвучка без інтернету',
+    all: 'Завантажити всю озвучку',
+    rest: 'Завантажити решту озвучки',
+    stop: 'Зупинити завантаження',
+    size: (bytes: number) => `${megabytes(bytes)}. Слова з «Вивчаю» завантажуються самі.`,
+    partly: (saved: number, total: number, left: number) => `Є ${saved} з ${total} слів, лишилося ${megabytes(left)}.`,
+    loading: (saved: number, total: number, done: number, all: number) =>
+      `${saved} з ${total} слів, ${megabytes(done)} з ${megabytes(all)}. Не закривайте застосунок.`,
+    failed: 'Завантажилося не все. Перевірте інтернет і вільне місце на телефоні.',
+    done: 'Усю озвучку завантажено',
+  },
   avatar: {
     title: 'Аватар',
     change: 'Змінити аватар',
@@ -496,6 +546,7 @@ export const uk = {
     title: 'Про застосунок',
     back: 'Профіль',
     appVersion: (v: string) => `Версія застосунку: ${v}`,
+    builtAt: (when: string) => `Збірка: ${when}`,
     contentVersion: (v: string) => `Версія бази слів: ${v}`,
     sourcesTitle: 'Дані та ліцензії',
     sources: {

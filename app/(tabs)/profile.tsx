@@ -9,6 +9,7 @@ import { useShallow } from 'zustand/react/shallow';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { useReadOnShow } from '../../src/components/navigation/useReadOnShow';
+import { VoiceDownload } from '../../src/components/offline/VoiceDownload';
 import { ProfileHeader } from '../../src/components/profile/ProfileHeader';
 import { PalettePicker } from '../../src/components/profile/PalettePicker';
 import { askImport, askReset } from '../../src/components/profile/questions';
@@ -20,8 +21,10 @@ import { useMotivation } from '../../src/components/MotivationProvider';
 import { ReminderRows } from '../../src/components/profile/ReminderRows';
 import { notifier } from '../../src/reminders/notifier';
 import { backupFiles } from '../../src/backup/files';
+import { copyMarks } from '../../src/backup/marks';
 import { useData } from '../../src/db/DataProvider';
 import { applyAudioMode } from '../../src/feedback/audioMode';
+import { canVibrate, hasReminders, hasSilentMode } from '../../src/feedback/support';
 import { uk } from '../../src/i18n/uk';
 import { createProfileModel, DAILY_OPTIONS, remindersBlocked, remindersOn, shownAvatar, THEME_OPTIONS } from '../../src/profile/model';
 import { applySpeech } from '../../src/speech/speak';
@@ -59,7 +62,8 @@ export default function ProfileScreen() {
       applyTheme: applyThemeChoice,
       applyPalette,
       applySpeech,
-      onDataChanged: async () => {
+      onDataChanged: async (what) => {
+        copyMarks.dataReplaced(what, new Date());
         // Reminders and achievements follow the new data even if the word lists fail to refresh.
         try {
           await words.getState().dataReplaced();
@@ -138,14 +142,18 @@ export default function ProfileScreen() {
               value={stored.speechRate}
               onChange={(v) => set('speechRate', v)}
             />
-            <SwitchRow icon="iphone.radiowaves.left.and.right" title={text.haptics} value={stored.haptics} onChange={(v) => set('haptics', v)} />
-            <SwitchRow
-              icon="bell.slash.fill"
-              title={text.silent}
-              hint={text.silentHint}
-              value={stored.playInSilentMode}
-              onChange={(v) => set('playInSilentMode', v)}
-            />
+            {canVibrate && (
+              <SwitchRow icon="iphone.radiowaves.left.and.right" title={text.haptics} value={stored.haptics} onChange={(v) => set('haptics', v)} />
+            )}
+            {hasSilentMode && (
+              <SwitchRow
+                icon="bell.slash.fill"
+                title={text.silent}
+                hint={text.silentHint}
+                value={stored.playInSilentMode}
+                onChange={(v) => set('playInSilentMode', v)}
+              />
+            )}
             <ChoiceRow
               icon="plus.circle.fill"
               title={text.newPerDay}
@@ -171,15 +179,19 @@ export default function ProfileScreen() {
             <ValueRow icon="globe" title={text.language} value={text.languageUk} />
           </Section>
 
-          <Section title={text.remindersTitle}>
-            <ReminderRows
-              on={reminders}
-              blocked={blocked}
-              time={stored.reminderTime}
-              onSwitch={setReminders}
-              onTime={(minutes) => set('reminderTime', minutes)}
-            />
-          </Section>
+          <VoiceDownload />
+
+          {hasReminders && (
+            <Section title={text.remindersTitle}>
+              <ReminderRows
+                on={reminders}
+                blocked={blocked}
+                time={stored.reminderTime}
+                onSwitch={setReminders}
+                onTime={(minutes) => set('reminderTime', minutes)}
+              />
+            </Section>
+          )}
 
           <Section title={text.dataTitle}>
             <ActionRow icon="square.and.arrow.up" title={text.export} disabled={busy} onPress={exportData} />

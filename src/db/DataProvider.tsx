@@ -2,27 +2,32 @@
 import { createContext, useCallback, useContext, useEffect, useState } from 'react';
 
 import manifest from '../../assets/db/words.manifest.json';
+import { claimApp, OtherTabError } from './appLock';
 import { contentFiles, openUserDb } from './expoDriver';
 import { openData, type AppData } from './openData';
 
 export type DataState =
   | { status: 'loading' }
-  | { status: 'error' }
+  | { status: 'error'; otherTab: boolean }
   | { status: 'ready'; data: AppData };
 
 // Module-level so that a remount or Fast Refresh never opens the databases twice.
 let opening: Promise<AppData> | undefined;
 
 function openOnce(): Promise<AppData> {
-  opening ??= openData({
-    content: contentFiles,
-    expectedVersion: manifest.content_version,
-    openUserDb,
-    now: new Date().toISOString(),
-  }).catch((error) => {
-    opening = undefined;
-    throw error;
-  });
+  opening ??= claimApp()
+    .then(() =>
+      openData({
+        content: contentFiles,
+        expectedVersion: manifest.content_version,
+        openUserDb,
+        now: new Date().toISOString(),
+      }),
+    )
+    .catch((error) => {
+      opening = undefined;
+      throw error;
+    });
   return opening;
 }
 
@@ -34,7 +39,7 @@ export function useDataLoader(): { state: DataState; retry: () => void } {
       (data) => setState({ status: 'ready', data }),
       (error) => {
         console.error(error);
-        setState({ status: 'error' });
+        setState({ status: 'error', otherTab: error instanceof OtherTabError });
       },
     );
   }, []);

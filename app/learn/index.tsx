@@ -1,10 +1,11 @@
 // The training session: lifecycle only, the state lives in src/training.
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, Alert, AppState, KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, AppState, KeyboardAvoidingView, ScrollView, StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { showAlert } from '../../src/components/alert';
 import { AppText } from '../../src/components/AppText';
 import { Button } from '../../src/components/Button';
 import { ActionBar } from '../../src/components/learn/ActionBar';
@@ -19,6 +20,7 @@ import { useWords } from '../../src/components/words/WordsProvider';
 import { useMotivation } from '../../src/components/MotivationProvider';
 import { useData } from '../../src/db/DataProvider';
 import { createEffects } from '../../src/feedback/effects';
+import { isScreenReaderOn } from '../../src/feedback/support';
 import { uk } from '../../src/i18n/uk';
 import { spacing } from '../../src/theme';
 import { enter, exit } from '../../src/theme/motion';
@@ -38,7 +40,7 @@ export default function LearnScreen() {
       settings,
       afterSession: motivation.afterSession,
       effects: createEffects(),
-      screenReader: () => AccessibilityInfo.isScreenReaderEnabled(),
+      screenReader: isScreenReaderOn,
     }),
   );
   const phase = useTraining(model, (s) => s.phase);
@@ -75,7 +77,7 @@ export default function LearnScreen() {
       router.back();
       return;
     }
-    Alert.alert(uk.learn.exit.title, uk.learn.exit.message, [
+    showAlert(uk.learn.exit.title, uk.learn.exit.message, [
       { text: uk.learn.exit.stay, style: 'cancel' },
       { text: uk.learn.exit.leave, style: 'destructive', onPress: () => router.back() },
     ]);

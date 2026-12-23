@@ -11,16 +11,23 @@ import { useEffect, useMemo, useState } from 'react';
 import { AppState, StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
+import { AlertHost } from '../src/components/AlertHost';
+import { BottomSafeArea } from '../src/components/BottomSafeArea';
 import { DataError } from '../src/components/DataError';
 import { MotivationProvider } from '../src/components/MotivationProvider';
 import { WordsProvider } from '../src/components/words/WordsProvider';
 import { DataProvider, useDataLoader } from '../src/db/DataProvider';
 import { applyAudioMode } from '../src/feedback/audioMode';
+import { keepStorage } from '../src/db/persist';
+import { startOffline } from '../src/offline/start';
 import { applySpeech, loadVoices } from '../src/speech/speak';
+import { unlockSpeechOnFirstTouch } from '../src/speech/unlock';
 import { applyPalette, applyThemeChoice } from '../src/theme/appearance';
 import { useTheme, type Theme } from '../src/theme/useTheme';
 
 SplashScreen.preventAutoHideAsync();
+unlockSpeechOnFirstTouch();
+startOffline();
 
 // The navigation's own colours (screen and modal backgrounds, headers) from the tokens.
 function navigationTheme({ scheme, colors }: Theme): NavigationTheme {
@@ -51,6 +58,7 @@ export default function RootLayout() {
   const [themeRead, setThemeRead] = useState(false);
   useEffect(() => {
     if (!data) return;
+    keepStorage(); // never rejects; the answer changes nothing on screen
     data.settings.get('playInSilentMode').then(applyAudioMode).catch(console.warn);
     // The saved theme and palette are applied behind the splash screen (its own colour is the default
     // palette's, app.json): no flash of another theme once the app draws.
@@ -90,27 +98,30 @@ export default function RootLayout() {
 
   return (
     <GestureHandlerRootView style={[styles.root, { backgroundColor: theme.colors.bg }]}>
-      <ThemeProvider value={navigation}>
-        <StatusBar style={theme.scheme === 'dark' ? 'light' : 'dark'} />
-        {state.status === 'ready' ? (
-          <DataProvider value={state.data}>
-            <WordsProvider>
-              <MotivationProvider>
-                <Stack screenOptions={{ headerShown: false }}>
-                  <Stack.Screen name="word/[id]" options={{ presentation: 'modal' }} />
-                  <Stack.Screen name="avatar" options={{ presentation: 'modal' }} />
-                  <Stack.Screen name="voice" options={{ presentation: 'modal' }} />
-                  {/* Leaving goes through the close button, which may ask first. */}
-                  <Stack.Screen name="learn/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
-                  <Stack.Screen name="test-run/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
-                </Stack>
-              </MotivationProvider>
-            </WordsProvider>
-          </DataProvider>
-        ) : (
-          <DataError onRetry={retry} />
-        )}
-      </ThemeProvider>
+      <BottomSafeArea>
+        <ThemeProvider value={navigation}>
+          <StatusBar style={theme.scheme === 'dark' ? 'light' : 'dark'} />
+          {state.status === 'ready' ? (
+            <DataProvider value={state.data}>
+              <WordsProvider>
+                <MotivationProvider>
+                  <Stack screenOptions={{ headerShown: false }}>
+                    <Stack.Screen name="word/[id]" options={{ presentation: 'modal' }} />
+                    <Stack.Screen name="avatar" options={{ presentation: 'modal' }} />
+                    <Stack.Screen name="voice" options={{ presentation: 'modal' }} />
+                    {/* Leaving goes through the close button, which may ask first. */}
+                    <Stack.Screen name="learn/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
+                    <Stack.Screen name="test-run/index" options={{ presentation: 'fullScreenModal', gestureEnabled: false }} />
+                  </Stack>
+                </MotivationProvider>
+              </WordsProvider>
+            </DataProvider>
+          ) : (
+            <DataError otherTab={state.status === 'error' && state.otherTab} onRetry={retry} />
+          )}
+          <AlertHost />
+        </ThemeProvider>
+      </BottomSafeArea>
     </GestureHandlerRootView>
   );
 }

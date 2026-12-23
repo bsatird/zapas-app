@@ -351,6 +351,10 @@ export const sizes = {
   tabIcon: 24,
   tabBar: 49, // the bottom bar without its safe area, as iOS draws it
   tabPill: 56, // width of the pill behind the icon of the open tab
+  /** Web only, where there is a safe area (docs/18-pwa.md): under the labels, on top of it… */
+  tabBarGap: 4,
+  /** …and above the icons, more for a finger to take the pill by. */
+  tabGrab: 8,
   icon: 22,
   row: 96, // a word row: one large word with room around it
   swipeAction: 128,
@@ -463,6 +467,8 @@ export const fontScale = {
   /** Words start large: they grow at most this much. */
   wordMax: 1.4,
   minFit: 0.5,
+  /** The web goes lower, or "appropriate" and its marks would be cut off on a 320 pt screen. */
+  minFitWeb: 0.4,
   /** Text in a fixed shape: seven calendar columns, the number in the goal ring. */
   compactMax: 1.3,
   /** Every other text grows up to 200% (WCAG 1.4.4); past that the layouts would break. */

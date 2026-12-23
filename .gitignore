@@ -7,6 +7,7 @@ node_modules/
 .expo/
 dist/
 web-build/
+.wrangler/
 expo-env.d.ts
 
 # Native
@@ -64,3 +65,8 @@ __pycache__/
 
 # Bench output (npm run bench)
 scripts/perf/last-run.md
+
+# Recorded words (scripts/tts): Python, venv, model weights and raw recordings
+scripts/tts/.python/
+scripts/tts/.venv/
+scripts/tts/data/

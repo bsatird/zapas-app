@@ -1,11 +1,11 @@
 // A drawn avatar: a coloured circle with the first letter of the name or an icon. Without a name the
 // letter avatar shows a person.
-import { SymbolView, type SymbolViewProps } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 
 import { AVATAR_COLORS, type Avatar as AvatarValue } from '../../avatars/catalog';
 import { fontScale, rounded, sizes } from '../../theme';
 import { useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 
 type Props = { avatar: AvatarValue; name: string; size?: number };
@@ -18,7 +18,7 @@ export function Avatar({ avatar, name, size = sizes.avatar }: Props) {
   return (
     <View style={[styles.circle, { width: size, height: size, backgroundColor: colors[bg] }]}>
       {symbol ? (
-        <SymbolView name={symbol as SymbolViewProps['name']} tintColor={colors[fg]} size={size / 2} />
+        <AppIcon name={symbol} tintColor={colors[fg]} size={size / 2} />
       ) : (
         <AppText variant="title" color={fg} maxFontSizeMultiplier={fontScale.compactMax}>
           {initial}

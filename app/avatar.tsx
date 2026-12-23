@@ -1,7 +1,6 @@
 // The avatar choice, opened by a touch on the avatar in «Профіль»: a preview, the colours and the
 // icons. Locked icons are shown with the achievement that opens them. A choice is saved at once.
 import { useRouter } from 'expo-router';
-import { SymbolView, type SymbolViewProps } from 'expo-symbols';
 import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -16,6 +15,7 @@ import {
   type AvatarColor,
   type AvatarIcon,
 } from '../src/avatars/catalog';
+import { AppIcon } from '../src/components/AppIcon';
 import { AppText } from '../src/components/AppText';
 import { Button } from '../src/components/Button';
 import { PressableScale } from '../src/components/PressableScale';
@@ -118,9 +118,9 @@ export default function AvatarScreen() {
                     <Avatar avatar={{ icon, color: current.color }} name={state.name} size={SWATCH} />
                   ) : (
                     <View style={[styles.locked, { width: SWATCH, height: SWATCH }]}>
-                      <SymbolView name={icon.symbol as SymbolViewProps['name']} tintColor={colors.textMuted} size={SWATCH / 2} />
+                      <AppIcon name={icon.symbol!} tintColor={colors.textMuted} size={SWATCH / 2} />
                       <View style={styles.lock}>
-                        <SymbolView name="lock.fill" tintColor={colors.textMuted} size={sizes.legendDot} />
+                        <AppIcon name="lock.fill" tintColor={colors.textMuted} size={sizes.legendDot} />
                       </View>
                     </View>
                   )}

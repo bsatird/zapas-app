@@ -10,6 +10,7 @@ import { compareWithRecord, type Outcome } from '../learning/quiz';
 import type { Effects } from '../training/model';
 
 export const ADVANCE_MS = 800;
+export const PREPARE_AHEAD = 3; // recordings of the questions to come, loaded during the current one
 export const SPEECH_WAIT_MS = 3000; // the longest a test waits for a translation to be read
 
 export type QuizDeps = {
@@ -82,6 +83,7 @@ export function createQuizModel(deps: QuizDeps) {
       set({ phase: 'question', question, number, chosen: null, manual: false });
       // Automatic reading would talk over VoiceOver; the speaker button stays.
       if (options.speech && !reader && !closed) effects.speak(question.word.word);
+      if (options.speech) for (const { word } of questions.slice(number, number + PREPARE_AHEAD)) effects.prepare(word.word);
     }
 
     // Reads the translation and, after a right answer, moves on: after 0.8 s, but not before

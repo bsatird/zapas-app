@@ -6,7 +6,7 @@ import { testWords } from '../learning/testing/words';
 import { zonedCalendar } from '../learning/testing/zonedCalendar';
 import { createRng } from '../srs/random';
 import { simple5 } from '../srs/simple5';
-import { ADVANCE_MS, SPEECH_WAIT_MS, createQuizModel, type QuizModel } from './run';
+import { ADVANCE_MS, PREPARE_AHEAD, SPEECH_WAIT_MS, createQuizModel, type QuizModel } from './run';
 
 async function setup(options: { words?: number; settings?: Partial<Settings>; screenReader?: boolean } = {}) {
   const repos = createMemoryRepos(testWords(options.words ?? 40));
@@ -23,7 +23,9 @@ async function setup(options: { words?: number; settings?: Partial<Settings>; sc
   });
   const log: string[] = [];
   const spoken: (() => void)[] = []; // ends of speech, fired by hand
+  const prepared: string[] = [];
   const effects = {
+    prepare: (text: string) => prepared.push(text),
     speak: (text: string) => log.push(`speak ${text}`),
     speakTranslation: (text: string, o?: { onDone?: () => void }) => {
       log.push(`translation ${text}`);
@@ -55,7 +57,7 @@ async function setup(options: { words?: number; settings?: Partial<Settings>; sc
       return ACHIEVEMENTS.filter((a) => a.id === 'test_1');
     },
   });
-  return { ...repos, learning, model, log, timers, spoken };
+  return { ...repos, learning, model, log, timers, spoken, prepared };
 }
 
 type Setup = Awaited<ReturnType<typeof setup>>;
@@ -84,6 +86,17 @@ describe('questions', () => {
     await s(env.model).start();
     expect(s(env.model)).toMatchObject({ phase: 'question', number: 1, total: 20, score: 0, chosen: null });
     expect(env.log).toContain(`speak ${question(env.model).word.word}`);
+  });
+
+  it('asks for the recordings of the next words while the current one is on screen', async () => {
+    const env = await setup();
+    await s(env.model).start();
+    expect(env.prepared).toHaveLength(PREPARE_AHEAD);
+    await s(env.model).choose(right(env.model));
+    fire(env);
+    expect(question(env.model).word.word).toBe(env.prepared[0]);
+    await pass(env);
+    expect(new Set(env.prepared).size).toBe(19); // all but the first, and nothing after the last
   });
 
   it('moves on by itself 0.8 s after a right answer', async () => {

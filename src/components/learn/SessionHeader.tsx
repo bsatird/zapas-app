@@ -1,4 +1,3 @@
-import { SymbolView } from 'expo-symbols';
 import { StyleSheet, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 
@@ -6,6 +5,7 @@ import { uk } from '../../i18n/uk';
 import { rounded, sizes, spacing } from '../../theme';
 import { settle } from '../../theme/motion';
 import { themed, useTheme } from '../../theme/useTheme';
+import { AppIcon } from '../AppIcon';
 import { AppText } from '../AppText';
 import { PressableScale } from '../PressableScale';
 
@@ -27,7 +27,7 @@ export function SessionHeader({ done, total, onClose, closeLabel = uk.learn.clos
         accessibilityLabel={closeLabel}
         onPress={onClose}
         style={styles.close}>
-        <SymbolView name="xmark" tintColor={colors.textMuted} size={sizes.icon} />
+        <AppIcon name="xmark" tintColor={colors.textMuted} size={sizes.icon} />
       </PressableScale>
       <View
         accessible
