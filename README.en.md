@@ -21,17 +21,17 @@ exercises; the app keeps track of what to review and when. It opens right in the
 ## What it looks like
 
 <p align="center">
-  <img src="docs/screenshots/dictionary.png" width="170" alt="Dictionary: a list of English words with levels">
-  <img src="docs/screenshots/word-card.png" width="170" alt="The card of the word heart: pronunciation, translation and an example">
-  <img src="docs/screenshots/exercise.png" width="170" alt="An exercise: assemble the word journey from letters">
-  <img src="docs/screenshots/progress.png" width="170" alt="Progress: day streak, daily goal and the number of known words">
+  <img src="docs/screenshots/dictionary.png" width="155" alt="Dictionary: a list of English words with levels">
+  <img src="docs/screenshots/word-card.png" width="155" alt="The card of the word heart: pronunciation, translation and an example">
+  <img src="docs/screenshots/exercise.png" width="155" alt="An exercise: assemble the word journey from letters">
+  <img src="docs/screenshots/progress.png" width="155" alt="Progress: day streak, daily goal and the number of known words">
   <br><sub>Dictionary · Word card · Exercise · Progress</sub>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/dark-theme.png" width="170" alt="Words in learning, dark theme">
-  <img src="docs/screenshots/palette-sea.png" width="170" alt="Test with a chart of results, blue palette">
-  <img src="docs/screenshots/palette-violet.png" width="170" alt="Achievements, violet palette">
+  <img src="docs/screenshots/dark-theme.png" width="155" alt="Words in learning, dark theme">
+  <img src="docs/screenshots/palette-sea.png" width="155" alt="Test with a chart of results, blue palette">
+  <img src="docs/screenshots/palette-violet.png" width="155" alt="Achievements, violet palette">
   <br><sub>Dark theme · "Calm sea" palette · "Evening violet" palette</sub>
 </p>
 
@@ -96,21 +96,21 @@ of them in «Профіль» (≈ 21 MB).
 
 ## Questions
 
-**Where is my progress?**
+**Where is my progress?**<br>
 Only on your phone, in the browser. There is no account and progress is not sent to a server, so we
 cannot restore it for you. A backup file moves it to a new phone. Details, including what the site's
 host sees, are in the [privacy policy](PRIVACY.md).
 
-**Is it really free?**
+**Is it really free?**<br>
 Yes. No subscription, no paid words, no ads. The code is open.
 
-**Do I need the App Store or Google Play?**
+**Do I need the App Store or Google Play?**<br>
 No, the app is not there. It opens in the browser, and adding it to the home screen takes a minute.
 
-**Do I need the internet?**
+**Do I need the internet?**<br>
 To open it for the first time, yes. After that words, exercises and progress work without it.
 
-**I found a mistake in a translation. What can I do?**
+**I found a mistake in a translation. What can I do?**<br>
 [Tell us on GitHub](https://github.com/bsatird/zapas-app/issues): which word, and what it should be. To
 fix it yourself, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
