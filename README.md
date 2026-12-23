@@ -1,233 +1,140 @@
-# Zapas («Запас»): English vocabulary for Ukrainian speakers
+<p align="right">Українська · <a href="README.en.md">English</a></p>
 
-[Українською](README.uk.md)
+<p align="center">
+  <img src="docs/screenshots/banner-uk.png" width="100%" alt="Запас. Вчіть англійські слова потроху щодня й вчасно їх повторюйте, щоб не забути. На малюнку банка з англійськими словами.">
+</p>
 
-[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
-[![Data: CC BY-SA 4.0](https://img.shields.io/badge/data-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE-DATA.md)
-![Expo SDK 58](https://img.shields.io/badge/Expo%20SDK-58-000020.svg)
-![Platform: iOS, web](https://img.shields.io/badge/platform-iOS%20%7C%20web-555555.svg)
+<p align="center">
+  <a href="https://zapas-app.pages.dev"><img src="docs/screenshots/button-uk.png" width="300" alt="Відкрити застосунок"></a>
+</p>
 
-An app for learning English words, made for Ukrainian speakers (levels A1–C1). Words and
-progress stay on the phone: no account in the app, no ads, no server. You learn each word
-through five stages of exercises and then review it at growing intervals.
+<p align="center"><b>Безкоштовно, без реклами, без реєстрації, працює офлайн.</b></p>
 
-The interface is in Ukrainian. The app is not in the App Store. There are two ways to use it:
+«Запас» — застосунок для тих, хто говорить українською і вчить англійську. Ви обираєте слова,
+проходите короткі вправи, а застосунок сам стежить, що й коли час повторити. Відкривається просто
+в браузері телефона.
 
-- the [web version](#web-version-iphone-and-android) opens in a browser, no computer needed;
-- the [iPhone version](#run-it-on-an-iphone-from-a-windows-pc) runs through
-  [Expo Go](https://expo.dev/go), which loads it from your computer. It is the main one.
+<p align="center">
+  <img src="docs/screenshots/demo.gif" width="280" alt="Анімація: слово heart свайпом додають у вивчення, у вправі вибирають переклад «серце», відповідь правильна, ціль дня виконано.">
+</p>
 
-## Screenshots
+## Який він на вигляд
 
-| <img src="docs/screenshots/dictionary.jpg" width="200" alt="Dictionary tab"> | <img src="docs/screenshots/learning.jpg" width="200" alt="Learning tab"> | <img src="docs/screenshots/progress.jpg" width="200" alt="Progress tab"> | <img src="docs/screenshots/dark-theme.jpg" width="200" alt="Dictionary tab in the dark theme"> |
-|:---:|:---:|:---:|:---:|
-| Dictionary: words with levels, search and filters | Learning: the training card and the words in progress | Progress: streak, daily goal and counts by status | Dark theme |
+<p align="center">
+  <img src="docs/screenshots/dictionary.png" width="155" alt="Словник: список англійських слів із рівнями">
+  <img src="docs/screenshots/word-card.png" width="155" alt="Картка слова heart: вимова, переклад і приклад речення">
+  <img src="docs/screenshots/exercise.png" width="155" alt="Вправа: скласти слово «подорож» з англійських літер">
+  <img src="docs/screenshots/progress.png" width="155" alt="Прогрес: серія днів, ціль дня й кількість вивчених слів">
+  <br><sub>Словник · Картка слова · Вправа · Прогрес</sub>
+</p>
 
-## Features
+<p align="center">
+  <img src="docs/screenshots/dark-theme.png" width="155" alt="Слова у вивченні в темній темі">
+  <img src="docs/screenshots/palette-sea.png" width="155" alt="Тест із графіком результатів у синій палітрі">
+  <img src="docs/screenshots/palette-violet.png" width="155" alt="Досягнення у фіолетовій палітрі">
+  <br><sub>Темна тема · Палітра «Спокійне море» · Палітра «Вечірня фіалка»</sub>
+</p>
 
-| Area | What it does |
-|---|---|
-| Words | Ukrainian translation, IPA, part of speech, level, an example with its translation; search and filters by level and part of speech |
-| Speech | The word and the example are read aloud by the phone's text-to-speech; the web version has recorded words |
-| Training | Five kinds of exercises and spaced reviews |
-| Test | 20 words of a chosen level, record, history and a chart |
-| Progress | Day streak, daily goal, grids by level, parts of speech |
-| Rewards | 25 achievements; avatar icons and colours that unlock with them |
-| Reminders | Optional daily local notification (iPhone version only) |
-| Backup | Export progress to a file and import it back |
-| Look and access | Light and dark themes, six colour palettes to choose from, VoiceOver, large text, Reduce Motion |
+<p align="center"><sub>Прогрес на знімках демонстраційний.</sub></p>
 
-## How it works
+## Чому з ним зручно
 
-Every word has a status:
+- **Слова повертаються вчасно.** Вивчене слово приходить на повторення через 1, 3, 7, 14 і 30 днів:
+  спершу часто, потім дедалі рідше.
+- **Понад 5000 слів, від A1 до C1.** До кожного є переклад, транскрипція й приклад речення.
+- **П'ять видів вправ.** Ви впізнаєте слово, слухаєте його, складаєте з літер і зрештою пишете самі.
+- **Слова можна слухати.** Їх читає комп'ютерний голос з американською вимовою.
+- **Видно, що ви рухаєтесь уперед.** Серія днів, щоденна ціль, тести за рівнями й 25 досягнень.
+- **Вигляд на ваш смак.** Світла й темна теми, шість палітр кольорів.
 
-- **Словник** (Dictionary): not started. Swipe to add it to learning, or mark it as already known.
-- **Вивчаю** (Learning): the word is being trained.
-- **Знаю** (Known): all reviews are done, or you marked it yourself (by a swipe, or after a test).
+## Як проходить навчання
 
-A learning word passes five stages, one exercise kind each:
+1. **Оберіть слова.** Гортайте Словник: свайп вправо додає слово у вивчення, свайп уліво означає
+   «вже знаю». Щоб почати, досить п'яти слів.
+2. **Потренуйтеся.** Кожне слово проходить п'ять вправ, від простої до найскладнішої. Помилилися —
+   слово повернеться на крок назад.
+3. **Повторюйте, коли застосунок покаже.** Після п'ятого вдалого повторення слово переходить у «Знаю».
 
-1. choose the Ukrainian translation of an English word;
-2. choose the English word for a translation;
-3. listen and choose the translation;
-4. assemble the word from letters;
-5. type the word.
+## Як встановити на телефон
 
-A correct answer moves it one stage up, a mistake one stage down. After stage 5 the word comes
-back for review after **1, 3, 7, 14 and 30 days**. After the fifth successful review it becomes
-known. A training session needs at least 5 words in learning; by default it starts up to 10 new
-words a day.
+Застосунок відкривається за адресою <https://zapas-app.pages.dev>. Щоб він мав свою іконку й працював
+без інтернету, додайте його на головний екран.
 
-## Status and plans
+**iPhone, у Safari**
 
-- The database has **5104 entries**: 5062 main words and 42 homograph twins (a second entry for
-  a spelling that is said differently by part of speech: record noun / record verb).
-  Stage 10b grew it from 1000 words; see [docs/14-stage-10b.md](docs/14-stage-10b.md) and
-  [docs/15-stage-10b-log.md](docs/15-stage-10b-log.md).
-- Tested **only on iPhone**: in Expo Go and, for the web version, in Safari.
+1. Відкрийте адресу саме в **Safari**, а не у вікні всередині Telegram чи Instagram.
+2. Натисніть «Поділитися» (якщо кнопки не видно, спершу «…») і виберіть **«На екран "Початковий"»**.
+3. Перший раз відкрийте застосунок з іконки, маючи інтернет. Далі він працює й без нього.
 
-## How the data was made
+**Android, у Chrome** (ще не перевірено на справжньому телефоні)
 
-Word frequencies come from [wordfreq](https://github.com/rspeer/wordfreq). The translations,
-examples, IPA and parts of speech were **generated by AI** (Claude, by Anthropic) and **partly
-checked by hand**. The levels A1–C1 are **this project's own estimate, not an official CEFR
-scale**. There will be mistakes; [corrections are welcome](CONTRIBUTING.md).
+1. Відкрийте адресу в **Chrome**.
+2. У меню «⋮» виберіть **«Додати на головний екран»** або «Установити додаток».
+3. Перший раз так само відкрийте з інтернетом.
 
-Your progress stays on your device. What the host of the web version sees is in [PRIVACY.md](PRIVACY.md).
+> **Порада.** Встановіть застосунок до того, як почнете вчити. На iPhone прогрес із Safari сам у нього не
+> переходить: його треба експортувати у «Профілі», а потім імпортувати у встановленому застосунку.
 
-## Web version (iPhone and Android)
+Вимова слів, які ви вчите, завантажується сама. Щоб слухати без інтернету будь-яке слово, завантажте
+всю озвучку в «Профілі» (≈ 21 МБ).
 
-**Address: <https://zapas-app.pages.dev>.** It is permanent. If you used the test address, progress
-will not move from there by itself: export it there and import it here.
+## Про що варто знати наперед
 
-**iPhone:**
+- **Прогрес може зникнути.** Він зберігається лише в браузері вашого телефона. Його можна втратити,
+  якщо очистити дані Safari чи видалити іконку, а часом браузер стирає дані сам. Час від часу
+  зберігайте копію: «Профіль» → «Експортувати прогрес».
+- **У перекладах бувають помилки.** Переклади, приклади й транскрипцію створив ШІ, і перевірено їх
+  лише частково.
+- **Рівні A1–C1 приблизні.** Це власна оцінка проєкту, а не офіційна шкала CEFR.
+- **Нагадувань немає.** Застосунок не надішле сповіщення, що час повторити слова.
+- **Англійська тільки американська:** написання, вимова й приклади.
+- **Приклади речень і частину слів читає голос браузера,** тому звучання залежить від телефона.
+- **Є розмовні й грубі слова.** До бази увійшли найуживаніші слова, тож трапляються й такі; вони мають позначку.
 
-1. Open the address in **Safari** (not in the window inside Telegram or Instagram).
-2. Tap Share (if you do not see it, tap "…" first) and choose **Add to Home Screen**.
-3. Open the app from its icon the first time with an internet connection. After that it works offline.
+## Часті питання
 
-**Android** (untested):
+**Де зберігається мій прогрес?**<br>
+Лише на вашому телефоні, у браузері. Акаунта немає, на сервер прогрес не надсилається, тож відновити
+його за вас ми не зможемо. На новий телефон він переходить файлом копії. Подробиці, зокрема що бачить
+хостинг сайту, — у [політиці конфіденційності](PRIVACY.md).
 
-1. Open the address in **Chrome**.
-2. Menu "⋮" → **Add to Home screen**, or Install app.
-3. Open it the first time with an internet connection, too.
+**Це справді безкоштовно?**<br>
+Так. Немає ні підписки, ні платних слів, ні реклами. Код відкритий.
 
-Install the app before you start learning: on an iPhone, progress made in Safari does not move to
-the installed app. If you have already started, export it in «Профіль» (Profile) and import it in
-the installed app. To hear every word offline, download the recordings there as well (≈ 21 MB).
+**Чи потрібен App Store або Google Play?**<br>
+Ні, там застосунку немає. Він відкривається в браузері, а на головний екран додається за хвилину.
 
-**Limits of the web version:**
+**Чи потрібен інтернет?**<br>
+Для першого відкриття — так. Потім слова, вправи й прогрес працюють без нього.
 
-- **The browser keeps your progress and may delete it**: when you clear Safari's data, together with
-  the app's icon, or by itself. Export a backup now and then. More in [PRIVACY.md](PRIVACY.md).
-- **No reminders**: they would need a server. **No vibration on an iPhone**: Safari does not allow it.
-- Example sentences, translations and words said in different ways (record, lead) are read by the
-  browser's voice. Enhanced voices downloaded in iOS are not available to websites.
-- The app cannot tell whether VoiceOver is on, so automatic speech may overlap with it.
-- It works in one tab at a time.
-- When a new version is out, «Є нова версія» (New version) appears with an update button;
-  progress is kept.
+**У перекладі помилка. Що робити?**<br>
+[Напишіть нам на GitHub](https://github.com/bsatird/zapas-app/issues): яке слово і як має бути. Як
+виправити самостійно, описано в [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Run it on an iPhone (from a Windows PC)
+## Звідки взялися слова
 
-You need a Windows PC, an iPhone and a Wi-Fi network they are both on.
+Частотність слів узято з [wordfreq](https://github.com/rspeer/wordfreq). Переклади, приклади,
+транскрипцію й частини мови **згенеровано ШІ** (Claude від Anthropic) і **частково перевірено
+вручну**. Рівні A1–C1 — **власна оцінка проєкту, не офіційна шкала CEFR**.
 
-1. **Install Node.js** (the LTS version) from [nodejs.org](https://nodejs.org). The project
-   needs Node 22.13+, 24.3+ or 26+.
-2. **Get the code.** On the GitHub page press **Code → Download ZIP** and unpack it. If you
-   know Git, clone the repository instead.
-3. **Create a free Expo account** at [expo.dev/signup](https://expo.dev/signup). Expo Go on a
-   real iPhone requires it.
-4. **Install Expo Go** from the App Store on the iPhone and sign in with that account.
-5. **Open a terminal in the project folder**: open the folder in File Explorer, click the
-   address bar, type `cmd`, press Enter. (In PowerShell, `npm` may fail with "running scripts
-   is disabled"; `cmd` avoids that.)
-6. **Install the dependencies** (a few minutes the first time):
+## Для розробників
 
-   ```
-   npm install
-   ```
+Запуск із коду, версія для Expo Go, збірка бази слів і тести — у
+[docs/22-development.md](docs/22-development.md) (англійською).
 
-7. **Sign in on the computer** with the same Expo account:
+## Ліцензії та атрибуція
 
-   ```
-   npx expo login
-   ```
-
-8. **Start the app:**
-
-   ```
-   npx expo start
-   ```
-
-   If Windows Firewall asks, allow access on private networks.
-9. **Scan the QR code** in the terminal with the iPhone camera and open the link in Expo Go.
-
-If the phone cannot connect (guest Wi-Fi, VPN, office network), stop with Ctrl+C and run
-`npx expo start --tunnel`. It is slower, and may ask to install a helper package.
-
-Keep the terminal open while you use the app. Next time, only steps 8 and 9 are needed.
-
-## Build the word database
-
-The app ships with a ready database (`assets/db/words.db`), so you need this only to change
-words. It needs [Python](https://www.python.org/downloads/) 3.14.
-
-```
-py -3.14 -m venv scripts/wordlist/.venv
-scripts\wordlist\.venv\Scripts\python -m pip install -r scripts/wordlist/requirements.txt
-scripts\wordlist\.venv\Scripts\python scripts/wordlist/build_all.py
-```
-
-The pipeline takes the most frequent words from wordfreq, merges word forms, applies the
-screening lists and generated entries in `scripts/wordlist/curated/`, validates them and
-writes `assets/db/words.db`. Corrections go into `curated/overrides.csv`
-([CONTRIBUTING.md](CONTRIBUTING.md)). New words need screening and generation first: the
-script stops with exit code 2 and says what is missing. The rules are in
-`scripts/wordlist/PROMPT.md`; details are in [docs/04-word-db.md](docs/04-word-db.md).
-
-## Project structure
-
-```
-app/               screens (expo-router)
-src/               logic, database, view models, components, theme, texts (i18n/uk.ts)
-assets/            word database and sounds
-scripts/wordlist/  Python pipeline that builds the word database
-scripts/web/       web build, service worker, icon
-scripts/tts/       recorded words of the web version
-scripts/perf/      performance measurements on the 5104-entry database
-docs/              specification and decisions (in Ukrainian)
-```
-
-Built with Expo SDK 58, React Native, TypeScript, expo-sqlite and Zustand.
-
-## Tests
-
-```
-npm test            # Jest
-npx tsc --noEmit    # type check
-npm run lint
-npx expo-doctor     # dependencies and configuration
-npm run bench       # performance on 5104 entries
-scripts\wordlist\.venv\Scripts\python -m pytest scripts/wordlist/tests
-```
-
-## Known limitations
-
-The limits of the web version are [above](#web-version-iphone-and-android); these are the iPhone version's and
-the common ones.
-
-- **Expo Go only.** There is no standalone app, and no icon of its own. The computer has to
-  run `npx expo start` when you open the app.
-- **Expo Go supports only the latest Expo SDK.** When the next SDK comes out, the project has
-  to be upgraded before the App Store Expo Go opens it again.
-- **Your progress lives inside Expo Go.** Deleting Expo Go deletes it. Export a backup from
-  the «Профіль» tab now and then.
-- **Android is untested,** and the icons are iOS symbols.
-- **Navigation gestures rely on an internal expo-router API** and may need fixes after an SDK
-  upgrade.
-- **The «glass» effect on the tab bar needs iOS 26;** older versions show a plain pill.
-- **American English only:** spelling, IPA (General American) and examples follow US usage;
-  British forms appear only as marked alternatives.
-- **Speech is switched off for homographs; the IPA shows the pronunciation.** Words said differently by
-  part of speech (record, present, lead) have two entries, but the phone's voice says both the same
-  way, so the listening exercise and the speaker button on the word card are off for them.
-- **Reminders carry the Expo Go name and icon,** and another project opened in Expo Go can
-  cancel them.
-
-## Licences and attribution
-
-- **Code:** [MIT](LICENSE).
-- **Word data** (database, translations, examples, IPA, levels):
+- **Код:** [MIT](LICENSE).
+- **База слів** (слова, переклади, приклади, транскрипція, рівні):
   [CC BY-SA 4.0](LICENSE-DATA.md).
-- **Word frequencies:** [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer
-  (data CC BY-SA 4.0, code Apache 2.0), which includes data from OpenSubtitles, SUBTLEX
-  (Brysbaert, New et al.; SUBTLEX is freely available data), Google Books Ngrams and other
-  sources. The full list is in [LICENSE-DATA.md](LICENSE-DATA.md).
-- **Pronunciation check** in the pipeline: [CMUdict](https://github.com/cmusphinx/cmudict),
-  © 1993–2015 Carnegie Mellon University (BSD-style licence). Used only to find homographs and
-  to check IPA; it is not part of the app or the repository. See [LICENSE-DATA.md](LICENSE-DATA.md).
-- **Lemmatisation** in the pipeline: LemmInflect (MIT), with data from the SPECIALIST NLP
-  Tools, 2019 release, National Library of Medicine.
-- **Fonts:** Manrope and Literata, SIL Open Font License 1.1.
-- **Sounds:** made for this project (`scripts/sounds/make_sounds.py`), MIT.
+- **Частотність слів:** [wordfreq](https://github.com/rspeer/wordfreq), автор Robyn Speer
+  (дані CC BY-SA 4.0, код Apache 2.0); містить дані OpenSubtitles, SUBTLEX (Brysbaert, New та
+  ін.; SUBTLEX — вільно доступні дані), Google Books Ngrams та інших джерел. Повний перелік — у
+  [LICENSE-DATA.md](LICENSE-DATA.md).
+- **Перевірка вимови** в пайплайні: [CMUdict](https://github.com/cmusphinx/cmudict),
+  © 1993–2015 Carnegie Mellon University (BSD-подібна ліцензія). Лише для пошуку омографів і
+  звірки транскрипції; у застосунок і репозиторій не входить. Див. [LICENSE-DATA.md](LICENSE-DATA.md).
+- **Лематизація** в пайплайні: LemmInflect (MIT), дані з SPECIALIST NLP Tools, випуск 2019,
+  National Library of Medicine.
+- **Шрифти:** Manrope і Literata, SIL Open Font License 1.1.
+- **Звуки:** створені для цього проєкту (`scripts/sounds/make_sounds.py`), MIT.
